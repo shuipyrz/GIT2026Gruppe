@@ -1,0 +1,631 @@
+﻿gml_id,objectid,featureid,zorder,annotationclassid,symbolid,status,textstring,fontname,fontstyle,fontsize,underline,verticalalignment,horizontalalignment,xoffset,yoffset,angle,fontleading,wordspacing,characterwidth,characterspacing,flipangle,override,aend
+L71.20269,20269,,,2,2,0,Berufsfeuerwehr,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20270,20270,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20271,20271,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20272,20272,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20273,20273,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20274,20274,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20275,20275,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20276,20276,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20277,20277,,,3,3,0,Mensa,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20278,20278,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20279,20279,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20280,20280,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20281,20281,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20282,20282,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20283,20283,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20284,20284,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20285,20285,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20375,20375,,,4,4,0,Philippuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20376,20376,,,4,4,0,"Russisch-
+Orthodoxe Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20377,20377,,,4,4,0,Schlosskapelle,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20378,20378,,,4,4,0,Schlosskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20379,20379,,,4,4,0,"St.-Markus-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20380,20380,,,4,4,0,St.-Petri-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20381,20381,,,4,4,0,St. Antonius-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20382,20382,,,4,4,0,St. Barbara-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20383,20383,,,4,4,0,St. Hubertus,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20384,20384,,,4,4,0,"St. Josef-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20385,20385,,,4,4,0,"St. Marien-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20386,20386,,,4,4,0,St. Martin-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20387,20387,,,4,4,0,"St. Michaels-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20388,20388,,,4,4,0,St. Pauli-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20389,20389,,,4,4,0,St. Paulus,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20390,20390,,,4,4,0,St. Petrus,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20391,20391,,,4,4,0,Stephanuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20392,20392,,,4,4,0,Synagoge,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20286,20286,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20287,20287,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20288,20288,,,3,3,0,"Technische
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20289,20289,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20290,20290,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20291,20291,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20292,20292,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20293,20293,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20294,20294,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20295,20295,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20296,20296,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20297,20297,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20298,20298,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20299,20299,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20300,20300,,,3,3,0,"Technische
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20301,20301,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20302,20302,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20303,20303,,,3,3,0,"Techn.
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20304,20304,,,3,3,0,"Techn.
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20305,20305,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20306,20306,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20307,20307,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20308,20308,,,3,3,0,Mensa,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20309,20309,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20310,20310,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20311,20311,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20312,20312,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20313,20313,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20314,20314,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20315,20315,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20316,20316,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20317,20317,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20318,20318,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20320,20320,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20319,20319,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20321,20321,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20322,20322,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20323,20323,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20324,20324,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20325,20325,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20326,20326,,,3,3,0,"Fach-
+hochschule",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20327,20327,,,3,3,0,Bibliothek,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20328,20328,,,4,4,0,"Alte
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20329,20329,,,4,4,0,Annenkirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20330,20330,,,4,4,0,Apostelkirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20331,20331,,,4,4,0,"Auferstehungs-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20332,20332,,,4,4,0,"Betlehem-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20333,20333,,,4,4,0,"Christophorus-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20334,20334,,,4,4,0,"Christophorus-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20335,20335,,,4,4,0,Christuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20336,20336,,,4,4,0,Christuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20338,20338,,,4,4,0,"Emmaus-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20337,20337,,,4,4,0,"Dreikönigs-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20339,20339,,,4,4,0,Flughafenkapelle,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20340,20340,,,4,4,0,Frauenkirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20341,20341,,,4,4,0,Friedenskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20342,20342,,,4,4,0,Heilandskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20343,20343,,,4,4,0,Heilig-Geist-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20344,20344,,,4,4,0,"Herz-
+Jesu-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20345,20345,,,4,4,0,"Himmelfahrts-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20346,20346,,,4,4,0,"Hl.-Kreuz-
+Kapelle",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20347,20347,,,4,4,0,Hoffnungskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20348,20348,,,4,4,0,Kathedrale,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20349,20349,,,4,4,0,Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20350,20350,,,4,4,0,Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20269,20269,,,2,2,0,Berufsfeuerwehr,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20270,20270,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20271,20271,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20272,20272,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20273,20273,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20274,20274,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20275,20275,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20276,20276,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20277,20277,,,3,3,0,Mensa,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20278,20278,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20279,20279,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20280,20280,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20281,20281,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20282,20282,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20283,20283,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20284,20284,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20285,20285,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20375,20375,,,4,4,0,Philippuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20376,20376,,,4,4,0,"Russisch-
+Orthodoxe Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20377,20377,,,4,4,0,Schlosskapelle,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20378,20378,,,4,4,0,Schlosskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20379,20379,,,4,4,0,"St.-Markus-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20380,20380,,,4,4,0,St.-Petri-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20381,20381,,,4,4,0,St. Antonius-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20382,20382,,,4,4,0,St. Barbara-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20383,20383,,,4,4,0,St. Hubertus,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20384,20384,,,4,4,0,"St. Josef-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20385,20385,,,4,4,0,"St. Marien-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20386,20386,,,4,4,0,St. Martin-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20387,20387,,,4,4,0,"St. Michaels-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20388,20388,,,4,4,0,St. Pauli-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20389,20389,,,4,4,0,St. Paulus,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20390,20390,,,4,4,0,St. Petrus,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20391,20391,,,4,4,0,Stephanuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20392,20392,,,4,4,0,Synagoge,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20286,20286,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20287,20287,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20288,20288,,,3,3,0,"Technische
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20289,20289,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20290,20290,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20291,20291,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20292,20292,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20293,20293,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20294,20294,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20295,20295,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20296,20296,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20297,20297,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20298,20298,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20299,20299,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20300,20300,,,3,3,0,"Technische
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20301,20301,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20302,20302,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20303,20303,,,3,3,0,"Techn.
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20304,20304,,,3,3,0,"Techn.
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20305,20305,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20306,20306,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20307,20307,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20308,20308,,,3,3,0,Mensa,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20309,20309,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20310,20310,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20311,20311,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20312,20312,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20313,20313,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20314,20314,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20315,20315,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20316,20316,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20317,20317,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20318,20318,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20320,20320,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20319,20319,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20321,20321,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20322,20322,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20323,20323,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20324,20324,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20325,20325,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20326,20326,,,3,3,0,"Fach-
+hochschule",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20327,20327,,,3,3,0,Bibliothek,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20328,20328,,,4,4,0,"Alte
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20329,20329,,,4,4,0,Annenkirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20330,20330,,,4,4,0,Apostelkirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20331,20331,,,4,4,0,"Auferstehungs-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20332,20332,,,4,4,0,"Betlehem-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20333,20333,,,4,4,0,"Christophorus-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20334,20334,,,4,4,0,"Christophorus-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20335,20335,,,4,4,0,Christuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20336,20336,,,4,4,0,Christuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20338,20338,,,4,4,0,"Emmaus-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20337,20337,,,4,4,0,"Dreikönigs-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20339,20339,,,4,4,0,Flughafenkapelle,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20340,20340,,,4,4,0,Frauenkirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20341,20341,,,4,4,0,Friedenskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20342,20342,,,4,4,0,Heilandskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20343,20343,,,4,4,0,Heilig-Geist-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20344,20344,,,4,4,0,"Herz-
+Jesu-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20345,20345,,,4,4,0,"Himmelfahrts-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20346,20346,,,4,4,0,"Hl.-Kreuz-
+Kapelle",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20347,20347,,,4,4,0,Hoffnungskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20348,20348,,,4,4,0,Kathedrale,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20349,20349,,,4,4,0,Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20350,20350,,,4,4,0,Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20269,20269,,,2,2,0,Berufsfeuerwehr,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20270,20270,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20271,20271,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20272,20272,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20273,20273,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20274,20274,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20275,20275,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20276,20276,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20277,20277,,,3,3,0,Mensa,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20278,20278,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20279,20279,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20280,20280,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20281,20281,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20282,20282,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20283,20283,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20284,20284,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20285,20285,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20375,20375,,,4,4,0,Philippuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20376,20376,,,4,4,0,"Russisch-
+Orthodoxe Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20377,20377,,,4,4,0,Schlosskapelle,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20378,20378,,,4,4,0,Schlosskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20379,20379,,,4,4,0,"St.-Markus-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20380,20380,,,4,4,0,St.-Petri-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20381,20381,,,4,4,0,St. Antonius-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20382,20382,,,4,4,0,St. Barbara-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20383,20383,,,4,4,0,St. Hubertus,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20384,20384,,,4,4,0,"St. Josef-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20385,20385,,,4,4,0,"St. Marien-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20386,20386,,,4,4,0,St. Martin-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20387,20387,,,4,4,0,"St. Michaels-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20388,20388,,,4,4,0,St. Pauli-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20389,20389,,,4,4,0,St. Paulus,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20390,20390,,,4,4,0,St. Petrus,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20391,20391,,,4,4,0,Stephanuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20392,20392,,,4,4,0,Synagoge,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20286,20286,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20287,20287,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20288,20288,,,3,3,0,"Technische
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20289,20289,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20290,20290,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20291,20291,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20292,20292,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20293,20293,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20294,20294,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20295,20295,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20296,20296,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20297,20297,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20298,20298,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20299,20299,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20300,20300,,,3,3,0,"Technische
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20301,20301,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20302,20302,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20303,20303,,,3,3,0,"Techn.
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20304,20304,,,3,3,0,"Techn.
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20305,20305,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20306,20306,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20307,20307,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20308,20308,,,3,3,0,Mensa,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20309,20309,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20310,20310,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20311,20311,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20312,20312,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20313,20313,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20314,20314,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20315,20315,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20316,20316,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20317,20317,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20318,20318,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20320,20320,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20319,20319,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20321,20321,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20322,20322,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20323,20323,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20324,20324,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20325,20325,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20326,20326,,,3,3,0,"Fach-
+hochschule",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20327,20327,,,3,3,0,Bibliothek,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20328,20328,,,4,4,0,"Alte
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20329,20329,,,4,4,0,Annenkirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20330,20330,,,4,4,0,Apostelkirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20331,20331,,,4,4,0,"Auferstehungs-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20332,20332,,,4,4,0,"Betlehem-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20333,20333,,,4,4,0,"Christophorus-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20334,20334,,,4,4,0,"Christophorus-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20335,20335,,,4,4,0,Christuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20336,20336,,,4,4,0,Christuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20338,20338,,,4,4,0,"Emmaus-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20337,20337,,,4,4,0,"Dreikönigs-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20339,20339,,,4,4,0,Flughafenkapelle,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20340,20340,,,4,4,0,Frauenkirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20341,20341,,,4,4,0,Friedenskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20342,20342,,,4,4,0,Heilandskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20343,20343,,,4,4,0,Heilig-Geist-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20344,20344,,,4,4,0,"Herz-
+Jesu-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20345,20345,,,4,4,0,"Himmelfahrts-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20346,20346,,,4,4,0,"Hl.-Kreuz-
+Kapelle",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20347,20347,,,4,4,0,Hoffnungskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20348,20348,,,4,4,0,Kathedrale,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20349,20349,,,4,4,0,Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20350,20350,,,4,4,0,Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20269,20269,,,2,2,0,Berufsfeuerwehr,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20270,20270,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20271,20271,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20272,20272,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20273,20273,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20274,20274,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20275,20275,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20276,20276,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20277,20277,,,3,3,0,Mensa,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20278,20278,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20279,20279,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20280,20280,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20281,20281,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20282,20282,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20283,20283,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20284,20284,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20285,20285,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20375,20375,,,4,4,0,Philippuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20376,20376,,,4,4,0,"Russisch-
+Orthodoxe Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20377,20377,,,4,4,0,Schlosskapelle,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20378,20378,,,4,4,0,Schlosskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20379,20379,,,4,4,0,"St.-Markus-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20380,20380,,,4,4,0,St.-Petri-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20381,20381,,,4,4,0,St. Antonius-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20382,20382,,,4,4,0,St. Barbara-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20383,20383,,,4,4,0,St. Hubertus,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20384,20384,,,4,4,0,"St. Josef-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20385,20385,,,4,4,0,"St. Marien-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20386,20386,,,4,4,0,St. Martin-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20387,20387,,,4,4,0,"St. Michaels-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20388,20388,,,4,4,0,St. Pauli-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20389,20389,,,4,4,0,St. Paulus,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20390,20390,,,4,4,0,St. Petrus,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20391,20391,,,4,4,0,Stephanuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20392,20392,,,4,4,0,Synagoge,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20286,20286,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20287,20287,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20288,20288,,,3,3,0,"Technische
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20289,20289,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20290,20290,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20291,20291,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20292,20292,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20293,20293,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20294,20294,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20295,20295,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20296,20296,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20297,20297,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20298,20298,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20299,20299,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20300,20300,,,3,3,0,"Technische
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20301,20301,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20302,20302,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20303,20303,,,3,3,0,"Techn.
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20304,20304,,,3,3,0,"Techn.
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20305,20305,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20306,20306,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20307,20307,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20308,20308,,,3,3,0,Mensa,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20309,20309,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20310,20310,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20311,20311,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20312,20312,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20313,20313,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20314,20314,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20315,20315,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20316,20316,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20317,20317,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20318,20318,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20320,20320,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20319,20319,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20321,20321,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20322,20322,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20323,20323,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20324,20324,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20325,20325,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20326,20326,,,3,3,0,"Fach-
+hochschule",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20327,20327,,,3,3,0,Bibliothek,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20328,20328,,,4,4,0,"Alte
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20329,20329,,,4,4,0,Annenkirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20330,20330,,,4,4,0,Apostelkirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20331,20331,,,4,4,0,"Auferstehungs-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20332,20332,,,4,4,0,"Betlehem-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20333,20333,,,4,4,0,"Christophorus-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20334,20334,,,4,4,0,"Christophorus-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20335,20335,,,4,4,0,Christuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20336,20336,,,4,4,0,Christuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20338,20338,,,4,4,0,"Emmaus-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20337,20337,,,4,4,0,"Dreikönigs-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20339,20339,,,4,4,0,Flughafenkapelle,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20340,20340,,,4,4,0,Frauenkirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20341,20341,,,4,4,0,Friedenskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20342,20342,,,4,4,0,Heilandskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20343,20343,,,4,4,0,Heilig-Geist-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20344,20344,,,4,4,0,"Herz-
+Jesu-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20345,20345,,,4,4,0,"Himmelfahrts-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20346,20346,,,4,4,0,"Hl.-Kreuz-
+Kapelle",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20347,20347,,,4,4,0,Hoffnungskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20348,20348,,,4,4,0,Kathedrale,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20349,20349,,,4,4,0,Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20350,20350,,,4,4,0,Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20269,20269,,,2,2,0,Berufsfeuerwehr,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20270,20270,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20271,20271,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20272,20272,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20273,20273,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20274,20274,,,2,2,0,"Berufs-
+feuerwehr",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20275,20275,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20276,20276,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20277,20277,,,3,3,0,Mensa,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20278,20278,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20279,20279,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20280,20280,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20281,20281,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20282,20282,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20283,20283,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20284,20284,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20285,20285,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20375,20375,,,4,4,0,Philippuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20376,20376,,,4,4,0,"Russisch-
+Orthodoxe Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20377,20377,,,4,4,0,Schlosskapelle,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20378,20378,,,4,4,0,Schlosskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20379,20379,,,4,4,0,"St.-Markus-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20380,20380,,,4,4,0,St.-Petri-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20381,20381,,,4,4,0,St. Antonius-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20382,20382,,,4,4,0,St. Barbara-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20383,20383,,,4,4,0,St. Hubertus,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20384,20384,,,4,4,0,"St. Josef-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20385,20385,,,4,4,0,"St. Marien-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20386,20386,,,4,4,0,St. Martin-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20387,20387,,,4,4,0,"St. Michaels-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20388,20388,,,4,4,0,St. Pauli-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20389,20389,,,4,4,0,St. Paulus,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20390,20390,,,4,4,0,St. Petrus,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20391,20391,,,4,4,0,Stephanuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20392,20392,,,4,4,0,Synagoge,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20286,20286,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20287,20287,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20288,20288,,,3,3,0,"Technische
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20289,20289,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20290,20290,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20291,20291,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20292,20292,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20293,20293,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20294,20294,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20295,20295,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20296,20296,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20297,20297,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20298,20298,,,3,3,0,Technische Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20299,20299,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20300,20300,,,3,3,0,"Technische
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20301,20301,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20302,20302,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20303,20303,,,3,3,0,"Techn.
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20304,20304,,,3,3,0,"Techn.
+Universität",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20305,20305,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20306,20306,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20307,20307,,,3,3,0,Techn. Universität,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20308,20308,,,3,3,0,Mensa,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20309,20309,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20310,20310,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20311,20311,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20312,20312,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20313,20313,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20314,20314,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20315,20315,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20316,20316,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20317,20317,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20318,20318,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20320,20320,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20319,20319,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20321,20321,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20322,20322,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20323,20323,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20324,20324,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20325,20325,,,3,3,0,Hochschule,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20326,20326,,,3,3,0,"Fach-
+hochschule",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20327,20327,,,3,3,0,Bibliothek,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20328,20328,,,4,4,0,"Alte
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20329,20329,,,4,4,0,Annenkirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20330,20330,,,4,4,0,Apostelkirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20331,20331,,,4,4,0,"Auferstehungs-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20332,20332,,,4,4,0,"Betlehem-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20333,20333,,,4,4,0,"Christophorus-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20334,20334,,,4,4,0,"Christophorus-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20335,20335,,,4,4,0,Christuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20336,20336,,,4,4,0,Christuskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20338,20338,,,4,4,0,"Emmaus-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20337,20337,,,4,4,0,"Dreikönigs-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20339,20339,,,4,4,0,Flughafenkapelle,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20340,20340,,,4,4,0,Frauenkirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20341,20341,,,4,4,0,Friedenskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20342,20342,,,4,4,0,Heilandskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20343,20343,,,4,4,0,Heilig-Geist-Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20344,20344,,,4,4,0,"Herz-
+Jesu-
+Kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20345,20345,,,4,4,0,"Himmelfahrts-
+kirche",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20346,20346,,,4,4,0,"Hl.-Kreuz-
+Kapelle",Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20347,20347,,,4,4,0,Hoffnungskirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20348,20348,,,4,4,0,Kathedrale,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20349,20349,,,4,4,0,Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00
+L71.20350,20350,,,4,4,0,Kirche,Arial Narrow,Narrow,7,0,3,1,0,0,0,0,100,100,0,0,0,2026-09-30 00:00:00

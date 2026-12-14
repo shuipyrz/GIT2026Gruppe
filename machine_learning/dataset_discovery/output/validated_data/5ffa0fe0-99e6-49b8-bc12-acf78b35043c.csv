@@ -1,0 +1,501 @@
+﻿gml_id,id,schluessel,von,bis,von_str,bis_str,wdm,wdm_klar,strasse,status,historie,straba,laenge,aend
+L124.1,1,00001010,10000,10001,Königsbrücker Str.,Turnerweg,B,Bundesstraße,Antonstraße,0,AKT,S,160.86,2026-03-26 00:00:00
+L124.2,2,00001020,10001,10002,Turnerweg,Erna-Berger-Str.,B,Bundesstraße,Antonstraße,0,AKT,S,88.07,2026-03-26 00:00:00
+L124.3,3,00001030,10002,10003,Erna-Berger-Str.,Schlesischer Platz,B,Bundesstraße,Antonstraße,0,AKT,S,94.19,2026-03-26 00:00:00
+L124.4,4,00001040,10003,10004,Schlesischer Platz,Hansastraße/Hainstr.,B,Bundesstraße,Antonstraße,20,AKT,G,125.93,2026-03-26 00:00:00
+L124.7,7,00001050,10004,10007,Hainstr.,Eisenbahnstr.,B,Bundesstraße,Antonstraße,20,AKT,G,170.24,2026-03-26 00:00:00
+L124.10,10,00001070,10007,10010,Eisenbahnstr.,Leipziger Str.,B,Bundesstraße,Antonstraße,20,AKT,G,117.29,2026-03-26 00:00:00
+L124.14,14,00001080,10010,10014,Leipziger Str.,Marienbrücke,B,Bundesstraße,Antonstraße,20,AKT,G,251.34,2026-03-26 00:00:00
+L124.17,17,00002010,10015,10014,Könneritzstr.,Antonstr.,B,Bundesstraße,Marienbrücke,0,AKT,S,475.12,2026-03-26 00:00:00
+L124.18,18,00003010,10015,10016,Marienbrücke,Magdeburger Str.,B,Bundesstraße,Könneritzstraße,20,AKT,B,192.33,2026-03-26 00:00:00
+L124.21,21,00003020,10016,10019,Magdeburger Str.,Friedrichstr.,B,Bundesstraße,Könneritzstraße,20,AKT,G,142.9,2026-03-26 00:00:00
+L124.24,24,00003030,10019,10022,Friedrichstr.,Laurinstr.,B,Bundesstraße,Könneritzstraße,20,AKT,B,129.97,2026-03-26 00:00:00
+L124.27,27,00003040,10022,10025,Laurinstr.,Jahnstr.,B,Bundesstraße,Könneritzstraße,20,AKT,B,139.83,2026-03-26 00:00:00
+L124.30,30,00003050,10025,10028,Jahnstr.,Schweriner Str.,B,Bundesstraße,Könneritzstraße,20,AKT,G,147.32,2026-03-26 00:00:00
+L124.76,76,00005040,10055,10056,Am Hauptbahnhof,Straba-Gleis Ammonstraße,W,beschränkt öffentlicher Weg,Wiener Platz,20,AKT,O,308.03,2026-03-26 00:00:00
+L124.80,80,00005050,10058,10059,,,SB,Straßenbahn (eigene Trasse),Wiener Platz,5,AKT,O,71.19,2026-03-26 00:00:00
+L124.103,103,00007010,10072,10073,Straßburger Platz,Herkulesallee,H,sonstige Hauptverkehrsstraße,Lennéstraße,20,AKT,B,314.71,2026-03-26 00:00:00
+L124.106,106,00007015,10073,10078,Herkulesallee,Hauptallee,H,sonstige Hauptverkehrsstraße,Lennéstraße,20,AKT,B,169.42,2026-03-26 00:00:00
+L124.125,125,00009020,10088,10089,Seidnitzer Str.,Striesener Str.,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,292.02,2026-03-26 00:00:00
+L124.126,126,00009030,10089,10090,Striesener Str.,Holbeinstr.,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,198.63,2026-03-26 00:00:00
+L124.127,127,00009040,10090,10091,Holbeinstr.,Dürerstr.,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,91.95,2026-03-26 00:00:00
+L124.128,128,00009050,10092,10091,Dürerstr.,Güntzplatz,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,195.28,2026-03-26 00:00:00
+L124.129,129,00010010,10092,10093,Sachsenallee,Gerokstr.,H,sonstige Hauptverkehrsstraße,Güntzplatz,0,AKT,S,47.9,2026-03-26 00:00:00
+L124.134,134,00011010,10092,10095,Güntzplatz,Sachsenplatz,H,sonstige Hauptverkehrsstraße,Sachsenallee,20,AKT,B,160.16,2026-03-26 00:00:00
+L124.135,135,00012010,10095,10096,Sachsenallee,Albertbrücke,H,sonstige Hauptverkehrsstraße,Sachsenplatz,0,AKT,S,98.73,2026-03-26 00:00:00
+L124.142,142,00013010,10096,10101,Sachsenplatz,Rosa-Luxemburg-Platz,H,sonstige Hauptverkehrsstraße,Albertbrücke,0,AKT,S,332.05,2026-03-26 00:00:00
+L124.143,143,00014010,10101,10102,Albertbrücke,Carusufer,H,sonstige Hauptverkehrsstraße,Rosa-Luxemburg-Platz,0,AKT,S,74.66,2026-03-26 00:00:00
+L124.148,148,00015010,10102,10106,,,SB,Straßenbahn (eigene Trasse),Hoyerswerdaer Straße,5,AKT,O,163.26,2026-03-26 00:00:00
+L124.150,150,00015020,10106,10107,Melanchthonstr.,Tieckstr.,H,sonstige Hauptverkehrsstraße,Hoyerswerdaer Straße,0,AKT,O,116.49,2026-03-26 00:00:00
+L124.151,151,00015030,10107,10108,Tieckstr.,Bautzner Str.,H,sonstige Hauptverkehrsstraße,Hoyerswerdaer Straße,0,AKT,O,173.1,2026-03-26 00:00:00
+L124.177,177,00018030,10126,10128,,,SB,Straßenbahn (eigene Trasse),Albertstraße,5,AKT,O,183.2,2026-03-26 00:00:00
+L124.180,180,00018040,10128,10116,,,SB,Straßenbahn (eigene Trasse),Albertstraße,5,AKT,O,104.6,2026-03-26 00:00:00
+L124.236,236,00041010,10125,10163,,,SB,Straßenbahn (eigene Trasse),Köpckestraße,5,AKT,G,112.17,2026-03-26 00:00:00
+L124.237,237,00041020,10163,10167,Sarrasanistr.,Wiesentorstr.,B,Bundesstraße,Köpckestraße,20,AKT,G,57.08,2026-03-26 00:00:00
+L124.240,240,00041030,10167,10170,Wiesentorstr.,Neustädter Markt/Große Meißner Str.,B,Bundesstraße,Köpckestraße,20,AKT,G,156.45,2026-03-26 00:00:00
+L124.246,246,00044010,10177,10178,,,SB,Straßenbahn (eigene Trasse),Carolabrücke,5,AKT,O,379.33,2026-03-26 00:00:00
+L124.250,250,00045010,10184,10185,Schloßplatz,Neustädter Markt,U,übrige Straße,Augustusbrücke,0,AKT,S,364.02,2026-03-26 00:00:00
+L124.256,256,00053010,10170,10186,Neustädter Markt,Palaisplatz,B,Bundesstraße,Große Meißner Straße,20,AKT,G,270.86,2026-03-26 00:00:00
+L124.265,265,00058010,10186,10194,Große Meißner Str.,Robert-Blum-Str.,B,Bundesstraße,Palaisplatz,20,AKT,G,240.56,2026-03-26 00:00:00
+L124.281,281,00063010,10194,10138,Palaisplatz,Theresienstr.,H,sonstige Hauptverkehrsstraße,Robert-Blum-Straße,20,AKT,G,105.22,2026-03-26 00:00:00
+L124.287,287,00063020,10138,10010,Theresienstr.,Antonstr.,H,sonstige Hauptverkehrsstraße,Robert-Blum-Straße,20,AKT,G,85.08,2026-03-26 00:00:00
+L124.366,366,00082010,10250,10227,,,SB,Straßenbahn (eigene Trasse),Grunaer Straße,5,AKT,G,271.02,2026-03-26 00:00:00
+L124.368,368,00082020,10227,10252,Zirkusstr.,Blüherstr.,H,sonstige Hauptverkehrsstraße,Grunaer Straße,20,AKT,G,175.89,2026-03-26 00:00:00
+L124.371,371,00082030,10252,10232,Blüherstr.,Mathildenstr.,H,sonstige Hauptverkehrsstraße,Grunaer Straße,20,AKT,G,59.3,2026-03-26 00:00:00
+L124.374,374,00082040,10232,10081,Mathildenstr.,Blochmannstr.,H,sonstige Hauptverkehrsstraße,Grunaer Straße,20,AKT,G,169.58,2026-03-26 00:00:00
+L124.379,379,00083010,10257,10250,,,SB,Straßenbahn (eigene Trasse),Pirnaischer Platz,5,AKT,G,76.48,2026-03-26 00:00:00
+L124.412,412,00090010,10178,10278,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,135.98,2026-03-26 00:00:00
+L124.423,423,00090025,10285,10257,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,B,273.89,2026-03-26 00:00:00
+L124.439,439,00090040,10300,10301,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,265.99,2026-03-26 00:00:00
+L124.448,448,00090070,10306,10310,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,71.59,2026-03-26 00:00:00
+L124.454,454,00090080,10310,10058,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,97.52,2026-03-26 00:00:00
+L124.633,633,00133030,10663,10664,Hertha-Lindner-Str.,Ermischstr.,H,sonstige Hauptverkehrsstraße,Schweriner Straße,0,AKT,S,112.34,2026-03-26 00:00:00
+L124.634,634,00133035,10664,10665,Ermischstr.,ÖFW 41-Altstadt I,H,sonstige Hauptverkehrsstraße,Schweriner Straße,0,AKT,S,30.57,2026-03-26 00:00:00
+L124.635,635,00133040,10665,10666,ÖFW 41-Altstadt I,Grüne Straße,H,sonstige Hauptverkehrsstraße,Schweriner Straße,0,AKT,S,180.8,2026-03-26 00:00:00
+L124.648,648,00134040,10666,10673,,,SB,Straßenbahn (eigene Trasse),Wettiner Platz,5,AKT,O,94.63,2026-03-26 00:00:00
+L124.649,649,00135010,10673,10025,Wettiner Platz,Könneritzstr.,U,übrige Straße,Jahnstraße,20,AKT,S,132.75,2026-03-26 00:00:00
+L124.652,652,00135020,10025,10674,Könneritzstr.,Weißeritzstr.,U,übrige Straße,Jahnstraße,20,AKT,B,128.96,2026-03-26 00:00:00
+L124.660,660,00139040,10663,10682,Schweriner Straße,Freiberger Straße,U,übrige Straße,Hertha-Lindner-Straße,0,AKT,B,134.62,2026-03-26 00:00:00
+L124.676,676,00148020,10689,10679,Malergäßchen,Hertha-Lindner-Str.,U,übrige Straße,Ostra-Allee,0,AKT,S,97.85,2026-03-26 00:00:00
+L124.677,677,00148030,10679,10690,Hertha-Lindner-Str.,Am Zwingerteich,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,114.46,2026-03-26 00:00:00
+L124.678,678,00148040,10690,10686,Am Zwingerteich,An der Herzogin Garten,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,87.79,2026-03-26 00:00:00
+L124.679,679,00148050,10686,10691,An der Herzogin Garten,Kleine Packhofstr.,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,113.27,2026-03-26 00:00:00
+L124.680,680,00148080,10691,10692,Kleine Packhofstr.,Maxstr.,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,96.39,2026-03-26 00:00:00
+L124.19359,19359,00148090,10692,10016,Maxstr.,Könneritzstr.,H,sonstige Hauptverkehrsstraße,Ostra-Allee,20,AKT,S,168.06,2026-03-26 00:00:00
+L124.684,684,00149010,10692,10019,Ostra-Allee,Könneritzstr./Ritzenbergstr.,H,sonstige Hauptverkehrsstraße,Maxstraße,20,AKT,S,176.84,2026-03-26 00:00:00
+L124.765,765,00176030,10745,10746,Postplatz/Straba,Abzweig/Kleine Brüdergasse,U,übrige Straße,Sophienstraße,0,AKT,S,40.12,2026-03-26 00:00:00
+L124.766,766,00176040,10746,10734,Abzweig/Kleine Brüdergasse,Taschenberg,U,übrige Straße,Sophienstraße,0,AKT,S,73.27,2026-03-26 00:00:00
+L124.768,768,00176045,10734,10736,Taschenberg,Abzweig/Taschenberg,U,übrige Straße,Sophienstraße,0,AKT,S,67.7,2026-03-26 00:00:00
+L124.769,769,00176050,10736,10697,Abzweig Taschenberg,Chiaverigasse,U,übrige Straße,Sophienstraße,0,AKT,S,64.47,2026-03-26 00:00:00
+L124.770,770,00176055,10697,10699,Chiaverigasse,Abzweig/Theaterplatz(östl.),U,übrige Straße,Sophienstraße,0,AKT,S,58.88,2026-03-26 00:00:00
+L124.772,772,00176057,10699,10701,Abzweig/Theaterplatz(östl.),Theaterplatz,U,übrige Straße,Sophienstraße,0,AKT,S,76.44,2026-03-26 00:00:00
+L124.773,773,00176060,10701,10184,Theaterplatz,Augustusbrücke,U,übrige Straße,Sophienstraße,0,AKT,S,60.83,2026-03-26 00:00:00
+L124.782,782,00179010,10744,10751,Postplatz,Scheffelgasse,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,85.01,2026-03-26 00:00:00
+L124.784,784,00179025,10753,10752,Webergasse,Zahnsgasse,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,62.73,2026-03-26 00:00:00
+L124.785,785,00179030,10752,10754,Zahnsgasse,Abzweig/Gleisschleife,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,38.98,2026-03-26 00:00:00
+L124.786,786,00179040,10754,10372,Abzweig Gleisschleife,Dr.-Külz-Ring,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,138.31,2026-03-26 00:00:00
+L124.789,789,00179050,10754,10750,Wallstraße Durchfahrt HN 17,Marienstraße,U,übrige Straße,Wallstraße,0,AKT,B,78.93,2026-03-26 00:00:00
+L124.790,790,00180010,10744,10741,Postplatz,Schloßstraße,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,273.34,2026-03-26 00:00:00
+L124.793,793,00180020,10741,10346,Schloßstr.,Galeriestr.,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,125.4,2026-03-26 00:00:00
+L124.796,796,00180030,10346,10757,Galeriestr.,Kleine Kirchgasse,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,112.22,2026-03-26 00:00:00
+L124.799,799,00180040,10757,10760,Kleine Kirchgasse,Gewandhausstr.,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,119.1,2026-03-26 00:00:00
+L124.802,802,00180050,10760,10257,Gewandhausstr.,Pirnaischer Platz,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,141.08,2026-03-26 00:00:00
+L124.813,813,00182010,10289,10766,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,78.93,2026-03-26 00:00:00
+L124.820,820,00182040,10769,10300,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,O,110.89,2026-03-26 00:00:00
+L124.826,826,00182045,10766,10771,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,84.97,2026-03-26 00:00:00
+L124.828,828,00182050,10769,10772,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,92.51,2026-03-26 00:00:00
+L124.832,832,00182070,10772,10775,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,58.02,2026-03-26 00:00:00
+L124.837,837,00182090,10775,10779,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,106.06,2026-03-26 00:00:00
+L124.878,878,00195010,10661,10744,Freiberger Straße,Wilsdruffer Str.,U,übrige Straße,Postplatz,0,AKT,B,69.64,2026-03-26 00:00:00
+L124.999,999,00228010,10278,10285,,,SB,Straßenbahn (eigene Trasse),Rathenauplatz,5,AKT,B,41.04,2026-03-26 00:00:00
+L124.1002,1002,00230010,10125,10177,,,SB,Straßenbahn (eigene Trasse),Carolaplatz,5,AKT,O,120.85,2026-03-26 00:00:00
+L124.1011,1011,00231010,10771,10300,,,SB,Straßenbahn (eigene Trasse),Georgplatz,5,AKT,O,57.14,2026-03-26 00:00:00
+L124.1170,1170,01018010,10941,10942,Autobahnabfahrt,Grimmstr.,H,sonstige Hauptverkehrsstraße,Riegelplatz,20,AKT,G,59.72,2026-03-26 00:00:00
+L124.1174,1174,01018015,10942,10946,,,SB,Straßenbahn (eigene Trasse),Riegelplatz,5,AKT,S,74.02,2026-03-26 00:00:00
+L124.1176,1176,01018020,10946,10948,,,SB,Straßenbahn (eigene Trasse),Riegelplatz,5,AKT,O,61.06,2026-03-26 00:00:00
+L124.1178,1178,01018030,10948,10942,,,SB,Straßenbahn (eigene Trasse),Riegelplatz,5,AKT,O,95.33,2026-03-26 00:00:00
+L124.1238,1238,01042010,10998,10999,Lommatzscher Str.,Kötzschenbroder Str.,U,übrige Straße,Pieschener Straße,20,AKT,G,169.34,2026-03-26 00:00:00
+L124.1241,1241,01042020,10999,11002,Kötzschenbroder Str.,Sörnewitzer Str.,U,übrige Straße,Pieschener Straße,20,AKT,G,135.9,2026-03-26 00:00:00
+L124.1245,1245,01042030,11002,11006,,,SB,Straßenbahn (eigene Trasse),Pieschener Straße,5,AKT,G,143.14,2026-03-26 00:00:00
+L124.1251,1251,01042040,11006,11011,,,SB,Straßenbahn (eigene Trasse),Pieschener Straße,5,AKT,O,84.89,2026-03-26 00:00:00
+L124.1261,1261,01044010,11011,11017,,,SB,Straßenbahn (eigene Trasse),An der Flutrinne,5,AKT,G,162.95,2026-03-26 00:00:00
+L124.1,1,00001010,10000,10001,Königsbrücker Str.,Turnerweg,B,Bundesstraße,Antonstraße,0,AKT,S,160.86,2026-03-26 00:00:00
+L124.2,2,00001020,10001,10002,Turnerweg,Erna-Berger-Str.,B,Bundesstraße,Antonstraße,0,AKT,S,88.07,2026-03-26 00:00:00
+L124.3,3,00001030,10002,10003,Erna-Berger-Str.,Schlesischer Platz,B,Bundesstraße,Antonstraße,0,AKT,S,94.19,2026-03-26 00:00:00
+L124.4,4,00001040,10003,10004,Schlesischer Platz,Hansastraße/Hainstr.,B,Bundesstraße,Antonstraße,20,AKT,G,125.93,2026-03-26 00:00:00
+L124.7,7,00001050,10004,10007,Hainstr.,Eisenbahnstr.,B,Bundesstraße,Antonstraße,20,AKT,G,170.24,2026-03-26 00:00:00
+L124.10,10,00001070,10007,10010,Eisenbahnstr.,Leipziger Str.,B,Bundesstraße,Antonstraße,20,AKT,G,117.29,2026-03-26 00:00:00
+L124.14,14,00001080,10010,10014,Leipziger Str.,Marienbrücke,B,Bundesstraße,Antonstraße,20,AKT,G,251.34,2026-03-26 00:00:00
+L124.17,17,00002010,10015,10014,Könneritzstr.,Antonstr.,B,Bundesstraße,Marienbrücke,0,AKT,S,475.12,2026-03-26 00:00:00
+L124.18,18,00003010,10015,10016,Marienbrücke,Magdeburger Str.,B,Bundesstraße,Könneritzstraße,20,AKT,B,192.33,2026-03-26 00:00:00
+L124.21,21,00003020,10016,10019,Magdeburger Str.,Friedrichstr.,B,Bundesstraße,Könneritzstraße,20,AKT,G,142.9,2026-03-26 00:00:00
+L124.24,24,00003030,10019,10022,Friedrichstr.,Laurinstr.,B,Bundesstraße,Könneritzstraße,20,AKT,B,129.97,2026-03-26 00:00:00
+L124.27,27,00003040,10022,10025,Laurinstr.,Jahnstr.,B,Bundesstraße,Könneritzstraße,20,AKT,B,139.83,2026-03-26 00:00:00
+L124.30,30,00003050,10025,10028,Jahnstr.,Schweriner Str.,B,Bundesstraße,Könneritzstraße,20,AKT,G,147.32,2026-03-26 00:00:00
+L124.76,76,00005040,10055,10056,Am Hauptbahnhof,Straba-Gleis Ammonstraße,W,beschränkt öffentlicher Weg,Wiener Platz,20,AKT,O,308.03,2026-03-26 00:00:00
+L124.80,80,00005050,10058,10059,,,SB,Straßenbahn (eigene Trasse),Wiener Platz,5,AKT,O,71.19,2026-03-26 00:00:00
+L124.103,103,00007010,10072,10073,Straßburger Platz,Herkulesallee,H,sonstige Hauptverkehrsstraße,Lennéstraße,20,AKT,B,314.71,2026-03-26 00:00:00
+L124.106,106,00007015,10073,10078,Herkulesallee,Hauptallee,H,sonstige Hauptverkehrsstraße,Lennéstraße,20,AKT,B,169.42,2026-03-26 00:00:00
+L124.125,125,00009020,10088,10089,Seidnitzer Str.,Striesener Str.,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,292.02,2026-03-26 00:00:00
+L124.126,126,00009030,10089,10090,Striesener Str.,Holbeinstr.,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,198.63,2026-03-26 00:00:00
+L124.127,127,00009040,10090,10091,Holbeinstr.,Dürerstr.,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,91.95,2026-03-26 00:00:00
+L124.128,128,00009050,10092,10091,Dürerstr.,Güntzplatz,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,195.28,2026-03-26 00:00:00
+L124.129,129,00010010,10092,10093,Sachsenallee,Gerokstr.,H,sonstige Hauptverkehrsstraße,Güntzplatz,0,AKT,S,47.9,2026-03-26 00:00:00
+L124.134,134,00011010,10092,10095,Güntzplatz,Sachsenplatz,H,sonstige Hauptverkehrsstraße,Sachsenallee,20,AKT,B,160.16,2026-03-26 00:00:00
+L124.135,135,00012010,10095,10096,Sachsenallee,Albertbrücke,H,sonstige Hauptverkehrsstraße,Sachsenplatz,0,AKT,S,98.73,2026-03-26 00:00:00
+L124.142,142,00013010,10096,10101,Sachsenplatz,Rosa-Luxemburg-Platz,H,sonstige Hauptverkehrsstraße,Albertbrücke,0,AKT,S,332.05,2026-03-26 00:00:00
+L124.143,143,00014010,10101,10102,Albertbrücke,Carusufer,H,sonstige Hauptverkehrsstraße,Rosa-Luxemburg-Platz,0,AKT,S,74.66,2026-03-26 00:00:00
+L124.148,148,00015010,10102,10106,,,SB,Straßenbahn (eigene Trasse),Hoyerswerdaer Straße,5,AKT,O,163.26,2026-03-26 00:00:00
+L124.150,150,00015020,10106,10107,Melanchthonstr.,Tieckstr.,H,sonstige Hauptverkehrsstraße,Hoyerswerdaer Straße,0,AKT,O,116.49,2026-03-26 00:00:00
+L124.151,151,00015030,10107,10108,Tieckstr.,Bautzner Str.,H,sonstige Hauptverkehrsstraße,Hoyerswerdaer Straße,0,AKT,O,173.1,2026-03-26 00:00:00
+L124.177,177,00018030,10126,10128,,,SB,Straßenbahn (eigene Trasse),Albertstraße,5,AKT,O,183.2,2026-03-26 00:00:00
+L124.180,180,00018040,10128,10116,,,SB,Straßenbahn (eigene Trasse),Albertstraße,5,AKT,O,104.6,2026-03-26 00:00:00
+L124.236,236,00041010,10125,10163,,,SB,Straßenbahn (eigene Trasse),Köpckestraße,5,AKT,G,112.17,2026-03-26 00:00:00
+L124.237,237,00041020,10163,10167,Sarrasanistr.,Wiesentorstr.,B,Bundesstraße,Köpckestraße,20,AKT,G,57.08,2026-03-26 00:00:00
+L124.240,240,00041030,10167,10170,Wiesentorstr.,Neustädter Markt/Große Meißner Str.,B,Bundesstraße,Köpckestraße,20,AKT,G,156.45,2026-03-26 00:00:00
+L124.246,246,00044010,10177,10178,,,SB,Straßenbahn (eigene Trasse),Carolabrücke,5,AKT,O,379.33,2026-03-26 00:00:00
+L124.250,250,00045010,10184,10185,Schloßplatz,Neustädter Markt,U,übrige Straße,Augustusbrücke,0,AKT,S,364.02,2026-03-26 00:00:00
+L124.256,256,00053010,10170,10186,Neustädter Markt,Palaisplatz,B,Bundesstraße,Große Meißner Straße,20,AKT,G,270.86,2026-03-26 00:00:00
+L124.265,265,00058010,10186,10194,Große Meißner Str.,Robert-Blum-Str.,B,Bundesstraße,Palaisplatz,20,AKT,G,240.56,2026-03-26 00:00:00
+L124.281,281,00063010,10194,10138,Palaisplatz,Theresienstr.,H,sonstige Hauptverkehrsstraße,Robert-Blum-Straße,20,AKT,G,105.22,2026-03-26 00:00:00
+L124.287,287,00063020,10138,10010,Theresienstr.,Antonstr.,H,sonstige Hauptverkehrsstraße,Robert-Blum-Straße,20,AKT,G,85.08,2026-03-26 00:00:00
+L124.366,366,00082010,10250,10227,,,SB,Straßenbahn (eigene Trasse),Grunaer Straße,5,AKT,G,271.02,2026-03-26 00:00:00
+L124.368,368,00082020,10227,10252,Zirkusstr.,Blüherstr.,H,sonstige Hauptverkehrsstraße,Grunaer Straße,20,AKT,G,175.89,2026-03-26 00:00:00
+L124.371,371,00082030,10252,10232,Blüherstr.,Mathildenstr.,H,sonstige Hauptverkehrsstraße,Grunaer Straße,20,AKT,G,59.3,2026-03-26 00:00:00
+L124.374,374,00082040,10232,10081,Mathildenstr.,Blochmannstr.,H,sonstige Hauptverkehrsstraße,Grunaer Straße,20,AKT,G,169.58,2026-03-26 00:00:00
+L124.379,379,00083010,10257,10250,,,SB,Straßenbahn (eigene Trasse),Pirnaischer Platz,5,AKT,G,76.48,2026-03-26 00:00:00
+L124.412,412,00090010,10178,10278,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,135.98,2026-03-26 00:00:00
+L124.423,423,00090025,10285,10257,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,B,273.89,2026-03-26 00:00:00
+L124.439,439,00090040,10300,10301,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,265.99,2026-03-26 00:00:00
+L124.448,448,00090070,10306,10310,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,71.59,2026-03-26 00:00:00
+L124.454,454,00090080,10310,10058,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,97.52,2026-03-26 00:00:00
+L124.633,633,00133030,10663,10664,Hertha-Lindner-Str.,Ermischstr.,H,sonstige Hauptverkehrsstraße,Schweriner Straße,0,AKT,S,112.34,2026-03-26 00:00:00
+L124.634,634,00133035,10664,10665,Ermischstr.,ÖFW 41-Altstadt I,H,sonstige Hauptverkehrsstraße,Schweriner Straße,0,AKT,S,30.57,2026-03-26 00:00:00
+L124.635,635,00133040,10665,10666,ÖFW 41-Altstadt I,Grüne Straße,H,sonstige Hauptverkehrsstraße,Schweriner Straße,0,AKT,S,180.8,2026-03-26 00:00:00
+L124.648,648,00134040,10666,10673,,,SB,Straßenbahn (eigene Trasse),Wettiner Platz,5,AKT,O,94.63,2026-03-26 00:00:00
+L124.649,649,00135010,10673,10025,Wettiner Platz,Könneritzstr.,U,übrige Straße,Jahnstraße,20,AKT,S,132.75,2026-03-26 00:00:00
+L124.652,652,00135020,10025,10674,Könneritzstr.,Weißeritzstr.,U,übrige Straße,Jahnstraße,20,AKT,B,128.96,2026-03-26 00:00:00
+L124.660,660,00139040,10663,10682,Schweriner Straße,Freiberger Straße,U,übrige Straße,Hertha-Lindner-Straße,0,AKT,B,134.62,2026-03-26 00:00:00
+L124.676,676,00148020,10689,10679,Malergäßchen,Hertha-Lindner-Str.,U,übrige Straße,Ostra-Allee,0,AKT,S,97.85,2026-03-26 00:00:00
+L124.677,677,00148030,10679,10690,Hertha-Lindner-Str.,Am Zwingerteich,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,114.46,2026-03-26 00:00:00
+L124.678,678,00148040,10690,10686,Am Zwingerteich,An der Herzogin Garten,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,87.79,2026-03-26 00:00:00
+L124.679,679,00148050,10686,10691,An der Herzogin Garten,Kleine Packhofstr.,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,113.27,2026-03-26 00:00:00
+L124.680,680,00148080,10691,10692,Kleine Packhofstr.,Maxstr.,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,96.39,2026-03-26 00:00:00
+L124.19359,19359,00148090,10692,10016,Maxstr.,Könneritzstr.,H,sonstige Hauptverkehrsstraße,Ostra-Allee,20,AKT,S,168.06,2026-03-26 00:00:00
+L124.684,684,00149010,10692,10019,Ostra-Allee,Könneritzstr./Ritzenbergstr.,H,sonstige Hauptverkehrsstraße,Maxstraße,20,AKT,S,176.84,2026-03-26 00:00:00
+L124.765,765,00176030,10745,10746,Postplatz/Straba,Abzweig/Kleine Brüdergasse,U,übrige Straße,Sophienstraße,0,AKT,S,40.12,2026-03-26 00:00:00
+L124.766,766,00176040,10746,10734,Abzweig/Kleine Brüdergasse,Taschenberg,U,übrige Straße,Sophienstraße,0,AKT,S,73.27,2026-03-26 00:00:00
+L124.768,768,00176045,10734,10736,Taschenberg,Abzweig/Taschenberg,U,übrige Straße,Sophienstraße,0,AKT,S,67.7,2026-03-26 00:00:00
+L124.769,769,00176050,10736,10697,Abzweig Taschenberg,Chiaverigasse,U,übrige Straße,Sophienstraße,0,AKT,S,64.47,2026-03-26 00:00:00
+L124.770,770,00176055,10697,10699,Chiaverigasse,Abzweig/Theaterplatz(östl.),U,übrige Straße,Sophienstraße,0,AKT,S,58.88,2026-03-26 00:00:00
+L124.772,772,00176057,10699,10701,Abzweig/Theaterplatz(östl.),Theaterplatz,U,übrige Straße,Sophienstraße,0,AKT,S,76.44,2026-03-26 00:00:00
+L124.773,773,00176060,10701,10184,Theaterplatz,Augustusbrücke,U,übrige Straße,Sophienstraße,0,AKT,S,60.83,2026-03-26 00:00:00
+L124.782,782,00179010,10744,10751,Postplatz,Scheffelgasse,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,85.01,2026-03-26 00:00:00
+L124.784,784,00179025,10753,10752,Webergasse,Zahnsgasse,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,62.73,2026-03-26 00:00:00
+L124.785,785,00179030,10752,10754,Zahnsgasse,Abzweig/Gleisschleife,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,38.98,2026-03-26 00:00:00
+L124.786,786,00179040,10754,10372,Abzweig Gleisschleife,Dr.-Külz-Ring,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,138.31,2026-03-26 00:00:00
+L124.789,789,00179050,10754,10750,Wallstraße Durchfahrt HN 17,Marienstraße,U,übrige Straße,Wallstraße,0,AKT,B,78.93,2026-03-26 00:00:00
+L124.790,790,00180010,10744,10741,Postplatz,Schloßstraße,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,273.34,2026-03-26 00:00:00
+L124.793,793,00180020,10741,10346,Schloßstr.,Galeriestr.,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,125.4,2026-03-26 00:00:00
+L124.796,796,00180030,10346,10757,Galeriestr.,Kleine Kirchgasse,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,112.22,2026-03-26 00:00:00
+L124.799,799,00180040,10757,10760,Kleine Kirchgasse,Gewandhausstr.,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,119.1,2026-03-26 00:00:00
+L124.802,802,00180050,10760,10257,Gewandhausstr.,Pirnaischer Platz,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,141.08,2026-03-26 00:00:00
+L124.813,813,00182010,10289,10766,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,78.93,2026-03-26 00:00:00
+L124.820,820,00182040,10769,10300,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,O,110.89,2026-03-26 00:00:00
+L124.826,826,00182045,10766,10771,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,84.97,2026-03-26 00:00:00
+L124.828,828,00182050,10769,10772,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,92.51,2026-03-26 00:00:00
+L124.832,832,00182070,10772,10775,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,58.02,2026-03-26 00:00:00
+L124.837,837,00182090,10775,10779,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,106.06,2026-03-26 00:00:00
+L124.878,878,00195010,10661,10744,Freiberger Straße,Wilsdruffer Str.,U,übrige Straße,Postplatz,0,AKT,B,69.64,2026-03-26 00:00:00
+L124.999,999,00228010,10278,10285,,,SB,Straßenbahn (eigene Trasse),Rathenauplatz,5,AKT,B,41.04,2026-03-26 00:00:00
+L124.1002,1002,00230010,10125,10177,,,SB,Straßenbahn (eigene Trasse),Carolaplatz,5,AKT,O,120.85,2026-03-26 00:00:00
+L124.1011,1011,00231010,10771,10300,,,SB,Straßenbahn (eigene Trasse),Georgplatz,5,AKT,O,57.14,2026-03-26 00:00:00
+L124.1170,1170,01018010,10941,10942,Autobahnabfahrt,Grimmstr.,H,sonstige Hauptverkehrsstraße,Riegelplatz,20,AKT,G,59.72,2026-03-26 00:00:00
+L124.1174,1174,01018015,10942,10946,,,SB,Straßenbahn (eigene Trasse),Riegelplatz,5,AKT,S,74.02,2026-03-26 00:00:00
+L124.1176,1176,01018020,10946,10948,,,SB,Straßenbahn (eigene Trasse),Riegelplatz,5,AKT,O,61.06,2026-03-26 00:00:00
+L124.1178,1178,01018030,10948,10942,,,SB,Straßenbahn (eigene Trasse),Riegelplatz,5,AKT,O,95.33,2026-03-26 00:00:00
+L124.1238,1238,01042010,10998,10999,Lommatzscher Str.,Kötzschenbroder Str.,U,übrige Straße,Pieschener Straße,20,AKT,G,169.34,2026-03-26 00:00:00
+L124.1241,1241,01042020,10999,11002,Kötzschenbroder Str.,Sörnewitzer Str.,U,übrige Straße,Pieschener Straße,20,AKT,G,135.9,2026-03-26 00:00:00
+L124.1245,1245,01042030,11002,11006,,,SB,Straßenbahn (eigene Trasse),Pieschener Straße,5,AKT,G,143.14,2026-03-26 00:00:00
+L124.1251,1251,01042040,11006,11011,,,SB,Straßenbahn (eigene Trasse),Pieschener Straße,5,AKT,O,84.89,2026-03-26 00:00:00
+L124.1261,1261,01044010,11011,11017,,,SB,Straßenbahn (eigene Trasse),An der Flutrinne,5,AKT,G,162.95,2026-03-26 00:00:00
+L124.1,1,00001010,10000,10001,Königsbrücker Str.,Turnerweg,B,Bundesstraße,Antonstraße,0,AKT,S,160.86,2026-03-26 00:00:00
+L124.2,2,00001020,10001,10002,Turnerweg,Erna-Berger-Str.,B,Bundesstraße,Antonstraße,0,AKT,S,88.07,2026-03-26 00:00:00
+L124.3,3,00001030,10002,10003,Erna-Berger-Str.,Schlesischer Platz,B,Bundesstraße,Antonstraße,0,AKT,S,94.19,2026-03-26 00:00:00
+L124.4,4,00001040,10003,10004,Schlesischer Platz,Hansastraße/Hainstr.,B,Bundesstraße,Antonstraße,20,AKT,G,125.93,2026-03-26 00:00:00
+L124.7,7,00001050,10004,10007,Hainstr.,Eisenbahnstr.,B,Bundesstraße,Antonstraße,20,AKT,G,170.24,2026-03-26 00:00:00
+L124.10,10,00001070,10007,10010,Eisenbahnstr.,Leipziger Str.,B,Bundesstraße,Antonstraße,20,AKT,G,117.29,2026-03-26 00:00:00
+L124.14,14,00001080,10010,10014,Leipziger Str.,Marienbrücke,B,Bundesstraße,Antonstraße,20,AKT,G,251.34,2026-03-26 00:00:00
+L124.17,17,00002010,10015,10014,Könneritzstr.,Antonstr.,B,Bundesstraße,Marienbrücke,0,AKT,S,475.12,2026-03-26 00:00:00
+L124.18,18,00003010,10015,10016,Marienbrücke,Magdeburger Str.,B,Bundesstraße,Könneritzstraße,20,AKT,B,192.33,2026-03-26 00:00:00
+L124.21,21,00003020,10016,10019,Magdeburger Str.,Friedrichstr.,B,Bundesstraße,Könneritzstraße,20,AKT,G,142.9,2026-03-26 00:00:00
+L124.24,24,00003030,10019,10022,Friedrichstr.,Laurinstr.,B,Bundesstraße,Könneritzstraße,20,AKT,B,129.97,2026-03-26 00:00:00
+L124.27,27,00003040,10022,10025,Laurinstr.,Jahnstr.,B,Bundesstraße,Könneritzstraße,20,AKT,B,139.83,2026-03-26 00:00:00
+L124.30,30,00003050,10025,10028,Jahnstr.,Schweriner Str.,B,Bundesstraße,Könneritzstraße,20,AKT,G,147.32,2026-03-26 00:00:00
+L124.76,76,00005040,10055,10056,Am Hauptbahnhof,Straba-Gleis Ammonstraße,W,beschränkt öffentlicher Weg,Wiener Platz,20,AKT,O,308.03,2026-03-26 00:00:00
+L124.80,80,00005050,10058,10059,,,SB,Straßenbahn (eigene Trasse),Wiener Platz,5,AKT,O,71.19,2026-03-26 00:00:00
+L124.103,103,00007010,10072,10073,Straßburger Platz,Herkulesallee,H,sonstige Hauptverkehrsstraße,Lennéstraße,20,AKT,B,314.71,2026-03-26 00:00:00
+L124.106,106,00007015,10073,10078,Herkulesallee,Hauptallee,H,sonstige Hauptverkehrsstraße,Lennéstraße,20,AKT,B,169.42,2026-03-26 00:00:00
+L124.125,125,00009020,10088,10089,Seidnitzer Str.,Striesener Str.,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,292.02,2026-03-26 00:00:00
+L124.126,126,00009030,10089,10090,Striesener Str.,Holbeinstr.,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,198.63,2026-03-26 00:00:00
+L124.127,127,00009040,10090,10091,Holbeinstr.,Dürerstr.,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,91.95,2026-03-26 00:00:00
+L124.128,128,00009050,10092,10091,Dürerstr.,Güntzplatz,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,195.28,2026-03-26 00:00:00
+L124.129,129,00010010,10092,10093,Sachsenallee,Gerokstr.,H,sonstige Hauptverkehrsstraße,Güntzplatz,0,AKT,S,47.9,2026-03-26 00:00:00
+L124.134,134,00011010,10092,10095,Güntzplatz,Sachsenplatz,H,sonstige Hauptverkehrsstraße,Sachsenallee,20,AKT,B,160.16,2026-03-26 00:00:00
+L124.135,135,00012010,10095,10096,Sachsenallee,Albertbrücke,H,sonstige Hauptverkehrsstraße,Sachsenplatz,0,AKT,S,98.73,2026-03-26 00:00:00
+L124.142,142,00013010,10096,10101,Sachsenplatz,Rosa-Luxemburg-Platz,H,sonstige Hauptverkehrsstraße,Albertbrücke,0,AKT,S,332.05,2026-03-26 00:00:00
+L124.143,143,00014010,10101,10102,Albertbrücke,Carusufer,H,sonstige Hauptverkehrsstraße,Rosa-Luxemburg-Platz,0,AKT,S,74.66,2026-03-26 00:00:00
+L124.148,148,00015010,10102,10106,,,SB,Straßenbahn (eigene Trasse),Hoyerswerdaer Straße,5,AKT,O,163.26,2026-03-26 00:00:00
+L124.150,150,00015020,10106,10107,Melanchthonstr.,Tieckstr.,H,sonstige Hauptverkehrsstraße,Hoyerswerdaer Straße,0,AKT,O,116.49,2026-03-26 00:00:00
+L124.151,151,00015030,10107,10108,Tieckstr.,Bautzner Str.,H,sonstige Hauptverkehrsstraße,Hoyerswerdaer Straße,0,AKT,O,173.1,2026-03-26 00:00:00
+L124.177,177,00018030,10126,10128,,,SB,Straßenbahn (eigene Trasse),Albertstraße,5,AKT,O,183.2,2026-03-26 00:00:00
+L124.180,180,00018040,10128,10116,,,SB,Straßenbahn (eigene Trasse),Albertstraße,5,AKT,O,104.6,2026-03-26 00:00:00
+L124.236,236,00041010,10125,10163,,,SB,Straßenbahn (eigene Trasse),Köpckestraße,5,AKT,G,112.17,2026-03-26 00:00:00
+L124.237,237,00041020,10163,10167,Sarrasanistr.,Wiesentorstr.,B,Bundesstraße,Köpckestraße,20,AKT,G,57.08,2026-03-26 00:00:00
+L124.240,240,00041030,10167,10170,Wiesentorstr.,Neustädter Markt/Große Meißner Str.,B,Bundesstraße,Köpckestraße,20,AKT,G,156.45,2026-03-26 00:00:00
+L124.246,246,00044010,10177,10178,,,SB,Straßenbahn (eigene Trasse),Carolabrücke,5,AKT,O,379.33,2026-03-26 00:00:00
+L124.250,250,00045010,10184,10185,Schloßplatz,Neustädter Markt,U,übrige Straße,Augustusbrücke,0,AKT,S,364.02,2026-03-26 00:00:00
+L124.256,256,00053010,10170,10186,Neustädter Markt,Palaisplatz,B,Bundesstraße,Große Meißner Straße,20,AKT,G,270.86,2026-03-26 00:00:00
+L124.265,265,00058010,10186,10194,Große Meißner Str.,Robert-Blum-Str.,B,Bundesstraße,Palaisplatz,20,AKT,G,240.56,2026-03-26 00:00:00
+L124.281,281,00063010,10194,10138,Palaisplatz,Theresienstr.,H,sonstige Hauptverkehrsstraße,Robert-Blum-Straße,20,AKT,G,105.22,2026-03-26 00:00:00
+L124.287,287,00063020,10138,10010,Theresienstr.,Antonstr.,H,sonstige Hauptverkehrsstraße,Robert-Blum-Straße,20,AKT,G,85.08,2026-03-26 00:00:00
+L124.366,366,00082010,10250,10227,,,SB,Straßenbahn (eigene Trasse),Grunaer Straße,5,AKT,G,271.02,2026-03-26 00:00:00
+L124.368,368,00082020,10227,10252,Zirkusstr.,Blüherstr.,H,sonstige Hauptverkehrsstraße,Grunaer Straße,20,AKT,G,175.89,2026-03-26 00:00:00
+L124.371,371,00082030,10252,10232,Blüherstr.,Mathildenstr.,H,sonstige Hauptverkehrsstraße,Grunaer Straße,20,AKT,G,59.3,2026-03-26 00:00:00
+L124.374,374,00082040,10232,10081,Mathildenstr.,Blochmannstr.,H,sonstige Hauptverkehrsstraße,Grunaer Straße,20,AKT,G,169.58,2026-03-26 00:00:00
+L124.379,379,00083010,10257,10250,,,SB,Straßenbahn (eigene Trasse),Pirnaischer Platz,5,AKT,G,76.48,2026-03-26 00:00:00
+L124.412,412,00090010,10178,10278,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,135.98,2026-03-26 00:00:00
+L124.423,423,00090025,10285,10257,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,B,273.89,2026-03-26 00:00:00
+L124.439,439,00090040,10300,10301,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,265.99,2026-03-26 00:00:00
+L124.448,448,00090070,10306,10310,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,71.59,2026-03-26 00:00:00
+L124.454,454,00090080,10310,10058,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,97.52,2026-03-26 00:00:00
+L124.633,633,00133030,10663,10664,Hertha-Lindner-Str.,Ermischstr.,H,sonstige Hauptverkehrsstraße,Schweriner Straße,0,AKT,S,112.34,2026-03-26 00:00:00
+L124.634,634,00133035,10664,10665,Ermischstr.,ÖFW 41-Altstadt I,H,sonstige Hauptverkehrsstraße,Schweriner Straße,0,AKT,S,30.57,2026-03-26 00:00:00
+L124.635,635,00133040,10665,10666,ÖFW 41-Altstadt I,Grüne Straße,H,sonstige Hauptverkehrsstraße,Schweriner Straße,0,AKT,S,180.8,2026-03-26 00:00:00
+L124.648,648,00134040,10666,10673,,,SB,Straßenbahn (eigene Trasse),Wettiner Platz,5,AKT,O,94.63,2026-03-26 00:00:00
+L124.649,649,00135010,10673,10025,Wettiner Platz,Könneritzstr.,U,übrige Straße,Jahnstraße,20,AKT,S,132.75,2026-03-26 00:00:00
+L124.652,652,00135020,10025,10674,Könneritzstr.,Weißeritzstr.,U,übrige Straße,Jahnstraße,20,AKT,B,128.96,2026-03-26 00:00:00
+L124.660,660,00139040,10663,10682,Schweriner Straße,Freiberger Straße,U,übrige Straße,Hertha-Lindner-Straße,0,AKT,B,134.62,2026-03-26 00:00:00
+L124.676,676,00148020,10689,10679,Malergäßchen,Hertha-Lindner-Str.,U,übrige Straße,Ostra-Allee,0,AKT,S,97.85,2026-03-26 00:00:00
+L124.677,677,00148030,10679,10690,Hertha-Lindner-Str.,Am Zwingerteich,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,114.46,2026-03-26 00:00:00
+L124.678,678,00148040,10690,10686,Am Zwingerteich,An der Herzogin Garten,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,87.79,2026-03-26 00:00:00
+L124.679,679,00148050,10686,10691,An der Herzogin Garten,Kleine Packhofstr.,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,113.27,2026-03-26 00:00:00
+L124.680,680,00148080,10691,10692,Kleine Packhofstr.,Maxstr.,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,96.39,2026-03-26 00:00:00
+L124.19359,19359,00148090,10692,10016,Maxstr.,Könneritzstr.,H,sonstige Hauptverkehrsstraße,Ostra-Allee,20,AKT,S,168.06,2026-03-26 00:00:00
+L124.684,684,00149010,10692,10019,Ostra-Allee,Könneritzstr./Ritzenbergstr.,H,sonstige Hauptverkehrsstraße,Maxstraße,20,AKT,S,176.84,2026-03-26 00:00:00
+L124.765,765,00176030,10745,10746,Postplatz/Straba,Abzweig/Kleine Brüdergasse,U,übrige Straße,Sophienstraße,0,AKT,S,40.12,2026-03-26 00:00:00
+L124.766,766,00176040,10746,10734,Abzweig/Kleine Brüdergasse,Taschenberg,U,übrige Straße,Sophienstraße,0,AKT,S,73.27,2026-03-26 00:00:00
+L124.768,768,00176045,10734,10736,Taschenberg,Abzweig/Taschenberg,U,übrige Straße,Sophienstraße,0,AKT,S,67.7,2026-03-26 00:00:00
+L124.769,769,00176050,10736,10697,Abzweig Taschenberg,Chiaverigasse,U,übrige Straße,Sophienstraße,0,AKT,S,64.47,2026-03-26 00:00:00
+L124.770,770,00176055,10697,10699,Chiaverigasse,Abzweig/Theaterplatz(östl.),U,übrige Straße,Sophienstraße,0,AKT,S,58.88,2026-03-26 00:00:00
+L124.772,772,00176057,10699,10701,Abzweig/Theaterplatz(östl.),Theaterplatz,U,übrige Straße,Sophienstraße,0,AKT,S,76.44,2026-03-26 00:00:00
+L124.773,773,00176060,10701,10184,Theaterplatz,Augustusbrücke,U,übrige Straße,Sophienstraße,0,AKT,S,60.83,2026-03-26 00:00:00
+L124.782,782,00179010,10744,10751,Postplatz,Scheffelgasse,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,85.01,2026-03-26 00:00:00
+L124.784,784,00179025,10753,10752,Webergasse,Zahnsgasse,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,62.73,2026-03-26 00:00:00
+L124.785,785,00179030,10752,10754,Zahnsgasse,Abzweig/Gleisschleife,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,38.98,2026-03-26 00:00:00
+L124.786,786,00179040,10754,10372,Abzweig Gleisschleife,Dr.-Külz-Ring,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,138.31,2026-03-26 00:00:00
+L124.789,789,00179050,10754,10750,Wallstraße Durchfahrt HN 17,Marienstraße,U,übrige Straße,Wallstraße,0,AKT,B,78.93,2026-03-26 00:00:00
+L124.790,790,00180010,10744,10741,Postplatz,Schloßstraße,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,273.34,2026-03-26 00:00:00
+L124.793,793,00180020,10741,10346,Schloßstr.,Galeriestr.,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,125.4,2026-03-26 00:00:00
+L124.796,796,00180030,10346,10757,Galeriestr.,Kleine Kirchgasse,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,112.22,2026-03-26 00:00:00
+L124.799,799,00180040,10757,10760,Kleine Kirchgasse,Gewandhausstr.,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,119.1,2026-03-26 00:00:00
+L124.802,802,00180050,10760,10257,Gewandhausstr.,Pirnaischer Platz,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,141.08,2026-03-26 00:00:00
+L124.813,813,00182010,10289,10766,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,78.93,2026-03-26 00:00:00
+L124.820,820,00182040,10769,10300,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,O,110.89,2026-03-26 00:00:00
+L124.826,826,00182045,10766,10771,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,84.97,2026-03-26 00:00:00
+L124.828,828,00182050,10769,10772,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,92.51,2026-03-26 00:00:00
+L124.832,832,00182070,10772,10775,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,58.02,2026-03-26 00:00:00
+L124.837,837,00182090,10775,10779,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,106.06,2026-03-26 00:00:00
+L124.878,878,00195010,10661,10744,Freiberger Straße,Wilsdruffer Str.,U,übrige Straße,Postplatz,0,AKT,B,69.64,2026-03-26 00:00:00
+L124.999,999,00228010,10278,10285,,,SB,Straßenbahn (eigene Trasse),Rathenauplatz,5,AKT,B,41.04,2026-03-26 00:00:00
+L124.1002,1002,00230010,10125,10177,,,SB,Straßenbahn (eigene Trasse),Carolaplatz,5,AKT,O,120.85,2026-03-26 00:00:00
+L124.1011,1011,00231010,10771,10300,,,SB,Straßenbahn (eigene Trasse),Georgplatz,5,AKT,O,57.14,2026-03-26 00:00:00
+L124.1170,1170,01018010,10941,10942,Autobahnabfahrt,Grimmstr.,H,sonstige Hauptverkehrsstraße,Riegelplatz,20,AKT,G,59.72,2026-03-26 00:00:00
+L124.1174,1174,01018015,10942,10946,,,SB,Straßenbahn (eigene Trasse),Riegelplatz,5,AKT,S,74.02,2026-03-26 00:00:00
+L124.1176,1176,01018020,10946,10948,,,SB,Straßenbahn (eigene Trasse),Riegelplatz,5,AKT,O,61.06,2026-03-26 00:00:00
+L124.1178,1178,01018030,10948,10942,,,SB,Straßenbahn (eigene Trasse),Riegelplatz,5,AKT,O,95.33,2026-03-26 00:00:00
+L124.1238,1238,01042010,10998,10999,Lommatzscher Str.,Kötzschenbroder Str.,U,übrige Straße,Pieschener Straße,20,AKT,G,169.34,2026-03-26 00:00:00
+L124.1241,1241,01042020,10999,11002,Kötzschenbroder Str.,Sörnewitzer Str.,U,übrige Straße,Pieschener Straße,20,AKT,G,135.9,2026-03-26 00:00:00
+L124.1245,1245,01042030,11002,11006,,,SB,Straßenbahn (eigene Trasse),Pieschener Straße,5,AKT,G,143.14,2026-03-26 00:00:00
+L124.1251,1251,01042040,11006,11011,,,SB,Straßenbahn (eigene Trasse),Pieschener Straße,5,AKT,O,84.89,2026-03-26 00:00:00
+L124.1261,1261,01044010,11011,11017,,,SB,Straßenbahn (eigene Trasse),An der Flutrinne,5,AKT,G,162.95,2026-03-26 00:00:00
+L124.1,1,00001010,10000,10001,Königsbrücker Str.,Turnerweg,B,Bundesstraße,Antonstraße,0,AKT,S,160.86,2026-03-26 00:00:00
+L124.2,2,00001020,10001,10002,Turnerweg,Erna-Berger-Str.,B,Bundesstraße,Antonstraße,0,AKT,S,88.07,2026-03-26 00:00:00
+L124.3,3,00001030,10002,10003,Erna-Berger-Str.,Schlesischer Platz,B,Bundesstraße,Antonstraße,0,AKT,S,94.19,2026-03-26 00:00:00
+L124.4,4,00001040,10003,10004,Schlesischer Platz,Hansastraße/Hainstr.,B,Bundesstraße,Antonstraße,20,AKT,G,125.93,2026-03-26 00:00:00
+L124.7,7,00001050,10004,10007,Hainstr.,Eisenbahnstr.,B,Bundesstraße,Antonstraße,20,AKT,G,170.24,2026-03-26 00:00:00
+L124.10,10,00001070,10007,10010,Eisenbahnstr.,Leipziger Str.,B,Bundesstraße,Antonstraße,20,AKT,G,117.29,2026-03-26 00:00:00
+L124.14,14,00001080,10010,10014,Leipziger Str.,Marienbrücke,B,Bundesstraße,Antonstraße,20,AKT,G,251.34,2026-03-26 00:00:00
+L124.17,17,00002010,10015,10014,Könneritzstr.,Antonstr.,B,Bundesstraße,Marienbrücke,0,AKT,S,475.12,2026-03-26 00:00:00
+L124.18,18,00003010,10015,10016,Marienbrücke,Magdeburger Str.,B,Bundesstraße,Könneritzstraße,20,AKT,B,192.33,2026-03-26 00:00:00
+L124.21,21,00003020,10016,10019,Magdeburger Str.,Friedrichstr.,B,Bundesstraße,Könneritzstraße,20,AKT,G,142.9,2026-03-26 00:00:00
+L124.24,24,00003030,10019,10022,Friedrichstr.,Laurinstr.,B,Bundesstraße,Könneritzstraße,20,AKT,B,129.97,2026-03-26 00:00:00
+L124.27,27,00003040,10022,10025,Laurinstr.,Jahnstr.,B,Bundesstraße,Könneritzstraße,20,AKT,B,139.83,2026-03-26 00:00:00
+L124.30,30,00003050,10025,10028,Jahnstr.,Schweriner Str.,B,Bundesstraße,Könneritzstraße,20,AKT,G,147.32,2026-03-26 00:00:00
+L124.76,76,00005040,10055,10056,Am Hauptbahnhof,Straba-Gleis Ammonstraße,W,beschränkt öffentlicher Weg,Wiener Platz,20,AKT,O,308.03,2026-03-26 00:00:00
+L124.80,80,00005050,10058,10059,,,SB,Straßenbahn (eigene Trasse),Wiener Platz,5,AKT,O,71.19,2026-03-26 00:00:00
+L124.103,103,00007010,10072,10073,Straßburger Platz,Herkulesallee,H,sonstige Hauptverkehrsstraße,Lennéstraße,20,AKT,B,314.71,2026-03-26 00:00:00
+L124.106,106,00007015,10073,10078,Herkulesallee,Hauptallee,H,sonstige Hauptverkehrsstraße,Lennéstraße,20,AKT,B,169.42,2026-03-26 00:00:00
+L124.125,125,00009020,10088,10089,Seidnitzer Str.,Striesener Str.,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,292.02,2026-03-26 00:00:00
+L124.126,126,00009030,10089,10090,Striesener Str.,Holbeinstr.,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,198.63,2026-03-26 00:00:00
+L124.127,127,00009040,10090,10091,Holbeinstr.,Dürerstr.,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,91.95,2026-03-26 00:00:00
+L124.128,128,00009050,10092,10091,Dürerstr.,Güntzplatz,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,195.28,2026-03-26 00:00:00
+L124.129,129,00010010,10092,10093,Sachsenallee,Gerokstr.,H,sonstige Hauptverkehrsstraße,Güntzplatz,0,AKT,S,47.9,2026-03-26 00:00:00
+L124.134,134,00011010,10092,10095,Güntzplatz,Sachsenplatz,H,sonstige Hauptverkehrsstraße,Sachsenallee,20,AKT,B,160.16,2026-03-26 00:00:00
+L124.135,135,00012010,10095,10096,Sachsenallee,Albertbrücke,H,sonstige Hauptverkehrsstraße,Sachsenplatz,0,AKT,S,98.73,2026-03-26 00:00:00
+L124.142,142,00013010,10096,10101,Sachsenplatz,Rosa-Luxemburg-Platz,H,sonstige Hauptverkehrsstraße,Albertbrücke,0,AKT,S,332.05,2026-03-26 00:00:00
+L124.143,143,00014010,10101,10102,Albertbrücke,Carusufer,H,sonstige Hauptverkehrsstraße,Rosa-Luxemburg-Platz,0,AKT,S,74.66,2026-03-26 00:00:00
+L124.148,148,00015010,10102,10106,,,SB,Straßenbahn (eigene Trasse),Hoyerswerdaer Straße,5,AKT,O,163.26,2026-03-26 00:00:00
+L124.150,150,00015020,10106,10107,Melanchthonstr.,Tieckstr.,H,sonstige Hauptverkehrsstraße,Hoyerswerdaer Straße,0,AKT,O,116.49,2026-03-26 00:00:00
+L124.151,151,00015030,10107,10108,Tieckstr.,Bautzner Str.,H,sonstige Hauptverkehrsstraße,Hoyerswerdaer Straße,0,AKT,O,173.1,2026-03-26 00:00:00
+L124.177,177,00018030,10126,10128,,,SB,Straßenbahn (eigene Trasse),Albertstraße,5,AKT,O,183.2,2026-03-26 00:00:00
+L124.180,180,00018040,10128,10116,,,SB,Straßenbahn (eigene Trasse),Albertstraße,5,AKT,O,104.6,2026-03-26 00:00:00
+L124.236,236,00041010,10125,10163,,,SB,Straßenbahn (eigene Trasse),Köpckestraße,5,AKT,G,112.17,2026-03-26 00:00:00
+L124.237,237,00041020,10163,10167,Sarrasanistr.,Wiesentorstr.,B,Bundesstraße,Köpckestraße,20,AKT,G,57.08,2026-03-26 00:00:00
+L124.240,240,00041030,10167,10170,Wiesentorstr.,Neustädter Markt/Große Meißner Str.,B,Bundesstraße,Köpckestraße,20,AKT,G,156.45,2026-03-26 00:00:00
+L124.246,246,00044010,10177,10178,,,SB,Straßenbahn (eigene Trasse),Carolabrücke,5,AKT,O,379.33,2026-03-26 00:00:00
+L124.250,250,00045010,10184,10185,Schloßplatz,Neustädter Markt,U,übrige Straße,Augustusbrücke,0,AKT,S,364.02,2026-03-26 00:00:00
+L124.256,256,00053010,10170,10186,Neustädter Markt,Palaisplatz,B,Bundesstraße,Große Meißner Straße,20,AKT,G,270.86,2026-03-26 00:00:00
+L124.265,265,00058010,10186,10194,Große Meißner Str.,Robert-Blum-Str.,B,Bundesstraße,Palaisplatz,20,AKT,G,240.56,2026-03-26 00:00:00
+L124.281,281,00063010,10194,10138,Palaisplatz,Theresienstr.,H,sonstige Hauptverkehrsstraße,Robert-Blum-Straße,20,AKT,G,105.22,2026-03-26 00:00:00
+L124.287,287,00063020,10138,10010,Theresienstr.,Antonstr.,H,sonstige Hauptverkehrsstraße,Robert-Blum-Straße,20,AKT,G,85.08,2026-03-26 00:00:00
+L124.366,366,00082010,10250,10227,,,SB,Straßenbahn (eigene Trasse),Grunaer Straße,5,AKT,G,271.02,2026-03-26 00:00:00
+L124.368,368,00082020,10227,10252,Zirkusstr.,Blüherstr.,H,sonstige Hauptverkehrsstraße,Grunaer Straße,20,AKT,G,175.89,2026-03-26 00:00:00
+L124.371,371,00082030,10252,10232,Blüherstr.,Mathildenstr.,H,sonstige Hauptverkehrsstraße,Grunaer Straße,20,AKT,G,59.3,2026-03-26 00:00:00
+L124.374,374,00082040,10232,10081,Mathildenstr.,Blochmannstr.,H,sonstige Hauptverkehrsstraße,Grunaer Straße,20,AKT,G,169.58,2026-03-26 00:00:00
+L124.379,379,00083010,10257,10250,,,SB,Straßenbahn (eigene Trasse),Pirnaischer Platz,5,AKT,G,76.48,2026-03-26 00:00:00
+L124.412,412,00090010,10178,10278,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,135.98,2026-03-26 00:00:00
+L124.423,423,00090025,10285,10257,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,B,273.89,2026-03-26 00:00:00
+L124.439,439,00090040,10300,10301,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,265.99,2026-03-26 00:00:00
+L124.448,448,00090070,10306,10310,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,71.59,2026-03-26 00:00:00
+L124.454,454,00090080,10310,10058,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,97.52,2026-03-26 00:00:00
+L124.633,633,00133030,10663,10664,Hertha-Lindner-Str.,Ermischstr.,H,sonstige Hauptverkehrsstraße,Schweriner Straße,0,AKT,S,112.34,2026-03-26 00:00:00
+L124.634,634,00133035,10664,10665,Ermischstr.,ÖFW 41-Altstadt I,H,sonstige Hauptverkehrsstraße,Schweriner Straße,0,AKT,S,30.57,2026-03-26 00:00:00
+L124.635,635,00133040,10665,10666,ÖFW 41-Altstadt I,Grüne Straße,H,sonstige Hauptverkehrsstraße,Schweriner Straße,0,AKT,S,180.8,2026-03-26 00:00:00
+L124.648,648,00134040,10666,10673,,,SB,Straßenbahn (eigene Trasse),Wettiner Platz,5,AKT,O,94.63,2026-03-26 00:00:00
+L124.649,649,00135010,10673,10025,Wettiner Platz,Könneritzstr.,U,übrige Straße,Jahnstraße,20,AKT,S,132.75,2026-03-26 00:00:00
+L124.652,652,00135020,10025,10674,Könneritzstr.,Weißeritzstr.,U,übrige Straße,Jahnstraße,20,AKT,B,128.96,2026-03-26 00:00:00
+L124.660,660,00139040,10663,10682,Schweriner Straße,Freiberger Straße,U,übrige Straße,Hertha-Lindner-Straße,0,AKT,B,134.62,2026-03-26 00:00:00
+L124.676,676,00148020,10689,10679,Malergäßchen,Hertha-Lindner-Str.,U,übrige Straße,Ostra-Allee,0,AKT,S,97.85,2026-03-26 00:00:00
+L124.677,677,00148030,10679,10690,Hertha-Lindner-Str.,Am Zwingerteich,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,114.46,2026-03-26 00:00:00
+L124.678,678,00148040,10690,10686,Am Zwingerteich,An der Herzogin Garten,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,87.79,2026-03-26 00:00:00
+L124.679,679,00148050,10686,10691,An der Herzogin Garten,Kleine Packhofstr.,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,113.27,2026-03-26 00:00:00
+L124.680,680,00148080,10691,10692,Kleine Packhofstr.,Maxstr.,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,96.39,2026-03-26 00:00:00
+L124.19359,19359,00148090,10692,10016,Maxstr.,Könneritzstr.,H,sonstige Hauptverkehrsstraße,Ostra-Allee,20,AKT,S,168.06,2026-03-26 00:00:00
+L124.684,684,00149010,10692,10019,Ostra-Allee,Könneritzstr./Ritzenbergstr.,H,sonstige Hauptverkehrsstraße,Maxstraße,20,AKT,S,176.84,2026-03-26 00:00:00
+L124.765,765,00176030,10745,10746,Postplatz/Straba,Abzweig/Kleine Brüdergasse,U,übrige Straße,Sophienstraße,0,AKT,S,40.12,2026-03-26 00:00:00
+L124.766,766,00176040,10746,10734,Abzweig/Kleine Brüdergasse,Taschenberg,U,übrige Straße,Sophienstraße,0,AKT,S,73.27,2026-03-26 00:00:00
+L124.768,768,00176045,10734,10736,Taschenberg,Abzweig/Taschenberg,U,übrige Straße,Sophienstraße,0,AKT,S,67.7,2026-03-26 00:00:00
+L124.769,769,00176050,10736,10697,Abzweig Taschenberg,Chiaverigasse,U,übrige Straße,Sophienstraße,0,AKT,S,64.47,2026-03-26 00:00:00
+L124.770,770,00176055,10697,10699,Chiaverigasse,Abzweig/Theaterplatz(östl.),U,übrige Straße,Sophienstraße,0,AKT,S,58.88,2026-03-26 00:00:00
+L124.772,772,00176057,10699,10701,Abzweig/Theaterplatz(östl.),Theaterplatz,U,übrige Straße,Sophienstraße,0,AKT,S,76.44,2026-03-26 00:00:00
+L124.773,773,00176060,10701,10184,Theaterplatz,Augustusbrücke,U,übrige Straße,Sophienstraße,0,AKT,S,60.83,2026-03-26 00:00:00
+L124.782,782,00179010,10744,10751,Postplatz,Scheffelgasse,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,85.01,2026-03-26 00:00:00
+L124.784,784,00179025,10753,10752,Webergasse,Zahnsgasse,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,62.73,2026-03-26 00:00:00
+L124.785,785,00179030,10752,10754,Zahnsgasse,Abzweig/Gleisschleife,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,38.98,2026-03-26 00:00:00
+L124.786,786,00179040,10754,10372,Abzweig Gleisschleife,Dr.-Külz-Ring,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,138.31,2026-03-26 00:00:00
+L124.789,789,00179050,10754,10750,Wallstraße Durchfahrt HN 17,Marienstraße,U,übrige Straße,Wallstraße,0,AKT,B,78.93,2026-03-26 00:00:00
+L124.790,790,00180010,10744,10741,Postplatz,Schloßstraße,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,273.34,2026-03-26 00:00:00
+L124.793,793,00180020,10741,10346,Schloßstr.,Galeriestr.,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,125.4,2026-03-26 00:00:00
+L124.796,796,00180030,10346,10757,Galeriestr.,Kleine Kirchgasse,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,112.22,2026-03-26 00:00:00
+L124.799,799,00180040,10757,10760,Kleine Kirchgasse,Gewandhausstr.,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,119.1,2026-03-26 00:00:00
+L124.802,802,00180050,10760,10257,Gewandhausstr.,Pirnaischer Platz,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,141.08,2026-03-26 00:00:00
+L124.813,813,00182010,10289,10766,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,78.93,2026-03-26 00:00:00
+L124.820,820,00182040,10769,10300,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,O,110.89,2026-03-26 00:00:00
+L124.826,826,00182045,10766,10771,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,84.97,2026-03-26 00:00:00
+L124.828,828,00182050,10769,10772,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,92.51,2026-03-26 00:00:00
+L124.832,832,00182070,10772,10775,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,58.02,2026-03-26 00:00:00
+L124.837,837,00182090,10775,10779,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,106.06,2026-03-26 00:00:00
+L124.878,878,00195010,10661,10744,Freiberger Straße,Wilsdruffer Str.,U,übrige Straße,Postplatz,0,AKT,B,69.64,2026-03-26 00:00:00
+L124.999,999,00228010,10278,10285,,,SB,Straßenbahn (eigene Trasse),Rathenauplatz,5,AKT,B,41.04,2026-03-26 00:00:00
+L124.1002,1002,00230010,10125,10177,,,SB,Straßenbahn (eigene Trasse),Carolaplatz,5,AKT,O,120.85,2026-03-26 00:00:00
+L124.1011,1011,00231010,10771,10300,,,SB,Straßenbahn (eigene Trasse),Georgplatz,5,AKT,O,57.14,2026-03-26 00:00:00
+L124.1170,1170,01018010,10941,10942,Autobahnabfahrt,Grimmstr.,H,sonstige Hauptverkehrsstraße,Riegelplatz,20,AKT,G,59.72,2026-03-26 00:00:00
+L124.1174,1174,01018015,10942,10946,,,SB,Straßenbahn (eigene Trasse),Riegelplatz,5,AKT,S,74.02,2026-03-26 00:00:00
+L124.1176,1176,01018020,10946,10948,,,SB,Straßenbahn (eigene Trasse),Riegelplatz,5,AKT,O,61.06,2026-03-26 00:00:00
+L124.1178,1178,01018030,10948,10942,,,SB,Straßenbahn (eigene Trasse),Riegelplatz,5,AKT,O,95.33,2026-03-26 00:00:00
+L124.1238,1238,01042010,10998,10999,Lommatzscher Str.,Kötzschenbroder Str.,U,übrige Straße,Pieschener Straße,20,AKT,G,169.34,2026-03-26 00:00:00
+L124.1241,1241,01042020,10999,11002,Kötzschenbroder Str.,Sörnewitzer Str.,U,übrige Straße,Pieschener Straße,20,AKT,G,135.9,2026-03-26 00:00:00
+L124.1245,1245,01042030,11002,11006,,,SB,Straßenbahn (eigene Trasse),Pieschener Straße,5,AKT,G,143.14,2026-03-26 00:00:00
+L124.1251,1251,01042040,11006,11011,,,SB,Straßenbahn (eigene Trasse),Pieschener Straße,5,AKT,O,84.89,2026-03-26 00:00:00
+L124.1261,1261,01044010,11011,11017,,,SB,Straßenbahn (eigene Trasse),An der Flutrinne,5,AKT,G,162.95,2026-03-26 00:00:00
+L124.1,1,00001010,10000,10001,Königsbrücker Str.,Turnerweg,B,Bundesstraße,Antonstraße,0,AKT,S,160.86,2026-03-26 00:00:00
+L124.2,2,00001020,10001,10002,Turnerweg,Erna-Berger-Str.,B,Bundesstraße,Antonstraße,0,AKT,S,88.07,2026-03-26 00:00:00
+L124.3,3,00001030,10002,10003,Erna-Berger-Str.,Schlesischer Platz,B,Bundesstraße,Antonstraße,0,AKT,S,94.19,2026-03-26 00:00:00
+L124.4,4,00001040,10003,10004,Schlesischer Platz,Hansastraße/Hainstr.,B,Bundesstraße,Antonstraße,20,AKT,G,125.93,2026-03-26 00:00:00
+L124.7,7,00001050,10004,10007,Hainstr.,Eisenbahnstr.,B,Bundesstraße,Antonstraße,20,AKT,G,170.24,2026-03-26 00:00:00
+L124.10,10,00001070,10007,10010,Eisenbahnstr.,Leipziger Str.,B,Bundesstraße,Antonstraße,20,AKT,G,117.29,2026-03-26 00:00:00
+L124.14,14,00001080,10010,10014,Leipziger Str.,Marienbrücke,B,Bundesstraße,Antonstraße,20,AKT,G,251.34,2026-03-26 00:00:00
+L124.17,17,00002010,10015,10014,Könneritzstr.,Antonstr.,B,Bundesstraße,Marienbrücke,0,AKT,S,475.12,2026-03-26 00:00:00
+L124.18,18,00003010,10015,10016,Marienbrücke,Magdeburger Str.,B,Bundesstraße,Könneritzstraße,20,AKT,B,192.33,2026-03-26 00:00:00
+L124.21,21,00003020,10016,10019,Magdeburger Str.,Friedrichstr.,B,Bundesstraße,Könneritzstraße,20,AKT,G,142.9,2026-03-26 00:00:00
+L124.24,24,00003030,10019,10022,Friedrichstr.,Laurinstr.,B,Bundesstraße,Könneritzstraße,20,AKT,B,129.97,2026-03-26 00:00:00
+L124.27,27,00003040,10022,10025,Laurinstr.,Jahnstr.,B,Bundesstraße,Könneritzstraße,20,AKT,B,139.83,2026-03-26 00:00:00
+L124.30,30,00003050,10025,10028,Jahnstr.,Schweriner Str.,B,Bundesstraße,Könneritzstraße,20,AKT,G,147.32,2026-03-26 00:00:00
+L124.76,76,00005040,10055,10056,Am Hauptbahnhof,Straba-Gleis Ammonstraße,W,beschränkt öffentlicher Weg,Wiener Platz,20,AKT,O,308.03,2026-03-26 00:00:00
+L124.80,80,00005050,10058,10059,,,SB,Straßenbahn (eigene Trasse),Wiener Platz,5,AKT,O,71.19,2026-03-26 00:00:00
+L124.103,103,00007010,10072,10073,Straßburger Platz,Herkulesallee,H,sonstige Hauptverkehrsstraße,Lennéstraße,20,AKT,B,314.71,2026-03-26 00:00:00
+L124.106,106,00007015,10073,10078,Herkulesallee,Hauptallee,H,sonstige Hauptverkehrsstraße,Lennéstraße,20,AKT,B,169.42,2026-03-26 00:00:00
+L124.125,125,00009020,10088,10089,Seidnitzer Str.,Striesener Str.,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,292.02,2026-03-26 00:00:00
+L124.126,126,00009030,10089,10090,Striesener Str.,Holbeinstr.,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,198.63,2026-03-26 00:00:00
+L124.127,127,00009040,10090,10091,Holbeinstr.,Dürerstr.,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,91.95,2026-03-26 00:00:00
+L124.128,128,00009050,10092,10091,Dürerstr.,Güntzplatz,H,sonstige Hauptverkehrsstraße,Güntzstraße,0,AKT,S,195.28,2026-03-26 00:00:00
+L124.129,129,00010010,10092,10093,Sachsenallee,Gerokstr.,H,sonstige Hauptverkehrsstraße,Güntzplatz,0,AKT,S,47.9,2026-03-26 00:00:00
+L124.134,134,00011010,10092,10095,Güntzplatz,Sachsenplatz,H,sonstige Hauptverkehrsstraße,Sachsenallee,20,AKT,B,160.16,2026-03-26 00:00:00
+L124.135,135,00012010,10095,10096,Sachsenallee,Albertbrücke,H,sonstige Hauptverkehrsstraße,Sachsenplatz,0,AKT,S,98.73,2026-03-26 00:00:00
+L124.142,142,00013010,10096,10101,Sachsenplatz,Rosa-Luxemburg-Platz,H,sonstige Hauptverkehrsstraße,Albertbrücke,0,AKT,S,332.05,2026-03-26 00:00:00
+L124.143,143,00014010,10101,10102,Albertbrücke,Carusufer,H,sonstige Hauptverkehrsstraße,Rosa-Luxemburg-Platz,0,AKT,S,74.66,2026-03-26 00:00:00
+L124.148,148,00015010,10102,10106,,,SB,Straßenbahn (eigene Trasse),Hoyerswerdaer Straße,5,AKT,O,163.26,2026-03-26 00:00:00
+L124.150,150,00015020,10106,10107,Melanchthonstr.,Tieckstr.,H,sonstige Hauptverkehrsstraße,Hoyerswerdaer Straße,0,AKT,O,116.49,2026-03-26 00:00:00
+L124.151,151,00015030,10107,10108,Tieckstr.,Bautzner Str.,H,sonstige Hauptverkehrsstraße,Hoyerswerdaer Straße,0,AKT,O,173.1,2026-03-26 00:00:00
+L124.177,177,00018030,10126,10128,,,SB,Straßenbahn (eigene Trasse),Albertstraße,5,AKT,O,183.2,2026-03-26 00:00:00
+L124.180,180,00018040,10128,10116,,,SB,Straßenbahn (eigene Trasse),Albertstraße,5,AKT,O,104.6,2026-03-26 00:00:00
+L124.236,236,00041010,10125,10163,,,SB,Straßenbahn (eigene Trasse),Köpckestraße,5,AKT,G,112.17,2026-03-26 00:00:00
+L124.237,237,00041020,10163,10167,Sarrasanistr.,Wiesentorstr.,B,Bundesstraße,Köpckestraße,20,AKT,G,57.08,2026-03-26 00:00:00
+L124.240,240,00041030,10167,10170,Wiesentorstr.,Neustädter Markt/Große Meißner Str.,B,Bundesstraße,Köpckestraße,20,AKT,G,156.45,2026-03-26 00:00:00
+L124.246,246,00044010,10177,10178,,,SB,Straßenbahn (eigene Trasse),Carolabrücke,5,AKT,O,379.33,2026-03-26 00:00:00
+L124.250,250,00045010,10184,10185,Schloßplatz,Neustädter Markt,U,übrige Straße,Augustusbrücke,0,AKT,S,364.02,2026-03-26 00:00:00
+L124.256,256,00053010,10170,10186,Neustädter Markt,Palaisplatz,B,Bundesstraße,Große Meißner Straße,20,AKT,G,270.86,2026-03-26 00:00:00
+L124.265,265,00058010,10186,10194,Große Meißner Str.,Robert-Blum-Str.,B,Bundesstraße,Palaisplatz,20,AKT,G,240.56,2026-03-26 00:00:00
+L124.281,281,00063010,10194,10138,Palaisplatz,Theresienstr.,H,sonstige Hauptverkehrsstraße,Robert-Blum-Straße,20,AKT,G,105.22,2026-03-26 00:00:00
+L124.287,287,00063020,10138,10010,Theresienstr.,Antonstr.,H,sonstige Hauptverkehrsstraße,Robert-Blum-Straße,20,AKT,G,85.08,2026-03-26 00:00:00
+L124.366,366,00082010,10250,10227,,,SB,Straßenbahn (eigene Trasse),Grunaer Straße,5,AKT,G,271.02,2026-03-26 00:00:00
+L124.368,368,00082020,10227,10252,Zirkusstr.,Blüherstr.,H,sonstige Hauptverkehrsstraße,Grunaer Straße,20,AKT,G,175.89,2026-03-26 00:00:00
+L124.371,371,00082030,10252,10232,Blüherstr.,Mathildenstr.,H,sonstige Hauptverkehrsstraße,Grunaer Straße,20,AKT,G,59.3,2026-03-26 00:00:00
+L124.374,374,00082040,10232,10081,Mathildenstr.,Blochmannstr.,H,sonstige Hauptverkehrsstraße,Grunaer Straße,20,AKT,G,169.58,2026-03-26 00:00:00
+L124.379,379,00083010,10257,10250,,,SB,Straßenbahn (eigene Trasse),Pirnaischer Platz,5,AKT,G,76.48,2026-03-26 00:00:00
+L124.412,412,00090010,10178,10278,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,135.98,2026-03-26 00:00:00
+L124.423,423,00090025,10285,10257,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,B,273.89,2026-03-26 00:00:00
+L124.439,439,00090040,10300,10301,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,265.99,2026-03-26 00:00:00
+L124.448,448,00090070,10306,10310,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,71.59,2026-03-26 00:00:00
+L124.454,454,00090080,10310,10058,,,SB,Straßenbahn (eigene Trasse),St.Petersburger Straße,5,AKT,O,97.52,2026-03-26 00:00:00
+L124.633,633,00133030,10663,10664,Hertha-Lindner-Str.,Ermischstr.,H,sonstige Hauptverkehrsstraße,Schweriner Straße,0,AKT,S,112.34,2026-03-26 00:00:00
+L124.634,634,00133035,10664,10665,Ermischstr.,ÖFW 41-Altstadt I,H,sonstige Hauptverkehrsstraße,Schweriner Straße,0,AKT,S,30.57,2026-03-26 00:00:00
+L124.635,635,00133040,10665,10666,ÖFW 41-Altstadt I,Grüne Straße,H,sonstige Hauptverkehrsstraße,Schweriner Straße,0,AKT,S,180.8,2026-03-26 00:00:00
+L124.648,648,00134040,10666,10673,,,SB,Straßenbahn (eigene Trasse),Wettiner Platz,5,AKT,O,94.63,2026-03-26 00:00:00
+L124.649,649,00135010,10673,10025,Wettiner Platz,Könneritzstr.,U,übrige Straße,Jahnstraße,20,AKT,S,132.75,2026-03-26 00:00:00
+L124.652,652,00135020,10025,10674,Könneritzstr.,Weißeritzstr.,U,übrige Straße,Jahnstraße,20,AKT,B,128.96,2026-03-26 00:00:00
+L124.660,660,00139040,10663,10682,Schweriner Straße,Freiberger Straße,U,übrige Straße,Hertha-Lindner-Straße,0,AKT,B,134.62,2026-03-26 00:00:00
+L124.676,676,00148020,10689,10679,Malergäßchen,Hertha-Lindner-Str.,U,übrige Straße,Ostra-Allee,0,AKT,S,97.85,2026-03-26 00:00:00
+L124.677,677,00148030,10679,10690,Hertha-Lindner-Str.,Am Zwingerteich,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,114.46,2026-03-26 00:00:00
+L124.678,678,00148040,10690,10686,Am Zwingerteich,An der Herzogin Garten,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,87.79,2026-03-26 00:00:00
+L124.679,679,00148050,10686,10691,An der Herzogin Garten,Kleine Packhofstr.,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,113.27,2026-03-26 00:00:00
+L124.680,680,00148080,10691,10692,Kleine Packhofstr.,Maxstr.,H,sonstige Hauptverkehrsstraße,Ostra-Allee,0,AKT,S,96.39,2026-03-26 00:00:00
+L124.19359,19359,00148090,10692,10016,Maxstr.,Könneritzstr.,H,sonstige Hauptverkehrsstraße,Ostra-Allee,20,AKT,S,168.06,2026-03-26 00:00:00
+L124.684,684,00149010,10692,10019,Ostra-Allee,Könneritzstr./Ritzenbergstr.,H,sonstige Hauptverkehrsstraße,Maxstraße,20,AKT,S,176.84,2026-03-26 00:00:00
+L124.765,765,00176030,10745,10746,Postplatz/Straba,Abzweig/Kleine Brüdergasse,U,übrige Straße,Sophienstraße,0,AKT,S,40.12,2026-03-26 00:00:00
+L124.766,766,00176040,10746,10734,Abzweig/Kleine Brüdergasse,Taschenberg,U,übrige Straße,Sophienstraße,0,AKT,S,73.27,2026-03-26 00:00:00
+L124.768,768,00176045,10734,10736,Taschenberg,Abzweig/Taschenberg,U,übrige Straße,Sophienstraße,0,AKT,S,67.7,2026-03-26 00:00:00
+L124.769,769,00176050,10736,10697,Abzweig Taschenberg,Chiaverigasse,U,übrige Straße,Sophienstraße,0,AKT,S,64.47,2026-03-26 00:00:00
+L124.770,770,00176055,10697,10699,Chiaverigasse,Abzweig/Theaterplatz(östl.),U,übrige Straße,Sophienstraße,0,AKT,S,58.88,2026-03-26 00:00:00
+L124.772,772,00176057,10699,10701,Abzweig/Theaterplatz(östl.),Theaterplatz,U,übrige Straße,Sophienstraße,0,AKT,S,76.44,2026-03-26 00:00:00
+L124.773,773,00176060,10701,10184,Theaterplatz,Augustusbrücke,U,übrige Straße,Sophienstraße,0,AKT,S,60.83,2026-03-26 00:00:00
+L124.782,782,00179010,10744,10751,Postplatz,Scheffelgasse,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,85.01,2026-03-26 00:00:00
+L124.784,784,00179025,10753,10752,Webergasse,Zahnsgasse,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,62.73,2026-03-26 00:00:00
+L124.785,785,00179030,10752,10754,Zahnsgasse,Abzweig/Gleisschleife,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,38.98,2026-03-26 00:00:00
+L124.786,786,00179040,10754,10372,Abzweig Gleisschleife,Dr.-Külz-Ring,W,beschränkt öffentlicher Weg,Wallstraße,0,AKT,B,138.31,2026-03-26 00:00:00
+L124.789,789,00179050,10754,10750,Wallstraße Durchfahrt HN 17,Marienstraße,U,übrige Straße,Wallstraße,0,AKT,B,78.93,2026-03-26 00:00:00
+L124.790,790,00180010,10744,10741,Postplatz,Schloßstraße,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,273.34,2026-03-26 00:00:00
+L124.793,793,00180020,10741,10346,Schloßstr.,Galeriestr.,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,125.4,2026-03-26 00:00:00
+L124.796,796,00180030,10346,10757,Galeriestr.,Kleine Kirchgasse,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,112.22,2026-03-26 00:00:00
+L124.799,799,00180040,10757,10760,Kleine Kirchgasse,Gewandhausstr.,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,119.1,2026-03-26 00:00:00
+L124.802,802,00180050,10760,10257,Gewandhausstr.,Pirnaischer Platz,U,übrige Straße,Wilsdruffer Straße,20,AKT,G,141.08,2026-03-26 00:00:00
+L124.813,813,00182010,10289,10766,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,78.93,2026-03-26 00:00:00
+L124.820,820,00182040,10769,10300,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,O,110.89,2026-03-26 00:00:00
+L124.826,826,00182045,10766,10771,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,84.97,2026-03-26 00:00:00
+L124.828,828,00182050,10769,10772,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,92.51,2026-03-26 00:00:00
+L124.832,832,00182070,10772,10775,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,58.02,2026-03-26 00:00:00
+L124.837,837,00182090,10775,10779,,,SB,Straßenbahn (eigene Trasse),Dr.-Külz-Ring,5,AKT,B,106.06,2026-03-26 00:00:00
+L124.878,878,00195010,10661,10744,Freiberger Straße,Wilsdruffer Str.,U,übrige Straße,Postplatz,0,AKT,B,69.64,2026-03-26 00:00:00
+L124.999,999,00228010,10278,10285,,,SB,Straßenbahn (eigene Trasse),Rathenauplatz,5,AKT,B,41.04,2026-03-26 00:00:00
+L124.1002,1002,00230010,10125,10177,,,SB,Straßenbahn (eigene Trasse),Carolaplatz,5,AKT,O,120.85,2026-03-26 00:00:00
+L124.1011,1011,00231010,10771,10300,,,SB,Straßenbahn (eigene Trasse),Georgplatz,5,AKT,O,57.14,2026-03-26 00:00:00
+L124.1170,1170,01018010,10941,10942,Autobahnabfahrt,Grimmstr.,H,sonstige Hauptverkehrsstraße,Riegelplatz,20,AKT,G,59.72,2026-03-26 00:00:00
+L124.1174,1174,01018015,10942,10946,,,SB,Straßenbahn (eigene Trasse),Riegelplatz,5,AKT,S,74.02,2026-03-26 00:00:00
+L124.1176,1176,01018020,10946,10948,,,SB,Straßenbahn (eigene Trasse),Riegelplatz,5,AKT,O,61.06,2026-03-26 00:00:00
+L124.1178,1178,01018030,10948,10942,,,SB,Straßenbahn (eigene Trasse),Riegelplatz,5,AKT,O,95.33,2026-03-26 00:00:00
+L124.1238,1238,01042010,10998,10999,Lommatzscher Str.,Kötzschenbroder Str.,U,übrige Straße,Pieschener Straße,20,AKT,G,169.34,2026-03-26 00:00:00
+L124.1241,1241,01042020,10999,11002,Kötzschenbroder Str.,Sörnewitzer Str.,U,übrige Straße,Pieschener Straße,20,AKT,G,135.9,2026-03-26 00:00:00
+L124.1245,1245,01042030,11002,11006,,,SB,Straßenbahn (eigene Trasse),Pieschener Straße,5,AKT,G,143.14,2026-03-26 00:00:00
+L124.1251,1251,01042040,11006,11011,,,SB,Straßenbahn (eigene Trasse),Pieschener Straße,5,AKT,O,84.89,2026-03-26 00:00:00
+L124.1261,1261,01044010,11011,11017,,,SB,Straßenbahn (eigene Trasse),An der Flutrinne,5,AKT,G,162.95,2026-03-26 00:00:00

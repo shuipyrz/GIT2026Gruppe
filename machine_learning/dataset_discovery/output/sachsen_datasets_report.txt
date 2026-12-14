@@ -1,0 +1,25 @@
+Total number of datasets: 3957
+Number of datasets with downloadable resources: 1560
+Distribution of available data formats (per distribution):
+  application/vnd.geo+json: 132
+  http://publications.europa.eu/resource/authority/file-type/ATOM: 3
+  http://publications.europa.eu/resource/authority/file-type/CSV: 2762
+  http://publications.europa.eu/resource/authority/file-type/DWG: 1
+  http://publications.europa.eu/resource/authority/file-type/DXF: 3
+  http://publications.europa.eu/resource/authority/file-type/GEOJSON: 28
+  http://publications.europa.eu/resource/authority/file-type/GPKG: 16
+  http://publications.europa.eu/resource/authority/file-type/GTFS: 1
+  http://publications.europa.eu/resource/authority/file-type/HTML: 485
+  http://publications.europa.eu/resource/authority/file-type/JSON: 333
+  http://publications.europa.eu/resource/authority/file-type/KML: 132
+  http://publications.europa.eu/resource/authority/file-type/ODS: 1
+  http://publications.europa.eu/resource/authority/file-type/PDF: 62
+  http://publications.europa.eu/resource/authority/file-type/SHP: 19
+  http://publications.europa.eu/resource/authority/file-type/TXT: 2
+  http://publications.europa.eu/resource/authority/file-type/WFS_SRVC: 820
+  http://publications.europa.eu/resource/authority/file-type/WMS_SRVC: 1057
+  http://publications.europa.eu/resource/authority/file-type/WMTS_SRVC: 22
+  http://publications.europa.eu/resource/authority/file-type/XLSX: 14
+  http://publications.europa.eu/resource/authority/file-type/XML: 10
+  http://publications.europa.eu/resource/authority/file-type/ZIP: 166
+Number of datasets with missing descriptions or download URLs: 2403

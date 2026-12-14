@@ -1,0 +1,56 @@
+﻿dataset,semantic_category,field_count,field_distribution,review_count
+amenities,Feature Classification,1,0.0021,460
+amenities,Physical Characteristics,3,0.0062,460
+amenities,Spatial / Location Information,3,0.0062,460
+amenities,Identity / Naming,3,0.0062,460
+amenities,Usage / Function,2,0.0041,460
+amenities,Access / Restrictions,2,0.0041,460
+amenities,Temporal Information,2,0.0041,460
+amenities,Contact Information,3,0.0062,460
+amenities,Provenance / Metadata,4,0.0083,460
+amenities,Other / Unclassified,0,0.0000,460
+amenities,Review,460,0.9524,460
+buildings,Feature Classification,3,0.0108,255
+buildings,Physical Characteristics,3,0.0108,255
+buildings,Spatial / Location Information,3,0.0108,255
+buildings,Identity / Naming,2,0.0072,255
+buildings,Usage / Function,1,0.0036,255
+buildings,Access / Restrictions,2,0.0072,255
+buildings,Temporal Information,2,0.0072,255
+buildings,Contact Information,3,0.0108,255
+buildings,Provenance / Metadata,4,0.0144,255
+buildings,Other / Unclassified,0,0.0000,255
+buildings,Review,255,0.9173,255
+landuse,Feature Classification,5,0.0314,130
+landuse,Physical Characteristics,4,0.0252,130
+landuse,Spatial / Location Information,3,0.0189,130
+landuse,Identity / Naming,3,0.0189,130
+landuse,Usage / Function,3,0.0189,130
+landuse,Access / Restrictions,2,0.0126,130
+landuse,Temporal Information,2,0.0126,130
+landuse,Contact Information,3,0.0189,130
+landuse,Provenance / Metadata,4,0.0252,130
+landuse,Other / Unclassified,0,0.0000,130
+landuse,Review,130,0.8176,130
+leisure,Feature Classification,5,0.0216,204
+leisure,Physical Characteristics,5,0.0216,204
+leisure,Spatial / Location Information,3,0.0129,204
+leisure,Identity / Naming,3,0.0129,204
+leisure,Usage / Function,1,0.0043,204
+leisure,Access / Restrictions,2,0.0086,204
+leisure,Temporal Information,2,0.0086,204
+leisure,Contact Information,3,0.0129,204
+leisure,Provenance / Metadata,4,0.0172,204
+leisure,Other / Unclassified,0,0.0000,204
+leisure,Review,204,0.8793,204
+natural,Feature Classification,2,0.0385,41
+natural,Physical Characteristics,2,0.0385,41
+natural,Spatial / Location Information,0,0.0000,41
+natural,Identity / Naming,3,0.0577,41
+natural,Usage / Function,0,0.0000,41
+natural,Access / Restrictions,2,0.0385,41
+natural,Temporal Information,0,0.0000,41
+natural,Contact Information,0,0.0000,41
+natural,Provenance / Metadata,2,0.0385,41
+natural,Other / Unclassified,0,0.0000,41
+natural,Review,41,0.7885,41

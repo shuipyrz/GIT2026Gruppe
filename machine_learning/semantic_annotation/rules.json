@@ -1,0 +1,12 @@
+{
+  "L01": {"name": "Feature Classification", "keys": ["building", "natural", "amenity", "leisure", "landuse"]},
+  "L02": {"name": "Physical Characteristics", "keys": ["height", "building:levels", "roof:shape", "surface", "material"]},
+  "L03": {"name": "Spatial / Location Information", "keys": ["addr:street", "addr:city", "addr:postcode"]},
+  "L04": {"name": "Identity / Naming", "keys": ["name", "alt_name", "official_name"]},
+  "L05": {"name": "Usage / Function", "keys": ["sport", "crop", "recycling_type"]},
+  "L06": {"name": "Access / Restrictions", "keys": ["access", "wheelchair"]},
+  "L07": {"name": "Temporal Information", "keys": ["opening_hours", "start_date"]},
+  "L08": {"name": "Contact Information", "keys": ["phone", "email", "website"]},
+  "L09": {"name": "Provenance / Metadata", "keys": ["source", "created_by", "check_date", "wikidata"]},
+  "L10": {"name": "Other / Unclassified", "keys": []}
+}

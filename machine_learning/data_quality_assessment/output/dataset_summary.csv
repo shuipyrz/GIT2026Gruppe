@@ -1,0 +1,6 @@
+﻿dataset,total_features,total_unique_attribute_keys,total_tag_occurrences,average_tags_per_feature,median_tags_per_feature,minimum_tags_per_feature,maximum_tags_per_feature,features_without_tags,features_only_one_tag,features_only_one_tag_ratio,features_id_only_no_tags
+amenities,2000,483,16497,8.248500,6.0,1,62,0,60,0.03000000,0
+buildings,2000,278,15303,7.651500,8.0,1,53,0,90,0.04500000,0
+landuse,2000,159,3814,1.907000,1.0,1,35,0,1257,0.62850000,0
+leisure,2000,232,7404,3.702000,3.0,1,32,0,267,0.13350000,0
+natural,2000,52,4725,2.362500,2.0,1,13,0,183,0.09150000,0

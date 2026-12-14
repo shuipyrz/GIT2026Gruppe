@@ -1,0 +1,501 @@
+﻿gml_id,id,schluessel,von,bis,von_str,bis_str,wdm,wdm_klar,s_kln,s_kln_klar,strasse,status,historie,straba,laenge,folge,aend
+L125.14250,14250,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,78.7,,2026-03-26 00:00:00
+L125.13837,13837,31400010,18790.0,18809.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radebeul,0,AKT,,2434.68,,2026-03-26 00:00:00
+L125.13838,13838,31400020,18809.0,18810.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radebeul,0,AKT,,1266.66,,2026-03-26 00:00:00
+L125.13839,13839,31400030,18810.0,18811.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radebeul,0,AKT,,456.44,,2026-03-26 00:00:00
+L125.13840,13840,31410010,18788.0,18812.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. S - Gbf. Neust.,0,AKT,,917.33,,2026-03-26 00:00:00
+L125.13841,13841,31410020,18812.0,18809.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. S - Gbf. Neust.,0,AKT,,1777.06,,2026-03-26 00:00:00
+L125.20157,20157,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,684.53,,2026-03-26 00:00:00
+L125.13842,13842,31500010,18790.0,18813.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,2179.96,,2026-03-26 00:00:00
+L125.19505,19505,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,52.58,,2026-03-26 00:00:00
+L125.20158,20158,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,449.34,,2026-03-26 00:00:00
+L125.20159,20159,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,11.32,,2026-03-26 00:00:00
+L125.13844,13844,31500030,18814.0,18815.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,1139.15,,2026-03-26 00:00:00
+L125.17489,17489,30144010,19220.0,19225.0,Kesselsdorfer Straße,Gompitzer Höhe,SB,Straßenbahn (eigene Trasse),P,,Straba-Gleis-Pennrich,25,AKT,U,198.14,,2026-03-26 00:00:00
+L125.13845,13845,31500040,18815.0,18816.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,592.31,,2026-03-26 00:00:00
+L125.13847,13847,31500050,18816.0,18818.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,25,AKT,,2817.2,,2026-03-26 00:00:00
+L125.13849,13849,31500060,18818.0,18819.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,2910.41,,2026-03-26 00:00:00
+L125.13854,13854,31520010,18816.0,18820.0,,,DB,Deutsche Bahn AG,,,BL Abzw Klotzsche-Stadtgr. OOkrilla,0,AKT,,1750.74,,2026-03-26 00:00:00
+L125.13855,13855,31520020,18820.0,18821.0,,,DB,Deutsche Bahn AG,,,BL Abzw Klotzsche-Stadtgr. OOkrilla,0,AKT,,1272.38,,2026-03-26 00:00:00
+L125.13857,13857,31800010,18823.0,18824.0,,,BB,Bergbahn,,,Standseilbahn Loschwitz - WHirsch,0,AKT,,504.7,,2026-03-26 00:00:00
+L125.13858,13858,31900010,18825.0,18826.0,,,BB,Bergbahn,,,Schwebebahn Loschwitz-Oberloschwitz,0,AKT,,241.9,,2026-03-26 00:00:00
+L125.15623,15623,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,263.45,,2026-03-26 00:00:00
+L125.15624,15624,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,249.37,,2026-03-26 00:00:00
+L125.15425,15425,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,295.11,,2026-03-26 00:00:00
+L125.16034,16034,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,195.11,,2026-03-26 00:00:00
+L125.20165,20165,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,171.63,,2026-03-26 00:00:00
+L125.17160,17160,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,70.06,,2026-03-26 00:00:00
+L125.14175,14175,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,237.02,,2026-03-26 00:00:00
+L125.16035,16035,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,257.8,,2026-03-26 00:00:00
+L125.14575,14575,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,685.55,,2026-03-26 00:00:00
+L125.16036,16036,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,44.54,,2026-03-26 00:00:00
+L125.15632,15632,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,49.42,,2026-03-26 00:00:00
+L125.20168,20168,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,536.09,,2026-03-26 00:00:00
+L125.15264,15264,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,33.96,,2026-03-26 00:00:00
+L125.16037,16037,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,56.8,,2026-03-26 00:00:00
+L125.15434,15434,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,515.48,,2026-03-26 00:00:00
+L125.16038,16038,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,234.94,,2026-03-26 00:00:00
+L125.14820,14820,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,146.18,,2026-03-26 00:00:00
+L125.14468,14468,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,85.27,,2026-03-26 00:00:00
+L125.19719,19719,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,56.62,,2026-03-26 00:00:00
+L125.15270,15270,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,89.11,,2026-03-26 00:00:00
+L125.15640,15640,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,126.07,,2026-03-26 00:00:00
+L125.25156,25156,03119000,,,,,EX,,,,Clara-Zetkin-Straße (Radebeul),0,NEU,,27.17,,2026-08-27 00:00:00
+L125.13823,13823,31200020,18797.0,18798.0,,,DB,Deutsche Bahn AG,,,BL Abzw Plauen - Stadtgr. Freital,0,AKT,,1790.83,,2026-03-26 00:00:00
+L125.13824,13824,31200030,18798.0,18799.0,,,DB,Deutsche Bahn AG,,,BL Abzw Plauen - Stadtgr. Freital,0,AKT,,3199.74,,2026-03-26 00:00:00
+L125.13825,13825,31201010,18784.0,18797.0,,,DB,Deutsche Bahn AG,,,BL Abzw.Rosenstr. - Abzw.Freital,0,AKT,,577.04,,2026-03-26 00:00:00
+L125.13826,13826,31300010,18785.0,18800.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,524.68,,2026-03-26 00:00:00
+L125.16024,16024,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,66.3,,2026-03-26 00:00:00
+L125.13827,13827,31300020,18800.0,18801.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,585.16,,2026-03-26 00:00:00
+L125.13828,13828,31300030,18801.0,18802.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,1964.11,,2026-03-26 00:00:00
+L125.13829,13829,31300040,18802.0,18803.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,1547.71,,2026-03-26 00:00:00
+L125.13830,13830,31300050,18803.0,18804.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,25,AKT,,1505.67,,2026-03-26 00:00:00
+L125.13833,13833,31300060,18804.0,18806.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,1428.0,,2026-03-26 00:00:00
+L125.20154,20154,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,338.64,,2026-03-26 00:00:00
+L125.19197,19197,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,179.59,,2026-03-26 00:00:00
+L125.13834,13834,31300070,18806.0,18807.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,2144.83,,2026-03-26 00:00:00
+L125.20292,20292,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,380.85,,2026-03-26 00:00:00
+L125.13835,13835,31300080,18807.0,18808.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,287.64,,2026-03-26 00:00:00
+L125.20294,20294,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,36.73,,2026-03-26 00:00:00
+L125.20295,20295,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,201.14,,2026-03-26 00:00:00
+L125.19198,19198,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,132.6,,2026-03-26 00:00:00
+L125.13836,13836,31301010,18786.0,18800.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte W - Abzw Friedrichst.,0,AKT,,601.98,,2026-03-26 00:00:00
+L125.14821,14821,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,431.74,,2026-03-26 00:00:00
+L125.15272,15272,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,301.41,,2026-03-26 00:00:00
+L125.14182,14182,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,106.8,,2026-03-26 00:00:00
+L125.20175,20175,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,164.37,,2026-03-26 00:00:00
+L125.15442,15442,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,370.32,,2026-03-26 00:00:00
+L125.20176,20176,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,55.99,,2026-03-26 00:00:00
+L125.14700,14700,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,343.82,,2026-03-26 00:00:00
+L125.20177,20177,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,148.98,,2026-03-26 00:00:00
+L125.20178,20178,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,205.35,,2026-03-26 00:00:00
+L125.14183,14183,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,139.17,,2026-03-26 00:00:00
+L125.14822,14822,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,12.45,,2026-03-26 00:00:00
+L125.14473,14473,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,167.19,,2026-03-26 00:00:00
+L125.15651,15651,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,347.84,,2026-03-26 00:00:00
+L125.20179,20179,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,119.2,,2026-03-26 00:00:00
+L125.14824,14824,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,167.95,,2026-03-26 00:00:00
+L125.20180,20180,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,70.52,,2026-03-26 00:00:00
+L125.20181,20181,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,90.12,,2026-03-26 00:00:00
+L125.20182,20182,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,85.44,,2026-03-26 00:00:00
+L125.20325,20325,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,212.49,,2026-03-26 00:00:00
+L125.20183,20183,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,93.89,,2026-03-26 00:00:00
+L125.20184,20184,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,189.97,,2026-03-26 00:00:00
+L125.20331,20331,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,241.73,,2026-03-26 00:00:00
+L125.15655,15655,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,141.34,,2026-03-26 00:00:00
+L125.20326,20326,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,113.44,,2026-03-26 00:00:00
+L125.14995,14995,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,353.33,,2026-03-26 00:00:00
+L125.16047,16047,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,39.66,,2026-03-26 00:00:00
+L125.16048,16048,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,65.02,,2026-03-26 00:00:00
+L125.21544,21544,09144030,14819.0,14779.0,ÖFW 29-Laubegast,Österreicher Straße,SB,Straßenbahn (eigene Trasse),P,,Kronstädter Platz,25,AKT,U,72.68,,2026-03-26 00:00:00
+L125.14911,14911,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,67.75,,2026-03-26 00:00:00
+L125.15661,15661,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,39.01,,2026-03-26 00:00:00
+L125.14280,14280,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,243.93,,2026-03-26 00:00:00
+L125.21613,21613,30142010,18171.0,18218.0,Merianplatz,ÖFW 58-Gorbitz,SB,Straßenbahn (eigene Trasse),P,,Straba-Gleis-Merianplatz,25,AKT,U,557.28,,2026-03-26 00:00:00
+L125.15663,15663,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,208.33,,2026-03-26 00:00:00
+L125.14483,14483,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,51.66,,2026-03-26 00:00:00
+L125.14484,14484,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,258.43,,2026-03-26 00:00:00
+L125.14485,14485,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,149.14,,2026-03-26 00:00:00
+L125.15465,15465,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,178.57,,2026-03-26 00:00:00
+L125.15889,15889,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,186.18,,2026-03-26 00:00:00
+L125.15730,15730,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,262.63,,2026-03-26 00:00:00
+L125.14250,14250,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,78.7,,2026-03-26 00:00:00
+L125.13837,13837,31400010,18790.0,18809.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radebeul,0,AKT,,2434.68,,2026-03-26 00:00:00
+L125.13838,13838,31400020,18809.0,18810.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radebeul,0,AKT,,1266.66,,2026-03-26 00:00:00
+L125.13839,13839,31400030,18810.0,18811.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radebeul,0,AKT,,456.44,,2026-03-26 00:00:00
+L125.13840,13840,31410010,18788.0,18812.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. S - Gbf. Neust.,0,AKT,,917.33,,2026-03-26 00:00:00
+L125.13841,13841,31410020,18812.0,18809.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. S - Gbf. Neust.,0,AKT,,1777.06,,2026-03-26 00:00:00
+L125.20157,20157,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,684.53,,2026-03-26 00:00:00
+L125.13842,13842,31500010,18790.0,18813.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,2179.96,,2026-03-26 00:00:00
+L125.19505,19505,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,52.58,,2026-03-26 00:00:00
+L125.20158,20158,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,449.34,,2026-03-26 00:00:00
+L125.20159,20159,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,11.32,,2026-03-26 00:00:00
+L125.13844,13844,31500030,18814.0,18815.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,1139.15,,2026-03-26 00:00:00
+L125.17489,17489,30144010,19220.0,19225.0,Kesselsdorfer Straße,Gompitzer Höhe,SB,Straßenbahn (eigene Trasse),P,,Straba-Gleis-Pennrich,25,AKT,U,198.14,,2026-03-26 00:00:00
+L125.13845,13845,31500040,18815.0,18816.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,592.31,,2026-03-26 00:00:00
+L125.13847,13847,31500050,18816.0,18818.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,25,AKT,,2817.2,,2026-03-26 00:00:00
+L125.13849,13849,31500060,18818.0,18819.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,2910.41,,2026-03-26 00:00:00
+L125.13854,13854,31520010,18816.0,18820.0,,,DB,Deutsche Bahn AG,,,BL Abzw Klotzsche-Stadtgr. OOkrilla,0,AKT,,1750.74,,2026-03-26 00:00:00
+L125.13855,13855,31520020,18820.0,18821.0,,,DB,Deutsche Bahn AG,,,BL Abzw Klotzsche-Stadtgr. OOkrilla,0,AKT,,1272.38,,2026-03-26 00:00:00
+L125.13857,13857,31800010,18823.0,18824.0,,,BB,Bergbahn,,,Standseilbahn Loschwitz - WHirsch,0,AKT,,504.7,,2026-03-26 00:00:00
+L125.13858,13858,31900010,18825.0,18826.0,,,BB,Bergbahn,,,Schwebebahn Loschwitz-Oberloschwitz,0,AKT,,241.9,,2026-03-26 00:00:00
+L125.15623,15623,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,263.45,,2026-03-26 00:00:00
+L125.15624,15624,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,249.37,,2026-03-26 00:00:00
+L125.15425,15425,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,295.11,,2026-03-26 00:00:00
+L125.16034,16034,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,195.11,,2026-03-26 00:00:00
+L125.20165,20165,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,171.63,,2026-03-26 00:00:00
+L125.17160,17160,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,70.06,,2026-03-26 00:00:00
+L125.14175,14175,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,237.02,,2026-03-26 00:00:00
+L125.16035,16035,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,257.8,,2026-03-26 00:00:00
+L125.14575,14575,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,685.55,,2026-03-26 00:00:00
+L125.16036,16036,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,44.54,,2026-03-26 00:00:00
+L125.15632,15632,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,49.42,,2026-03-26 00:00:00
+L125.20168,20168,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,536.09,,2026-03-26 00:00:00
+L125.15264,15264,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,33.96,,2026-03-26 00:00:00
+L125.16037,16037,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,56.8,,2026-03-26 00:00:00
+L125.15434,15434,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,515.48,,2026-03-26 00:00:00
+L125.16038,16038,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,234.94,,2026-03-26 00:00:00
+L125.14820,14820,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,146.18,,2026-03-26 00:00:00
+L125.14468,14468,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,85.27,,2026-03-26 00:00:00
+L125.19719,19719,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,56.62,,2026-03-26 00:00:00
+L125.15270,15270,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,89.11,,2026-03-26 00:00:00
+L125.15640,15640,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,126.07,,2026-03-26 00:00:00
+L125.25156,25156,03119000,,,,,EX,,,,Clara-Zetkin-Straße (Radebeul),0,NEU,,27.17,,2026-08-27 00:00:00
+L125.13823,13823,31200020,18797.0,18798.0,,,DB,Deutsche Bahn AG,,,BL Abzw Plauen - Stadtgr. Freital,0,AKT,,1790.83,,2026-03-26 00:00:00
+L125.13824,13824,31200030,18798.0,18799.0,,,DB,Deutsche Bahn AG,,,BL Abzw Plauen - Stadtgr. Freital,0,AKT,,3199.74,,2026-03-26 00:00:00
+L125.13825,13825,31201010,18784.0,18797.0,,,DB,Deutsche Bahn AG,,,BL Abzw.Rosenstr. - Abzw.Freital,0,AKT,,577.04,,2026-03-26 00:00:00
+L125.13826,13826,31300010,18785.0,18800.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,524.68,,2026-03-26 00:00:00
+L125.16024,16024,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,66.3,,2026-03-26 00:00:00
+L125.13827,13827,31300020,18800.0,18801.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,585.16,,2026-03-26 00:00:00
+L125.13828,13828,31300030,18801.0,18802.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,1964.11,,2026-03-26 00:00:00
+L125.13829,13829,31300040,18802.0,18803.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,1547.71,,2026-03-26 00:00:00
+L125.13830,13830,31300050,18803.0,18804.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,25,AKT,,1505.67,,2026-03-26 00:00:00
+L125.13833,13833,31300060,18804.0,18806.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,1428.0,,2026-03-26 00:00:00
+L125.20154,20154,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,338.64,,2026-03-26 00:00:00
+L125.19197,19197,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,179.59,,2026-03-26 00:00:00
+L125.13834,13834,31300070,18806.0,18807.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,2144.83,,2026-03-26 00:00:00
+L125.20292,20292,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,380.85,,2026-03-26 00:00:00
+L125.13835,13835,31300080,18807.0,18808.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,287.64,,2026-03-26 00:00:00
+L125.20294,20294,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,36.73,,2026-03-26 00:00:00
+L125.20295,20295,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,201.14,,2026-03-26 00:00:00
+L125.19198,19198,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,132.6,,2026-03-26 00:00:00
+L125.13836,13836,31301010,18786.0,18800.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte W - Abzw Friedrichst.,0,AKT,,601.98,,2026-03-26 00:00:00
+L125.14821,14821,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,431.74,,2026-03-26 00:00:00
+L125.15272,15272,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,301.41,,2026-03-26 00:00:00
+L125.14182,14182,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,106.8,,2026-03-26 00:00:00
+L125.20175,20175,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,164.37,,2026-03-26 00:00:00
+L125.15442,15442,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,370.32,,2026-03-26 00:00:00
+L125.20176,20176,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,55.99,,2026-03-26 00:00:00
+L125.14700,14700,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,343.82,,2026-03-26 00:00:00
+L125.20177,20177,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,148.98,,2026-03-26 00:00:00
+L125.20178,20178,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,205.35,,2026-03-26 00:00:00
+L125.14183,14183,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,139.17,,2026-03-26 00:00:00
+L125.14822,14822,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,12.45,,2026-03-26 00:00:00
+L125.14473,14473,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,167.19,,2026-03-26 00:00:00
+L125.15651,15651,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,347.84,,2026-03-26 00:00:00
+L125.20179,20179,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,119.2,,2026-03-26 00:00:00
+L125.14824,14824,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,167.95,,2026-03-26 00:00:00
+L125.20180,20180,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,70.52,,2026-03-26 00:00:00
+L125.20181,20181,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,90.12,,2026-03-26 00:00:00
+L125.20182,20182,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,85.44,,2026-03-26 00:00:00
+L125.20325,20325,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,212.49,,2026-03-26 00:00:00
+L125.20183,20183,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,93.89,,2026-03-26 00:00:00
+L125.20184,20184,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,189.97,,2026-03-26 00:00:00
+L125.20331,20331,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,241.73,,2026-03-26 00:00:00
+L125.15655,15655,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,141.34,,2026-03-26 00:00:00
+L125.20326,20326,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,113.44,,2026-03-26 00:00:00
+L125.14995,14995,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,353.33,,2026-03-26 00:00:00
+L125.16047,16047,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,39.66,,2026-03-26 00:00:00
+L125.16048,16048,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,65.02,,2026-03-26 00:00:00
+L125.21544,21544,09144030,14819.0,14779.0,ÖFW 29-Laubegast,Österreicher Straße,SB,Straßenbahn (eigene Trasse),P,,Kronstädter Platz,25,AKT,U,72.68,,2026-03-26 00:00:00
+L125.14911,14911,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,67.75,,2026-03-26 00:00:00
+L125.15661,15661,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,39.01,,2026-03-26 00:00:00
+L125.14280,14280,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,243.93,,2026-03-26 00:00:00
+L125.21613,21613,30142010,18171.0,18218.0,Merianplatz,ÖFW 58-Gorbitz,SB,Straßenbahn (eigene Trasse),P,,Straba-Gleis-Merianplatz,25,AKT,U,557.28,,2026-03-26 00:00:00
+L125.15663,15663,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,208.33,,2026-03-26 00:00:00
+L125.14483,14483,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,51.66,,2026-03-26 00:00:00
+L125.14484,14484,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,258.43,,2026-03-26 00:00:00
+L125.14485,14485,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,149.14,,2026-03-26 00:00:00
+L125.15465,15465,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,178.57,,2026-03-26 00:00:00
+L125.15889,15889,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,186.18,,2026-03-26 00:00:00
+L125.15730,15730,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,262.63,,2026-03-26 00:00:00
+L125.14250,14250,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,78.7,,2026-03-26 00:00:00
+L125.13837,13837,31400010,18790.0,18809.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radebeul,0,AKT,,2434.68,,2026-03-26 00:00:00
+L125.13838,13838,31400020,18809.0,18810.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radebeul,0,AKT,,1266.66,,2026-03-26 00:00:00
+L125.13839,13839,31400030,18810.0,18811.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radebeul,0,AKT,,456.44,,2026-03-26 00:00:00
+L125.13840,13840,31410010,18788.0,18812.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. S - Gbf. Neust.,0,AKT,,917.33,,2026-03-26 00:00:00
+L125.13841,13841,31410020,18812.0,18809.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. S - Gbf. Neust.,0,AKT,,1777.06,,2026-03-26 00:00:00
+L125.20157,20157,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,684.53,,2026-03-26 00:00:00
+L125.13842,13842,31500010,18790.0,18813.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,2179.96,,2026-03-26 00:00:00
+L125.19505,19505,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,52.58,,2026-03-26 00:00:00
+L125.20158,20158,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,449.34,,2026-03-26 00:00:00
+L125.20159,20159,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,11.32,,2026-03-26 00:00:00
+L125.13844,13844,31500030,18814.0,18815.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,1139.15,,2026-03-26 00:00:00
+L125.17489,17489,30144010,19220.0,19225.0,Kesselsdorfer Straße,Gompitzer Höhe,SB,Straßenbahn (eigene Trasse),P,,Straba-Gleis-Pennrich,25,AKT,U,198.14,,2026-03-26 00:00:00
+L125.13845,13845,31500040,18815.0,18816.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,592.31,,2026-03-26 00:00:00
+L125.13847,13847,31500050,18816.0,18818.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,25,AKT,,2817.2,,2026-03-26 00:00:00
+L125.13849,13849,31500060,18818.0,18819.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,2910.41,,2026-03-26 00:00:00
+L125.13854,13854,31520010,18816.0,18820.0,,,DB,Deutsche Bahn AG,,,BL Abzw Klotzsche-Stadtgr. OOkrilla,0,AKT,,1750.74,,2026-03-26 00:00:00
+L125.13855,13855,31520020,18820.0,18821.0,,,DB,Deutsche Bahn AG,,,BL Abzw Klotzsche-Stadtgr. OOkrilla,0,AKT,,1272.38,,2026-03-26 00:00:00
+L125.13857,13857,31800010,18823.0,18824.0,,,BB,Bergbahn,,,Standseilbahn Loschwitz - WHirsch,0,AKT,,504.7,,2026-03-26 00:00:00
+L125.13858,13858,31900010,18825.0,18826.0,,,BB,Bergbahn,,,Schwebebahn Loschwitz-Oberloschwitz,0,AKT,,241.9,,2026-03-26 00:00:00
+L125.15623,15623,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,263.45,,2026-03-26 00:00:00
+L125.15624,15624,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,249.37,,2026-03-26 00:00:00
+L125.15425,15425,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,295.11,,2026-03-26 00:00:00
+L125.16034,16034,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,195.11,,2026-03-26 00:00:00
+L125.20165,20165,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,171.63,,2026-03-26 00:00:00
+L125.17160,17160,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,70.06,,2026-03-26 00:00:00
+L125.14175,14175,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,237.02,,2026-03-26 00:00:00
+L125.16035,16035,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,257.8,,2026-03-26 00:00:00
+L125.14575,14575,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,685.55,,2026-03-26 00:00:00
+L125.16036,16036,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,44.54,,2026-03-26 00:00:00
+L125.15632,15632,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,49.42,,2026-03-26 00:00:00
+L125.20168,20168,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,536.09,,2026-03-26 00:00:00
+L125.15264,15264,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,33.96,,2026-03-26 00:00:00
+L125.16037,16037,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,56.8,,2026-03-26 00:00:00
+L125.15434,15434,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,515.48,,2026-03-26 00:00:00
+L125.16038,16038,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,234.94,,2026-03-26 00:00:00
+L125.14820,14820,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,146.18,,2026-03-26 00:00:00
+L125.14468,14468,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,85.27,,2026-03-26 00:00:00
+L125.19719,19719,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,56.62,,2026-03-26 00:00:00
+L125.15270,15270,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,89.11,,2026-03-26 00:00:00
+L125.15640,15640,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,126.07,,2026-03-26 00:00:00
+L125.25156,25156,03119000,,,,,EX,,,,Clara-Zetkin-Straße (Radebeul),0,NEU,,27.17,,2026-08-27 00:00:00
+L125.13823,13823,31200020,18797.0,18798.0,,,DB,Deutsche Bahn AG,,,BL Abzw Plauen - Stadtgr. Freital,0,AKT,,1790.83,,2026-03-26 00:00:00
+L125.13824,13824,31200030,18798.0,18799.0,,,DB,Deutsche Bahn AG,,,BL Abzw Plauen - Stadtgr. Freital,0,AKT,,3199.74,,2026-03-26 00:00:00
+L125.13825,13825,31201010,18784.0,18797.0,,,DB,Deutsche Bahn AG,,,BL Abzw.Rosenstr. - Abzw.Freital,0,AKT,,577.04,,2026-03-26 00:00:00
+L125.13826,13826,31300010,18785.0,18800.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,524.68,,2026-03-26 00:00:00
+L125.16024,16024,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,66.3,,2026-03-26 00:00:00
+L125.13827,13827,31300020,18800.0,18801.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,585.16,,2026-03-26 00:00:00
+L125.13828,13828,31300030,18801.0,18802.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,1964.11,,2026-03-26 00:00:00
+L125.13829,13829,31300040,18802.0,18803.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,1547.71,,2026-03-26 00:00:00
+L125.13830,13830,31300050,18803.0,18804.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,25,AKT,,1505.67,,2026-03-26 00:00:00
+L125.13833,13833,31300060,18804.0,18806.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,1428.0,,2026-03-26 00:00:00
+L125.20154,20154,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,338.64,,2026-03-26 00:00:00
+L125.19197,19197,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,179.59,,2026-03-26 00:00:00
+L125.13834,13834,31300070,18806.0,18807.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,2144.83,,2026-03-26 00:00:00
+L125.20292,20292,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,380.85,,2026-03-26 00:00:00
+L125.13835,13835,31300080,18807.0,18808.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,287.64,,2026-03-26 00:00:00
+L125.20294,20294,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,36.73,,2026-03-26 00:00:00
+L125.20295,20295,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,201.14,,2026-03-26 00:00:00
+L125.19198,19198,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,132.6,,2026-03-26 00:00:00
+L125.13836,13836,31301010,18786.0,18800.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte W - Abzw Friedrichst.,0,AKT,,601.98,,2026-03-26 00:00:00
+L125.14821,14821,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,431.74,,2026-03-26 00:00:00
+L125.15272,15272,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,301.41,,2026-03-26 00:00:00
+L125.14182,14182,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,106.8,,2026-03-26 00:00:00
+L125.20175,20175,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,164.37,,2026-03-26 00:00:00
+L125.15442,15442,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,370.32,,2026-03-26 00:00:00
+L125.20176,20176,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,55.99,,2026-03-26 00:00:00
+L125.14700,14700,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,343.82,,2026-03-26 00:00:00
+L125.20177,20177,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,148.98,,2026-03-26 00:00:00
+L125.20178,20178,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,205.35,,2026-03-26 00:00:00
+L125.14183,14183,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,139.17,,2026-03-26 00:00:00
+L125.14822,14822,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,12.45,,2026-03-26 00:00:00
+L125.14473,14473,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,167.19,,2026-03-26 00:00:00
+L125.15651,15651,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,347.84,,2026-03-26 00:00:00
+L125.20179,20179,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,119.2,,2026-03-26 00:00:00
+L125.14824,14824,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,167.95,,2026-03-26 00:00:00
+L125.20180,20180,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,70.52,,2026-03-26 00:00:00
+L125.20181,20181,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,90.12,,2026-03-26 00:00:00
+L125.20182,20182,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,85.44,,2026-03-26 00:00:00
+L125.20325,20325,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,212.49,,2026-03-26 00:00:00
+L125.20183,20183,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,93.89,,2026-03-26 00:00:00
+L125.20184,20184,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,189.97,,2026-03-26 00:00:00
+L125.20331,20331,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,241.73,,2026-03-26 00:00:00
+L125.15655,15655,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,141.34,,2026-03-26 00:00:00
+L125.20326,20326,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,113.44,,2026-03-26 00:00:00
+L125.14995,14995,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,353.33,,2026-03-26 00:00:00
+L125.16047,16047,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,39.66,,2026-03-26 00:00:00
+L125.16048,16048,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,65.02,,2026-03-26 00:00:00
+L125.21544,21544,09144030,14819.0,14779.0,ÖFW 29-Laubegast,Österreicher Straße,SB,Straßenbahn (eigene Trasse),P,,Kronstädter Platz,25,AKT,U,72.68,,2026-03-26 00:00:00
+L125.14911,14911,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,67.75,,2026-03-26 00:00:00
+L125.15661,15661,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,39.01,,2026-03-26 00:00:00
+L125.14280,14280,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,243.93,,2026-03-26 00:00:00
+L125.21613,21613,30142010,18171.0,18218.0,Merianplatz,ÖFW 58-Gorbitz,SB,Straßenbahn (eigene Trasse),P,,Straba-Gleis-Merianplatz,25,AKT,U,557.28,,2026-03-26 00:00:00
+L125.15663,15663,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,208.33,,2026-03-26 00:00:00
+L125.14483,14483,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,51.66,,2026-03-26 00:00:00
+L125.14484,14484,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,258.43,,2026-03-26 00:00:00
+L125.14485,14485,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,149.14,,2026-03-26 00:00:00
+L125.15465,15465,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,178.57,,2026-03-26 00:00:00
+L125.15889,15889,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,186.18,,2026-03-26 00:00:00
+L125.15730,15730,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,262.63,,2026-03-26 00:00:00
+L125.14250,14250,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,78.7,,2026-03-26 00:00:00
+L125.13837,13837,31400010,18790.0,18809.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radebeul,0,AKT,,2434.68,,2026-03-26 00:00:00
+L125.13838,13838,31400020,18809.0,18810.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radebeul,0,AKT,,1266.66,,2026-03-26 00:00:00
+L125.13839,13839,31400030,18810.0,18811.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radebeul,0,AKT,,456.44,,2026-03-26 00:00:00
+L125.13840,13840,31410010,18788.0,18812.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. S - Gbf. Neust.,0,AKT,,917.33,,2026-03-26 00:00:00
+L125.13841,13841,31410020,18812.0,18809.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. S - Gbf. Neust.,0,AKT,,1777.06,,2026-03-26 00:00:00
+L125.20157,20157,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,684.53,,2026-03-26 00:00:00
+L125.13842,13842,31500010,18790.0,18813.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,2179.96,,2026-03-26 00:00:00
+L125.19505,19505,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,52.58,,2026-03-26 00:00:00
+L125.20158,20158,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,449.34,,2026-03-26 00:00:00
+L125.20159,20159,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,11.32,,2026-03-26 00:00:00
+L125.13844,13844,31500030,18814.0,18815.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,1139.15,,2026-03-26 00:00:00
+L125.17489,17489,30144010,19220.0,19225.0,Kesselsdorfer Straße,Gompitzer Höhe,SB,Straßenbahn (eigene Trasse),P,,Straba-Gleis-Pennrich,25,AKT,U,198.14,,2026-03-26 00:00:00
+L125.13845,13845,31500040,18815.0,18816.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,592.31,,2026-03-26 00:00:00
+L125.13847,13847,31500050,18816.0,18818.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,25,AKT,,2817.2,,2026-03-26 00:00:00
+L125.13849,13849,31500060,18818.0,18819.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,2910.41,,2026-03-26 00:00:00
+L125.13854,13854,31520010,18816.0,18820.0,,,DB,Deutsche Bahn AG,,,BL Abzw Klotzsche-Stadtgr. OOkrilla,0,AKT,,1750.74,,2026-03-26 00:00:00
+L125.13855,13855,31520020,18820.0,18821.0,,,DB,Deutsche Bahn AG,,,BL Abzw Klotzsche-Stadtgr. OOkrilla,0,AKT,,1272.38,,2026-03-26 00:00:00
+L125.13857,13857,31800010,18823.0,18824.0,,,BB,Bergbahn,,,Standseilbahn Loschwitz - WHirsch,0,AKT,,504.7,,2026-03-26 00:00:00
+L125.13858,13858,31900010,18825.0,18826.0,,,BB,Bergbahn,,,Schwebebahn Loschwitz-Oberloschwitz,0,AKT,,241.9,,2026-03-26 00:00:00
+L125.15623,15623,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,263.45,,2026-03-26 00:00:00
+L125.15624,15624,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,249.37,,2026-03-26 00:00:00
+L125.15425,15425,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,295.11,,2026-03-26 00:00:00
+L125.16034,16034,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,195.11,,2026-03-26 00:00:00
+L125.20165,20165,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,171.63,,2026-03-26 00:00:00
+L125.17160,17160,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,70.06,,2026-03-26 00:00:00
+L125.14175,14175,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,237.02,,2026-03-26 00:00:00
+L125.16035,16035,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,257.8,,2026-03-26 00:00:00
+L125.14575,14575,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,685.55,,2026-03-26 00:00:00
+L125.16036,16036,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,44.54,,2026-03-26 00:00:00
+L125.15632,15632,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,49.42,,2026-03-26 00:00:00
+L125.20168,20168,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,536.09,,2026-03-26 00:00:00
+L125.15264,15264,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,33.96,,2026-03-26 00:00:00
+L125.16037,16037,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,56.8,,2026-03-26 00:00:00
+L125.15434,15434,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,515.48,,2026-03-26 00:00:00
+L125.16038,16038,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,234.94,,2026-03-26 00:00:00
+L125.14820,14820,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,146.18,,2026-03-26 00:00:00
+L125.14468,14468,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,85.27,,2026-03-26 00:00:00
+L125.19719,19719,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,56.62,,2026-03-26 00:00:00
+L125.15270,15270,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,89.11,,2026-03-26 00:00:00
+L125.15640,15640,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,126.07,,2026-03-26 00:00:00
+L125.25156,25156,03119000,,,,,EX,,,,Clara-Zetkin-Straße (Radebeul),0,NEU,,27.17,,2026-08-27 00:00:00
+L125.13823,13823,31200020,18797.0,18798.0,,,DB,Deutsche Bahn AG,,,BL Abzw Plauen - Stadtgr. Freital,0,AKT,,1790.83,,2026-03-26 00:00:00
+L125.13824,13824,31200030,18798.0,18799.0,,,DB,Deutsche Bahn AG,,,BL Abzw Plauen - Stadtgr. Freital,0,AKT,,3199.74,,2026-03-26 00:00:00
+L125.13825,13825,31201010,18784.0,18797.0,,,DB,Deutsche Bahn AG,,,BL Abzw.Rosenstr. - Abzw.Freital,0,AKT,,577.04,,2026-03-26 00:00:00
+L125.13826,13826,31300010,18785.0,18800.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,524.68,,2026-03-26 00:00:00
+L125.16024,16024,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,66.3,,2026-03-26 00:00:00
+L125.13827,13827,31300020,18800.0,18801.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,585.16,,2026-03-26 00:00:00
+L125.13828,13828,31300030,18801.0,18802.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,1964.11,,2026-03-26 00:00:00
+L125.13829,13829,31300040,18802.0,18803.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,1547.71,,2026-03-26 00:00:00
+L125.13830,13830,31300050,18803.0,18804.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,25,AKT,,1505.67,,2026-03-26 00:00:00
+L125.13833,13833,31300060,18804.0,18806.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,1428.0,,2026-03-26 00:00:00
+L125.20154,20154,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,338.64,,2026-03-26 00:00:00
+L125.19197,19197,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,179.59,,2026-03-26 00:00:00
+L125.13834,13834,31300070,18806.0,18807.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,2144.83,,2026-03-26 00:00:00
+L125.20292,20292,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,380.85,,2026-03-26 00:00:00
+L125.13835,13835,31300080,18807.0,18808.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,287.64,,2026-03-26 00:00:00
+L125.20294,20294,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,36.73,,2026-03-26 00:00:00
+L125.20295,20295,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,201.14,,2026-03-26 00:00:00
+L125.19198,19198,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,132.6,,2026-03-26 00:00:00
+L125.13836,13836,31301010,18786.0,18800.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte W - Abzw Friedrichst.,0,AKT,,601.98,,2026-03-26 00:00:00
+L125.14821,14821,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,431.74,,2026-03-26 00:00:00
+L125.15272,15272,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,301.41,,2026-03-26 00:00:00
+L125.14182,14182,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,106.8,,2026-03-26 00:00:00
+L125.20175,20175,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,164.37,,2026-03-26 00:00:00
+L125.15442,15442,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,370.32,,2026-03-26 00:00:00
+L125.20176,20176,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,55.99,,2026-03-26 00:00:00
+L125.14700,14700,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,343.82,,2026-03-26 00:00:00
+L125.20177,20177,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,148.98,,2026-03-26 00:00:00
+L125.20178,20178,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,205.35,,2026-03-26 00:00:00
+L125.14183,14183,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,139.17,,2026-03-26 00:00:00
+L125.14822,14822,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,12.45,,2026-03-26 00:00:00
+L125.14473,14473,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,167.19,,2026-03-26 00:00:00
+L125.15651,15651,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,347.84,,2026-03-26 00:00:00
+L125.20179,20179,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,119.2,,2026-03-26 00:00:00
+L125.14824,14824,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,167.95,,2026-03-26 00:00:00
+L125.20180,20180,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,70.52,,2026-03-26 00:00:00
+L125.20181,20181,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,90.12,,2026-03-26 00:00:00
+L125.20182,20182,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,85.44,,2026-03-26 00:00:00
+L125.20325,20325,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,212.49,,2026-03-26 00:00:00
+L125.20183,20183,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,93.89,,2026-03-26 00:00:00
+L125.20184,20184,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,189.97,,2026-03-26 00:00:00
+L125.20331,20331,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,241.73,,2026-03-26 00:00:00
+L125.15655,15655,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,141.34,,2026-03-26 00:00:00
+L125.20326,20326,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,113.44,,2026-03-26 00:00:00
+L125.14995,14995,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,353.33,,2026-03-26 00:00:00
+L125.16047,16047,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,39.66,,2026-03-26 00:00:00
+L125.16048,16048,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,65.02,,2026-03-26 00:00:00
+L125.21544,21544,09144030,14819.0,14779.0,ÖFW 29-Laubegast,Österreicher Straße,SB,Straßenbahn (eigene Trasse),P,,Kronstädter Platz,25,AKT,U,72.68,,2026-03-26 00:00:00
+L125.14911,14911,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,67.75,,2026-03-26 00:00:00
+L125.15661,15661,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,39.01,,2026-03-26 00:00:00
+L125.14280,14280,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,243.93,,2026-03-26 00:00:00
+L125.21613,21613,30142010,18171.0,18218.0,Merianplatz,ÖFW 58-Gorbitz,SB,Straßenbahn (eigene Trasse),P,,Straba-Gleis-Merianplatz,25,AKT,U,557.28,,2026-03-26 00:00:00
+L125.15663,15663,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,208.33,,2026-03-26 00:00:00
+L125.14483,14483,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,51.66,,2026-03-26 00:00:00
+L125.14484,14484,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,258.43,,2026-03-26 00:00:00
+L125.14485,14485,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,149.14,,2026-03-26 00:00:00
+L125.15465,15465,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,178.57,,2026-03-26 00:00:00
+L125.15889,15889,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,186.18,,2026-03-26 00:00:00
+L125.15730,15730,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,262.63,,2026-03-26 00:00:00
+L125.14250,14250,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,78.7,,2026-03-26 00:00:00
+L125.13837,13837,31400010,18790.0,18809.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radebeul,0,AKT,,2434.68,,2026-03-26 00:00:00
+L125.13838,13838,31400020,18809.0,18810.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radebeul,0,AKT,,1266.66,,2026-03-26 00:00:00
+L125.13839,13839,31400030,18810.0,18811.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radebeul,0,AKT,,456.44,,2026-03-26 00:00:00
+L125.13840,13840,31410010,18788.0,18812.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. S - Gbf. Neust.,0,AKT,,917.33,,2026-03-26 00:00:00
+L125.13841,13841,31410020,18812.0,18809.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. S - Gbf. Neust.,0,AKT,,1777.06,,2026-03-26 00:00:00
+L125.20157,20157,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,684.53,,2026-03-26 00:00:00
+L125.13842,13842,31500010,18790.0,18813.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,2179.96,,2026-03-26 00:00:00
+L125.19505,19505,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,52.58,,2026-03-26 00:00:00
+L125.20158,20158,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,449.34,,2026-03-26 00:00:00
+L125.20159,20159,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,11.32,,2026-03-26 00:00:00
+L125.13844,13844,31500030,18814.0,18815.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,1139.15,,2026-03-26 00:00:00
+L125.17489,17489,30144010,19220.0,19225.0,Kesselsdorfer Straße,Gompitzer Höhe,SB,Straßenbahn (eigene Trasse),P,,Straba-Gleis-Pennrich,25,AKT,U,198.14,,2026-03-26 00:00:00
+L125.13845,13845,31500040,18815.0,18816.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,592.31,,2026-03-26 00:00:00
+L125.13847,13847,31500050,18816.0,18818.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,25,AKT,,2817.2,,2026-03-26 00:00:00
+L125.13849,13849,31500060,18818.0,18819.0,,,DB,Deutsche Bahn AG,,,BL Abzw Neust. N - Stadtgr Radeberg,0,AKT,,2910.41,,2026-03-26 00:00:00
+L125.13854,13854,31520010,18816.0,18820.0,,,DB,Deutsche Bahn AG,,,BL Abzw Klotzsche-Stadtgr. OOkrilla,0,AKT,,1750.74,,2026-03-26 00:00:00
+L125.13855,13855,31520020,18820.0,18821.0,,,DB,Deutsche Bahn AG,,,BL Abzw Klotzsche-Stadtgr. OOkrilla,0,AKT,,1272.38,,2026-03-26 00:00:00
+L125.13857,13857,31800010,18823.0,18824.0,,,BB,Bergbahn,,,Standseilbahn Loschwitz - WHirsch,0,AKT,,504.7,,2026-03-26 00:00:00
+L125.13858,13858,31900010,18825.0,18826.0,,,BB,Bergbahn,,,Schwebebahn Loschwitz-Oberloschwitz,0,AKT,,241.9,,2026-03-26 00:00:00
+L125.15623,15623,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,263.45,,2026-03-26 00:00:00
+L125.15624,15624,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,249.37,,2026-03-26 00:00:00
+L125.15425,15425,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,295.11,,2026-03-26 00:00:00
+L125.16034,16034,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,195.11,,2026-03-26 00:00:00
+L125.20165,20165,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,171.63,,2026-03-26 00:00:00
+L125.17160,17160,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,70.06,,2026-03-26 00:00:00
+L125.14175,14175,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,237.02,,2026-03-26 00:00:00
+L125.16035,16035,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,257.8,,2026-03-26 00:00:00
+L125.14575,14575,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,685.55,,2026-03-26 00:00:00
+L125.16036,16036,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,44.54,,2026-03-26 00:00:00
+L125.15632,15632,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,49.42,,2026-03-26 00:00:00
+L125.20168,20168,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,536.09,,2026-03-26 00:00:00
+L125.15264,15264,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,33.96,,2026-03-26 00:00:00
+L125.16037,16037,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,56.8,,2026-03-26 00:00:00
+L125.15434,15434,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,515.48,,2026-03-26 00:00:00
+L125.16038,16038,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,234.94,,2026-03-26 00:00:00
+L125.14820,14820,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,146.18,,2026-03-26 00:00:00
+L125.14468,14468,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,85.27,,2026-03-26 00:00:00
+L125.19719,19719,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,56.62,,2026-03-26 00:00:00
+L125.15270,15270,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,89.11,,2026-03-26 00:00:00
+L125.15640,15640,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,126.07,,2026-03-26 00:00:00
+L125.25156,25156,03119000,,,,,EX,,,,Clara-Zetkin-Straße (Radebeul),0,NEU,,27.17,,2026-08-27 00:00:00
+L125.13823,13823,31200020,18797.0,18798.0,,,DB,Deutsche Bahn AG,,,BL Abzw Plauen - Stadtgr. Freital,0,AKT,,1790.83,,2026-03-26 00:00:00
+L125.13824,13824,31200030,18798.0,18799.0,,,DB,Deutsche Bahn AG,,,BL Abzw Plauen - Stadtgr. Freital,0,AKT,,3199.74,,2026-03-26 00:00:00
+L125.13825,13825,31201010,18784.0,18797.0,,,DB,Deutsche Bahn AG,,,BL Abzw.Rosenstr. - Abzw.Freital,0,AKT,,577.04,,2026-03-26 00:00:00
+L125.13826,13826,31300010,18785.0,18800.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,524.68,,2026-03-26 00:00:00
+L125.16024,16024,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,66.3,,2026-03-26 00:00:00
+L125.13827,13827,31300020,18800.0,18801.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,585.16,,2026-03-26 00:00:00
+L125.13828,13828,31300030,18801.0,18802.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,1964.11,,2026-03-26 00:00:00
+L125.13829,13829,31300040,18802.0,18803.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,1547.71,,2026-03-26 00:00:00
+L125.13830,13830,31300050,18803.0,18804.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,25,AKT,,1505.67,,2026-03-26 00:00:00
+L125.13833,13833,31300060,18804.0,18806.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,1428.0,,2026-03-26 00:00:00
+L125.20154,20154,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,338.64,,2026-03-26 00:00:00
+L125.19197,19197,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,179.59,,2026-03-26 00:00:00
+L125.13834,13834,31300070,18806.0,18807.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,2144.83,,2026-03-26 00:00:00
+L125.20292,20292,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,380.85,,2026-03-26 00:00:00
+L125.13835,13835,31300080,18807.0,18808.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte S - Stadtgr. Radebeul,0,AKT,,287.64,,2026-03-26 00:00:00
+L125.20294,20294,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,36.73,,2026-03-26 00:00:00
+L125.20295,20295,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,201.14,,2026-03-26 00:00:00
+L125.19198,19198,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,132.6,,2026-03-26 00:00:00
+L125.13836,13836,31301010,18786.0,18800.0,,,DB,Deutsche Bahn AG,,,BL Abzw Mitte W - Abzw Friedrichst.,0,AKT,,601.98,,2026-03-26 00:00:00
+L125.14821,14821,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,431.74,,2026-03-26 00:00:00
+L125.15272,15272,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,301.41,,2026-03-26 00:00:00
+L125.14182,14182,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,106.8,,2026-03-26 00:00:00
+L125.20175,20175,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,164.37,,2026-03-26 00:00:00
+L125.15442,15442,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,370.32,,2026-03-26 00:00:00
+L125.20176,20176,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,55.99,,2026-03-26 00:00:00
+L125.14700,14700,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,343.82,,2026-03-26 00:00:00
+L125.20177,20177,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,148.98,,2026-03-26 00:00:00
+L125.20178,20178,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,205.35,,2026-03-26 00:00:00
+L125.14183,14183,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,139.17,,2026-03-26 00:00:00
+L125.14822,14822,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,12.45,,2026-03-26 00:00:00
+L125.14473,14473,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,167.19,,2026-03-26 00:00:00
+L125.15651,15651,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,347.84,,2026-03-26 00:00:00
+L125.20179,20179,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,119.2,,2026-03-26 00:00:00
+L125.14824,14824,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,167.95,,2026-03-26 00:00:00
+L125.20180,20180,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,70.52,,2026-03-26 00:00:00
+L125.20181,20181,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,90.12,,2026-03-26 00:00:00
+L125.20182,20182,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,85.44,,2026-03-26 00:00:00
+L125.20325,20325,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,212.49,,2026-03-26 00:00:00
+L125.20183,20183,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,93.89,,2026-03-26 00:00:00
+L125.20184,20184,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,189.97,,2026-03-26 00:00:00
+L125.20331,20331,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,241.73,,2026-03-26 00:00:00
+L125.15655,15655,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,141.34,,2026-03-26 00:00:00
+L125.20326,20326,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,113.44,,2026-03-26 00:00:00
+L125.14995,14995,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,353.33,,2026-03-26 00:00:00
+L125.16047,16047,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,39.66,,2026-03-26 00:00:00
+L125.16048,16048,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,65.02,,2026-03-26 00:00:00
+L125.21544,21544,09144030,14819.0,14779.0,ÖFW 29-Laubegast,Österreicher Straße,SB,Straßenbahn (eigene Trasse),P,,Kronstädter Platz,25,AKT,U,72.68,,2026-03-26 00:00:00
+L125.14911,14911,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,67.75,,2026-03-26 00:00:00
+L125.15661,15661,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,39.01,,2026-03-26 00:00:00
+L125.14280,14280,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,243.93,,2026-03-26 00:00:00
+L125.21613,21613,30142010,18171.0,18218.0,Merianplatz,ÖFW 58-Gorbitz,SB,Straßenbahn (eigene Trasse),P,,Straba-Gleis-Merianplatz,25,AKT,U,557.28,,2026-03-26 00:00:00
+L125.15663,15663,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,208.33,,2026-03-26 00:00:00
+L125.14483,14483,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,51.66,,2026-03-26 00:00:00
+L125.14484,14484,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,258.43,,2026-03-26 00:00:00
+L125.14485,14485,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,149.14,,2026-03-26 00:00:00
+L125.15465,15465,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,178.57,,2026-03-26 00:00:00
+L125.15889,15889,88888000,,,,,SN,Schneise,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,186.18,,2026-03-26 00:00:00
+L125.15730,15730,88888000,,,,,PB,Parkeisenbahn,,,Park- und Feldweg (nicht öffentl.),-1,AKT,,262.63,,2026-03-26 00:00:00

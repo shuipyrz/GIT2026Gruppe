@@ -1,0 +1,501 @@
+﻿gml_id,objectid,ordn_kz,gewname,aend
+L67.30,30,2,Förstereiquellzufluss,2026-04-28 00:00:00
+L67.31,31,3,Försterteich,2026-04-28 00:00:00
+L67.32,32,6,Freiheitsgraben,2026-04-28 00:00:00
+L67.33,33,2,Nesselgrund Abzugsgraben,2026-04-28 00:00:00
+L67.34,34,2,Nesselgrund Abzugsgraben,2026-04-28 00:00:00
+L67.35,35,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.36,36,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.37,37,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.38,38,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.39,39,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.40,40,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.41,41,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.42,42,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.43,43,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.44,44,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.45,45,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.46,46,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.1,1,2,Flügel G Wasser,2026-04-28 00:00:00
+L67.2,2,2,Flügel G Wasser,2026-04-28 00:00:00
+L67.3,3,7,Flutrinne Großes Ostragehege,2026-04-28 00:00:00
+L67.4,4,7,Flutrinne Kaditz,2026-04-28 00:00:00
+L67.5,5,2,Forellenbach,2026-04-28 00:00:00
+L67.6,6,2,Forellenbach,2026-04-28 00:00:00
+L67.7,7,2,Forellenbach,2026-04-28 00:00:00
+L67.8,8,2,Forellenbach,2026-04-28 00:00:00
+L67.9,9,2,Forellenbach,2026-04-28 00:00:00
+L67.10,10,2,Forellenbach,2026-04-28 00:00:00
+L67.11,11,2,Forellenbach,2026-04-28 00:00:00
+L67.12,12,2,Forellenbach,2026-04-28 00:00:00
+L67.13,13,2,Forellenbach,2026-04-28 00:00:00
+L67.14,14,2,Forellenbach,2026-04-28 00:00:00
+L67.15,15,2,Forellenbach,2026-04-28 00:00:00
+L67.16,16,2,Forellenbach,2026-04-28 00:00:00
+L67.17,17,6,Forellenteichgraben,2026-04-28 00:00:00
+L67.18,18,6,Forellenteichgraben,2026-04-28 00:00:00
+L67.19,19,2,Försterbach,2026-04-28 00:00:00
+L67.20,20,2,Försterbach,2026-04-28 00:00:00
+L67.21,21,2,Försterbach,2026-04-28 00:00:00
+L67.22,22,2,Försterbach,2026-04-28 00:00:00
+L67.23,23,2,Försterbach,2026-04-28 00:00:00
+L67.24,24,2,Försterbach,2026-04-28 00:00:00
+L67.25,25,2,Försterbach,2026-04-28 00:00:00
+L67.26,26,2,Försterbach,2026-04-28 00:00:00
+L67.27,27,2,Försterbach,2026-04-28 00:00:00
+L67.28,28,2,Försterbach-Schlaufe,2026-04-28 00:00:00
+L67.29,29,2,Förstereibach,2026-04-28 00:00:00
+L67.83,83,2,Haarweidenbach,2026-04-28 00:00:00
+L67.84,84,2,Hakenweggraben,2026-04-28 00:00:00
+L67.85,85,2,Hakenweggraben,2026-04-28 00:00:00
+L67.86,86,2,Hakenweggraben,2026-04-28 00:00:00
+L67.87,87,2,Hakenweggraben,2026-04-28 00:00:00
+L67.88,88,2,Kleiner Kretschelgrund-Wasser,2026-04-28 00:00:00
+L67.89,89,2,Kleiner Kretschelgrund-Wasser,2026-04-28 00:00:00
+L67.90,90,2,Kleiner Teichbach,2026-04-28 00:00:00
+L67.91,91,2,Kleinerkmannsdorfer Bach,2026-04-28 00:00:00
+L67.92,92,2,Klostergutbach,2026-04-28 00:00:00
+L67.93,93,2,Klostergutbach,2026-04-28 00:00:00
+L67.94,94,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.95,95,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.96,96,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.97,97,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.98,98,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.99,99,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.100,100,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.101,101,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.102,102,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.103,103,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.104,104,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.105,105,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.106,106,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.107,107,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.108,108,2,Kleiner Erlenteich,2026-04-28 00:00:00
+L67.47,47,2,Neugersdorfer Bach,2026-04-28 00:00:00
+L67.48,48,2,Neugersdorfer Bach,2026-04-28 00:00:00
+L67.49,49,2,Neugersdorfer Bach,2026-04-28 00:00:00
+L67.50,50,2,Neukauschaer Graben,2026-04-28 00:00:00
+L67.51,51,2,Neukauschaer Graben,2026-04-28 00:00:00
+L67.52,52,2,Pferdeweggraben 2,2026-04-28 00:00:00
+L67.53,53,2,Pillnitzbergbach,2026-04-28 00:00:00
+L67.54,54,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.55,55,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.56,56,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.57,57,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.58,58,2,Podemuser Bach,2026-04-28 00:00:00
+L67.59,59,2,Podemuser Bach,2026-04-28 00:00:00
+L67.60,60,2,Gutbach,2026-04-28 00:00:00
+L67.61,61,2,Gutbach,2026-04-28 00:00:00
+L67.62,62,2,Gutbach,2026-04-28 00:00:00
+L67.63,63,2,Gutbach,2026-04-28 00:00:00
+L67.64,64,2,Gutebornbach,2026-04-28 00:00:00
+L67.65,65,2,Gutebornbach,2026-04-28 00:00:00
+L67.66,66,2,Gutebornbach,2026-04-28 00:00:00
+L67.67,67,2,Gutebornbach,2026-04-28 00:00:00
+L67.68,68,2,Gutebornbach,2026-04-28 00:00:00
+L67.69,69,2,Gutebornbach,2026-04-28 00:00:00
+L67.70,70,2,Gutebornbach,2026-04-28 00:00:00
+L67.71,71,2,Gutebornbach,2026-04-28 00:00:00
+L67.72,72,2,Haarweidenbach,2026-04-28 00:00:00
+L67.73,73,2,Haarweidenbach,2026-04-28 00:00:00
+L67.74,74,2,Haarweidenbach,2026-04-28 00:00:00
+L67.30,30,2,Förstereiquellzufluss,2026-04-28 00:00:00
+L67.31,31,3,Försterteich,2026-04-28 00:00:00
+L67.32,32,6,Freiheitsgraben,2026-04-28 00:00:00
+L67.33,33,2,Nesselgrund Abzugsgraben,2026-04-28 00:00:00
+L67.34,34,2,Nesselgrund Abzugsgraben,2026-04-28 00:00:00
+L67.35,35,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.36,36,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.37,37,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.38,38,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.39,39,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.40,40,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.41,41,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.42,42,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.43,43,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.44,44,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.45,45,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.46,46,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.1,1,2,Flügel G Wasser,2026-04-28 00:00:00
+L67.2,2,2,Flügel G Wasser,2026-04-28 00:00:00
+L67.3,3,7,Flutrinne Großes Ostragehege,2026-04-28 00:00:00
+L67.4,4,7,Flutrinne Kaditz,2026-04-28 00:00:00
+L67.5,5,2,Forellenbach,2026-04-28 00:00:00
+L67.6,6,2,Forellenbach,2026-04-28 00:00:00
+L67.7,7,2,Forellenbach,2026-04-28 00:00:00
+L67.8,8,2,Forellenbach,2026-04-28 00:00:00
+L67.9,9,2,Forellenbach,2026-04-28 00:00:00
+L67.10,10,2,Forellenbach,2026-04-28 00:00:00
+L67.11,11,2,Forellenbach,2026-04-28 00:00:00
+L67.12,12,2,Forellenbach,2026-04-28 00:00:00
+L67.13,13,2,Forellenbach,2026-04-28 00:00:00
+L67.14,14,2,Forellenbach,2026-04-28 00:00:00
+L67.15,15,2,Forellenbach,2026-04-28 00:00:00
+L67.16,16,2,Forellenbach,2026-04-28 00:00:00
+L67.17,17,6,Forellenteichgraben,2026-04-28 00:00:00
+L67.18,18,6,Forellenteichgraben,2026-04-28 00:00:00
+L67.19,19,2,Försterbach,2026-04-28 00:00:00
+L67.20,20,2,Försterbach,2026-04-28 00:00:00
+L67.21,21,2,Försterbach,2026-04-28 00:00:00
+L67.22,22,2,Försterbach,2026-04-28 00:00:00
+L67.23,23,2,Försterbach,2026-04-28 00:00:00
+L67.24,24,2,Försterbach,2026-04-28 00:00:00
+L67.25,25,2,Försterbach,2026-04-28 00:00:00
+L67.26,26,2,Försterbach,2026-04-28 00:00:00
+L67.27,27,2,Försterbach,2026-04-28 00:00:00
+L67.28,28,2,Försterbach-Schlaufe,2026-04-28 00:00:00
+L67.29,29,2,Förstereibach,2026-04-28 00:00:00
+L67.83,83,2,Haarweidenbach,2026-04-28 00:00:00
+L67.84,84,2,Hakenweggraben,2026-04-28 00:00:00
+L67.85,85,2,Hakenweggraben,2026-04-28 00:00:00
+L67.86,86,2,Hakenweggraben,2026-04-28 00:00:00
+L67.87,87,2,Hakenweggraben,2026-04-28 00:00:00
+L67.88,88,2,Kleiner Kretschelgrund-Wasser,2026-04-28 00:00:00
+L67.89,89,2,Kleiner Kretschelgrund-Wasser,2026-04-28 00:00:00
+L67.90,90,2,Kleiner Teichbach,2026-04-28 00:00:00
+L67.91,91,2,Kleinerkmannsdorfer Bach,2026-04-28 00:00:00
+L67.92,92,2,Klostergutbach,2026-04-28 00:00:00
+L67.93,93,2,Klostergutbach,2026-04-28 00:00:00
+L67.94,94,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.95,95,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.96,96,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.97,97,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.98,98,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.99,99,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.100,100,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.101,101,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.102,102,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.103,103,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.104,104,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.105,105,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.106,106,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.107,107,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.108,108,2,Kleiner Erlenteich,2026-04-28 00:00:00
+L67.47,47,2,Neugersdorfer Bach,2026-04-28 00:00:00
+L67.48,48,2,Neugersdorfer Bach,2026-04-28 00:00:00
+L67.49,49,2,Neugersdorfer Bach,2026-04-28 00:00:00
+L67.50,50,2,Neukauschaer Graben,2026-04-28 00:00:00
+L67.51,51,2,Neukauschaer Graben,2026-04-28 00:00:00
+L67.52,52,2,Pferdeweggraben 2,2026-04-28 00:00:00
+L67.53,53,2,Pillnitzbergbach,2026-04-28 00:00:00
+L67.54,54,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.55,55,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.56,56,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.57,57,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.58,58,2,Podemuser Bach,2026-04-28 00:00:00
+L67.59,59,2,Podemuser Bach,2026-04-28 00:00:00
+L67.60,60,2,Gutbach,2026-04-28 00:00:00
+L67.61,61,2,Gutbach,2026-04-28 00:00:00
+L67.62,62,2,Gutbach,2026-04-28 00:00:00
+L67.63,63,2,Gutbach,2026-04-28 00:00:00
+L67.64,64,2,Gutebornbach,2026-04-28 00:00:00
+L67.65,65,2,Gutebornbach,2026-04-28 00:00:00
+L67.66,66,2,Gutebornbach,2026-04-28 00:00:00
+L67.67,67,2,Gutebornbach,2026-04-28 00:00:00
+L67.68,68,2,Gutebornbach,2026-04-28 00:00:00
+L67.69,69,2,Gutebornbach,2026-04-28 00:00:00
+L67.70,70,2,Gutebornbach,2026-04-28 00:00:00
+L67.71,71,2,Gutebornbach,2026-04-28 00:00:00
+L67.72,72,2,Haarweidenbach,2026-04-28 00:00:00
+L67.73,73,2,Haarweidenbach,2026-04-28 00:00:00
+L67.74,74,2,Haarweidenbach,2026-04-28 00:00:00
+L67.30,30,2,Förstereiquellzufluss,2026-04-28 00:00:00
+L67.31,31,3,Försterteich,2026-04-28 00:00:00
+L67.32,32,6,Freiheitsgraben,2026-04-28 00:00:00
+L67.33,33,2,Nesselgrund Abzugsgraben,2026-04-28 00:00:00
+L67.34,34,2,Nesselgrund Abzugsgraben,2026-04-28 00:00:00
+L67.35,35,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.36,36,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.37,37,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.38,38,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.39,39,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.40,40,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.41,41,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.42,42,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.43,43,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.44,44,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.45,45,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.46,46,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.1,1,2,Flügel G Wasser,2026-04-28 00:00:00
+L67.2,2,2,Flügel G Wasser,2026-04-28 00:00:00
+L67.3,3,7,Flutrinne Großes Ostragehege,2026-04-28 00:00:00
+L67.4,4,7,Flutrinne Kaditz,2026-04-28 00:00:00
+L67.5,5,2,Forellenbach,2026-04-28 00:00:00
+L67.6,6,2,Forellenbach,2026-04-28 00:00:00
+L67.7,7,2,Forellenbach,2026-04-28 00:00:00
+L67.8,8,2,Forellenbach,2026-04-28 00:00:00
+L67.9,9,2,Forellenbach,2026-04-28 00:00:00
+L67.10,10,2,Forellenbach,2026-04-28 00:00:00
+L67.11,11,2,Forellenbach,2026-04-28 00:00:00
+L67.12,12,2,Forellenbach,2026-04-28 00:00:00
+L67.13,13,2,Forellenbach,2026-04-28 00:00:00
+L67.14,14,2,Forellenbach,2026-04-28 00:00:00
+L67.15,15,2,Forellenbach,2026-04-28 00:00:00
+L67.16,16,2,Forellenbach,2026-04-28 00:00:00
+L67.17,17,6,Forellenteichgraben,2026-04-28 00:00:00
+L67.18,18,6,Forellenteichgraben,2026-04-28 00:00:00
+L67.19,19,2,Försterbach,2026-04-28 00:00:00
+L67.20,20,2,Försterbach,2026-04-28 00:00:00
+L67.21,21,2,Försterbach,2026-04-28 00:00:00
+L67.22,22,2,Försterbach,2026-04-28 00:00:00
+L67.23,23,2,Försterbach,2026-04-28 00:00:00
+L67.24,24,2,Försterbach,2026-04-28 00:00:00
+L67.25,25,2,Försterbach,2026-04-28 00:00:00
+L67.26,26,2,Försterbach,2026-04-28 00:00:00
+L67.27,27,2,Försterbach,2026-04-28 00:00:00
+L67.28,28,2,Försterbach-Schlaufe,2026-04-28 00:00:00
+L67.29,29,2,Förstereibach,2026-04-28 00:00:00
+L67.83,83,2,Haarweidenbach,2026-04-28 00:00:00
+L67.84,84,2,Hakenweggraben,2026-04-28 00:00:00
+L67.85,85,2,Hakenweggraben,2026-04-28 00:00:00
+L67.86,86,2,Hakenweggraben,2026-04-28 00:00:00
+L67.87,87,2,Hakenweggraben,2026-04-28 00:00:00
+L67.88,88,2,Kleiner Kretschelgrund-Wasser,2026-04-28 00:00:00
+L67.89,89,2,Kleiner Kretschelgrund-Wasser,2026-04-28 00:00:00
+L67.90,90,2,Kleiner Teichbach,2026-04-28 00:00:00
+L67.91,91,2,Kleinerkmannsdorfer Bach,2026-04-28 00:00:00
+L67.92,92,2,Klostergutbach,2026-04-28 00:00:00
+L67.93,93,2,Klostergutbach,2026-04-28 00:00:00
+L67.94,94,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.95,95,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.96,96,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.97,97,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.98,98,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.99,99,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.100,100,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.101,101,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.102,102,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.103,103,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.104,104,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.105,105,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.106,106,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.107,107,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.108,108,2,Kleiner Erlenteich,2026-04-28 00:00:00
+L67.47,47,2,Neugersdorfer Bach,2026-04-28 00:00:00
+L67.48,48,2,Neugersdorfer Bach,2026-04-28 00:00:00
+L67.49,49,2,Neugersdorfer Bach,2026-04-28 00:00:00
+L67.50,50,2,Neukauschaer Graben,2026-04-28 00:00:00
+L67.51,51,2,Neukauschaer Graben,2026-04-28 00:00:00
+L67.52,52,2,Pferdeweggraben 2,2026-04-28 00:00:00
+L67.53,53,2,Pillnitzbergbach,2026-04-28 00:00:00
+L67.54,54,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.55,55,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.56,56,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.57,57,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.58,58,2,Podemuser Bach,2026-04-28 00:00:00
+L67.59,59,2,Podemuser Bach,2026-04-28 00:00:00
+L67.60,60,2,Gutbach,2026-04-28 00:00:00
+L67.61,61,2,Gutbach,2026-04-28 00:00:00
+L67.62,62,2,Gutbach,2026-04-28 00:00:00
+L67.63,63,2,Gutbach,2026-04-28 00:00:00
+L67.64,64,2,Gutebornbach,2026-04-28 00:00:00
+L67.65,65,2,Gutebornbach,2026-04-28 00:00:00
+L67.66,66,2,Gutebornbach,2026-04-28 00:00:00
+L67.67,67,2,Gutebornbach,2026-04-28 00:00:00
+L67.68,68,2,Gutebornbach,2026-04-28 00:00:00
+L67.69,69,2,Gutebornbach,2026-04-28 00:00:00
+L67.70,70,2,Gutebornbach,2026-04-28 00:00:00
+L67.71,71,2,Gutebornbach,2026-04-28 00:00:00
+L67.72,72,2,Haarweidenbach,2026-04-28 00:00:00
+L67.73,73,2,Haarweidenbach,2026-04-28 00:00:00
+L67.74,74,2,Haarweidenbach,2026-04-28 00:00:00
+L67.30,30,2,Förstereiquellzufluss,2026-04-28 00:00:00
+L67.31,31,3,Försterteich,2026-04-28 00:00:00
+L67.32,32,6,Freiheitsgraben,2026-04-28 00:00:00
+L67.33,33,2,Nesselgrund Abzugsgraben,2026-04-28 00:00:00
+L67.34,34,2,Nesselgrund Abzugsgraben,2026-04-28 00:00:00
+L67.35,35,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.36,36,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.37,37,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.38,38,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.39,39,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.40,40,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.41,41,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.42,42,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.43,43,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.44,44,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.45,45,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.46,46,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.1,1,2,Flügel G Wasser,2026-04-28 00:00:00
+L67.2,2,2,Flügel G Wasser,2026-04-28 00:00:00
+L67.3,3,7,Flutrinne Großes Ostragehege,2026-04-28 00:00:00
+L67.4,4,7,Flutrinne Kaditz,2026-04-28 00:00:00
+L67.5,5,2,Forellenbach,2026-04-28 00:00:00
+L67.6,6,2,Forellenbach,2026-04-28 00:00:00
+L67.7,7,2,Forellenbach,2026-04-28 00:00:00
+L67.8,8,2,Forellenbach,2026-04-28 00:00:00
+L67.9,9,2,Forellenbach,2026-04-28 00:00:00
+L67.10,10,2,Forellenbach,2026-04-28 00:00:00
+L67.11,11,2,Forellenbach,2026-04-28 00:00:00
+L67.12,12,2,Forellenbach,2026-04-28 00:00:00
+L67.13,13,2,Forellenbach,2026-04-28 00:00:00
+L67.14,14,2,Forellenbach,2026-04-28 00:00:00
+L67.15,15,2,Forellenbach,2026-04-28 00:00:00
+L67.16,16,2,Forellenbach,2026-04-28 00:00:00
+L67.17,17,6,Forellenteichgraben,2026-04-28 00:00:00
+L67.18,18,6,Forellenteichgraben,2026-04-28 00:00:00
+L67.19,19,2,Försterbach,2026-04-28 00:00:00
+L67.20,20,2,Försterbach,2026-04-28 00:00:00
+L67.21,21,2,Försterbach,2026-04-28 00:00:00
+L67.22,22,2,Försterbach,2026-04-28 00:00:00
+L67.23,23,2,Försterbach,2026-04-28 00:00:00
+L67.24,24,2,Försterbach,2026-04-28 00:00:00
+L67.25,25,2,Försterbach,2026-04-28 00:00:00
+L67.26,26,2,Försterbach,2026-04-28 00:00:00
+L67.27,27,2,Försterbach,2026-04-28 00:00:00
+L67.28,28,2,Försterbach-Schlaufe,2026-04-28 00:00:00
+L67.29,29,2,Förstereibach,2026-04-28 00:00:00
+L67.83,83,2,Haarweidenbach,2026-04-28 00:00:00
+L67.84,84,2,Hakenweggraben,2026-04-28 00:00:00
+L67.85,85,2,Hakenweggraben,2026-04-28 00:00:00
+L67.86,86,2,Hakenweggraben,2026-04-28 00:00:00
+L67.87,87,2,Hakenweggraben,2026-04-28 00:00:00
+L67.88,88,2,Kleiner Kretschelgrund-Wasser,2026-04-28 00:00:00
+L67.89,89,2,Kleiner Kretschelgrund-Wasser,2026-04-28 00:00:00
+L67.90,90,2,Kleiner Teichbach,2026-04-28 00:00:00
+L67.91,91,2,Kleinerkmannsdorfer Bach,2026-04-28 00:00:00
+L67.92,92,2,Klostergutbach,2026-04-28 00:00:00
+L67.93,93,2,Klostergutbach,2026-04-28 00:00:00
+L67.94,94,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.95,95,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.96,96,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.97,97,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.98,98,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.99,99,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.100,100,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.101,101,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.102,102,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.103,103,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.104,104,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.105,105,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.106,106,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.107,107,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.108,108,2,Kleiner Erlenteich,2026-04-28 00:00:00
+L67.47,47,2,Neugersdorfer Bach,2026-04-28 00:00:00
+L67.48,48,2,Neugersdorfer Bach,2026-04-28 00:00:00
+L67.49,49,2,Neugersdorfer Bach,2026-04-28 00:00:00
+L67.50,50,2,Neukauschaer Graben,2026-04-28 00:00:00
+L67.51,51,2,Neukauschaer Graben,2026-04-28 00:00:00
+L67.52,52,2,Pferdeweggraben 2,2026-04-28 00:00:00
+L67.53,53,2,Pillnitzbergbach,2026-04-28 00:00:00
+L67.54,54,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.55,55,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.56,56,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.57,57,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.58,58,2,Podemuser Bach,2026-04-28 00:00:00
+L67.59,59,2,Podemuser Bach,2026-04-28 00:00:00
+L67.60,60,2,Gutbach,2026-04-28 00:00:00
+L67.61,61,2,Gutbach,2026-04-28 00:00:00
+L67.62,62,2,Gutbach,2026-04-28 00:00:00
+L67.63,63,2,Gutbach,2026-04-28 00:00:00
+L67.64,64,2,Gutebornbach,2026-04-28 00:00:00
+L67.65,65,2,Gutebornbach,2026-04-28 00:00:00
+L67.66,66,2,Gutebornbach,2026-04-28 00:00:00
+L67.67,67,2,Gutebornbach,2026-04-28 00:00:00
+L67.68,68,2,Gutebornbach,2026-04-28 00:00:00
+L67.69,69,2,Gutebornbach,2026-04-28 00:00:00
+L67.70,70,2,Gutebornbach,2026-04-28 00:00:00
+L67.71,71,2,Gutebornbach,2026-04-28 00:00:00
+L67.72,72,2,Haarweidenbach,2026-04-28 00:00:00
+L67.73,73,2,Haarweidenbach,2026-04-28 00:00:00
+L67.74,74,2,Haarweidenbach,2026-04-28 00:00:00
+L67.30,30,2,Förstereiquellzufluss,2026-04-28 00:00:00
+L67.31,31,3,Försterteich,2026-04-28 00:00:00
+L67.32,32,6,Freiheitsgraben,2026-04-28 00:00:00
+L67.33,33,2,Nesselgrund Abzugsgraben,2026-04-28 00:00:00
+L67.34,34,2,Nesselgrund Abzugsgraben,2026-04-28 00:00:00
+L67.35,35,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.36,36,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.37,37,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.38,38,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.39,39,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.40,40,2,Neuer Flügel Bach,2026-04-28 00:00:00
+L67.41,41,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.42,42,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.43,43,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.44,44,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.45,45,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.46,46,6,Neuer Weg Graben,2026-04-28 00:00:00
+L67.1,1,2,Flügel G Wasser,2026-04-28 00:00:00
+L67.2,2,2,Flügel G Wasser,2026-04-28 00:00:00
+L67.3,3,7,Flutrinne Großes Ostragehege,2026-04-28 00:00:00
+L67.4,4,7,Flutrinne Kaditz,2026-04-28 00:00:00
+L67.5,5,2,Forellenbach,2026-04-28 00:00:00
+L67.6,6,2,Forellenbach,2026-04-28 00:00:00
+L67.7,7,2,Forellenbach,2026-04-28 00:00:00
+L67.8,8,2,Forellenbach,2026-04-28 00:00:00
+L67.9,9,2,Forellenbach,2026-04-28 00:00:00
+L67.10,10,2,Forellenbach,2026-04-28 00:00:00
+L67.11,11,2,Forellenbach,2026-04-28 00:00:00
+L67.12,12,2,Forellenbach,2026-04-28 00:00:00
+L67.13,13,2,Forellenbach,2026-04-28 00:00:00
+L67.14,14,2,Forellenbach,2026-04-28 00:00:00
+L67.15,15,2,Forellenbach,2026-04-28 00:00:00
+L67.16,16,2,Forellenbach,2026-04-28 00:00:00
+L67.17,17,6,Forellenteichgraben,2026-04-28 00:00:00
+L67.18,18,6,Forellenteichgraben,2026-04-28 00:00:00
+L67.19,19,2,Försterbach,2026-04-28 00:00:00
+L67.20,20,2,Försterbach,2026-04-28 00:00:00
+L67.21,21,2,Försterbach,2026-04-28 00:00:00
+L67.22,22,2,Försterbach,2026-04-28 00:00:00
+L67.23,23,2,Försterbach,2026-04-28 00:00:00
+L67.24,24,2,Försterbach,2026-04-28 00:00:00
+L67.25,25,2,Försterbach,2026-04-28 00:00:00
+L67.26,26,2,Försterbach,2026-04-28 00:00:00
+L67.27,27,2,Försterbach,2026-04-28 00:00:00
+L67.28,28,2,Försterbach-Schlaufe,2026-04-28 00:00:00
+L67.29,29,2,Förstereibach,2026-04-28 00:00:00
+L67.83,83,2,Haarweidenbach,2026-04-28 00:00:00
+L67.84,84,2,Hakenweggraben,2026-04-28 00:00:00
+L67.85,85,2,Hakenweggraben,2026-04-28 00:00:00
+L67.86,86,2,Hakenweggraben,2026-04-28 00:00:00
+L67.87,87,2,Hakenweggraben,2026-04-28 00:00:00
+L67.88,88,2,Kleiner Kretschelgrund-Wasser,2026-04-28 00:00:00
+L67.89,89,2,Kleiner Kretschelgrund-Wasser,2026-04-28 00:00:00
+L67.90,90,2,Kleiner Teichbach,2026-04-28 00:00:00
+L67.91,91,2,Kleinerkmannsdorfer Bach,2026-04-28 00:00:00
+L67.92,92,2,Klostergutbach,2026-04-28 00:00:00
+L67.93,93,2,Klostergutbach,2026-04-28 00:00:00
+L67.94,94,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.95,95,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.96,96,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.97,97,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.98,98,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.99,99,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.100,100,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.101,101,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.102,102,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.103,103,2,Klotzscher Dorfbach,2026-04-28 00:00:00
+L67.104,104,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.105,105,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.106,106,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.107,107,2,Kleditschgrundbach,2026-04-28 00:00:00
+L67.108,108,2,Kleiner Erlenteich,2026-04-28 00:00:00
+L67.47,47,2,Neugersdorfer Bach,2026-04-28 00:00:00
+L67.48,48,2,Neugersdorfer Bach,2026-04-28 00:00:00
+L67.49,49,2,Neugersdorfer Bach,2026-04-28 00:00:00
+L67.50,50,2,Neukauschaer Graben,2026-04-28 00:00:00
+L67.51,51,2,Neukauschaer Graben,2026-04-28 00:00:00
+L67.52,52,2,Pferdeweggraben 2,2026-04-28 00:00:00
+L67.53,53,2,Pillnitzbergbach,2026-04-28 00:00:00
+L67.54,54,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.55,55,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.56,56,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.57,57,2,Podemuser Abzugsgraben,2026-04-28 00:00:00
+L67.58,58,2,Podemuser Bach,2026-04-28 00:00:00
+L67.59,59,2,Podemuser Bach,2026-04-28 00:00:00
+L67.60,60,2,Gutbach,2026-04-28 00:00:00
+L67.61,61,2,Gutbach,2026-04-28 00:00:00
+L67.62,62,2,Gutbach,2026-04-28 00:00:00
+L67.63,63,2,Gutbach,2026-04-28 00:00:00
+L67.64,64,2,Gutebornbach,2026-04-28 00:00:00
+L67.65,65,2,Gutebornbach,2026-04-28 00:00:00
+L67.66,66,2,Gutebornbach,2026-04-28 00:00:00
+L67.67,67,2,Gutebornbach,2026-04-28 00:00:00
+L67.68,68,2,Gutebornbach,2026-04-28 00:00:00
+L67.69,69,2,Gutebornbach,2026-04-28 00:00:00
+L67.70,70,2,Gutebornbach,2026-04-28 00:00:00
+L67.71,71,2,Gutebornbach,2026-04-28 00:00:00
+L67.72,72,2,Haarweidenbach,2026-04-28 00:00:00
+L67.73,73,2,Haarweidenbach,2026-04-28 00:00:00
+L67.74,74,2,Haarweidenbach,2026-04-28 00:00:00

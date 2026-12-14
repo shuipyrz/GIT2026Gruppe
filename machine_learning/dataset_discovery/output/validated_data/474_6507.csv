@@ -1,0 +1,14 @@
+﻿OBJECTID,NUMMER,LAGE,KAPAZITAET,KOSTEN,BEMERKUNG
+1,1,Theresenstraße,3,nach Gebührenzone 2,
+2,2,Am Walkgraben,3,nach Gebührenzone 2,
+3,3,Waisenstraße,10,nach Gebührenzone 1,
+4,4,Hauptbahnhof,3,nach Gebührenzone 1,
+5,5,Karl-Liebknecht-Straße,3,nach Gebührenzone 1,
+6,6,Hainstraße,3,nach Gebührenzone 2,
+7,7,Theunertstraße,3,nach Gebührenzone 2,
+8,8,Promenadenstraße,3,nach Gebührenzone 2,
+9,10,Fabrikstraße,3,nach Gebührenzone 1,
+10,9,Hartmannstraße,3,gebührenfrei,
+11,11,Aue,3,gebührenfrei,
+12,12,Jutta Müller Eissportzentrum Chemnitz,10,15€/Tag,"Strom 0,50 €/Kwh, FW 1€/100l, SW 1€/Min."
+13,13,Würschnitztalstraße,6,gebührenfrei,

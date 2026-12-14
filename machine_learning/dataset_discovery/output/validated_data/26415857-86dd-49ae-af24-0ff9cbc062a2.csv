@@ -1,0 +1,501 @@
+﻿gml_id,id,schluessel,von,bis,von_str,bis_str,wdm,wdm_klar,s_kln,s_kln_klar,strasse,status,historie,straba,laenge,aend
+L123.1,1,00001010,10000.0,10001.0,Königsbrücker Str.,Turnerweg,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Antonstraße,0,AKT,S,160.86,2026-03-26 00:00:00
+L123.2,2,00001020,10001.0,10002.0,Turnerweg,Erna-Berger-Str.,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Antonstraße,0,AKT,S,88.07,2026-03-26 00:00:00
+L123.3,3,00001030,10002.0,10003.0,Erna-Berger-Str.,Schlesischer Platz,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Antonstraße,0,AKT,S,94.19,2026-03-26 00:00:00
+L123.5,5,00001040,10003.0,10005.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,133.84,2026-03-26 00:00:00
+L123.6,6,00001040,10003.0,10006.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,126.7,2026-03-26 00:00:00
+L123.9,9,00001050,10006.0,10009.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,169.28,2026-03-26 00:00:00
+L123.11,11,00001070,10008.0,10011.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,115.71,2026-03-26 00:00:00
+L123.12,12,00001070,10009.0,10012.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,113.93,2026-03-26 00:00:00
+L123.13,13,00001070,10012.0,10013.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,16.82,2026-03-26 00:00:00
+L123.15,15,00001080,10011.0,10014.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,254.69,2026-03-26 00:00:00
+L123.16,16,00001080,10013.0,10014.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,237.22,2026-03-26 00:00:00
+L123.17,17,00002010,10015.0,10014.0,Könneritzstr.,Antonstr.,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Marienbrücke,0,AKT,S,475.12,2026-03-26 00:00:00
+L123.19,19,00003010,10015.0,10017.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,190.72,2026-03-26 00:00:00
+L123.20,20,00003010,10015.0,10018.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,197.51,2026-03-26 00:00:00
+L123.22,22,00003020,10017.0,10020.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,138.65,2026-03-26 00:00:00
+L123.23,23,00003020,10018.0,10021.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,128.59,2026-03-26 00:00:00
+L123.25,25,00003030,10020.0,10023.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,134.35,2026-03-26 00:00:00
+L123.26,26,00003030,10021.0,10024.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,139.73,2026-03-26 00:00:00
+L123.28,28,00003040,10023.0,10026.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,139.1,2026-03-26 00:00:00
+L123.29,29,00003040,10024.0,10027.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,145.87,2026-03-26 00:00:00
+L123.31,31,00003050,10026.0,10028.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,150.32,2026-03-26 00:00:00
+L123.32,32,00003050,10027.0,10028.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,143.24,2026-03-26 00:00:00
+L123.35,35,00004010,10031.0,10032.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,62.0,2026-03-26 00:00:00
+L123.36,36,00004010,10031.0,10033.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,73.3,2026-03-26 00:00:00
+L123.37,37,00004010,10032.0,10034.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,17.72,2026-03-26 00:00:00
+L123.39,39,00004010,10029.0,10031.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,133.36,2026-03-26 00:00:00
+L123.54,54,00004050,10038.0,10040.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,27.96,2026-03-26 00:00:00
+L123.55,55,00004050,10039.0,10041.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,40.14,2026-03-26 00:00:00
+L123.57,57,00004060,10041.0,10043.0,,,H,sonstige Hauptverkehrsstraße,,,Ammonstraße,5,AKT,,63.2,2026-03-26 00:00:00
+L123.58,58,00004060,10040.0,10044.0,,,H,sonstige Hauptverkehrsstraße,,,Ammonstraße,5,AKT,,53.69,2026-03-26 00:00:00
+L123.60,60,00004070,10044.0,10046.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,118.55,2026-03-26 00:00:00
+L123.62,62,00004075,10046.0,10048.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,53.74,2026-03-26 00:00:00
+L123.64,64,00004080,10043.0,10050.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,164.75,2026-03-26 00:00:00
+L123.66,66,00004090,10051.0,10050.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,9.84,2026-03-26 00:00:00
+L123.67,67,00004090,10048.0,10051.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,11.61,2026-03-26 00:00:00
+L123.69,69,00005010,10043.0,10051.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,163.35,2026-03-26 00:00:00
+L123.70,70,00005010,10044.0,10048.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,166.91,2026-03-26 00:00:00
+L123.72,72,00005020,10051.0,10052.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,264.08,2026-03-26 00:00:00
+L123.73,73,00005020,10048.0,10052.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,264.27,2026-03-26 00:00:00
+L123.75,75,00005030,10054.0,10052.0,,,P,Privatstraße,,,Wiener Platz,5,AKT,,52.06,2026-03-26 00:00:00
+L123.25156,25156,03119000,,,,,EX,,,,Clara-Zetkin-Straße (Radebeul),0,NEU,,27.17,2026-08-27 00:00:00
+L123.79,79,00005050,10054.0,10057.0,,,B,Bundesstraße,,,Wiener Platz,5,AKT,,69.73,2026-03-26 00:00:00
+L123.84,84,00005070,10062.0,10063.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,11.32,2026-03-26 00:00:00
+L123.86,86,00005070,10052.0,10062.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,137.36,2026-03-26 00:00:00
+L123.88,88,00005080,10063.0,10065.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,81.03,2026-03-26 00:00:00
+L123.89,89,00005090,10063.0,10066.0,Abzweig,Sidonienstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Wiener Platz,0,AKT,,91.46,2026-03-26 00:00:00
+L123.16563,16563,00005055,10057.0,10067.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,13.24,2026-03-26 00:00:00
+L123.95,95,00005120,10052.0,10068.0,Prager Straße,Breslauer Straße,W,beschränkt öffentlicher Weg,W,beschränkt öffentlicher Weg oder Platz (gemäß § 3 SächsStrG),Wiener Platz,0,AKT,,132.0,2026-03-26 00:00:00
+L123.97,97,00005130,10068.0,10048.0,,,W,beschränkt öffentlicher Weg,,,Wiener Platz,5,AKT,,136.17,2026-03-26 00:00:00
+L123.99,99,00005140,10057.0,10052.0,,,W,beschränkt öffentlicher Weg,,,Wiener Platz,5,AKT,,101.28,2026-03-26 00:00:00
+L123.16334,16334,07450001,12674.0,18877.0,Pappritzer Straße,OD-Anfang/HN 4,K,Kreisstraße,K,Kreisstraße (gemäß § 3 SächsStrG),Fernsehturmstraße,0,AKT,,412.62,2026-03-26 00:00:00
+L123.16335,16335,07450005,18877.0,13813.0,OD-Anfang/HN 4,Straße des Friedens,K,Kreisstraße,K,Kreisstraße (gemäß § 3 SächsStrG),Fernsehturmstraße,0,AKT,,88.96,2026-03-26 00:00:00
+L123.104,104,00007010,10074.0,10075.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,302.06,2026-03-26 00:00:00
+L123.105,105,00007010,10076.0,10077.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,299.46,2026-03-26 00:00:00
+L123.107,107,00007015,10075.0,10079.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,166.44,2026-03-26 00:00:00
+L123.108,108,00007015,10077.0,10080.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,166.32,2026-03-26 00:00:00
+L123.118,118,00008030,10085.0,10086.0,,,H,sonstige Hauptverkehrsstraße,,,Straßburger Platz,5,AKT,,124.47,2026-03-26 00:00:00
+L123.119,119,00008030,10074.0,10087.0,,,H,sonstige Hauptverkehrsstraße,,,Straßburger Platz,5,AKT,,117.62,2026-03-26 00:00:00
+L123.123,123,00009010,10083.0,10076.0,,,H,sonstige Hauptverkehrsstraße,,,Güntzstraße,5,AKT,,26.79,2026-03-26 00:00:00
+L123.124,124,00009010,10085.0,10074.0,,,H,sonstige Hauptverkehrsstraße,,,Güntzstraße,5,AKT,,29.16,2026-03-26 00:00:00
+L123.125,125,00009020,10088.0,10089.0,Seidnitzer Str.,Striesener Str.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,292.02,2026-03-26 00:00:00
+L123.126,126,00009030,10089.0,10090.0,Striesener Str.,Holbeinstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,198.63,2026-03-26 00:00:00
+L123.127,127,00009040,10090.0,10091.0,Holbeinstr.,Dürerstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,91.95,2026-03-26 00:00:00
+L123.128,128,00009050,10092.0,10091.0,Dürerstr.,Güntzplatz,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,195.28,2026-03-26 00:00:00
+L123.129,129,00010010,10092.0,10093.0,Sachsenallee,Gerokstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzplatz,0,AKT,S,47.9,2026-03-26 00:00:00
+L123.130,130,00010020,10092.0,10094.0,Sachsenallee,Elsasser Str.,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzplatz,0,AKT,,67.15,2026-03-26 00:00:00
+L123.131,131,00010030,10093.0,10094.0,Gerokstr.,Elsasser Str.,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzplatz,0,AKT,,60.11,2026-03-26 00:00:00
+L123.132,132,00011010,10092.0,10095.0,,,H,sonstige Hauptverkehrsstraße,,,Sachsenallee,5,AKT,,172.5,2026-03-26 00:00:00
+L123.133,133,00011010,10092.0,10095.0,,,H,sonstige Hauptverkehrsstraße,,,Sachsenallee,5,AKT,,173.3,2026-03-26 00:00:00
+L123.135,135,00012010,10095.0,10096.0,Sachsenallee,Albertbrücke,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,S,98.73,2026-03-26 00:00:00
+L123.136,136,00012020,10097.0,10096.0,Terrassenufer,Albertbrücke,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,67.78,2026-03-26 00:00:00
+L123.137,137,00012030,10098.0,10095.0,Lothringer Str.,Sachsenallee,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,65.49,2026-03-26 00:00:00
+L123.138,138,00012040,10096.0,10099.0,Albertbrücke,Käthe-Kollwitz-Ufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,67.18,2026-03-26 00:00:00
+L123.139,139,00012050,10095.0,10100.0,Sachsenallee,Elsasser Str.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,67.41,2026-03-26 00:00:00
+L123.140,140,00012060,10098.0,10097.0,Roßbachstraße,Terrassenufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,96.07,2026-03-26 00:00:00
+L123.141,141,00012070,10100.0,10099.0,Elsasser Str.,Käthe-Kollwitz-Ufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,99.81,2026-03-26 00:00:00
+L123.142,142,00013010,10096.0,10101.0,Sachsenplatz,Rosa-Luxemburg-Platz,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertbrücke,0,AKT,S,332.05,2026-03-26 00:00:00
+L123.143,143,00014010,10101.0,10102.0,Albertbrücke,Carusufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,S,74.66,2026-03-26 00:00:00
+L123.145,145,00014030,10103.0,10104.0,Wigardstr.,ÖRW 5-Neustadt,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,,81.1,2026-03-26 00:00:00
+L123.146,146,00014040,10103.0,10101.0,Wigardstr./Glacisstr.,Albertbrücke,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,,79.55,2026-03-26 00:00:00
+L123.147,147,00014060,10104.0,10105.0,ÖRW 5 - Neustadt,ÖRW 9 - Neustadt,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,,78.82,2026-03-26 00:00:00
+L123.149,149,00015010,10102.0,10106.0,Rosa-Luxemburg-Platz,Melanchthonstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Hoyerswerdaer Straße,30,AKT,O,164.43,2026-03-26 00:00:00
+L123.150,150,00015020,10106.0,10107.0,Melanchthonstr.,Tieckstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Hoyerswerdaer Straße,0,AKT,O,116.49,2026-03-26 00:00:00
+L123.151,151,00015030,10107.0,10108.0,Tieckstr.,Bautzner Str.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Hoyerswerdaer Straße,0,AKT,O,173.1,2026-03-26 00:00:00
+L123.152,152,00016010,10103.0,10109.0,Rosa-Luxemburg-Platz,Melanchthonstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,159.16,2026-03-26 00:00:00
+L123.153,153,00016020,10109.0,10110.0,Melanchthonstraße,Unterer Kreuzweg,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,80.99,2026-03-26 00:00:00
+L123.154,154,00016025,10110.0,10111.0,Unterer Kreuzweg,Tieckstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,31.52,2026-03-26 00:00:00
+L123.155,155,00016030,10111.0,10112.0,Tieckstraße,Georgenstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,31.84,2026-03-26 00:00:00
+L123.157,157,00016035,10112.0,10113.0,,,H,sonstige Hauptverkehrsstraße,,,Glacisstraße,5,AKT,,78.64,2026-03-26 00:00:00
+L123.158,158,00016035,10112.0,10113.0,,,H,sonstige Hauptverkehrsstraße,,,Glacisstraße,5,AKT,,79.36,2026-03-26 00:00:00
+L123.161,161,00017010,10116.0,10115.0,,,H,sonstige Hauptverkehrsstraße,,,Albertplatz,5,AKT,,92.51,2026-03-26 00:00:00
+L123.162,162,00017015,10115.0,10000.0,Georgenstraße,Bautzner Straße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,140.02,2026-03-26 00:00:00
+L123.163,163,00017050,10000.0,10117.0,Antonstraße,Carolinenstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,121.5,2026-03-26 00:00:00
+L123.164,164,00017065,10117.0,10118.0,Carolinenstraße,Theresienstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,39.64,2026-03-26 00:00:00
+L123.165,165,00017067,10118.0,10119.0,Theresienstraße,Königstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,55.64,2026-03-26 00:00:00
+L123.167,167,00017070,10119.0,10116.0,,,H,sonstige Hauptverkehrsstraße,,,Albertplatz,5,AKT,,16.63,2026-03-26 00:00:00
+L123.171,171,00018020,10122.0,10123.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,103.6,2026-03-26 00:00:00
+L123.173,173,00018020,10124.0,10123.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,117.72,2026-03-26 00:00:00
+L123.176,176,00018030,10121.0,10127.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,190.84,2026-03-26 00:00:00
+L123.179,179,00018040,10127.0,10116.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,102.85,2026-03-26 00:00:00
+L123.1,1,00001010,10000.0,10001.0,Königsbrücker Str.,Turnerweg,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Antonstraße,0,AKT,S,160.86,2026-03-26 00:00:00
+L123.2,2,00001020,10001.0,10002.0,Turnerweg,Erna-Berger-Str.,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Antonstraße,0,AKT,S,88.07,2026-03-26 00:00:00
+L123.3,3,00001030,10002.0,10003.0,Erna-Berger-Str.,Schlesischer Platz,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Antonstraße,0,AKT,S,94.19,2026-03-26 00:00:00
+L123.5,5,00001040,10003.0,10005.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,133.84,2026-03-26 00:00:00
+L123.6,6,00001040,10003.0,10006.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,126.7,2026-03-26 00:00:00
+L123.9,9,00001050,10006.0,10009.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,169.28,2026-03-26 00:00:00
+L123.11,11,00001070,10008.0,10011.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,115.71,2026-03-26 00:00:00
+L123.12,12,00001070,10009.0,10012.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,113.93,2026-03-26 00:00:00
+L123.13,13,00001070,10012.0,10013.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,16.82,2026-03-26 00:00:00
+L123.15,15,00001080,10011.0,10014.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,254.69,2026-03-26 00:00:00
+L123.16,16,00001080,10013.0,10014.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,237.22,2026-03-26 00:00:00
+L123.17,17,00002010,10015.0,10014.0,Könneritzstr.,Antonstr.,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Marienbrücke,0,AKT,S,475.12,2026-03-26 00:00:00
+L123.19,19,00003010,10015.0,10017.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,190.72,2026-03-26 00:00:00
+L123.20,20,00003010,10015.0,10018.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,197.51,2026-03-26 00:00:00
+L123.22,22,00003020,10017.0,10020.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,138.65,2026-03-26 00:00:00
+L123.23,23,00003020,10018.0,10021.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,128.59,2026-03-26 00:00:00
+L123.25,25,00003030,10020.0,10023.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,134.35,2026-03-26 00:00:00
+L123.26,26,00003030,10021.0,10024.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,139.73,2026-03-26 00:00:00
+L123.28,28,00003040,10023.0,10026.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,139.1,2026-03-26 00:00:00
+L123.29,29,00003040,10024.0,10027.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,145.87,2026-03-26 00:00:00
+L123.31,31,00003050,10026.0,10028.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,150.32,2026-03-26 00:00:00
+L123.32,32,00003050,10027.0,10028.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,143.24,2026-03-26 00:00:00
+L123.35,35,00004010,10031.0,10032.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,62.0,2026-03-26 00:00:00
+L123.36,36,00004010,10031.0,10033.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,73.3,2026-03-26 00:00:00
+L123.37,37,00004010,10032.0,10034.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,17.72,2026-03-26 00:00:00
+L123.39,39,00004010,10029.0,10031.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,133.36,2026-03-26 00:00:00
+L123.54,54,00004050,10038.0,10040.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,27.96,2026-03-26 00:00:00
+L123.55,55,00004050,10039.0,10041.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,40.14,2026-03-26 00:00:00
+L123.57,57,00004060,10041.0,10043.0,,,H,sonstige Hauptverkehrsstraße,,,Ammonstraße,5,AKT,,63.2,2026-03-26 00:00:00
+L123.58,58,00004060,10040.0,10044.0,,,H,sonstige Hauptverkehrsstraße,,,Ammonstraße,5,AKT,,53.69,2026-03-26 00:00:00
+L123.60,60,00004070,10044.0,10046.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,118.55,2026-03-26 00:00:00
+L123.62,62,00004075,10046.0,10048.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,53.74,2026-03-26 00:00:00
+L123.64,64,00004080,10043.0,10050.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,164.75,2026-03-26 00:00:00
+L123.66,66,00004090,10051.0,10050.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,9.84,2026-03-26 00:00:00
+L123.67,67,00004090,10048.0,10051.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,11.61,2026-03-26 00:00:00
+L123.69,69,00005010,10043.0,10051.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,163.35,2026-03-26 00:00:00
+L123.70,70,00005010,10044.0,10048.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,166.91,2026-03-26 00:00:00
+L123.72,72,00005020,10051.0,10052.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,264.08,2026-03-26 00:00:00
+L123.73,73,00005020,10048.0,10052.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,264.27,2026-03-26 00:00:00
+L123.75,75,00005030,10054.0,10052.0,,,P,Privatstraße,,,Wiener Platz,5,AKT,,52.06,2026-03-26 00:00:00
+L123.25156,25156,03119000,,,,,EX,,,,Clara-Zetkin-Straße (Radebeul),0,NEU,,27.17,2026-08-27 00:00:00
+L123.79,79,00005050,10054.0,10057.0,,,B,Bundesstraße,,,Wiener Platz,5,AKT,,69.73,2026-03-26 00:00:00
+L123.84,84,00005070,10062.0,10063.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,11.32,2026-03-26 00:00:00
+L123.86,86,00005070,10052.0,10062.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,137.36,2026-03-26 00:00:00
+L123.88,88,00005080,10063.0,10065.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,81.03,2026-03-26 00:00:00
+L123.89,89,00005090,10063.0,10066.0,Abzweig,Sidonienstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Wiener Platz,0,AKT,,91.46,2026-03-26 00:00:00
+L123.16563,16563,00005055,10057.0,10067.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,13.24,2026-03-26 00:00:00
+L123.95,95,00005120,10052.0,10068.0,Prager Straße,Breslauer Straße,W,beschränkt öffentlicher Weg,W,beschränkt öffentlicher Weg oder Platz (gemäß § 3 SächsStrG),Wiener Platz,0,AKT,,132.0,2026-03-26 00:00:00
+L123.97,97,00005130,10068.0,10048.0,,,W,beschränkt öffentlicher Weg,,,Wiener Platz,5,AKT,,136.17,2026-03-26 00:00:00
+L123.99,99,00005140,10057.0,10052.0,,,W,beschränkt öffentlicher Weg,,,Wiener Platz,5,AKT,,101.28,2026-03-26 00:00:00
+L123.16334,16334,07450001,12674.0,18877.0,Pappritzer Straße,OD-Anfang/HN 4,K,Kreisstraße,K,Kreisstraße (gemäß § 3 SächsStrG),Fernsehturmstraße,0,AKT,,412.62,2026-03-26 00:00:00
+L123.16335,16335,07450005,18877.0,13813.0,OD-Anfang/HN 4,Straße des Friedens,K,Kreisstraße,K,Kreisstraße (gemäß § 3 SächsStrG),Fernsehturmstraße,0,AKT,,88.96,2026-03-26 00:00:00
+L123.104,104,00007010,10074.0,10075.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,302.06,2026-03-26 00:00:00
+L123.105,105,00007010,10076.0,10077.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,299.46,2026-03-26 00:00:00
+L123.107,107,00007015,10075.0,10079.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,166.44,2026-03-26 00:00:00
+L123.108,108,00007015,10077.0,10080.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,166.32,2026-03-26 00:00:00
+L123.118,118,00008030,10085.0,10086.0,,,H,sonstige Hauptverkehrsstraße,,,Straßburger Platz,5,AKT,,124.47,2026-03-26 00:00:00
+L123.119,119,00008030,10074.0,10087.0,,,H,sonstige Hauptverkehrsstraße,,,Straßburger Platz,5,AKT,,117.62,2026-03-26 00:00:00
+L123.123,123,00009010,10083.0,10076.0,,,H,sonstige Hauptverkehrsstraße,,,Güntzstraße,5,AKT,,26.79,2026-03-26 00:00:00
+L123.124,124,00009010,10085.0,10074.0,,,H,sonstige Hauptverkehrsstraße,,,Güntzstraße,5,AKT,,29.16,2026-03-26 00:00:00
+L123.125,125,00009020,10088.0,10089.0,Seidnitzer Str.,Striesener Str.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,292.02,2026-03-26 00:00:00
+L123.126,126,00009030,10089.0,10090.0,Striesener Str.,Holbeinstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,198.63,2026-03-26 00:00:00
+L123.127,127,00009040,10090.0,10091.0,Holbeinstr.,Dürerstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,91.95,2026-03-26 00:00:00
+L123.128,128,00009050,10092.0,10091.0,Dürerstr.,Güntzplatz,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,195.28,2026-03-26 00:00:00
+L123.129,129,00010010,10092.0,10093.0,Sachsenallee,Gerokstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzplatz,0,AKT,S,47.9,2026-03-26 00:00:00
+L123.130,130,00010020,10092.0,10094.0,Sachsenallee,Elsasser Str.,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzplatz,0,AKT,,67.15,2026-03-26 00:00:00
+L123.131,131,00010030,10093.0,10094.0,Gerokstr.,Elsasser Str.,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzplatz,0,AKT,,60.11,2026-03-26 00:00:00
+L123.132,132,00011010,10092.0,10095.0,,,H,sonstige Hauptverkehrsstraße,,,Sachsenallee,5,AKT,,172.5,2026-03-26 00:00:00
+L123.133,133,00011010,10092.0,10095.0,,,H,sonstige Hauptverkehrsstraße,,,Sachsenallee,5,AKT,,173.3,2026-03-26 00:00:00
+L123.135,135,00012010,10095.0,10096.0,Sachsenallee,Albertbrücke,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,S,98.73,2026-03-26 00:00:00
+L123.136,136,00012020,10097.0,10096.0,Terrassenufer,Albertbrücke,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,67.78,2026-03-26 00:00:00
+L123.137,137,00012030,10098.0,10095.0,Lothringer Str.,Sachsenallee,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,65.49,2026-03-26 00:00:00
+L123.138,138,00012040,10096.0,10099.0,Albertbrücke,Käthe-Kollwitz-Ufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,67.18,2026-03-26 00:00:00
+L123.139,139,00012050,10095.0,10100.0,Sachsenallee,Elsasser Str.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,67.41,2026-03-26 00:00:00
+L123.140,140,00012060,10098.0,10097.0,Roßbachstraße,Terrassenufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,96.07,2026-03-26 00:00:00
+L123.141,141,00012070,10100.0,10099.0,Elsasser Str.,Käthe-Kollwitz-Ufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,99.81,2026-03-26 00:00:00
+L123.142,142,00013010,10096.0,10101.0,Sachsenplatz,Rosa-Luxemburg-Platz,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertbrücke,0,AKT,S,332.05,2026-03-26 00:00:00
+L123.143,143,00014010,10101.0,10102.0,Albertbrücke,Carusufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,S,74.66,2026-03-26 00:00:00
+L123.145,145,00014030,10103.0,10104.0,Wigardstr.,ÖRW 5-Neustadt,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,,81.1,2026-03-26 00:00:00
+L123.146,146,00014040,10103.0,10101.0,Wigardstr./Glacisstr.,Albertbrücke,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,,79.55,2026-03-26 00:00:00
+L123.147,147,00014060,10104.0,10105.0,ÖRW 5 - Neustadt,ÖRW 9 - Neustadt,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,,78.82,2026-03-26 00:00:00
+L123.149,149,00015010,10102.0,10106.0,Rosa-Luxemburg-Platz,Melanchthonstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Hoyerswerdaer Straße,30,AKT,O,164.43,2026-03-26 00:00:00
+L123.150,150,00015020,10106.0,10107.0,Melanchthonstr.,Tieckstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Hoyerswerdaer Straße,0,AKT,O,116.49,2026-03-26 00:00:00
+L123.151,151,00015030,10107.0,10108.0,Tieckstr.,Bautzner Str.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Hoyerswerdaer Straße,0,AKT,O,173.1,2026-03-26 00:00:00
+L123.152,152,00016010,10103.0,10109.0,Rosa-Luxemburg-Platz,Melanchthonstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,159.16,2026-03-26 00:00:00
+L123.153,153,00016020,10109.0,10110.0,Melanchthonstraße,Unterer Kreuzweg,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,80.99,2026-03-26 00:00:00
+L123.154,154,00016025,10110.0,10111.0,Unterer Kreuzweg,Tieckstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,31.52,2026-03-26 00:00:00
+L123.155,155,00016030,10111.0,10112.0,Tieckstraße,Georgenstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,31.84,2026-03-26 00:00:00
+L123.157,157,00016035,10112.0,10113.0,,,H,sonstige Hauptverkehrsstraße,,,Glacisstraße,5,AKT,,78.64,2026-03-26 00:00:00
+L123.158,158,00016035,10112.0,10113.0,,,H,sonstige Hauptverkehrsstraße,,,Glacisstraße,5,AKT,,79.36,2026-03-26 00:00:00
+L123.161,161,00017010,10116.0,10115.0,,,H,sonstige Hauptverkehrsstraße,,,Albertplatz,5,AKT,,92.51,2026-03-26 00:00:00
+L123.162,162,00017015,10115.0,10000.0,Georgenstraße,Bautzner Straße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,140.02,2026-03-26 00:00:00
+L123.163,163,00017050,10000.0,10117.0,Antonstraße,Carolinenstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,121.5,2026-03-26 00:00:00
+L123.164,164,00017065,10117.0,10118.0,Carolinenstraße,Theresienstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,39.64,2026-03-26 00:00:00
+L123.165,165,00017067,10118.0,10119.0,Theresienstraße,Königstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,55.64,2026-03-26 00:00:00
+L123.167,167,00017070,10119.0,10116.0,,,H,sonstige Hauptverkehrsstraße,,,Albertplatz,5,AKT,,16.63,2026-03-26 00:00:00
+L123.171,171,00018020,10122.0,10123.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,103.6,2026-03-26 00:00:00
+L123.173,173,00018020,10124.0,10123.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,117.72,2026-03-26 00:00:00
+L123.176,176,00018030,10121.0,10127.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,190.84,2026-03-26 00:00:00
+L123.179,179,00018040,10127.0,10116.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,102.85,2026-03-26 00:00:00
+L123.1,1,00001010,10000.0,10001.0,Königsbrücker Str.,Turnerweg,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Antonstraße,0,AKT,S,160.86,2026-03-26 00:00:00
+L123.2,2,00001020,10001.0,10002.0,Turnerweg,Erna-Berger-Str.,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Antonstraße,0,AKT,S,88.07,2026-03-26 00:00:00
+L123.3,3,00001030,10002.0,10003.0,Erna-Berger-Str.,Schlesischer Platz,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Antonstraße,0,AKT,S,94.19,2026-03-26 00:00:00
+L123.5,5,00001040,10003.0,10005.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,133.84,2026-03-26 00:00:00
+L123.6,6,00001040,10003.0,10006.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,126.7,2026-03-26 00:00:00
+L123.9,9,00001050,10006.0,10009.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,169.28,2026-03-26 00:00:00
+L123.11,11,00001070,10008.0,10011.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,115.71,2026-03-26 00:00:00
+L123.12,12,00001070,10009.0,10012.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,113.93,2026-03-26 00:00:00
+L123.13,13,00001070,10012.0,10013.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,16.82,2026-03-26 00:00:00
+L123.15,15,00001080,10011.0,10014.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,254.69,2026-03-26 00:00:00
+L123.16,16,00001080,10013.0,10014.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,237.22,2026-03-26 00:00:00
+L123.17,17,00002010,10015.0,10014.0,Könneritzstr.,Antonstr.,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Marienbrücke,0,AKT,S,475.12,2026-03-26 00:00:00
+L123.19,19,00003010,10015.0,10017.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,190.72,2026-03-26 00:00:00
+L123.20,20,00003010,10015.0,10018.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,197.51,2026-03-26 00:00:00
+L123.22,22,00003020,10017.0,10020.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,138.65,2026-03-26 00:00:00
+L123.23,23,00003020,10018.0,10021.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,128.59,2026-03-26 00:00:00
+L123.25,25,00003030,10020.0,10023.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,134.35,2026-03-26 00:00:00
+L123.26,26,00003030,10021.0,10024.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,139.73,2026-03-26 00:00:00
+L123.28,28,00003040,10023.0,10026.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,139.1,2026-03-26 00:00:00
+L123.29,29,00003040,10024.0,10027.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,145.87,2026-03-26 00:00:00
+L123.31,31,00003050,10026.0,10028.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,150.32,2026-03-26 00:00:00
+L123.32,32,00003050,10027.0,10028.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,143.24,2026-03-26 00:00:00
+L123.35,35,00004010,10031.0,10032.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,62.0,2026-03-26 00:00:00
+L123.36,36,00004010,10031.0,10033.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,73.3,2026-03-26 00:00:00
+L123.37,37,00004010,10032.0,10034.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,17.72,2026-03-26 00:00:00
+L123.39,39,00004010,10029.0,10031.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,133.36,2026-03-26 00:00:00
+L123.54,54,00004050,10038.0,10040.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,27.96,2026-03-26 00:00:00
+L123.55,55,00004050,10039.0,10041.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,40.14,2026-03-26 00:00:00
+L123.57,57,00004060,10041.0,10043.0,,,H,sonstige Hauptverkehrsstraße,,,Ammonstraße,5,AKT,,63.2,2026-03-26 00:00:00
+L123.58,58,00004060,10040.0,10044.0,,,H,sonstige Hauptverkehrsstraße,,,Ammonstraße,5,AKT,,53.69,2026-03-26 00:00:00
+L123.60,60,00004070,10044.0,10046.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,118.55,2026-03-26 00:00:00
+L123.62,62,00004075,10046.0,10048.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,53.74,2026-03-26 00:00:00
+L123.64,64,00004080,10043.0,10050.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,164.75,2026-03-26 00:00:00
+L123.66,66,00004090,10051.0,10050.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,9.84,2026-03-26 00:00:00
+L123.67,67,00004090,10048.0,10051.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,11.61,2026-03-26 00:00:00
+L123.69,69,00005010,10043.0,10051.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,163.35,2026-03-26 00:00:00
+L123.70,70,00005010,10044.0,10048.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,166.91,2026-03-26 00:00:00
+L123.72,72,00005020,10051.0,10052.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,264.08,2026-03-26 00:00:00
+L123.73,73,00005020,10048.0,10052.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,264.27,2026-03-26 00:00:00
+L123.75,75,00005030,10054.0,10052.0,,,P,Privatstraße,,,Wiener Platz,5,AKT,,52.06,2026-03-26 00:00:00
+L123.25156,25156,03119000,,,,,EX,,,,Clara-Zetkin-Straße (Radebeul),0,NEU,,27.17,2026-08-27 00:00:00
+L123.79,79,00005050,10054.0,10057.0,,,B,Bundesstraße,,,Wiener Platz,5,AKT,,69.73,2026-03-26 00:00:00
+L123.84,84,00005070,10062.0,10063.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,11.32,2026-03-26 00:00:00
+L123.86,86,00005070,10052.0,10062.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,137.36,2026-03-26 00:00:00
+L123.88,88,00005080,10063.0,10065.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,81.03,2026-03-26 00:00:00
+L123.89,89,00005090,10063.0,10066.0,Abzweig,Sidonienstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Wiener Platz,0,AKT,,91.46,2026-03-26 00:00:00
+L123.16563,16563,00005055,10057.0,10067.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,13.24,2026-03-26 00:00:00
+L123.95,95,00005120,10052.0,10068.0,Prager Straße,Breslauer Straße,W,beschränkt öffentlicher Weg,W,beschränkt öffentlicher Weg oder Platz (gemäß § 3 SächsStrG),Wiener Platz,0,AKT,,132.0,2026-03-26 00:00:00
+L123.97,97,00005130,10068.0,10048.0,,,W,beschränkt öffentlicher Weg,,,Wiener Platz,5,AKT,,136.17,2026-03-26 00:00:00
+L123.99,99,00005140,10057.0,10052.0,,,W,beschränkt öffentlicher Weg,,,Wiener Platz,5,AKT,,101.28,2026-03-26 00:00:00
+L123.16334,16334,07450001,12674.0,18877.0,Pappritzer Straße,OD-Anfang/HN 4,K,Kreisstraße,K,Kreisstraße (gemäß § 3 SächsStrG),Fernsehturmstraße,0,AKT,,412.62,2026-03-26 00:00:00
+L123.16335,16335,07450005,18877.0,13813.0,OD-Anfang/HN 4,Straße des Friedens,K,Kreisstraße,K,Kreisstraße (gemäß § 3 SächsStrG),Fernsehturmstraße,0,AKT,,88.96,2026-03-26 00:00:00
+L123.104,104,00007010,10074.0,10075.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,302.06,2026-03-26 00:00:00
+L123.105,105,00007010,10076.0,10077.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,299.46,2026-03-26 00:00:00
+L123.107,107,00007015,10075.0,10079.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,166.44,2026-03-26 00:00:00
+L123.108,108,00007015,10077.0,10080.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,166.32,2026-03-26 00:00:00
+L123.118,118,00008030,10085.0,10086.0,,,H,sonstige Hauptverkehrsstraße,,,Straßburger Platz,5,AKT,,124.47,2026-03-26 00:00:00
+L123.119,119,00008030,10074.0,10087.0,,,H,sonstige Hauptverkehrsstraße,,,Straßburger Platz,5,AKT,,117.62,2026-03-26 00:00:00
+L123.123,123,00009010,10083.0,10076.0,,,H,sonstige Hauptverkehrsstraße,,,Güntzstraße,5,AKT,,26.79,2026-03-26 00:00:00
+L123.124,124,00009010,10085.0,10074.0,,,H,sonstige Hauptverkehrsstraße,,,Güntzstraße,5,AKT,,29.16,2026-03-26 00:00:00
+L123.125,125,00009020,10088.0,10089.0,Seidnitzer Str.,Striesener Str.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,292.02,2026-03-26 00:00:00
+L123.126,126,00009030,10089.0,10090.0,Striesener Str.,Holbeinstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,198.63,2026-03-26 00:00:00
+L123.127,127,00009040,10090.0,10091.0,Holbeinstr.,Dürerstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,91.95,2026-03-26 00:00:00
+L123.128,128,00009050,10092.0,10091.0,Dürerstr.,Güntzplatz,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,195.28,2026-03-26 00:00:00
+L123.129,129,00010010,10092.0,10093.0,Sachsenallee,Gerokstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzplatz,0,AKT,S,47.9,2026-03-26 00:00:00
+L123.130,130,00010020,10092.0,10094.0,Sachsenallee,Elsasser Str.,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzplatz,0,AKT,,67.15,2026-03-26 00:00:00
+L123.131,131,00010030,10093.0,10094.0,Gerokstr.,Elsasser Str.,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzplatz,0,AKT,,60.11,2026-03-26 00:00:00
+L123.132,132,00011010,10092.0,10095.0,,,H,sonstige Hauptverkehrsstraße,,,Sachsenallee,5,AKT,,172.5,2026-03-26 00:00:00
+L123.133,133,00011010,10092.0,10095.0,,,H,sonstige Hauptverkehrsstraße,,,Sachsenallee,5,AKT,,173.3,2026-03-26 00:00:00
+L123.135,135,00012010,10095.0,10096.0,Sachsenallee,Albertbrücke,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,S,98.73,2026-03-26 00:00:00
+L123.136,136,00012020,10097.0,10096.0,Terrassenufer,Albertbrücke,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,67.78,2026-03-26 00:00:00
+L123.137,137,00012030,10098.0,10095.0,Lothringer Str.,Sachsenallee,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,65.49,2026-03-26 00:00:00
+L123.138,138,00012040,10096.0,10099.0,Albertbrücke,Käthe-Kollwitz-Ufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,67.18,2026-03-26 00:00:00
+L123.139,139,00012050,10095.0,10100.0,Sachsenallee,Elsasser Str.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,67.41,2026-03-26 00:00:00
+L123.140,140,00012060,10098.0,10097.0,Roßbachstraße,Terrassenufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,96.07,2026-03-26 00:00:00
+L123.141,141,00012070,10100.0,10099.0,Elsasser Str.,Käthe-Kollwitz-Ufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,99.81,2026-03-26 00:00:00
+L123.142,142,00013010,10096.0,10101.0,Sachsenplatz,Rosa-Luxemburg-Platz,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertbrücke,0,AKT,S,332.05,2026-03-26 00:00:00
+L123.143,143,00014010,10101.0,10102.0,Albertbrücke,Carusufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,S,74.66,2026-03-26 00:00:00
+L123.145,145,00014030,10103.0,10104.0,Wigardstr.,ÖRW 5-Neustadt,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,,81.1,2026-03-26 00:00:00
+L123.146,146,00014040,10103.0,10101.0,Wigardstr./Glacisstr.,Albertbrücke,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,,79.55,2026-03-26 00:00:00
+L123.147,147,00014060,10104.0,10105.0,ÖRW 5 - Neustadt,ÖRW 9 - Neustadt,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,,78.82,2026-03-26 00:00:00
+L123.149,149,00015010,10102.0,10106.0,Rosa-Luxemburg-Platz,Melanchthonstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Hoyerswerdaer Straße,30,AKT,O,164.43,2026-03-26 00:00:00
+L123.150,150,00015020,10106.0,10107.0,Melanchthonstr.,Tieckstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Hoyerswerdaer Straße,0,AKT,O,116.49,2026-03-26 00:00:00
+L123.151,151,00015030,10107.0,10108.0,Tieckstr.,Bautzner Str.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Hoyerswerdaer Straße,0,AKT,O,173.1,2026-03-26 00:00:00
+L123.152,152,00016010,10103.0,10109.0,Rosa-Luxemburg-Platz,Melanchthonstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,159.16,2026-03-26 00:00:00
+L123.153,153,00016020,10109.0,10110.0,Melanchthonstraße,Unterer Kreuzweg,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,80.99,2026-03-26 00:00:00
+L123.154,154,00016025,10110.0,10111.0,Unterer Kreuzweg,Tieckstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,31.52,2026-03-26 00:00:00
+L123.155,155,00016030,10111.0,10112.0,Tieckstraße,Georgenstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,31.84,2026-03-26 00:00:00
+L123.157,157,00016035,10112.0,10113.0,,,H,sonstige Hauptverkehrsstraße,,,Glacisstraße,5,AKT,,78.64,2026-03-26 00:00:00
+L123.158,158,00016035,10112.0,10113.0,,,H,sonstige Hauptverkehrsstraße,,,Glacisstraße,5,AKT,,79.36,2026-03-26 00:00:00
+L123.161,161,00017010,10116.0,10115.0,,,H,sonstige Hauptverkehrsstraße,,,Albertplatz,5,AKT,,92.51,2026-03-26 00:00:00
+L123.162,162,00017015,10115.0,10000.0,Georgenstraße,Bautzner Straße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,140.02,2026-03-26 00:00:00
+L123.163,163,00017050,10000.0,10117.0,Antonstraße,Carolinenstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,121.5,2026-03-26 00:00:00
+L123.164,164,00017065,10117.0,10118.0,Carolinenstraße,Theresienstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,39.64,2026-03-26 00:00:00
+L123.165,165,00017067,10118.0,10119.0,Theresienstraße,Königstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,55.64,2026-03-26 00:00:00
+L123.167,167,00017070,10119.0,10116.0,,,H,sonstige Hauptverkehrsstraße,,,Albertplatz,5,AKT,,16.63,2026-03-26 00:00:00
+L123.171,171,00018020,10122.0,10123.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,103.6,2026-03-26 00:00:00
+L123.173,173,00018020,10124.0,10123.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,117.72,2026-03-26 00:00:00
+L123.176,176,00018030,10121.0,10127.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,190.84,2026-03-26 00:00:00
+L123.179,179,00018040,10127.0,10116.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,102.85,2026-03-26 00:00:00
+L123.1,1,00001010,10000.0,10001.0,Königsbrücker Str.,Turnerweg,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Antonstraße,0,AKT,S,160.86,2026-03-26 00:00:00
+L123.2,2,00001020,10001.0,10002.0,Turnerweg,Erna-Berger-Str.,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Antonstraße,0,AKT,S,88.07,2026-03-26 00:00:00
+L123.3,3,00001030,10002.0,10003.0,Erna-Berger-Str.,Schlesischer Platz,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Antonstraße,0,AKT,S,94.19,2026-03-26 00:00:00
+L123.5,5,00001040,10003.0,10005.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,133.84,2026-03-26 00:00:00
+L123.6,6,00001040,10003.0,10006.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,126.7,2026-03-26 00:00:00
+L123.9,9,00001050,10006.0,10009.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,169.28,2026-03-26 00:00:00
+L123.11,11,00001070,10008.0,10011.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,115.71,2026-03-26 00:00:00
+L123.12,12,00001070,10009.0,10012.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,113.93,2026-03-26 00:00:00
+L123.13,13,00001070,10012.0,10013.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,16.82,2026-03-26 00:00:00
+L123.15,15,00001080,10011.0,10014.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,254.69,2026-03-26 00:00:00
+L123.16,16,00001080,10013.0,10014.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,237.22,2026-03-26 00:00:00
+L123.17,17,00002010,10015.0,10014.0,Könneritzstr.,Antonstr.,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Marienbrücke,0,AKT,S,475.12,2026-03-26 00:00:00
+L123.19,19,00003010,10015.0,10017.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,190.72,2026-03-26 00:00:00
+L123.20,20,00003010,10015.0,10018.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,197.51,2026-03-26 00:00:00
+L123.22,22,00003020,10017.0,10020.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,138.65,2026-03-26 00:00:00
+L123.23,23,00003020,10018.0,10021.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,128.59,2026-03-26 00:00:00
+L123.25,25,00003030,10020.0,10023.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,134.35,2026-03-26 00:00:00
+L123.26,26,00003030,10021.0,10024.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,139.73,2026-03-26 00:00:00
+L123.28,28,00003040,10023.0,10026.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,139.1,2026-03-26 00:00:00
+L123.29,29,00003040,10024.0,10027.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,145.87,2026-03-26 00:00:00
+L123.31,31,00003050,10026.0,10028.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,150.32,2026-03-26 00:00:00
+L123.32,32,00003050,10027.0,10028.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,143.24,2026-03-26 00:00:00
+L123.35,35,00004010,10031.0,10032.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,62.0,2026-03-26 00:00:00
+L123.36,36,00004010,10031.0,10033.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,73.3,2026-03-26 00:00:00
+L123.37,37,00004010,10032.0,10034.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,17.72,2026-03-26 00:00:00
+L123.39,39,00004010,10029.0,10031.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,133.36,2026-03-26 00:00:00
+L123.54,54,00004050,10038.0,10040.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,27.96,2026-03-26 00:00:00
+L123.55,55,00004050,10039.0,10041.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,40.14,2026-03-26 00:00:00
+L123.57,57,00004060,10041.0,10043.0,,,H,sonstige Hauptverkehrsstraße,,,Ammonstraße,5,AKT,,63.2,2026-03-26 00:00:00
+L123.58,58,00004060,10040.0,10044.0,,,H,sonstige Hauptverkehrsstraße,,,Ammonstraße,5,AKT,,53.69,2026-03-26 00:00:00
+L123.60,60,00004070,10044.0,10046.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,118.55,2026-03-26 00:00:00
+L123.62,62,00004075,10046.0,10048.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,53.74,2026-03-26 00:00:00
+L123.64,64,00004080,10043.0,10050.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,164.75,2026-03-26 00:00:00
+L123.66,66,00004090,10051.0,10050.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,9.84,2026-03-26 00:00:00
+L123.67,67,00004090,10048.0,10051.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,11.61,2026-03-26 00:00:00
+L123.69,69,00005010,10043.0,10051.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,163.35,2026-03-26 00:00:00
+L123.70,70,00005010,10044.0,10048.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,166.91,2026-03-26 00:00:00
+L123.72,72,00005020,10051.0,10052.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,264.08,2026-03-26 00:00:00
+L123.73,73,00005020,10048.0,10052.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,264.27,2026-03-26 00:00:00
+L123.75,75,00005030,10054.0,10052.0,,,P,Privatstraße,,,Wiener Platz,5,AKT,,52.06,2026-03-26 00:00:00
+L123.25156,25156,03119000,,,,,EX,,,,Clara-Zetkin-Straße (Radebeul),0,NEU,,27.17,2026-08-27 00:00:00
+L123.79,79,00005050,10054.0,10057.0,,,B,Bundesstraße,,,Wiener Platz,5,AKT,,69.73,2026-03-26 00:00:00
+L123.84,84,00005070,10062.0,10063.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,11.32,2026-03-26 00:00:00
+L123.86,86,00005070,10052.0,10062.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,137.36,2026-03-26 00:00:00
+L123.88,88,00005080,10063.0,10065.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,81.03,2026-03-26 00:00:00
+L123.89,89,00005090,10063.0,10066.0,Abzweig,Sidonienstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Wiener Platz,0,AKT,,91.46,2026-03-26 00:00:00
+L123.16563,16563,00005055,10057.0,10067.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,13.24,2026-03-26 00:00:00
+L123.95,95,00005120,10052.0,10068.0,Prager Straße,Breslauer Straße,W,beschränkt öffentlicher Weg,W,beschränkt öffentlicher Weg oder Platz (gemäß § 3 SächsStrG),Wiener Platz,0,AKT,,132.0,2026-03-26 00:00:00
+L123.97,97,00005130,10068.0,10048.0,,,W,beschränkt öffentlicher Weg,,,Wiener Platz,5,AKT,,136.17,2026-03-26 00:00:00
+L123.99,99,00005140,10057.0,10052.0,,,W,beschränkt öffentlicher Weg,,,Wiener Platz,5,AKT,,101.28,2026-03-26 00:00:00
+L123.16334,16334,07450001,12674.0,18877.0,Pappritzer Straße,OD-Anfang/HN 4,K,Kreisstraße,K,Kreisstraße (gemäß § 3 SächsStrG),Fernsehturmstraße,0,AKT,,412.62,2026-03-26 00:00:00
+L123.16335,16335,07450005,18877.0,13813.0,OD-Anfang/HN 4,Straße des Friedens,K,Kreisstraße,K,Kreisstraße (gemäß § 3 SächsStrG),Fernsehturmstraße,0,AKT,,88.96,2026-03-26 00:00:00
+L123.104,104,00007010,10074.0,10075.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,302.06,2026-03-26 00:00:00
+L123.105,105,00007010,10076.0,10077.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,299.46,2026-03-26 00:00:00
+L123.107,107,00007015,10075.0,10079.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,166.44,2026-03-26 00:00:00
+L123.108,108,00007015,10077.0,10080.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,166.32,2026-03-26 00:00:00
+L123.118,118,00008030,10085.0,10086.0,,,H,sonstige Hauptverkehrsstraße,,,Straßburger Platz,5,AKT,,124.47,2026-03-26 00:00:00
+L123.119,119,00008030,10074.0,10087.0,,,H,sonstige Hauptverkehrsstraße,,,Straßburger Platz,5,AKT,,117.62,2026-03-26 00:00:00
+L123.123,123,00009010,10083.0,10076.0,,,H,sonstige Hauptverkehrsstraße,,,Güntzstraße,5,AKT,,26.79,2026-03-26 00:00:00
+L123.124,124,00009010,10085.0,10074.0,,,H,sonstige Hauptverkehrsstraße,,,Güntzstraße,5,AKT,,29.16,2026-03-26 00:00:00
+L123.125,125,00009020,10088.0,10089.0,Seidnitzer Str.,Striesener Str.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,292.02,2026-03-26 00:00:00
+L123.126,126,00009030,10089.0,10090.0,Striesener Str.,Holbeinstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,198.63,2026-03-26 00:00:00
+L123.127,127,00009040,10090.0,10091.0,Holbeinstr.,Dürerstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,91.95,2026-03-26 00:00:00
+L123.128,128,00009050,10092.0,10091.0,Dürerstr.,Güntzplatz,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,195.28,2026-03-26 00:00:00
+L123.129,129,00010010,10092.0,10093.0,Sachsenallee,Gerokstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzplatz,0,AKT,S,47.9,2026-03-26 00:00:00
+L123.130,130,00010020,10092.0,10094.0,Sachsenallee,Elsasser Str.,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzplatz,0,AKT,,67.15,2026-03-26 00:00:00
+L123.131,131,00010030,10093.0,10094.0,Gerokstr.,Elsasser Str.,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzplatz,0,AKT,,60.11,2026-03-26 00:00:00
+L123.132,132,00011010,10092.0,10095.0,,,H,sonstige Hauptverkehrsstraße,,,Sachsenallee,5,AKT,,172.5,2026-03-26 00:00:00
+L123.133,133,00011010,10092.0,10095.0,,,H,sonstige Hauptverkehrsstraße,,,Sachsenallee,5,AKT,,173.3,2026-03-26 00:00:00
+L123.135,135,00012010,10095.0,10096.0,Sachsenallee,Albertbrücke,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,S,98.73,2026-03-26 00:00:00
+L123.136,136,00012020,10097.0,10096.0,Terrassenufer,Albertbrücke,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,67.78,2026-03-26 00:00:00
+L123.137,137,00012030,10098.0,10095.0,Lothringer Str.,Sachsenallee,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,65.49,2026-03-26 00:00:00
+L123.138,138,00012040,10096.0,10099.0,Albertbrücke,Käthe-Kollwitz-Ufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,67.18,2026-03-26 00:00:00
+L123.139,139,00012050,10095.0,10100.0,Sachsenallee,Elsasser Str.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,67.41,2026-03-26 00:00:00
+L123.140,140,00012060,10098.0,10097.0,Roßbachstraße,Terrassenufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,96.07,2026-03-26 00:00:00
+L123.141,141,00012070,10100.0,10099.0,Elsasser Str.,Käthe-Kollwitz-Ufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,99.81,2026-03-26 00:00:00
+L123.142,142,00013010,10096.0,10101.0,Sachsenplatz,Rosa-Luxemburg-Platz,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertbrücke,0,AKT,S,332.05,2026-03-26 00:00:00
+L123.143,143,00014010,10101.0,10102.0,Albertbrücke,Carusufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,S,74.66,2026-03-26 00:00:00
+L123.145,145,00014030,10103.0,10104.0,Wigardstr.,ÖRW 5-Neustadt,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,,81.1,2026-03-26 00:00:00
+L123.146,146,00014040,10103.0,10101.0,Wigardstr./Glacisstr.,Albertbrücke,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,,79.55,2026-03-26 00:00:00
+L123.147,147,00014060,10104.0,10105.0,ÖRW 5 - Neustadt,ÖRW 9 - Neustadt,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,,78.82,2026-03-26 00:00:00
+L123.149,149,00015010,10102.0,10106.0,Rosa-Luxemburg-Platz,Melanchthonstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Hoyerswerdaer Straße,30,AKT,O,164.43,2026-03-26 00:00:00
+L123.150,150,00015020,10106.0,10107.0,Melanchthonstr.,Tieckstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Hoyerswerdaer Straße,0,AKT,O,116.49,2026-03-26 00:00:00
+L123.151,151,00015030,10107.0,10108.0,Tieckstr.,Bautzner Str.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Hoyerswerdaer Straße,0,AKT,O,173.1,2026-03-26 00:00:00
+L123.152,152,00016010,10103.0,10109.0,Rosa-Luxemburg-Platz,Melanchthonstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,159.16,2026-03-26 00:00:00
+L123.153,153,00016020,10109.0,10110.0,Melanchthonstraße,Unterer Kreuzweg,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,80.99,2026-03-26 00:00:00
+L123.154,154,00016025,10110.0,10111.0,Unterer Kreuzweg,Tieckstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,31.52,2026-03-26 00:00:00
+L123.155,155,00016030,10111.0,10112.0,Tieckstraße,Georgenstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,31.84,2026-03-26 00:00:00
+L123.157,157,00016035,10112.0,10113.0,,,H,sonstige Hauptverkehrsstraße,,,Glacisstraße,5,AKT,,78.64,2026-03-26 00:00:00
+L123.158,158,00016035,10112.0,10113.0,,,H,sonstige Hauptverkehrsstraße,,,Glacisstraße,5,AKT,,79.36,2026-03-26 00:00:00
+L123.161,161,00017010,10116.0,10115.0,,,H,sonstige Hauptverkehrsstraße,,,Albertplatz,5,AKT,,92.51,2026-03-26 00:00:00
+L123.162,162,00017015,10115.0,10000.0,Georgenstraße,Bautzner Straße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,140.02,2026-03-26 00:00:00
+L123.163,163,00017050,10000.0,10117.0,Antonstraße,Carolinenstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,121.5,2026-03-26 00:00:00
+L123.164,164,00017065,10117.0,10118.0,Carolinenstraße,Theresienstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,39.64,2026-03-26 00:00:00
+L123.165,165,00017067,10118.0,10119.0,Theresienstraße,Königstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,55.64,2026-03-26 00:00:00
+L123.167,167,00017070,10119.0,10116.0,,,H,sonstige Hauptverkehrsstraße,,,Albertplatz,5,AKT,,16.63,2026-03-26 00:00:00
+L123.171,171,00018020,10122.0,10123.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,103.6,2026-03-26 00:00:00
+L123.173,173,00018020,10124.0,10123.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,117.72,2026-03-26 00:00:00
+L123.176,176,00018030,10121.0,10127.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,190.84,2026-03-26 00:00:00
+L123.179,179,00018040,10127.0,10116.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,102.85,2026-03-26 00:00:00
+L123.1,1,00001010,10000.0,10001.0,Königsbrücker Str.,Turnerweg,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Antonstraße,0,AKT,S,160.86,2026-03-26 00:00:00
+L123.2,2,00001020,10001.0,10002.0,Turnerweg,Erna-Berger-Str.,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Antonstraße,0,AKT,S,88.07,2026-03-26 00:00:00
+L123.3,3,00001030,10002.0,10003.0,Erna-Berger-Str.,Schlesischer Platz,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Antonstraße,0,AKT,S,94.19,2026-03-26 00:00:00
+L123.5,5,00001040,10003.0,10005.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,133.84,2026-03-26 00:00:00
+L123.6,6,00001040,10003.0,10006.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,126.7,2026-03-26 00:00:00
+L123.9,9,00001050,10006.0,10009.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,169.28,2026-03-26 00:00:00
+L123.11,11,00001070,10008.0,10011.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,115.71,2026-03-26 00:00:00
+L123.12,12,00001070,10009.0,10012.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,113.93,2026-03-26 00:00:00
+L123.13,13,00001070,10012.0,10013.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,16.82,2026-03-26 00:00:00
+L123.15,15,00001080,10011.0,10014.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,254.69,2026-03-26 00:00:00
+L123.16,16,00001080,10013.0,10014.0,,,B,Bundesstraße,,,Antonstraße,5,AKT,,237.22,2026-03-26 00:00:00
+L123.17,17,00002010,10015.0,10014.0,Könneritzstr.,Antonstr.,B,Bundesstraße,B,Bundesstraße (gemäß § 1 FStrG),Marienbrücke,0,AKT,S,475.12,2026-03-26 00:00:00
+L123.19,19,00003010,10015.0,10017.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,190.72,2026-03-26 00:00:00
+L123.20,20,00003010,10015.0,10018.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,197.51,2026-03-26 00:00:00
+L123.22,22,00003020,10017.0,10020.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,138.65,2026-03-26 00:00:00
+L123.23,23,00003020,10018.0,10021.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,128.59,2026-03-26 00:00:00
+L123.25,25,00003030,10020.0,10023.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,134.35,2026-03-26 00:00:00
+L123.26,26,00003030,10021.0,10024.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,139.73,2026-03-26 00:00:00
+L123.28,28,00003040,10023.0,10026.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,139.1,2026-03-26 00:00:00
+L123.29,29,00003040,10024.0,10027.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,145.87,2026-03-26 00:00:00
+L123.31,31,00003050,10026.0,10028.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,150.32,2026-03-26 00:00:00
+L123.32,32,00003050,10027.0,10028.0,,,B,Bundesstraße,,,Könneritzstraße,5,AKT,,143.24,2026-03-26 00:00:00
+L123.35,35,00004010,10031.0,10032.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,62.0,2026-03-26 00:00:00
+L123.36,36,00004010,10031.0,10033.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,73.3,2026-03-26 00:00:00
+L123.37,37,00004010,10032.0,10034.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,17.72,2026-03-26 00:00:00
+L123.39,39,00004010,10029.0,10031.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,133.36,2026-03-26 00:00:00
+L123.54,54,00004050,10038.0,10040.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,27.96,2026-03-26 00:00:00
+L123.55,55,00004050,10039.0,10041.0,,,B,Bundesstraße,,,Ammonstraße,5,AKT,,40.14,2026-03-26 00:00:00
+L123.57,57,00004060,10041.0,10043.0,,,H,sonstige Hauptverkehrsstraße,,,Ammonstraße,5,AKT,,63.2,2026-03-26 00:00:00
+L123.58,58,00004060,10040.0,10044.0,,,H,sonstige Hauptverkehrsstraße,,,Ammonstraße,5,AKT,,53.69,2026-03-26 00:00:00
+L123.60,60,00004070,10044.0,10046.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,118.55,2026-03-26 00:00:00
+L123.62,62,00004075,10046.0,10048.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,53.74,2026-03-26 00:00:00
+L123.64,64,00004080,10043.0,10050.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,164.75,2026-03-26 00:00:00
+L123.66,66,00004090,10051.0,10050.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,9.84,2026-03-26 00:00:00
+L123.67,67,00004090,10048.0,10051.0,,,U,übrige Straße,,,Ammonstraße,5,AKT,,11.61,2026-03-26 00:00:00
+L123.69,69,00005010,10043.0,10051.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,163.35,2026-03-26 00:00:00
+L123.70,70,00005010,10044.0,10048.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,166.91,2026-03-26 00:00:00
+L123.72,72,00005020,10051.0,10052.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,264.08,2026-03-26 00:00:00
+L123.73,73,00005020,10048.0,10052.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,264.27,2026-03-26 00:00:00
+L123.75,75,00005030,10054.0,10052.0,,,P,Privatstraße,,,Wiener Platz,5,AKT,,52.06,2026-03-26 00:00:00
+L123.25156,25156,03119000,,,,,EX,,,,Clara-Zetkin-Straße (Radebeul),0,NEU,,27.17,2026-08-27 00:00:00
+L123.79,79,00005050,10054.0,10057.0,,,B,Bundesstraße,,,Wiener Platz,5,AKT,,69.73,2026-03-26 00:00:00
+L123.84,84,00005070,10062.0,10063.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,11.32,2026-03-26 00:00:00
+L123.86,86,00005070,10052.0,10062.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,137.36,2026-03-26 00:00:00
+L123.88,88,00005080,10063.0,10065.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,81.03,2026-03-26 00:00:00
+L123.89,89,00005090,10063.0,10066.0,Abzweig,Sidonienstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Wiener Platz,0,AKT,,91.46,2026-03-26 00:00:00
+L123.16563,16563,00005055,10057.0,10067.0,,,H,sonstige Hauptverkehrsstraße,,,Wiener Platz,5,AKT,,13.24,2026-03-26 00:00:00
+L123.95,95,00005120,10052.0,10068.0,Prager Straße,Breslauer Straße,W,beschränkt öffentlicher Weg,W,beschränkt öffentlicher Weg oder Platz (gemäß § 3 SächsStrG),Wiener Platz,0,AKT,,132.0,2026-03-26 00:00:00
+L123.97,97,00005130,10068.0,10048.0,,,W,beschränkt öffentlicher Weg,,,Wiener Platz,5,AKT,,136.17,2026-03-26 00:00:00
+L123.99,99,00005140,10057.0,10052.0,,,W,beschränkt öffentlicher Weg,,,Wiener Platz,5,AKT,,101.28,2026-03-26 00:00:00
+L123.16334,16334,07450001,12674.0,18877.0,Pappritzer Straße,OD-Anfang/HN 4,K,Kreisstraße,K,Kreisstraße (gemäß § 3 SächsStrG),Fernsehturmstraße,0,AKT,,412.62,2026-03-26 00:00:00
+L123.16335,16335,07450005,18877.0,13813.0,OD-Anfang/HN 4,Straße des Friedens,K,Kreisstraße,K,Kreisstraße (gemäß § 3 SächsStrG),Fernsehturmstraße,0,AKT,,88.96,2026-03-26 00:00:00
+L123.104,104,00007010,10074.0,10075.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,302.06,2026-03-26 00:00:00
+L123.105,105,00007010,10076.0,10077.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,299.46,2026-03-26 00:00:00
+L123.107,107,00007015,10075.0,10079.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,166.44,2026-03-26 00:00:00
+L123.108,108,00007015,10077.0,10080.0,,,H,sonstige Hauptverkehrsstraße,,,Lennéstraße,5,AKT,,166.32,2026-03-26 00:00:00
+L123.118,118,00008030,10085.0,10086.0,,,H,sonstige Hauptverkehrsstraße,,,Straßburger Platz,5,AKT,,124.47,2026-03-26 00:00:00
+L123.119,119,00008030,10074.0,10087.0,,,H,sonstige Hauptverkehrsstraße,,,Straßburger Platz,5,AKT,,117.62,2026-03-26 00:00:00
+L123.123,123,00009010,10083.0,10076.0,,,H,sonstige Hauptverkehrsstraße,,,Güntzstraße,5,AKT,,26.79,2026-03-26 00:00:00
+L123.124,124,00009010,10085.0,10074.0,,,H,sonstige Hauptverkehrsstraße,,,Güntzstraße,5,AKT,,29.16,2026-03-26 00:00:00
+L123.125,125,00009020,10088.0,10089.0,Seidnitzer Str.,Striesener Str.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,292.02,2026-03-26 00:00:00
+L123.126,126,00009030,10089.0,10090.0,Striesener Str.,Holbeinstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,198.63,2026-03-26 00:00:00
+L123.127,127,00009040,10090.0,10091.0,Holbeinstr.,Dürerstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,91.95,2026-03-26 00:00:00
+L123.128,128,00009050,10092.0,10091.0,Dürerstr.,Güntzplatz,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzstraße,0,AKT,S,195.28,2026-03-26 00:00:00
+L123.129,129,00010010,10092.0,10093.0,Sachsenallee,Gerokstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzplatz,0,AKT,S,47.9,2026-03-26 00:00:00
+L123.130,130,00010020,10092.0,10094.0,Sachsenallee,Elsasser Str.,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzplatz,0,AKT,,67.15,2026-03-26 00:00:00
+L123.131,131,00010030,10093.0,10094.0,Gerokstr.,Elsasser Str.,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Güntzplatz,0,AKT,,60.11,2026-03-26 00:00:00
+L123.132,132,00011010,10092.0,10095.0,,,H,sonstige Hauptverkehrsstraße,,,Sachsenallee,5,AKT,,172.5,2026-03-26 00:00:00
+L123.133,133,00011010,10092.0,10095.0,,,H,sonstige Hauptverkehrsstraße,,,Sachsenallee,5,AKT,,173.3,2026-03-26 00:00:00
+L123.135,135,00012010,10095.0,10096.0,Sachsenallee,Albertbrücke,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,S,98.73,2026-03-26 00:00:00
+L123.136,136,00012020,10097.0,10096.0,Terrassenufer,Albertbrücke,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,67.78,2026-03-26 00:00:00
+L123.137,137,00012030,10098.0,10095.0,Lothringer Str.,Sachsenallee,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,65.49,2026-03-26 00:00:00
+L123.138,138,00012040,10096.0,10099.0,Albertbrücke,Käthe-Kollwitz-Ufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,67.18,2026-03-26 00:00:00
+L123.139,139,00012050,10095.0,10100.0,Sachsenallee,Elsasser Str.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,67.41,2026-03-26 00:00:00
+L123.140,140,00012060,10098.0,10097.0,Roßbachstraße,Terrassenufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,96.07,2026-03-26 00:00:00
+L123.141,141,00012070,10100.0,10099.0,Elsasser Str.,Käthe-Kollwitz-Ufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Sachsenplatz,0,AKT,,99.81,2026-03-26 00:00:00
+L123.142,142,00013010,10096.0,10101.0,Sachsenplatz,Rosa-Luxemburg-Platz,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertbrücke,0,AKT,S,332.05,2026-03-26 00:00:00
+L123.143,143,00014010,10101.0,10102.0,Albertbrücke,Carusufer,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,S,74.66,2026-03-26 00:00:00
+L123.145,145,00014030,10103.0,10104.0,Wigardstr.,ÖRW 5-Neustadt,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,,81.1,2026-03-26 00:00:00
+L123.146,146,00014040,10103.0,10101.0,Wigardstr./Glacisstr.,Albertbrücke,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,,79.55,2026-03-26 00:00:00
+L123.147,147,00014060,10104.0,10105.0,ÖRW 5 - Neustadt,ÖRW 9 - Neustadt,U,übrige Straße,O,Ortsstraße (gemäß § 3 SächsStrG),Rosa-Luxemburg-Platz,0,AKT,,78.82,2026-03-26 00:00:00
+L123.149,149,00015010,10102.0,10106.0,Rosa-Luxemburg-Platz,Melanchthonstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Hoyerswerdaer Straße,30,AKT,O,164.43,2026-03-26 00:00:00
+L123.150,150,00015020,10106.0,10107.0,Melanchthonstr.,Tieckstr.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Hoyerswerdaer Straße,0,AKT,O,116.49,2026-03-26 00:00:00
+L123.151,151,00015030,10107.0,10108.0,Tieckstr.,Bautzner Str.,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Hoyerswerdaer Straße,0,AKT,O,173.1,2026-03-26 00:00:00
+L123.152,152,00016010,10103.0,10109.0,Rosa-Luxemburg-Platz,Melanchthonstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,159.16,2026-03-26 00:00:00
+L123.153,153,00016020,10109.0,10110.0,Melanchthonstraße,Unterer Kreuzweg,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,80.99,2026-03-26 00:00:00
+L123.154,154,00016025,10110.0,10111.0,Unterer Kreuzweg,Tieckstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,31.52,2026-03-26 00:00:00
+L123.155,155,00016030,10111.0,10112.0,Tieckstraße,Georgenstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Glacisstraße,0,AKT,,31.84,2026-03-26 00:00:00
+L123.157,157,00016035,10112.0,10113.0,,,H,sonstige Hauptverkehrsstraße,,,Glacisstraße,5,AKT,,78.64,2026-03-26 00:00:00
+L123.158,158,00016035,10112.0,10113.0,,,H,sonstige Hauptverkehrsstraße,,,Glacisstraße,5,AKT,,79.36,2026-03-26 00:00:00
+L123.161,161,00017010,10116.0,10115.0,,,H,sonstige Hauptverkehrsstraße,,,Albertplatz,5,AKT,,92.51,2026-03-26 00:00:00
+L123.162,162,00017015,10115.0,10000.0,Georgenstraße,Bautzner Straße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,140.02,2026-03-26 00:00:00
+L123.163,163,00017050,10000.0,10117.0,Antonstraße,Carolinenstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,121.5,2026-03-26 00:00:00
+L123.164,164,00017065,10117.0,10118.0,Carolinenstraße,Theresienstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,39.64,2026-03-26 00:00:00
+L123.165,165,00017067,10118.0,10119.0,Theresienstraße,Königstraße,H,sonstige Hauptverkehrsstraße,O,Ortsstraße (gemäß § 3 SächsStrG),Albertplatz,0,AKT,,55.64,2026-03-26 00:00:00
+L123.167,167,00017070,10119.0,10116.0,,,H,sonstige Hauptverkehrsstraße,,,Albertplatz,5,AKT,,16.63,2026-03-26 00:00:00
+L123.171,171,00018020,10122.0,10123.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,103.6,2026-03-26 00:00:00
+L123.173,173,00018020,10124.0,10123.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,117.72,2026-03-26 00:00:00
+L123.176,176,00018030,10121.0,10127.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,190.84,2026-03-26 00:00:00
+L123.179,179,00018040,10127.0,10116.0,,,H,sonstige Hauptverkehrsstraße,,,Albertstraße,5,AKT,,102.85,2026-03-26 00:00:00

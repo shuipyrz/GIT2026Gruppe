@@ -1,0 +1,23 @@
+Semantic Annotation Review Summary
+
+Dataset-Field records: 169
+Initial label suggestions: 157
+Review required: 12
+
+Suggested counts by established category:
+  L01 Feature Classification: 20
+  L02 Physical Characteristics: 17
+  L03 Spatial / Location Information: 27
+  L04 Identity / Naming: 34
+  L05 Usage / Function: 1
+  L06 Access / Restrictions: 4
+  L07 Temporal Information: 12
+  L08 Contact Information: 11
+  L09 Provenance / Metadata: 31
+  L10 Other / Unclassified: 0
+
+Review status counts:
+  Suggested (not human-confirmed): 157
+  Review: 12
+
+L10 is not assigned automatically. Suggestions are based on explicit field-name rules and dataset context; blank examples or high missing ratios do not remove a field. No values were downloaded or modified.

@@ -1,0 +1,1205 @@
+﻿dataset,attribute_key,frequency,number_of_non_null_values,presence_ratio,missing_ratio,number_of_unique_values,example_values,frequency_bucket
+amenities,TMC:cid_58:tabcd_1:Class,6,6,0.00300000,0.99700000,1,"""Point""",6-20
+amenities,TMC:cid_58:tabcd_1:LCLversion,6,6,0.00300000,0.99700000,1,"""9.00""",6-20
+amenities,TMC:cid_58:tabcd_1:LocationCode,6,6,0.00300000,0.99700000,6,"""57101"" | ""57097"" | ""57095"" | ""57089"" | ""57088""",6-20
+amenities,access,127,127,0.06350000,0.93650000,6,"""customers"" | ""yes"" | ""private"" | ""no"" | ""destination""",>100
+amenities,addr:city,395,395,0.19750000,0.80250000,3,"""Dresden"" | ""Radebeul"" | ""Dresden-Tolkewitz""",>100
+amenities,addr:country,292,292,0.14600000,0.85400000,1,"""DE""",>100
+amenities,addr:floor,8,8,0.00400000,0.99600000,1,"""0""",6-20
+amenities,addr:housename,3,3,0.00150000,0.99850000,3,"""MENS"" | ""BIOM"" | ""Haus C""",2-5
+amenities,addr:housenumber,400,400,0.20000000,0.80000000,142,"""13"" | ""312"" | ""280"" | ""26"" | ""19""",>100
+amenities,addr:postcode,392,392,0.19600000,0.80400000,30,"""01139"" | ""01156"" | ""01257"" | ""01109"" | ""01069""",>100
+amenities,addr:street,405,405,0.20250000,0.79750000,228,"""Werftstraße"" | ""Kesselsdorfer Straße"" | ""Dohnaer Straße"" | ""Waldhofstraße"" | ""Strehlener Straße""",>100
+amenities,addr:suburb,7,7,0.00350000,0.99650000,6,"""Malschendorf"" | ""Äussere Neustadt"" | ""Klotzsche"" | ""Cotta"" | ""Weißig""",6-20
+amenities,air_conditioning,17,17,0.00850000,0.99150000,2,"""no"" | ""yes""",6-20
+amenities,alt_name,17,17,0.00850000,0.99150000,17,"""Glücksgriff"" | ""Groovestation"" | ""Match"" | ""Terasse am Bischofsplatz"" | ""ESG Dresden""",6-20
+amenities,amenity,2000,2000,1.00000000,0.00000000,66,"""fuel"" | ""restaurant"" | ""post_box"" | ""ferry_terminal"" | ""vending_machine""",>100
+amenities,architect:wikidata,1,1,0.00050000,0.99950000,1,"""Q76734""",1
+amenities,armrest,92,92,0.04600000,0.95400000,2,"""no"" | ""yes""",21-100
+amenities,artist_name,1,1,0.00050000,0.99950000,1,"""Rolf Roeder""",1
+amenities,artwork_type,2,2,0.00100000,0.99900000,1,"""statue""",2-5
+amenities,atm,37,37,0.01850000,0.98150000,2,"""yes"" | ""no""",21-100
+amenities,baby_feeding,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,backrest,425,425,0.21250000,0.78750000,2,"""yes"" | ""no""",>100
+amenities,bakehouse,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,bar,3,3,0.00150000,0.99850000,2,"""yes"" | ""no""",2-5
+amenities,barrier,3,3,0.00150000,0.99850000,2,"""gate"" | ""lift_gate""",2-5
+amenities,bench,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,bic,8,8,0.00400000,0.99600000,1,"""OSDDDE81XXX""",6-20
+amenities,bicycle,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,bicycle:repair,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,bicycle_parking,56,56,0.02800000,0.97200000,5,"""wall_loops"" | ""stands"" | ""wall_loops;stands"" | ""informal"" | ""rack""",21-100
+amenities,biergarten,6,6,0.00300000,0.99700000,1,"""yes""",6-20
+amenities,bin,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+amenities,bird,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,bottle,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,branch,8,8,0.00400000,0.99600000,8,"""Dresden Kleinpestitz"" | ""Diba"" | ""Dresden Plauen"" | ""Dresden Zschertnitz"" | ""107""",6-20
+amenities,brand,195,195,0.09750000,0.90250000,43,"""Aral"" | ""Deutsche Post"" | ""Greenline"" | ""Esso"" | ""Ostsächsische Sparkasse Dresden""",>100
+amenities,brand:short,1,1,0.00050000,0.99950000,1,"""UCI""",1
+amenities,brand:wikidata,97,97,0.04850000,0.95150000,35,"""Q565734"" | ""Q867662"" | ""Q2036125"" | ""Q521922"" | ""Q154037""",21-100
+amenities,brand:wikipedia,12,12,0.00600000,0.99400000,7,"""en:Aral AG"" | ""en:Commerzbank"" | ""en:Deutsche Bank"" | ""en:McDonald's"" | ""de:Packstation""",6-20
+amenities,brewery,24,24,0.01200000,0.98800000,16,"""Radeberger"" | ""yes;various"" | ""Feldschlösschen"" | ""Kozel;Feldschlösschen"" | ""yes""",21-100
+amenities,cafe,2,2,0.00100000,0.99900000,2,"""yes"" | ""board_game""",2-5
+amenities,capacity,86,86,0.04300000,0.95700000,41,"""200"" | ""~50"" | ""4"" | ""255"" | ""30""",21-100
+amenities,capacity:disabled,2,2,0.00100000,0.99900000,2,"""unknown"" | ""yes""",2-5
+amenities,cargo,2,2,0.00100000,0.99900000,1,"""passengers;bicycle""",2-5
+amenities,cash_in,19,19,0.00950000,0.99050000,2,"""yes"" | ""no""",6-20
+amenities,cat,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,centralkey,1,1,0.00050000,0.99950000,1,"""eurokey""",1
+amenities,changing_table,33,33,0.01650000,0.98350000,2,"""yes"" | ""no""",21-100
+amenities,changing_table:location,8,8,0.00400000,0.99600000,4,"""dedicated_room"" | ""wheelchair_toilet"" | ""room"" | ""female_toilet""",6-20
+amenities,charge,2,2,0.00100000,0.99900000,2,"""0.50 EUR"" | ""0.5""",2-5
+amenities,check_date,702,702,0.35100000,0.64900000,388,"""2026-01-24"" | ""2026-10-31"" | ""2026-01-18"" | ""2026-08-20"" | ""2026-10-09""",>100
+amenities,check_date:capacity,17,17,0.00850000,0.99150000,15,"""2025-03-24"" | ""2023-06-30"" | ""2026-03-24"" | ""2022-08-14"" | ""2022-10-03""",6-20
+amenities,check_date:collection_times,122,122,0.06100000,0.93900000,104,"""2026-10-31"" | ""2024-12-27"" | ""2026-08-01"" | ""2026-01-18"" | ""2026-11-25""",>100
+amenities,check_date:diet:gluten_free,4,4,0.00200000,0.99800000,4,"""2026-05-15"" | ""2025-12-22"" | ""2026-05-25"" | ""2026-07-13""",2-5
+amenities,check_date:diet:halal,1,1,0.00050000,0.99950000,1,"""2026-05-25""",1
+amenities,check_date:diet:kosher,1,1,0.00050000,0.99950000,1,"""2026-05-25""",1
+amenities,check_date:diet:vegan,4,4,0.00200000,0.99800000,4,"""2026-02-17"" | ""2025-03-01"" | ""2024-10-31"" | ""2026-10-15""",2-5
+amenities,check_date:diet:vegetarian,8,8,0.00400000,0.99600000,7,"""2026-10-19"" | ""2025-03-01"" | ""2022-01-03"" | ""2026-10-09"" | ""2025-12-10""",6-20
+amenities,check_date:fee,1,1,0.00050000,0.99950000,1,"""2026-04-24""",1
+amenities,check_date:opening_hours,230,230,0.11500000,0.88500000,164,"""2026-05-20"" | ""2024-08-04"" | ""2026-10-09"" | ""2025-04-11"" | ""2025-11-04""",>100
+amenities,check_date:recycling,132,132,0.06600000,0.93400000,121,"""2026-08-09"" | ""2025-01-09"" | ""2022-05-22"" | ""2026-02-16"" | ""2025-01-08""",>100
+amenities,check_date:smoking,5,5,0.00250000,0.99750000,5,"""2026-10-18"" | ""2025-07-26"" | ""2026-08-25"" | ""2026-11-12"" | ""2026-10-03""",2-5
+amenities,check_date:toilets:wheelchair,1,1,0.00050000,0.99950000,1,"""2025-03-30""",1
+amenities,check_date:wheelchair,1,1,0.00050000,0.99950000,1,"""2024-03-29""",1
+amenities,club,1,1,0.00050000,0.99950000,1,"""bicycle""",1
+amenities,cocktails,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,cold_water,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,collection_times,203,203,0.10150000,0.89850000,94,"""Mo-Fr 16:15; Sa 10:00"" | ""Mo-Fr 16:30; Sa 11:30"" | ""Mo-Fr 15:30, Sa 11:00"" | ""Mo-Fr 16:15; Sa 11:15"" | ""Mo-Fr 16:30; Sa 11:00""",>100
+amenities,colour,140,140,0.07000000,0.93000000,9,"""#e2a300"" | ""yellow"" | ""#e4003a"" | ""brown"" | ""grey""",>100
+amenities,comment,1,1,0.00050000,0.99950000,1,"""Gehört zu Nummer 12, Haus C, i.d.R. als 12c angegeben""",1
+amenities,community_centre:for,1,1,0.00050000,0.99950000,1,"""lgbtq""",1
+amenities,compacting,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,compressed_air,10,10,0.00500000,0.99500000,1,"""yes""",6-20
+amenities,contact:city,1,1,0.00050000,0.99950000,1,"""Dresden""",1
+amenities,contact:email,54,54,0.02700000,0.97300000,52,"""restaurant-bar@villa-marie.com"" | ""info@koernergarten.de"" | ""info@wohnzimmer-dresden.de"" | ""info@lukas-apotheke-dd.de"" | ""restaurant@kitzo.de""",21-100
+amenities,contact:facebook,40,40,0.02000000,0.98000000,39,"""https://www.facebook.com/schnizz"" | ""https://www.facebook.com/p/Bottoms-Up-100054488529036/"" | ""https://www.facebook.com/Byblos-Libanesisches-Restaurant-111977763928493"" | ""https://www.facebook.com/boulevardtheater"" | ""https://www.facebook.com/Historisches-Fischhaus-Dresden-100859863339514/""",21-100
+amenities,contact:fax,27,27,0.01350000,0.98650000,27,"""+49 351 315414"" | ""+49 351 41736620"" | ""+49 351 4719935"" | ""+49 351 4727222"" | ""+49 351 45541229""",21-100
+amenities,contact:housenumber,1,1,0.00050000,0.99950000,1,"""83""",1
+amenities,contact:instagram,14,14,0.00700000,0.99300000,14,"""https://www.instagram.com/schnizz.de"" | ""https://www.instagram.com/boulevardtheater"" | ""https://www.instagram.com/villa_marie.dd/"" | ""kellerklub_gag18_ev"" | ""https://www.instagram.com/barholdadresden""",6-20
+amenities,contact:mastodon,1,1,0.00050000,0.99950000,1,"""@kinoimkasten@mastodon.social""",1
+amenities,contact:mobile,5,5,0.00250000,0.99750000,5,"""+49 163 1759983"" | ""+49 173 4783156"" | ""+49 176 31375963"" | ""+49 1578 8023108"" | ""+49 1577 1528787""",2-5
+amenities,contact:phone,75,75,0.03750000,0.96250000,74,"""+49 351 83715450"" | ""+49 351 899100"" | ""+49 351 315440"" | ""+49 351 2698040"" | ""+49 351 2683620""",21-100
+amenities,contact:postcode,1,1,0.00050000,0.99950000,1,"""01129""",1
+amenities,contact:street,1,1,0.00050000,0.99950000,1,"""Weinbergstraße""",1
+amenities,contact:twitter,4,4,0.00200000,0.99800000,4,"""https://twitter.com/GrooveStationDD"" | ""https://twitter.com/DowntownDresden"" | ""baerenzwinger"" | ""https://twitter.com/theaterkahn""",2-5
+amenities,contact:website,57,57,0.02850000,0.97150000,56,"""https://www.ais-auto-dresden.de/tankstelle.html"" | ""https://www.historisches-fischhaus.de"" | ""https://www.villa-marie.com/"" | ""https://konditorei-wippler.de/"" | ""https://www.koernergarten.de/""",21-100
+amenities,contact:whatsapp,2,2,0.00100000,0.99900000,2,"""+49 173 1924072"" | ""+49 172 6455062""",2-5
+amenities,contact:youtube,1,1,0.00050000,0.99950000,1,"""https://www.youtube.com/channel/UCWc8ywY0q0KvINOfCVD95lA""",1
+amenities,cover,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,covered,78,78,0.03900000,0.96100000,2,"""no"" | ""yes""",21-100
+amenities,craft,1,1,0.00050000,0.99950000,1,"""brewery""",1
+amenities,created_by,25,25,0.01250000,0.98750000,9,"""Potlatch 0.10f"" | ""Potlatch 0.7b"" | ""JOSM"" | ""Merkaartor 0.11"" | ""Potlatch 0.10a""",21-100
+amenities,cuisine,193,193,0.09650000,0.90350000,79,"""schnitzel"" | ""german"" | ""chinese"" | ""regional"" | ""lebanese""",>100
+amenities,currency:EUR,6,6,0.00300000,0.99700000,1,"""yes""",6-20
+amenities,currency:others,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,dance:style,1,1,0.00050000,0.99950000,1,"""salsa""",1
+amenities,date,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,delivery,22,22,0.01100000,0.98900000,2,"""yes"" | ""no""",21-100
+amenities,denomination,11,11,0.00550000,0.99450000,4,"""lutheran"" | ""protestant"" | ""new_apostolic"" | ""free_evangelical""",6-20
+amenities,description,37,37,0.01850000,0.98150000,34,"""Theater in Dresden mit einem Repertoire bestehend aus Komödie, Musical, Kabarett, Comedy und Konzerten. Privattheater."" | ""Hunde erlaubt"" | ""Mo-Sa 20-6 Uhr Sa 14 Uhr - Mo 6 Uhr"" | ""nur für Hotelgäste / for hotel guests only"" | ""Studentenclub""",21-100
+amenities,description:de,2,2,0.00100000,0.99900000,2,"""im Deutschen Hygiene-Museum"" | ""Obwohl Eva's Pizza mit offenem Ende geöffnet hat wird der vorbereitete Pizzateig für den Tag meist gegen 22 Uhr alle.""",2-5
+amenities,description:en,1,1,0.00050000,0.99950000,1,"""Although open end, Eva's Pizza usually runs out of prepared dough around 10pm.""",1
+amenities,description:payment,2,2,0.00100000,0.99900000,2,"""Kartenzahlung ab 15€"" | ""www.dresden.de/e-parkschein""",2-5
+amenities,description:payment:en,1,1,0.00050000,0.99950000,1,"""card payment beginning from 15€""",1
+amenities,diet:alcohol_free,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,diet:gluten_free,13,13,0.00650000,0.99350000,3,"""yes"" | ""no"" | ""limited""",6-20
+amenities,diet:halal,11,11,0.00550000,0.99450000,2,"""no"" | ""yes""",6-20
+amenities,diet:healthy,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,diet:kosher,14,14,0.00700000,0.99300000,1,"""no""",6-20
+amenities,diet:meat,2,2,0.00100000,0.99900000,2,"""yes"" | ""only""",2-5
+amenities,diet:non-vegetarian,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,diet:vegan,111,111,0.05550000,0.94450000,4,"""no"" | ""limited"" | ""yes"" | ""on_demand""",>100
+amenities,diet:vegetarian,185,185,0.09250000,0.90750000,3,"""yes"" | ""no"" | ""limited""",>100
+amenities,direction,1,1,0.00050000,0.99950000,1,"""180""",1
+amenities,disease:anxiety_disorder,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,disease:depression,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,dispensing,27,27,0.01350000,0.98650000,1,"""yes""",21-100
+amenities,display,1,1,0.00050000,0.99950000,1,"""analog""",1
+amenities,disused,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,disused:addr:housenumber,1,1,0.00050000,0.99950000,1,"""38""",1
+amenities,disused:amenity,1,1,0.00050000,0.99950000,1,"""bar""",1
+amenities,dog,3,3,0.00150000,0.99850000,2,"""yes"" | ""no""",2-5
+amenities,drink:absinthe,1,1,0.00050000,0.99950000,1,"""served""",1
+amenities,drink:ayran,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,drink:beer,15,15,0.00750000,0.99250000,4,"""served"" | ""yes"" | ""bottled"" | ""no""",6-20
+amenities,drink:cider,2,2,0.00100000,0.99900000,1,"""served""",2-5
+amenities,drink:cidre,1,1,0.00050000,0.99950000,1,"""served""",1
+amenities,drink:club-mate,6,6,0.00300000,0.99700000,3,"""yes"" | ""served"" | ""bottled""",6-20
+amenities,drink:club-mate_cola,1,1,0.00050000,0.99950000,1,"""bottled""",1
+amenities,drink:cocktail,12,12,0.00600000,0.99400000,2,"""served"" | ""yes""",6-20
+amenities,drink:coffee,13,13,0.00650000,0.99350000,2,"""yes"" | ""served""",6-20
+amenities,drink:cognac,2,2,0.00100000,0.99900000,1,"""served""",2-5
+amenities,drink:daiquiri,2,2,0.00100000,0.99900000,1,"""served""",2-5
+amenities,drink:fritz-kola,2,2,0.00100000,0.99900000,2,"""served"" | ""bottled""",2-5
+amenities,drink:fritz-limo,1,1,0.00050000,0.99950000,1,"""bottled""",1
+amenities,drink:fritz-mischmasch,1,1,0.00050000,0.99950000,1,"""bottled""",1
+amenities,drink:fritz-spritz,1,1,0.00050000,0.99950000,1,"""bottled""",1
+amenities,drink:gin,3,3,0.00150000,0.99850000,1,"""served""",2-5
+amenities,drink:grappa,1,1,0.00050000,0.99950000,1,"""served""",1
+amenities,drink:hot_chocolate,6,6,0.00300000,0.99700000,2,"""yes"" | ""served""",6-20
+amenities,drink:iced_tea,1,1,0.00050000,0.99950000,1,"""served""",1
+amenities,drink:juice,7,7,0.00350000,0.99650000,2,"""yes"" | ""served""",6-20
+amenities,drink:kolle-mate,2,2,0.00100000,0.99900000,1,"""served""",2-5
+amenities,drink:kolle-zotrine,1,1,0.00050000,0.99950000,1,"""served""",1
+amenities,drink:kombucha,1,1,0.00050000,0.99950000,1,"""served""",1
+amenities,drink:lassi,2,2,0.00100000,0.99900000,1,"""served""",2-5
+amenities,drink:lemonade,5,5,0.00250000,0.99750000,1,"""served""",2-5
+amenities,drink:lemonaid,1,1,0.00050000,0.99950000,1,"""served""",1
+amenities,drink:liqueur,2,2,0.00100000,0.99900000,1,"""served""",2-5
+amenities,drink:liquor,2,2,0.00100000,0.99900000,2,"""served"" | ""yes""",2-5
+amenities,drink:long_drink,8,8,0.00400000,0.99600000,2,"""served"" | ""yes""",6-20
+amenities,drink:margarita,2,2,0.00100000,0.99900000,1,"""served""",2-5
+amenities,drink:milkshake,3,3,0.00150000,0.99850000,2,"""yes"" | ""served""",2-5
+amenities,drink:mio_mio_mate,1,1,0.00050000,0.99950000,1,"""bottled""",1
+amenities,drink:mocktail,7,7,0.00350000,0.99650000,2,"""served"" | ""yes""",6-20
+amenities,drink:rum,5,5,0.00250000,0.99750000,1,"""served""",2-5
+amenities,drink:sake,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,drink:soft_drink,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,drink:soy_milk,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,drink:sparkling_wine,1,1,0.00050000,0.99950000,1,"""bottled""",1
+amenities,drink:tea,6,6,0.00300000,0.99700000,1,"""served""",6-20
+amenities,drink:tequila,3,3,0.00150000,0.99850000,1,"""served""",2-5
+amenities,drink:vermouth,1,1,0.00050000,0.99950000,1,"""served""",1
+amenities,drink:vita_cola,3,3,0.00150000,0.99850000,2,"""served"" | ""yes""",2-5
+amenities,drink:vita_limo,1,1,0.00050000,0.99950000,1,"""served""",1
+amenities,drink:vodka,5,5,0.00250000,0.99750000,1,"""served""",2-5
+amenities,drink:voelkel_biozisch,1,1,0.00050000,0.99950000,1,"""served""",1
+amenities,drink:water,1,1,0.00050000,0.99950000,1,"""bottled""",1
+amenities,drink:whisky,8,8,0.00400000,0.99600000,1,"""served""",6-20
+amenities,drink:wine,12,12,0.00600000,0.99400000,2,"""yes"" | ""served""",6-20
+amenities,drinking_water,4,4,0.00200000,0.99800000,2,"""no"" | ""yes""",2-5
+amenities,drinking_water:legal,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,drinking_water:refill,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+amenities,drinking_water:refill:network,2,2,0.00100000,0.99900000,2,"""Refill Dresden"" | ""Refill Deutschland""",2-5
+amenities,drive_in,2,2,0.00100000,0.99900000,1,"""no""",2-5
+amenities,drive_through,35,35,0.01750000,0.98250000,1,"""no""",21-100
+amenities,e-cigarette,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,education,2,2,0.00100000,0.99900000,2,"""kindergarten"" | ""dancing_school""",2-5
+amenities,email,70,70,0.03500000,0.96500000,65,"""post@fantankstelle.de"" | ""info@waldmax.de"" | ""karten@boulevardtheater.de"" | ""weixdorf@bibo-dresden.de"" | ""vorstand@gag18.de""",21-100
+amenities,emergency,1,1,0.00050000,0.99950000,1,"""fire_hydrant""",1
+amenities,entrance,18,18,0.00900000,0.99100000,2,"""main"" | ""yes""",6-20
+amenities,exterior_seating,4,4,0.00200000,0.99800000,1,"""yes""",2-5
+amenities,faces,1,1,0.00050000,0.99950000,1,"""1""",1
+amenities,fast_food,3,3,0.00150000,0.99850000,1,"""cafeteria""",2-5
+amenities,fax,17,17,0.00850000,0.99150000,17,"""+49 351 4716647"" | ""+49 351 8119923"" | ""+49 351 2683620"" | ""+49 351 8026503"" | ""+49 351 2633642""",6-20
+amenities,fee,58,58,0.02900000,0.97100000,2,"""no"" | ""yes""",21-100
+amenities,female,6,6,0.00300000,0.99700000,1,"""yes""",6-20
+amenities,ferry,4,4,0.00200000,0.99800000,1,"""yes""",2-5
+amenities,fireplace,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,fixme,1,1,0.00050000,0.99950000,1,"""Existiert das noch? Website löst nicht mehr auf""",1
+amenities,food,4,4,0.00200000,0.99800000,2,"""yes"" | ""no""",2-5
+amenities,foot,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+amenities,fountain,1,1,0.00050000,0.99950000,1,"""kugel""",1
+amenities,fuel:1_50,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,fuel:GTL_diesel,4,4,0.00200000,0.99800000,2,"""yes"" | ""no""",2-5
+amenities,fuel:HGV_diesel,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+amenities,fuel:adblue,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+amenities,fuel:biodiesel,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,fuel:diesel,10,10,0.00500000,0.99500000,1,"""yes""",6-20
+amenities,fuel:e10,8,8,0.00400000,0.99600000,1,"""yes""",6-20
+amenities,fuel:lpg,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+amenities,fuel:octane_100,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+amenities,fuel:octane_102,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,fuel:octane_95,9,9,0.00450000,0.99550000,1,"""yes""",6-20
+amenities,fuel:octane_98,5,5,0.00250000,0.99750000,1,"""yes""",2-5
+amenities,garage,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,genre,1,1,0.00050000,0.99950000,1,"""varieté""",1
+amenities,handwashing:soap,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,happy_hours,1,1,0.00050000,0.99950000,1,"""Mo-Su 19:00-20:30""",1
+amenities,health_facility:type,2,2,0.00100000,0.99900000,1,"""office""",2-5
+amenities,health_specialty:traditional_chinese_medicine,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,healthcare,101,101,0.05050000,0.94950000,6,"""pharmacy"" | ""doctor"" | ""dentist"" | ""centre"" | ""clinic""",>100
+amenities,healthcare:speciality,14,14,0.00700000,0.99300000,8,"""general"" | ""internal;cardiology;diabetology"" | ""dermatology;allergology"" | ""internal"" | ""podiatry""",6-20
+amenities,hearing_loop,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,height,2,2,0.00100000,0.99900000,2,"""4"" | ""3.6""",2-5
+amenities,hide,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,highchair,16,16,0.00800000,0.99200000,2,"""yes"" | ""2""",6-20
+amenities,historic,3,3,0.00150000,0.99850000,2,"""memorial"" | ""yes""",2-5
+amenities,horse,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,hot_water,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,image,13,13,0.00650000,0.99350000,13,"""https://de.wikipedia.org/wiki/Boulevardtheater_Dresden#/media/Datei:Boulevardtheater_Dresden,_Aussenansicht;https://_Foto_Robert_Jentzsch.jpg"" | ""File:Marie-Gey-Brunnen.jpg"" | ""File:Dresden_2012-05-22-6551.jpg"" | ""https://commons.wikimedia.org/wiki/File:B%C3%A4renzwinger_Dresden_Eingang.JPG"" | ""https://commons.wikimedia.org/wiki/File:Brunnen_buergerwiese.JPG""",6-20
+amenities,image:menu,1,1,0.00050000,0.99950000,1,"""61c6603a-25f0-423b-b8d1-486ae902b569""",1
+amenities,image:menu:0,1,1,0.00050000,0.99950000,1,"""03f55d44-c3f2-4056-8a14-69ff0aa1b241""",1
+amenities,image:menu:1,1,1,0.00050000,0.99950000,1,"""bf69bc63-d8f3-4b29-805f-21a7093e8c9b""",1
+amenities,image:menu:10,1,1,0.00050000,0.99950000,1,"""08ca2fdd-3ce4-4154-a6eb-daf2d9042efd""",1
+amenities,image:menu:11,1,1,0.00050000,0.99950000,1,"""e31b07de-3b9a-4aac-aa72-ca37a5e0eaa9""",1
+amenities,image:menu:12,1,1,0.00050000,0.99950000,1,"""08a0db06-60cb-42ff-b289-fa9733ee2e93""",1
+amenities,image:menu:13,1,1,0.00050000,0.99950000,1,"""958fb3f7-df97-46c2-bf48-b2b219c4ee7e""",1
+amenities,image:menu:14,1,1,0.00050000,0.99950000,1,"""c64eed89-776d-4f24-8978-e1de250ff6b8""",1
+amenities,image:menu:2,1,1,0.00050000,0.99950000,1,"""f47fb324-4aa5-49d4-8fe3-d0de1ba84358""",1
+amenities,image:menu:3,1,1,0.00050000,0.99950000,1,"""c994cb39-ca73-4f84-9b68-47b61760aa21""",1
+amenities,image:menu:4,1,1,0.00050000,0.99950000,1,"""5485d06c-8ff4-4e5d-84c5-51b2089ae0b6""",1
+amenities,image:menu:5,1,1,0.00050000,0.99950000,1,"""bdb54af1-fb8a-4c25-b0df-41510c4c3cdd""",1
+amenities,image:menu:6,1,1,0.00050000,0.99950000,1,"""779aa674-512f-4bb5-bc8e-c6914ab85b22""",1
+amenities,image:menu:7,1,1,0.00050000,0.99950000,1,"""c69f4460-2bd0-44ad-b403-7118fb405b0a""",1
+amenities,image:menu:8,1,1,0.00050000,0.99950000,1,"""63fe5567-ee43-4856-8558-723ec167c79c""",1
+amenities,image:menu:9,1,1,0.00050000,0.99950000,1,"""e9f87723-1386-40ee-93b3-61d2cfaeb4d3""",1
+amenities,indoor,39,39,0.01950000,0.98050000,2,"""yes"" | ""no""",21-100
+amenities,indoor_seating,215,215,0.10750000,0.89250000,2,"""yes"" | ""no""",>100
+amenities,instagram,1,1,0.00050000,0.99950000,1,"""https://www.instagram.com/club11dd""",1
+amenities,internet_access,54,54,0.02700000,0.97300000,3,"""wlan"" | ""no"" | ""yes""",21-100
+amenities,internet_access:access,4,4,0.00200000,0.99800000,1,"""customers""",2-5
+amenities,internet_access:description,1,1,0.00050000,0.99950000,1,"""1h lang nutzbar""",1
+amenities,internet_access:fee,20,20,0.01000000,0.99000000,2,"""customers"" | ""no""",6-20
+amenities,internet_access:operator,3,3,0.00150000,0.99850000,2,"""vodafone"" | ""T-Mobile""",2-5
+amenities,internet_access:ssid,3,3,0.00150000,0.99850000,2,"""gast_waldmax"" | ""Dresden""",2-5
+amenities,is_in,1,1,0.00050000,0.99950000,1,"""Dresden,Dresden,Dresden,Sachsen,Bundesrepublik Deutschland,Europe""",1
+amenities,kids_area,6,6,0.00300000,0.99700000,2,"""yes"" | ""no""",6-20
+amenities,kids_area:fee,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,kids_area:indoor,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+amenities,kids_area:outdoor,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,kids_area:supervised,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,ladder,7,7,0.00350000,0.99650000,1,"""yes""",6-20
+amenities,last_checked,1,1,0.00050000,0.99950000,1,"""2021-04-08""",1
+amenities,lastcheck,1,1,0.00050000,0.99950000,1,"""2016""",1
+amenities,layer,68,68,0.03400000,0.96600000,4,"""3"" | ""-1"" | ""2"" | ""1""",21-100
+amenities,level,95,95,0.04750000,0.95250000,10,"""0"" | ""1"" | ""-1"" | ""0;1"" | ""-2;-1""",21-100
+amenities,lgbtq,4,4,0.00200000,0.99800000,2,"""welcome"" | ""primary""",2-5
+amenities,license_classes,1,1,0.00050000,0.99950000,1,"""A;A1;A2;AM;B;BE;C;CE;D;DE""",1
+amenities,lit,8,8,0.00400000,0.99600000,3,"""yes"" | ""24/7"" | ""no""",6-20
+amenities,location,132,132,0.06600000,0.93400000,3,"""overground"" | ""outdoor"" | ""underground""",>100
+amenities,lockable,6,6,0.00300000,0.99700000,1,"""no""",6-20
+amenities,male,6,6,0.00300000,0.99700000,1,"""yes""",6-20
+amenities,man_made,1,1,0.00050000,0.99950000,1,"""water_tap""",1
+amenities,mapillary,15,15,0.00750000,0.99250000,15,"""https://www.mapillary.com/app/?pKey=1063041277648336"" | ""452582529123483"" | ""3965344686887193"" | ""2976709495973841"" | ""4589589224400945""",6-20
+amenities,material,251,251,0.12550000,0.87450000,5,"""wood"" | ""metal"" | ""stone"" | ""concrete"" | ""plastic""",>100
+amenities,maxheight,27,27,0.01350000,0.98650000,8,"""2.1"" | ""2"" | ""1.9"" | ""2.2"" | ""1.95""",21-100
+amenities,maxheight:signed,2,2,0.00100000,0.99900000,1,"""no""",2-5
+amenities,maxspeed,1,1,0.00050000,0.99950000,1,"""10""",1
+amenities,medical_system:western,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+amenities,memorial,1,1,0.00050000,0.99950000,1,"""statue""",1
+amenities,microbrewery,8,8,0.00400000,0.99600000,2,"""no"" | ""yes""",6-20
+amenities,min_age,8,8,0.00400000,0.99600000,2,"""18"" | ""0""",6-20
+amenities,mobile,2,2,0.00100000,0.99900000,2,"""+4915906837408"" | ""+49 174 3057883""",2-5
+amenities,motorcycle,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,movable,11,11,0.00550000,0.99450000,1,"""no""",6-20
+amenities,name,713,713,0.35650000,0.64350000,618,"""Aral"" | ""Schnizz"" | ""Blasewitz"" | ""Gorbitz"" | ""Laubegast""",>100
+amenities,name:de,1,1,0.00050000,0.99950000,1,"""Tickende Pfanne""",1
+amenities,name:en,1,1,0.00050000,0.99950000,1,"""Taiwanese Tapas""",1
+amenities,network,68,68,0.03400000,0.96600000,4,"""Sparkassen-Finanzgruppe"" | ""Cash Group"" | ""Verkehrsverbund Oberelbe"" | ""DVB""",21-100
+amenities,network:short,43,43,0.02150000,0.97850000,1,"""VVO""",21-100
+amenities,network:wikidata,43,43,0.02150000,0.97850000,1,"""Q1426445""",21-100
+amenities,network:wikipedia,43,43,0.02150000,0.97850000,1,"""de:Verkehrsverbund Oberelbe""",21-100
+amenities,noexit,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+amenities,not:name,2,2,0.00100000,0.99900000,2,"""Boulevard Theater;Boulevard-Theater"" | ""Arrbril Kebab Haus;Arbil Kebab Haus;Arbril Kebab Haus""",2-5
+amenities,note,23,23,0.01150000,0.98850000,20,"""glutenfreies, unpaniertes Schnitzel möglich."" | ""zwei getrennte Nodes für das selbe Geschäft erstellt aufgrund der aktuellen Empfehlung im Wiki, da Cafe- und Bäckereibereich gleichberechtigt auftreten"" | ""Opening Hours depends on weather and season --> see website"" | ""Rückenlehne ist morsch und abgebrochen"" | ""Diese Schreibweise der Straße steht so am Briefkasten dran.""",21-100
+amenities,office,2,2,0.00100000,0.99900000,2,"""physician"" | ""psychologist""",2-5
+amenities,official_name,5,5,0.00250000,0.99750000,5,"""Boulevardtheater Dresden"" | ""Budget Rent a Car"" | ""Starbucks Coffee"" | ""\""13 Pfaffen\"" - Keller- & Gartenwirtschaft"" | ""Aslan Kebab- und Grillhaus""",2-5
+amenities,old:contact:email,1,1,0.00050000,0.99950000,1,"""info@kereta-dresden.de""",1
+amenities,old_name,23,23,0.01150000,0.98850000,23,"""Sofra Kebap"" | ""Alnamrud"" | ""Mensa Klinikum"" | ""Old Beams"" | ""Kim Long""",21-100
+amenities,openGeoDB:auto_update,1,1,0.00050000,0.99950000,1,"""population,is_in""",1
+amenities,openGeoDB:community_identification_number,1,1,0.00050000,0.99950000,1,"""14262000""",1
+amenities,openGeoDB:is_in,1,1,0.00050000,0.99950000,1,"""Dresden,Dresden,Dresden,Sachsen,Bundesrepublik Deutschland,Europe""",1
+amenities,openGeoDB:is_in_loc_id,1,1,0.00050000,0.99950000,1,"""15827""",1
+amenities,openGeoDB:layer,1,1,0.00050000,0.99950000,1,"""8""",1
+amenities,openGeoDB:license_plate_code,1,1,0.00050000,0.99950000,1,"""DD""",1
+amenities,openGeoDB:loc_id,1,1,0.00050000,0.99950000,1,"""27384""",1
+amenities,openGeoDB:name,1,1,0.00050000,0.99950000,1,"""Gorbitz""",1
+amenities,openGeoDB:postal_codes,1,1,0.00050000,0.99950000,1,"""01067,01069,01097,01099,01109,01127,01129,01139,01157,01159,01169,01187,01189,01217,01219,01237,01239,01257,01259,01277,01279,01307,01309,01324,01326,01108,01156,01328,01462,01465,01478""",1
+amenities,openGeoDB:sort_name,1,1,0.00050000,0.99950000,1,"""GORBITZ""",1
+amenities,openGeoDB:version,1,1,0.00050000,0.99950000,1,"""0.2.6.11 / 2007-12-04 / http://fa-technik.adfc.de/code/opengeodb/dump/""",1
+amenities,opengeodb:lat,1,1,0.00050000,0.99950000,1,"""51.0451872""",1
+amenities,opengeodb:lon,1,1,0.00050000,0.99950000,1,"""13.6716703""",1
+amenities,opening_date,2,2,0.00100000,0.99900000,1,"""2026-03-31""",2-5
+amenities,opening_hours,562,562,0.28100000,0.71900000,476,"""24/7"" | ""Mo-Su 11:00-23:00"" | ""Mo-Fr 04:00-22:00; Sa 05:00-22:00; Su 06:00-22:00"" | ""Mo-Su 11:00+"" | ""Mo-Su 11:00-15:30,17:00-21:00""",>100
+amenities,opening_hours:atm,2,2,0.00100000,0.99900000,1,"""24/7""",2-5
+amenities,opening_hours:bar,1,1,0.00050000,0.99950000,1,"""Mo-Fr 15:30-22:00; PH off""",1
+amenities,opening_hours:breakfast,1,1,0.00050000,0.99950000,1,"""08:00-12:00""",1
+amenities,opening_hours:kitchen,6,6,0.00300000,0.99700000,6,"""18:00-22:30; Fr,Sa 18:00-23:30"" | ""17:00-22:00"" | ""Mo-Fr 17:00-21:00; PH off"" | ""Tu-Sa 12:00-21:30"" | ""Mo-Fr 12:00-15:00, 17:00-21:00; Sa 17:00-21:00; Su, PH 12:00-21:00""",6-20
+amenities,opening_hours:mcdrive,1,1,0.00050000,0.99950000,1,"""24/7""",1
+amenities,opening_hours:note,1,1,0.00050000,0.99950000,1,"""in den vorlesungsfreien Zeiten tw. eingeschränkt""",1
+amenities,opening_hours:signed,23,23,0.01150000,0.98850000,1,"""no""",21-100
+amenities,opening_hours:url,1,1,0.00050000,0.99950000,1,"""https://www.rad-i-o.org/oeffnungszeiten/""",1
+amenities,operator,490,490,0.24500000,0.75500000,143,"""Uwe Anders"" | ""Deutsche Post"" | ""DVB AG"" | ""Sprint"" | ""Fleischerei Ernst Schulze""",>100
+amenities,operator:short,1,1,0.00050000,0.99950000,1,"""DVB""",1
+amenities,operator:type,18,18,0.00900000,0.99100000,3,"""public"" | ""private"" | ""ngo""",6-20
+amenities,operator:wikidata,213,213,0.10650000,0.89350000,13,"""Q157645"" | ""Q2036125"" | ""Q66048"" | ""Q645708"" | ""Q489815""",>100
+amenities,operator:wikipedia,62,62,0.03100000,0.96900000,4,"""de:Deutsche Post AG"" | ""en:Deutsche Bank"" | ""de:DHL"" | ""de:TeilAuto""",21-100
+amenities,organic,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+amenities,outdoor_seating,237,237,0.11850000,0.88150000,8,"""yes"" | ""patio"" | ""terrace"" | ""balcony"" | ""no""",>100
+amenities,owner,2,2,0.00100000,0.99900000,2,"""Jörg Ruddies"" | ""Annett Oefler""",2-5
+amenities,panoramax,2,2,0.00100000,0.99900000,2,"""68ea3faa-621b-448c-b703-53ed2295cbeb"" | ""b8a0f220-0634-4b01-a131-f0a3e61f61ad""",2-5
+amenities,panoramax:0,1,1,0.00050000,0.99950000,1,"""c4407c40-0ed4-4dda-a1b8-fdb168ca00e3""",1
+amenities,panoramax:1,1,1,0.00050000,0.99950000,1,"""a6987185-a982-4a7b-a4ea-13479fd584a7""",1
+amenities,panoramax:2,1,1,0.00050000,0.99950000,1,"""30ed134c-feed-4aef-996c-172107fd8afc""",1
+amenities,parcel_locker:type,1,1,0.00050000,0.99950000,1,"""cabinet""",1
+amenities,parcel_mail_in,5,5,0.00250000,0.99750000,1,"""yes""",2-5
+amenities,parcel_pickup,4,4,0.00200000,0.99800000,1,"""yes""",2-5
+amenities,park_ride,4,4,0.00200000,0.99800000,2,"""yes"" | ""no""",2-5
+amenities,parking,98,98,0.04900000,0.95100000,4,"""multi-storey"" | ""underground"" | ""surface"" | ""street_side""",21-100
+amenities,pastry_shop,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,payment,6,6,0.00300000,0.99700000,1,"""none""",6-20
+amenities,payment:account_cards,10,10,0.00500000,0.99500000,2,"""yes"" | ""no""",6-20
+amenities,payment:american_express,3,3,0.00150000,0.99850000,2,"""yes"" | ""no""",2-5
+amenities,payment:app,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+amenities,payment:apple_pay,6,6,0.00300000,0.99700000,1,"""yes""",6-20
+amenities,payment:bank_transfer,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,payment:cards,8,8,0.00400000,0.99600000,2,"""yes"" | ""no""",6-20
+amenities,payment:cash,52,52,0.02600000,0.97400000,3,"""yes"" | ""Nur Bargeld akzeptiert."" | ""no""",21-100
+amenities,payment:coins,58,58,0.02900000,0.97100000,1,"""yes""",21-100
+amenities,payment:coins:denominations,2,2,0.00100000,0.99900000,1,"""0.05 EUR;0.10 EUR;0.20 EUR;0.50 EUR;1 EUR;2 EUR""",2-5
+amenities,payment:contactless,21,21,0.01050000,0.98950000,1,"""yes""",21-100
+amenities,payment:credit_cards,72,72,0.03600000,0.96400000,2,"""yes"" | ""no""",21-100
+amenities,payment:cryptocurrencies,2,2,0.00100000,0.99900000,1,"""no""",2-5
+amenities,payment:debit_cards,67,67,0.03350000,0.96650000,2,"""yes"" | ""no""",21-100
+amenities,payment:diners_club,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,payment:discover_card,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,payment:dkv,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,payment:electronic_purses,31,31,0.01550000,0.98450000,2,"""yes"" | ""no""",21-100
+amenities,payment:ep_geldkarte,3,3,0.00150000,0.99850000,2,"""no"" | ""yes""",2-5
+amenities,payment:girocard,40,40,0.02000000,0.98000000,2,"""yes"" | ""no""",21-100
+amenities,payment:girocard:min_payment,1,1,0.00050000,0.99950000,1,"""20""",1
+amenities,payment:girocard_contactless,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+amenities,payment:google_pay,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+amenities,payment:maestro,12,12,0.00600000,0.99400000,1,"""yes""",6-20
+amenities,payment:mastercard,18,18,0.00900000,0.99100000,1,"""yes""",6-20
+amenities,payment:mastercard_contactless,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+amenities,payment:none,7,7,0.00350000,0.99650000,1,"""yes""",6-20
+amenities,payment:notes,52,52,0.02600000,0.97400000,2,"""yes"" | ""no""",21-100
+amenities,payment:paypal,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,payment:prepaid_ticket,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,payment:qr_code,3,3,0.00150000,0.99850000,1,"""no""",2-5
+amenities,payment:sodexo,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,payment:v_pay,6,6,0.00300000,0.99700000,1,"""yes""",6-20
+amenities,payment:v_pay_contactless,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,payment:visa,15,15,0.00750000,0.99250000,1,"""yes""",6-20
+amenities,payment:visa_contactless,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+amenities,payment:visa_debit,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,phone,249,249,0.12450000,0.87550000,238,"""+49 351 8496290"" | ""+49 351 4173737"" | ""+49 351 2882328"" | ""+49 351 8904620"" | ""+49 351 4716645""",>100
+amenities,phone:shop,1,1,0.00050000,0.99950000,1,"""+49 351 4960671""",1
+amenities,place,1,1,0.00050000,0.99950000,1,"""suburb""",1
+amenities,post_box:apertures,1,1,0.00050000,0.99950000,1,"""1""",1
+amenities,post_box:type,14,14,0.00700000,0.99300000,3,"""pillar"" | ""lamp"" | ""wall""",6-20
+amenities,post_office,1,1,0.00050000,0.99950000,1,"""post_partner""",1
+amenities,postal_code,8,8,0.00400000,0.99600000,5,"""01099"" | ""01159"" | ""01239"" | ""01219"" | ""01169""",6-20
+amenities,presence,1,1,0.00050000,0.99950000,1,"""24/7""",1
+amenities,public_transport,4,4,0.00200000,0.99800000,1,"""station""",2-5
+amenities,raised,6,6,0.00300000,0.99700000,1,"""yes""",6-20
+amenities,recycling:batteries,46,46,0.02300000,0.97700000,2,"""no"" | ""yes""",21-100
+amenities,recycling:books,8,8,0.00400000,0.99600000,2,"""yes"" | ""no""",6-20
+amenities,recycling:cans,56,56,0.02800000,0.97200000,1,"""no""",21-100
+amenities,recycling:cardboard,33,33,0.01650000,0.98350000,2,"""yes"" | ""no""",21-100
+amenities,recycling:cartons,15,15,0.00750000,0.99250000,2,"""yes"" | ""no""",6-20
+amenities,recycling:clothes,194,194,0.09700000,0.90300000,2,"""yes"" | ""no""",>100
+amenities,recycling:electrical_appliances,10,10,0.00500000,0.99500000,2,"""no"" | ""yes""",6-20
+amenities,recycling:glass,100,100,0.05000000,0.95000000,2,"""no"" | ""yes""",21-100
+amenities,recycling:glass_bottles,285,285,0.14250000,0.85750000,2,"""yes"" | ""no""",>100
+amenities,recycling:glass_bottles:colour,1,1,0.00050000,0.99950000,1,"""green""",1
+amenities,recycling:green_waste,12,12,0.00600000,0.99400000,1,"""no""",6-20
+amenities,recycling:magazines,10,10,0.00500000,0.99500000,2,"""yes"" | ""no""",6-20
+amenities,recycling:newspaper,12,12,0.00600000,0.99400000,2,"""yes"" | ""no""",6-20
+amenities,recycling:paper,211,211,0.10550000,0.89450000,2,"""yes"" | ""no""",>100
+amenities,recycling:paper_packaging,14,14,0.00700000,0.99300000,2,"""yes"" | ""no""",6-20
+amenities,recycling:plastic,12,12,0.00600000,0.99400000,1,"""no""",6-20
+amenities,recycling:plastic_bottles,8,8,0.00400000,0.99600000,1,"""no""",6-20
+amenities,recycling:plastic_packaging,9,9,0.00450000,0.99550000,1,"""no""",6-20
+amenities,recycling:scrap_metal,46,46,0.02300000,0.97700000,2,"""no"" | ""yes""",21-100
+amenities,recycling:shoes,106,106,0.05300000,0.94700000,2,"""yes"" | ""no""",>100
+amenities,recycling:small_appliances,9,9,0.00450000,0.99550000,1,"""no""",6-20
+amenities,recycling:textiles,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,recycling:waste,10,10,0.00500000,0.99500000,1,"""no""",6-20
+amenities,recycling:wood,9,9,0.00450000,0.99550000,1,"""no""",6-20
+amenities,recycling_type,319,319,0.15950000,0.84050000,2,"""container"" | ""centre""",>100
+amenities,ref,129,129,0.06450000,0.93550000,127,"""Karlsruher Straße 3, 01189 Dresden"" | ""Cämmerswalder Straße 2, 01189 Dresden"" | ""Kleinnaundorfer Straße 1, 01189 Dresden"" | ""Franklinstr. 22, 01069 Dresden"" | ""Rothenburger Str. 37, 01099 Dresden""",>100
+amenities,ref:vatin,1,1,0.00050000,0.99950000,1,"""202/240/07761""",1
+amenities,religion,11,11,0.00550000,0.99450000,1,"""christian""",6-20
+amenities,repair,1,1,0.00050000,0.99950000,1,"""assisted_self_service""",1
+amenities,reptile,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,reservation,18,18,0.00900000,0.99100000,3,"""recommended"" | ""yes"" | ""no""",6-20
+amenities,rodent,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,rowboat_rental,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,ruins,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,screen,2,2,0.00100000,0.99900000,1,"""1""",2-5
+amenities,seasonal,3,3,0.00150000,0.99850000,1,"""no""",2-5
+amenities,seats,145,145,0.07250000,0.92750000,7,"""3"" | ""11"" | ""4"" | ""5"" | ""2""",>100
+amenities,second_hand,1,1,0.00050000,0.99950000,1,"""only""",1
+amenities,self_service,5,5,0.00250000,0.99750000,2,"""yes"" | ""only""",2-5
+amenities,service:bicycle:diy,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,service:bicycle:ebike_maintenance,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,service:bicycle:pump,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,service:bicycle:repair,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,service:bicycle:retail,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,service_times,1,1,0.00050000,0.99950000,1,"""Mo-Fr 09:00-20:00""",1
+amenities,shelter,7,7,0.00350000,0.99650000,2,"""yes"" | ""no""",6-20
+amenities,shelter_type,6,6,0.00300000,0.99700000,4,"""picnic_shelter"" | ""basic_hut"" | ""weather_shelter"" | ""lean_to""",6-20
+amenities,shop,20,20,0.01000000,0.99000000,9,"""kiosk"" | ""butcher"" | ""bakery"" | ""bicycle"" | ""car_repair""",6-20
+amenities,short_name,6,6,0.00300000,0.99700000,6,"""UCI"" | ""BPOLI DD"" | ""DHL"" | ""Rad i.O."" | ""NAK Cossebaude""",6-20
+amenities,smoking,138,138,0.06900000,0.93100000,7,"""outside"" | ""yes"" | ""nach 21 Uhr"" | ""isolated"" | ""no""",>100
+amenities,smoking:outside,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,social_facility,4,4,0.00200000,0.99800000,4,"""nursing_home"" | ""group_home"" | ""office;outreach"" | ""ambulatory_care""",2-5
+amenities,social_facility:for,3,3,0.00150000,0.99850000,2,"""senior"" | ""community""",2-5
+amenities,socket:device:USB-A,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,socket:schuko,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,source,22,22,0.01100000,0.98900000,10,"""local_knowledge"" | ""knowledge"" | ""OpenStreetBugs"" | ""survey"" | ""Mapillary""",21-100
+amenities,source:maxheight,1,1,0.00050000,0.99950000,1,"""ARCore""",1
+amenities,source:opening_hours,1,1,0.00050000,0.99950000,1,"""Themenstadtplan Dresden""",1
+amenities,sport,1,1,0.00050000,0.99950000,1,"""go""",1
+amenities,start_date,5,5,0.00250000,0.99750000,5,"""14.09.2014"" | ""1877"" | ""1998"" | ""1991"" | ""2023-11-24""",2-5
+amenities,stroller,5,5,0.00250000,0.99750000,2,"""no"" | ""yes""",2-5
+amenities,supervised,6,6,0.00300000,0.99700000,2,"""no"" | ""yes""",6-20
+amenities,support,5,5,0.00250000,0.99750000,3,"""ground"" | ""wall"" | ""wall_mounted""",2-5
+amenities,surface,3,3,0.00150000,0.99850000,2,"""asphalt"" | ""unpaved""",2-5
+amenities,survey:date,5,5,0.00250000,0.99750000,5,"""2020-04-10"" | ""2016-09-02"" | ""2022-10-10"" | ""2020-03-04"" | ""2020-01-13""",2-5
+amenities,takeaway,55,55,0.02750000,0.97250000,3,"""no"" | ""yes"" | ""only""",21-100
+amenities,temporary:amenity,1,1,0.00050000,0.99950000,1,"""cinema @ Jul-Aug""",1
+amenities,theatre:genre,1,1,0.00050000,0.99950000,1,"""cabaret""",1
+amenities,theatre:type,1,1,0.00050000,0.99950000,1,"""open_air""",1
+amenities,toilets,49,49,0.02450000,0.97550000,3,"""yes"" | ""separate"" | ""no""",21-100
+amenities,toilets:access,8,8,0.00400000,0.99600000,3,"""customers"" | ""permissive"" | ""yes""",6-20
+amenities,toilets:changing_table,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,toilets:description,1,1,0.00050000,0.99950000,1,"""Toilettenbenutzung für Besucher kostenpflichtig""",1
+amenities,toilets:disabled,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,toilets:disposal,15,15,0.00750000,0.99250000,1,"""flush""",6-20
+amenities,toilets:fee,2,2,0.00100000,0.99900000,1,"""no""",2-5
+amenities,toilets:gender_segregated,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+amenities,toilets:hands_drying,1,1,0.00050000,0.99950000,1,"""paper_towel""",1
+amenities,toilets:handwashing,5,5,0.00250000,0.99750000,1,"""yes""",2-5
+amenities,toilets:level,6,6,0.00300000,0.99700000,2,"""0"" | ""-1""",6-20
+amenities,toilets:menstrual_products,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,toilets:paper_supplied,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+amenities,toilets:position,5,5,0.00250000,0.99750000,1,"""seated;urinal""",2-5
+amenities,toilets:supervised,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,toilets:unisex,1,1,0.00050000,0.99950000,1,"""yes""",1
+amenities,toilets:wash,1,1,0.00050000,0.99950000,1,"""no""",1
+amenities,toilets:wheelchair,111,111,0.05550000,0.94450000,3,"""yes"" | ""no"" | ""limited""",>100
+amenities,tourism,9,9,0.00450000,0.99550000,5,"""attraction"" | ""picnic_site"" | ""artwork"" | ""guest_house"" | ""hotel""",6-20
+amenities,url,2,2,0.00100000,0.99900000,2,"""https://www.moebius-baeckerei.de/Filialen/Dresden-158.html"" | ""https://zahnarzt-franck.de/""",2-5
+amenities,vending,88,88,0.04400000,0.95600000,5,"""excrement_bags"" | ""public_transport_tickets"" | ""parking_tickets"" | ""cigarettes"" | ""bicycle_tube""",21-100
+amenities,visibility,1,1,0.00050000,0.99950000,1,"""area""",1
+amenities,was:name,1,1,0.00050000,0.99950000,1,"""Café B'liebig""",1
+amenities,waste,3,3,0.00150000,0.99850000,2,"""trash;household;organic;plastic"" | ""dog_excrement""",2-5
+amenities,weather_protection,1,1,0.00050000,0.99950000,1,"""parasol""",1
+amenities,website,283,283,0.14150000,0.85850000,254,"""https://www.schnizz.de/"" | ""https://www.dvb.de/de-de/fahrplan/haltestellenauskunft?stopid=33000406"" | ""https://www.dvb.de/de-de/fahrplan/haltestellenauskunft?stopid=33000407"" | ""https://www.waldmax.de/"" | ""http://www.raskolnikoff.de""",>100
+amenities,website:menu,40,40,0.02000000,0.98000000,39,"""https://www.schnizz.de/img/download_lieferflyer_202503.pdf"" | ""https://www.waldmax.de/speisen-und-getraenke.html"" | ""https://www.zum-landstreicher.de/men%C3%BC.html"" | ""https://www.schillergarten.de/fileadmin/schisitepackage_fileupload/speisekarte.pdf"" | ""https://services.gastronovi.com/code/t24nix3hvi99""",21-100
+amenities,website:reservation,1,1,0.00050000,0.99950000,1,"""https://clubelf.de/club-mieten/""",1
+amenities,wheelchair,549,549,0.27450000,0.72550000,5,"""yes"" | ""no"" | ""limited"" | ""designated"" | ""wheelchair_access""",>100
+amenities,wheelchair:description,29,29,0.01450000,0.98550000,24,"""Eingang über steile Rampe"" | ""Eingang über Terrasse ebenerdig barrierefrei. große Behindertentoilette vorhanden"" | ""Toilette für Rollifahrende im Erdgeschoss vorhanden, nur in die Kinos kommt man nicht. Treppen nach unten."" | ""Stufe am Eingang, Treppe zur Toilette"" | ""Relativ schmaler Eingang""",21-100
+amenities,wheelchair:description:de,44,44,0.02200000,0.97800000,25,"""Stufen am Eingang"" | ""Nicht stufenfreier Zugang, Toilette im 1. Obergeschoss nur per Treppe zugänglich."" | ""Stufen im Eingangsbereich"" | ""Schmale Stufe im Eingangsbereich"" | ""Eingang mit Rampe""",21-100
+amenities,wheelchair:description:en,2,2,0.00100000,0.99900000,2,"""mobile ramp available"" | ""steps at the entrance""",2-5
+amenities,wifi,3,3,0.00150000,0.99850000,1,"""no""",2-5
+amenities,wikidata,32,32,0.01600000,0.98400000,32,"""Q8915"" | ""Q105541331"" | ""Q50843771"" | ""Q2036125"" | ""Q1796157""",21-100
+amenities,wikimedia_commons,2,2,0.00100000,0.99900000,2,"""Category:Trinkbrunnen Postplatz (Dresden)"" | ""File:Dresden, Pillnitzer Landstraße 152, Elefantenbrunnen, 17.6.2.40-100324.jpg""",2-5
+amenities,wikipedia,10,10,0.00500000,0.99500000,10,"""de:Gorbitz"" | ""de:Boulevardtheater Dresden"" | ""de:Schillergarten"" | ""de:Theaterkahn Dresden"" | ""de:Waldschlößchen-Brauerei""",6-20
+buildings,abandoned,6,6,0.00300000,0.99700000,1,"""yes""",6-20
+buildings,abandoned:man_made,1,1,0.00050000,0.99950000,1,"""gasometer""",1
+buildings,abbr_name,1,1,0.00050000,0.99950000,1,"""MPI CPfS""",1
+buildings,access,6,6,0.00300000,0.99700000,3,"""private"" | ""yes"" | ""customers""",6-20
+buildings,addr:city,928,928,0.46400000,0.53600000,1,"""Dresden""",>100
+buildings,addr:country,876,876,0.43800000,0.56200000,1,"""DE""",>100
+buildings,addr:flats,3,3,0.00150000,0.99850000,3,"""52"" | ""642-671"" | ""51a""",2-5
+buildings,addr:housename,5,5,0.00250000,0.99750000,5,"""Kamerun"" | ""Ammonhof"" | ""AAS"" | ""Lehrgebäude Schnorrstraße (H)"" | ""Haus E""",2-5
+buildings,addr:housenumber,949,949,0.47450000,0.52550000,170,"""6"" | ""86"" | ""25"" | ""27"" | ""41""",>100
+buildings,addr:postcode,883,883,0.44150000,0.55850000,24,"""01465"" | ""01189"" | ""01239"" | ""01099"" | ""01187""",>100
+buildings,addr:state,1,1,0.00050000,0.99950000,1,"""Sachsen""",1
+buildings,addr:street,957,957,0.47850000,0.52150000,252,"""Seifersdorfer Straße"" | ""Birkigter Hang"" | ""Cornelius-Gurlitt-Straße"" | ""Finsterwalder Straße"" | ""Birkigter Straße""",>100
+buildings,addr:suburb,9,9,0.00450000,0.99550000,5,"""Coschütz"" | ""Wilsdruffer Vorstadt/Seevorstadt-West"" | ""Zaschendorf"" | ""Pillnitz"" | ""Gittersee""",6-20
+buildings,admin_level,1,1,0.00050000,0.99950000,1,"""4""",1
+buildings,air_conditioning,5,5,0.00250000,0.99750000,2,"""yes"" | ""no""",2-5
+buildings,alt_name,26,26,0.01300000,0.98700000,26,"""Kathedrale Sanctissimæ Trinitatis"" | ""Gasometer I"" | ""Großes Haus"" | ""Sommerpalais, Gartenpalais"" | ""Mensa Bergstraße""",21-100
+buildings,alt_name:de,1,1,0.00050000,0.99950000,1,"""Katholische Hofkirche""",1
+buildings,alt_ref,1,1,0.00050000,0.99950000,1,"""B""",1
+buildings,amenity,74,74,0.03700000,0.96300000,30,"""townhall"" | ""bicycle_parking"" | ""shelter"" | ""place_of_worship"" | ""arts_centre""",21-100
+buildings,architect,6,6,0.00300000,0.99700000,6,"""Gaetano Chiaveri"" | ""Wolfgang Hänsch"" | ""Architekten am Körnerweg - Siegbert L. Hatzfeldt, Dresden und wmb Architekten, Berlin"" | ""George Bähr"" | ""Hans Erlwein""",6-20
+buildings,architect:wikidata,4,4,0.00200000,0.99800000,4,"""Q882194"" | ""Q66169"" | ""Q1579381"" | ""Q62637""",2-5
+buildings,artwork_type,2,2,0.00100000,0.99900000,1,"""mural""",2-5
+buildings,beds,1,1,0.00050000,0.99950000,1,"""480""",1
+buildings,bicycle_parking,1,1,0.00050000,0.99950000,1,"""shed""",1
+buildings,biergarten,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,branch,1,1,0.00050000,0.99950000,1,"""Dresden""",1
+buildings,brand,31,31,0.01550000,0.98450000,18,"""Netto Marken-Discount"" | ""Lidl"" | ""Premier Inn"" | ""Barceló Hotels & Resorts"" | ""Ibis""",21-100
+buildings,brand:wikidata,29,29,0.01450000,0.98550000,16,"""Q879858"" | ""Q151954"" | ""Q2108626"" | ""Q15148996"" | ""Q920166""",21-100
+buildings,brand:wikipedia,12,12,0.00600000,0.99400000,5,"""de:Netto Marken-Discount"" | ""en:Lidl"" | ""de:Pitstop (Werkstattkette)"" | ""en:Jet (brand)"" | ""en:Kaufland""",6-20
+buildings,brewery,2,2,0.00100000,0.99900000,2,"""Büble;Radeberger;Potsdamer;Freiberger"" | ""rechenberger""",2-5
+buildings,building,2000,2000,1.00000000,0.00000000,46,"""yes"" | ""bunker"" | ""shed"" | ""roof"" | ""house""",>100
+buildings,building:architecture,23,23,0.01150000,0.98850000,6,"""baroque"" | ""modernism"" | ""neo-baroque"" | ""stalinist_neoclassicism"" | ""renaissance""",21-100
+buildings,building:colour,245,245,0.12250000,0.87750000,131,"""white"" | ""#9E9FA4"" | ""#5E5F51"" | ""#DDDDDD"" | ""lightgrey""",>100
+buildings,building:facade:colour,5,5,0.00250000,0.99750000,1,"""#faf2e7""",2-5
+buildings,building:flats,2,2,0.00100000,0.99900000,2,"""40"" | ""10""",2-5
+buildings,building:levels,1524,1524,0.76200000,0.23800000,18,"""1"" | ""2"" | ""7"" | ""8"" | ""5""",>100
+buildings,building:levels:underground,48,48,0.02400000,0.97600000,1,"""1""",21-100
+buildings,building:material,144,144,0.07200000,0.92800000,9,"""brick"" | ""glass"" | ""stone"" | ""sandstone"" | ""plaster""",>100
+buildings,building:name,2,2,0.00100000,0.99900000,2,"""Johanneum"" | ""3""",2-5
+buildings,building:part,5,5,0.00250000,0.99750000,1,"""yes""",2-5
+buildings,building:roof,52,52,0.02600000,0.97400000,3,"""flat"" | ""tile"" | ""hipped""",21-100
+buildings,building:shape,3,3,0.00150000,0.99850000,1,"""flat""",2-5
+buildings,building:use,25,25,0.01250000,0.98750000,4,"""commercial"" | ""residential"" | ""office"" | ""heating""",21-100
+buildings,building:use:de,1,1,0.00050000,0.99950000,1,"""Wärmeversorgungsanlage""",1
+buildings,bunker_type,1,1,0.00050000,0.99950000,1,"""command""",1
+buildings,business,1,1,0.00050000,0.99950000,1,"""conference_rooms""",1
+buildings,capacity,4,4,0.00200000,0.99800000,4,"""189"" | ""150"" | ""502"" | ""2""",2-5
+buildings,capacity:beds,1,1,0.00050000,0.99950000,1,"""480""",1
+buildings,capacity:note,1,1,0.00050000,0.99950000,1,"""189 Zimmer""",1
+buildings,castle_type,2,2,0.00100000,0.99900000,2,"""palace"" | ""stately""",2-5
+buildings,changing_table,5,5,0.00250000,0.99750000,1,"""yes""",2-5
+buildings,changing_table:fee,2,2,0.00100000,0.99900000,1,"""no""",2-5
+buildings,changing_table:location,3,3,0.00150000,0.99850000,3,"""wheelchair_toilet"" | ""female_toilet"" | ""unisex_toilet""",2-5
+buildings,changing_table:wheelchair,1,1,0.00050000,0.99950000,1,"""no""",1
+buildings,check_date,60,60,0.03000000,0.97000000,47,"""2026-04-27"" | ""2025-05-01"" | ""2025-08-26"" | ""2026-05-07"" | ""2026-09-03""",21-100
+buildings,check_date:diet:vegetarian,1,1,0.00050000,0.99950000,1,"""2026-09-24""",1
+buildings,check_date:opening_hours,31,31,0.01550000,0.98450000,29,"""2025-09-16"" | ""2024-12-23"" | ""2024-04-21"" | ""2024-07-28"" | ""2022-08-28""",21-100
+buildings,check_date:service_times,1,1,0.00050000,0.99950000,1,"""2026-10-25""",1
+buildings,check_out,1,1,0.00050000,0.99950000,1,"""11:00""",1
+buildings,cn_tud:token,50,50,0.02500000,0.97500000,45,"""MREI"" | ""HSZ"" | ""NMEN"" | ""TRE"" | ""W48""",21-100
+buildings,cn_ukd:token,26,26,0.01300000,0.98700000,26,"""U0030"" | ""U0029"" | ""U0059"" | ""U0033"" | ""U0003""",21-100
+buildings,colour,1,1,0.00050000,0.99950000,1,"""white""",1
+buildings,comment,1,1,0.00050000,0.99950000,1,"""Schild an Wand: \""Eisenstuckstraße 1\""""",1
+buildings,company,1,1,0.00050000,0.99950000,1,"""solar_energy""",1
+buildings,construction,1,1,0.00050000,0.99950000,1,"""retail""",1
+buildings,consulate,2,2,0.00100000,0.99900000,1,"""honorary_consul""",2-5
+buildings,contact:email,8,8,0.00400000,0.99600000,8,"""info@spezis-online.de"" | ""info@dresden.vitalis-senioren.de"" | ""info@aifinyo.de"" | ""info@wachstube-dresden.de"" | ""schiesshausdresden@gmail.com""",6-20
+buildings,contact:facebook,8,8,0.00400000,0.99600000,8,"""https://www.facebook.com/Verkehrsmuseum.Dresden"" | ""https://www.facebook.com/staatsschauspieldd/"" | ""dieSpezis"" | ""https://www.facebook.com/aifinyo.de"" | ""https://www.facebook.com/people/Torwirtschaft-Dresden/100092685070875/""",6-20
+buildings,contact:fax,5,5,0.00250000,0.99750000,5,"""+49 351 87781-32"" | ""+49 351 65238-499"" | ""+49 351 4926299"" | ""+49 351 89693315"" | ""+49 351 8506355""",2-5
+buildings,contact:phone,12,12,0.00600000,0.99400000,12,"""+49 351 31261760"" | ""+49 351 87781-0"" | ""+49 351 65238-0"" | ""+49 351 89693310"" | ""+49 351 79692480""",6-20
+buildings,contact:pinterest,1,1,0.00050000,0.99950000,1,"""https://www.pinterest.com/verkehrsmuseum/""",1
+buildings,contact:twitter,3,3,0.00150000,0.99850000,3,"""https://twitter.com/Verkehrsmuseum"" | ""https://twitter.com/schauspieldd/"" | ""https://twitter.com/aifinyo""",2-5
+buildings,contact:website,15,15,0.00750000,0.99250000,15,"""https://www.igbwdresdenaltstadt.de/"" | ""https://spezis-online.de"" | ""http://dresden.vitalis-senioren.de"" | ""www.jugendherberge.de/49"" | ""https://www.aifinyo.de""",6-20
+buildings,contact:youtube,1,1,0.00050000,0.99950000,1,"""https://www.youtube.com/user/FrauenkircheDresden""",1
+buildings,content,1,1,0.00050000,0.99950000,1,"""oil""",1
+buildings,country,2,2,0.00100000,0.99900000,2,"""HR"" | ""LU""",2-5
+buildings,covered,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+buildings,craft,1,1,0.00050000,0.99950000,1,"""photographic_laboratory""",1
+buildings,created_by,52,52,0.02600000,0.97400000,8,"""Potlatch 0.6a"" | ""Potlatch 0.10"" | ""Potlatch 0.7b"" | ""Potlatch 0.10f"" | ""xybot""",21-100
+buildings,cuisine,10,10,0.00500000,0.99500000,8,"""kebab"" | ""ice_cream;crepe"" | ""ice_cream"" | ""german;international;regional;tarte_flambee;bowl"" | ""regional;tarte_flambee;pasta;ice_cream""",6-20
+buildings,delivery,3,3,0.00150000,0.99850000,1,"""no""",2-5
+buildings,denomination,9,9,0.00450000,0.99550000,4,"""roman_catholic"" | ""lutheran"" | ""christian_community"" | ""nondenominational""",6-20
+buildings,denomination:de,1,1,0.00050000,0.99950000,1,"""Christengemeinschaft""",1
+buildings,description,20,20,0.01000000,0.99000000,20,"""Ausweich-Befehlsstand der Höheren SS- und Polizeiführung Elbe, Standort Dresden"" | ""Sowohl Hotel- als auch Privatwohnungen. Die Hotelwohnungen kann man vom Aparthotel Neumarkt zugewiesen bekommen."" | ""Hier soll ein Gründerzentrum einziehen (Stand: September 2015)"" | ""Studentenwohnheim Güntzstraße"" | ""Windkanal am Institut für Luft- und Raumfahrttechnik der TU Dresden""",6-20
+buildings,diet:gluten_free,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+buildings,diet:halal,5,5,0.00250000,0.99750000,2,"""only"" | ""yes""",2-5
+buildings,diet:kosher,6,6,0.00300000,0.99700000,2,"""no"" | ""yes""",6-20
+buildings,diet:vegan,7,7,0.00350000,0.99650000,2,"""yes"" | ""no""",6-20
+buildings,diet:vegetarian,13,13,0.00650000,0.99350000,2,"""yes"" | ""no""",6-20
+buildings,diocese,4,4,0.00200000,0.99800000,2,"""Bistum Dresden-Meißen"" | ""Evangelisch-Lutherische Landeskirche Sachsens""",2-5
+buildings,diplomatic,2,2,0.00100000,0.99900000,1,"""consulate""",2-5
+buildings,disused,5,5,0.00250000,0.99750000,1,"""yes""",2-5
+buildings,disused:shop,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,dormitory,17,17,0.00850000,0.99150000,1,"""student""",6-20
+buildings,drink:beer,1,1,0.00050000,0.99950000,1,"""served""",1
+buildings,drink:club-mate,1,1,0.00050000,0.99950000,1,"""bottled""",1
+buildings,drink:cocktail,1,1,0.00050000,0.99950000,1,"""served""",1
+buildings,drink:grappa,1,1,0.00050000,0.99950000,1,"""served""",1
+buildings,drink:hot_chocolate,1,1,0.00050000,0.99950000,1,"""served""",1
+buildings,drink:juice,1,1,0.00050000,0.99950000,1,"""served""",1
+buildings,drink:lemonade,1,1,0.00050000,0.99950000,1,"""served""",1
+buildings,drink:liqueur,1,1,0.00050000,0.99950000,1,"""served""",1
+buildings,drink:mocktail,1,1,0.00050000,0.99950000,1,"""served""",1
+buildings,drink:rum,1,1,0.00050000,0.99950000,1,"""served""",1
+buildings,drink:vita_cola,1,1,0.00050000,0.99950000,1,"""bottled""",1
+buildings,drink:vodka,1,1,0.00050000,0.99950000,1,"""served""",1
+buildings,drink:whisky,1,1,0.00050000,0.99950000,1,"""served""",1
+buildings,drink:wine,1,1,0.00050000,0.99950000,1,"""served""",1
+buildings,email,19,19,0.00950000,0.99050000,19,"""gebrauchtes@sufw.de"" | ""service@panometer-dresden.de"" | ""intendanz@dresdnerphilharmonie.de"" | ""dresden@highvolt.de"" | ""info@staatsschauspiel-dresden.de""",6-20
+buildings,emergency,2,2,0.00100000,0.99900000,1,"""fire_detection_system""",2-5
+buildings,entrance,2,2,0.00100000,0.99900000,1,"""main""",2-5
+buildings,est_height,1,1,0.00050000,0.99950000,1,"""13.0""",1
+buildings,extinguishing:medium,1,1,0.00050000,0.99950000,1,"""water""",1
+buildings,extinguishing_system,1,1,0.00050000,0.99950000,1,"""sprinkler_system""",1
+buildings,fast_food,1,1,0.00050000,0.99950000,1,"""cafeteria""",1
+buildings,fax,10,10,0.00500000,0.99500000,9,"""+49 351 8425679"" | ""+49 351 4856 2999"" | ""+49 351 4692109"" | ""+49 351 41373810"" | ""+49 351 47960765""",6-20
+buildings,fee,8,8,0.00400000,0.99600000,2,"""yes"" | ""no""",6-20
+buildings,fixme,6,6,0.00300000,0.99700000,5,"""Laut OSM heißt das Gebäude \""Neumarkt Palais\"", doch ich war dort und dieser Gebäudeteil nennt sich \""Blobelhaus\"". Ich weiß nicht, wie ich das taggen soll."" | ""The overall dimensions (heights) dont make sense, especially tower parts. Statues heights of 3.5m is correct!"" | ""Umriss korrigieren -- war im März 2024 noch in Bau"" | ""eingänge eintragen; wheelchair eintragen"" | ""namen eintragen; eingänge eintragen; wheelchair eintragen""",6-20
+buildings,food,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,fuel:diesel,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,fuel:e10,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,fuel:lpg,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,fuel:octane_95,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,fuel:octane_98,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,full_name,1,1,0.00050000,0.99950000,1,"""Blobelhaus am Neumarkt""",1
+buildings,generator:source,1,1,0.00050000,0.99950000,1,"""gas""",1
+buildings,government,3,3,0.00150000,0.99850000,3,"""administrative"" | ""ministry"" | ""social_services""",2-5
+buildings,guest_house,1,1,0.00050000,0.99950000,1,"""hostel""",1
+buildings,healthcare,8,8,0.00400000,0.99600000,5,"""centre"" | ""doctor"" | ""clinic"" | ""dialysis"" | ""dentist""",6-20
+buildings,healthcare:speciality,4,4,0.00200000,0.99800000,4,"""anthroposophy"" | ""ophthalmology"" | ""nephrology"" | ""orthodontics""",2-5
+buildings,height,212,212,0.10600000,0.89400000,84,"""3"" | ""4"" | ""13.7"" | ""83.3"" | ""39""",>100
+buildings,heritage,64,64,0.03200000,0.96800000,2,"""yes"" | ""4""",21-100
+buildings,heritage:operator,14,14,0.00700000,0.99300000,1,"""lfd""",6-20
+buildings,heritage:website,1,1,0.00050000,0.99950000,1,"""https://denkmalliste.denkmalpflege.sachsen.de/CardoMap/Denkmalliste_Report.aspx?HIDA_Nr=09214029%7C""",1
+buildings,highchair,2,2,0.00100000,0.99900000,2,"""yes"" | ""no""",2-5
+buildings,historic,26,26,0.01300000,0.98700000,8,"""yes"" | ""building"" | ""heritage"" | ""castle"" | ""railway_station""",21-100
+buildings,historic:name,1,1,0.00050000,0.99950000,1,"""Eschebachsche Werke""",1
+buildings,house,1,1,0.00050000,0.99950000,1,"""detached""",1
+buildings,image,38,38,0.01900000,0.98100000,38,"""https://commons.wikimedia.org/wiki/File:Eisenbahnmuseum_Dresden.jpg"" | ""https://commons.wikimedia.org/wiki/File:Dresden_Hoki.JPG"" | ""https://commons.wikimedia.org/wiki/File:Kulturpalast_gesehen_vom_Altmarkt.jpg"" | ""https://commons.wikimedia.org/wiki/File:01042012_23_Johanneum_(Dresden).JPG"" | ""https://commons.wikimedia.org/wiki/File:Schauspielhaus_Dresden.jpg""",21-100
+buildings,indoor_seating,11,11,0.00550000,0.99450000,2,"""yes"" | ""no""",6-20
+buildings,inscription_date,1,1,0.00050000,0.99950000,1,"""1980""",1
+buildings,int_name,4,4,0.00200000,0.99800000,4,"""Max Planck Institute for the Physics of Complex Systems"" | ""Guest house 1"" | ""Guest house 2"" | ""Guest house 3""",2-5
+buildings,internet_access,23,23,0.01150000,0.98850000,3,"""wlan"" | ""yes"" | ""no""",21-100
+buildings,internet_access:fee,10,10,0.00500000,0.99500000,3,"""no"" | ""customers"" | ""yes""",6-20
+buildings,internet_access:operator,3,3,0.00150000,0.99850000,3,"""Virgin Media"" | ""vodafone"" | ""T-Mobile""",2-5
+buildings,internet_access:ssid,4,4,0.00200000,0.99800000,4,"""Blobel_Apartments"" | ""LidlPlusWlan"" | ""Premier Inn Free Wi-Fi"" | ""eduroam""",2-5
+buildings,kids_area,2,2,0.00100000,0.99900000,2,"""yes"" | ""no""",2-5
+buildings,kids_area:indoor,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,last_checked,1,1,0.00050000,0.99950000,1,"""2018-02-17""",1
+buildings,lastcheck,1,1,0.00050000,0.99950000,1,"""2025-03-18""",1
+buildings,layer,29,29,0.01450000,0.98550000,4,"""1"" | ""2"" | ""3"" | ""4""",21-100
+buildings,leisure,15,15,0.00750000,0.99250000,3,"""sports_centre"" | ""sports_hall"" | ""water_park""",6-20
+buildings,level,4,4,0.00200000,0.99800000,2,"""1"" | ""0;1""",2-5
+buildings,level_offset,5,5,0.00250000,0.99750000,1,"""1""",2-5
+buildings,lit,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+buildings,loc_name,2,2,0.00100000,0.99900000,2,"""Papierkorb"" | ""Buda 22""",2-5
+buildings,loc_ref,43,43,0.02150000,0.97850000,40,"""HSZ"" | ""TRE"" | ""WU7"" | ""W48"" | ""Z21""",21-100
+buildings,location,1,1,0.00050000,0.99950000,1,"""underground""",1
+buildings,man_made,4,4,0.00200000,0.99800000,4,"""works"" | ""tower"" | ""storage_tank"" | ""chimney""",2-5
+buildings,max_level,6,6,0.00300000,0.99700000,4,"""1"" | ""4"" | ""3"" | ""2""",6-20
+buildings,military,2,2,0.00100000,0.99900000,1,"""bunker""",2-5
+buildings,min_height,3,3,0.00150000,0.99850000,3,"""6.4"" | ""2.4"" | ""4""",2-5
+buildings,min_level,6,6,0.00300000,0.99700000,3,"""0"" | ""-2"" | ""-1""",6-20
+buildings,mobile,1,1,0.00050000,0.99950000,1,"""+49170 1664714""",1
+buildings,museum,1,1,0.00050000,0.99950000,1,"""transport""",1
+buildings,name,389,389,0.19450000,0.80550000,365,"""Bürgerhaus Schönborn"" | ""A-Gebäude"" | ""B-Gebäude"" | ""Geschwisterwohnen WG"" | ""SUFW Soziales Kaufhaus""",>100
+buildings,name:ar,1,1,0.00050000,0.99950000,1,"""محطة دريسدن المركزية""",1
+buildings,name:be,3,3,0.00150000,0.99850000,3,"""Палац культуры"" | ""Фраўэнкірхэ"" | ""Доўгі ход""",2-5
+buildings,name:de,5,5,0.00250000,0.99750000,5,"""Kulturpalast"" | ""Frauenkirche"" | ""Langer Gang"" | ""Restaurant Hotel Kipping"" | ""SLUB - Zweigbibliothek Erziehungswissenschaften August-Bebel-Straße / TextLab""",2-5
+buildings,name:en,4,4,0.00200000,0.99800000,4,"""Transport Museum"" | ""Church of Our Lady"" | ""Long Arcade"" | ""Gym “Am Gorbitzbach”""",2-5
+buildings,name:es,2,2,0.00100000,0.99900000,2,"""Estación Central de Dresde"" | ""Iglesia de Nuestra Señora""",2-5
+buildings,name:fr,4,4,0.00200000,0.99800000,4,"""Cathédrale de la Sainte-Trinité"" | ""Palais de la Culture"" | ""Église Notre-Dame"" | ""Château d'Albrechtsberg""",2-5
+buildings,name:he,1,1,0.00050000,0.99950000,1,"""פראואנקירכה""",1
+buildings,name:is,1,1,0.00050000,0.99950000,1,"""Dómkirkjan""",1
+buildings,name:nl,1,1,0.00050000,0.99950000,1,"""Onze-Lieve-Vrouwekerk""",1
+buildings,name:pl,2,2,0.00100000,0.99900000,2,"""Katedra Świętej Trójcy"" | ""Kościół Marii Panny""",2-5
+buildings,name:pt,1,1,0.00050000,0.99950000,1,"""Hofkirche""",1
+buildings,name:ru,2,2,0.00100000,0.99900000,2,"""Католический кафедральный собор Хофкирхе"" | ""Фрауэнкирхе""",2-5
+buildings,name:signed,1,1,0.00050000,0.99950000,1,"""no""",1
+buildings,name:uk,1,1,0.00050000,0.99950000,1,"""Фрауенкірхе""",1
+buildings,name:zh,2,2,0.00100000,0.99900000,2,"""宫廷教堂"" | ""聖母教堂""",2-5
+buildings,named_after,1,1,0.00050000,0.99950000,1,"""Günter Blobel""",1
+buildings,nickname,1,1,0.00050000,0.99950000,1,"""Treppen-Palast""",1
+buildings,note,28,28,0.01400000,0.98600000,23,"""Stand: 2018-11-03 Neueröffnung 8.11.2018"" | ""Neuer Umriss ist eingezeichnet, Satellitenbild noch nicht aktualisiert (Stand 02-2026)"" | ""Fraunhofer- IPMS/Abt. Center Nanoelektronische Technologien"" | ""ehem. Studentenwohnheim"" | ""Videoworld geschlossen ab 07/2014""",21-100
+buildings,office,18,18,0.00900000,0.99100000,11,"""religion"" | ""logistics"" | ""financial"" | ""association"" | ""government""",6-20
+buildings,old_name,23,23,0.01150000,0.98850000,22,"""City-Center"" | ""Kaiser-Grenadier-Kaserne, Infanterie - Kaserne"" | ""ibis-Hotel - Haus Königstein"" | ""Saxonia Systems AG"" | ""Reichsbahndirektion Dresden""",21-100
+buildings,old_ref,1,1,0.00050000,0.99950000,1,"""PHY""",1
+buildings,opening_date,1,1,0.00050000,0.99950000,1,"""2026-03-31""",1
+buildings,opening_hours,83,83,0.04150000,0.95850000,65,"""Mo-Fr 09:00-17:00"" | ""Mo-Sa 07:00-22:00"" | ""Mo-Sa 07:00-21:00"" | ""Mo-Sa 07:00-20:00"" | ""Tu 09:00-12:30, Th 09:00-12:30, Tu 13:00-18:00, Th 13:30-17:00""",21-100
+buildings,opening_hours:bar,1,1,0.00050000,0.99950000,1,"""Mo-Fr 10:30-23:00, Sa, Su 11:30-23:00""",1
+buildings,opening_hours:breakfast,2,2,0.00100000,0.99900000,2,"""Mo-Fr 06:00-09:30; Sa, Su 07:00-10:30"" | ""06:30-10:00""",2-5
+buildings,opening_hours:kitchen,1,1,0.00050000,0.99950000,1,"""Mo-Sa 11:00-21:00; Su 11:00-19:00""",1
+buildings,opening_hours:signed,8,8,0.00400000,0.99600000,1,"""no""",6-20
+buildings,opening_hours:url,3,3,0.00150000,0.99850000,3,"""https://www.igbwdresdenaltstadt.de/index.php/de/oeffnung-und-preise"" | ""https://www.frauenkirche-dresden.de/kalender/"" | ""https://www.elbamare.de/oeffnungszeiten-preise/""",2-5
+buildings,operator,144,144,0.07200000,0.92800000,59,"""Outlaw"" | ""Sächsisches Umschulungs- und Fortbildungswerk Dresden e. V."" | ""IG Bahnbetriebswerk Dresden-Altstadt e.V."" | ""Infineon"" | ""Fraunhofer Gesellschaft""",>100
+buildings,operator:type,46,46,0.02300000,0.97700000,2,"""public"" | ""religious""",21-100
+buildings,operator:wikidata,7,7,0.00350000,0.99650000,2,"""Q1258776"" | ""Q104758900""",6-20
+buildings,operator:wikipedia,4,4,0.00200000,0.99800000,1,"""de:Drewag""",2-5
+buildings,outdoor_seating,12,12,0.00600000,0.99400000,3,"""terrace"" | ""yes"" | ""no""",6-20
+buildings,owner,2,2,0.00100000,0.99900000,2,"""KFA Kultur für alle gGmbH"" | ""D. und L. Setnik""",2-5
+buildings,parking,2,2,0.00100000,0.99900000,1,"""multi-storey""",2-5
+buildings,payment:account_cards,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,payment:american_express,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,payment:cards,2,2,0.00100000,0.99900000,2,"""yes"" | ""no""",2-5
+buildings,payment:cash,5,5,0.00250000,0.99750000,1,"""yes""",2-5
+buildings,payment:coins,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,payment:contactless,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+buildings,payment:credit_cards,10,10,0.00500000,0.99500000,2,"""yes"" | ""no""",6-20
+buildings,payment:cryptocurrencies,1,1,0.00050000,0.99950000,1,"""no""",1
+buildings,payment:debit_cards,8,8,0.00400000,0.99600000,2,"""yes"" | ""no""",6-20
+buildings,payment:girocard,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+buildings,payment:jcb,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,payment:maestro,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+buildings,payment:mastercard,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,payment:notes,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,payment:qr_code,1,1,0.00050000,0.99950000,1,"""no""",1
+buildings,payment:visa,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+buildings,phone,49,49,0.02450000,0.97550000,48,"""+49 351 27206651"" | ""+49 351 48644242"" | ""+49 351 4866282"" | ""+49 351 8425600"" | ""+49 351 8644 0""",21-100
+buildings,power,12,12,0.00600000,0.99400000,2,"""substation"" | ""generator""",6-20
+buildings,product,1,1,0.00050000,0.99950000,1,"""solar_panel""",1
+buildings,railway,1,1,0.00050000,0.99950000,1,"""roundhouse""",1
+buildings,ref,24,24,0.01200000,0.98800000,23,"""Gebäude 48"" | ""S"" | ""L"" | ""Fritz-Löffler-Straße 12"" | ""A""",21-100
+buildings,ref:lfd,9,9,0.00450000,0.99550000,8,"""09214029"" | ""09215003"" | ""09301700"" | ""09213916"" | ""09212507""",6-20
+buildings,ref:vatin,1,1,0.00050000,0.99950000,1,"""DE140135063""",1
+buildings,religion,11,11,0.00550000,0.99450000,3,"""christian"" | ""jewish"" | ""multifaith""",6-20
+buildings,research,2,2,0.00100000,0.99900000,2,"""physics;chemistry"" | ""physics""",2-5
+buildings,roof:colour,565,565,0.28250000,0.71750000,215,"""#685D49"" | ""#A8A691"" | ""#7C7763"" | ""#6B6160"" | ""#A2A2AA""",>100
+buildings,roof:direction,5,5,0.00250000,0.99750000,5,"""129.1"" | ""129.3"" | ""308.1"" | ""322.3"" | ""166""",2-5
+buildings,roof:height,152,152,0.07600000,0.92400000,31,"""4"" | ""15"" | ""3.5"" | ""3.8"" | ""1.5""",>100
+buildings,roof:levels,980,980,0.49000000,0.51000000,6,"""1"" | ""0"" | ""2"" | ""3"" | ""8""",>100
+buildings,roof:material,203,203,0.10150000,0.89850000,8,"""gravel"" | ""roof_tiles"" | ""tar_paper"" | ""grass"" | ""glass""",>100
+buildings,roof:orientation,51,51,0.02550000,0.97450000,2,"""along"" | ""across""",21-100
+buildings,roof:shape,1444,1444,0.72200000,0.27800000,17,"""gabled"" | ""flat"" | ""many"" | ""dome"" | ""hipped""",>100
+buildings,ruins,4,4,0.00200000,0.99800000,1,"""yes""",2-5
+buildings,sauna,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,self_checkout,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+buildings,service:bicycle:repair,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,service:vehicle:brakes,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,service:vehicle:car_repair,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+buildings,service:vehicle:inspection,1,1,0.00050000,0.99950000,1,"""yes""",1
+buildings,service:vehicle:oil_change,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+buildings,service:vehicle:tyres,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+buildings,service_times,2,2,0.00100000,0.99900000,2,"""Su 10:00"" | ""We-Fr 09:00; Su,PH 10:00""",2-5
+buildings,shop,33,33,0.01650000,0.98350000,8,"""charity"" | ""mall"" | ""supermarket"" | ""copyshop"" | ""car_repair""",21-100
+buildings,short_name,7,7,0.00350000,0.99650000,7,"""die spez!s"" | ""ATU"" | ""MPI CPfS"" | ""MPIPKS"" | ""GT-HKW Nossener Brücke""",6-20
+buildings,smoking,15,15,0.00750000,0.99250000,3,"""no"" | ""outside"" | ""isolated""",6-20
+buildings,social_facility,6,6,0.00300000,0.99700000,4,"""nursing_home"" | ""group_home"" | ""food_bank"" | ""outreach""",6-20
+buildings,social_facility:for,6,6,0.00300000,0.99700000,3,"""senior"" | ""disabled"" | ""child""",6-20
+buildings,solar_panel:type,1,1,0.00050000,0.99950000,1,"""film""",1
+buildings,source,181,181,0.09050000,0.90950000,11,"""HiRes aerial imagery"" | ""survey"" | ""Bing"" | ""Yahoo"" | ""bing""",>100
+buildings,source:height,8,8,0.00400000,0.99600000,4,"""http://www.drewag.de/de/drewag/veranstaltungen/dg_panometer_dresden.php"" | ""Measured App"" | ""http://de.wikipedia.org/wiki/Liste_deutscher_Kraftwerke"" | ""http://web.archive.org/web/20100114095427/http://www.freiberger-arena.de/Infos/Zahlen-und-Daten.html""",6-20
+buildings,sport,12,12,0.00600000,0.99400000,5,"""gymnastics"" | ""swimming"" | ""multi"" | ""ice_hockey;ice_skating"" | ""badminton;squash;tennis""",6-20
+buildings,stars,2,2,0.00100000,0.99900000,1,"""4""",2-5
+buildings,start_date,20,20,0.01000000,0.99000000,19,"""1878"" | ""1969"" | ""1969..1972"" | ""2018-11"" | ""1903""",6-20
+buildings,substation,1,1,0.00050000,0.99950000,1,"""traction""",1
+buildings,survey:date,1,1,0.00050000,0.99950000,1,"""2021-01-02""",1
+buildings,takeaway,6,6,0.00300000,0.99700000,2,"""yes"" | ""only""",6-20
+buildings,target,2,2,0.00100000,0.99900000,1,"""DE""",2-5
+buildings,theatre:genre,1,1,0.00050000,0.99950000,1,"""drama""",1
+buildings,toilets,7,7,0.00350000,0.99650000,2,"""yes"" | ""no""",6-20
+buildings,toilets:wheelchair,16,16,0.00800000,0.99200000,2,"""yes"" | ""no""",6-20
+buildings,tourism,31,31,0.01550000,0.98450000,10,"""hotel"" | ""museum"" | ""attraction"" | ""chalet"" | ""hostel""",21-100
+buildings,tower:type,1,1,0.00050000,0.99950000,1,"""cooling""",1
+buildings,url,6,6,0.00300000,0.99700000,6,"""http://tu-dresden.de/die_tu_dresden/fakultaeten/fakultaet_maschinenwesen/ilr/nwk"" | ""http://www.reifen-bortenreuter.de/"" | ""http://www.bund.de/cln_134/DE/Behoerden/K/KWEA/KWEA-Dresden/Kreiswehrersatzamt-Dresden.html"" | ""http://www.presseportal.de/print.htx?nr=799387"" | ""http://www.it-amtbw.de/portal/a/itamtbw""",6-20
+buildings,utility,1,1,0.00050000,0.99950000,1,"""heating""",1
+buildings,vending,1,1,0.00050000,0.99950000,1,"""bottle_return""",1
+buildings,voltage:secondary,1,1,0.00050000,0.99950000,1,"""600""",1
+buildings,website,127,127,0.06350000,0.93650000,125,"""https://www.outlaw-ggmbh.de/wohngruppe-geschwisterwohnen-loebtau/unsere-einrichtung/"" | ""https://www.sufw.de/sozialer-moebeldienst-kaufhaus.html"" | ""https://www.netto-online.de/filialen/Dresden-Coschuetz/Karlsruher-Str-46/4791/"" | ""https://www.netto-online.de/filialen/Dresden/Caemmerswalder-Str-4/4751/"" | ""https://www.premierinn.com/de/de/hotels/deutschland/sachsen/dresden/dresden-city-prager-strasse.html""",>100
+buildings,website:map,30,30,0.01500000,0.98500000,27,"""https://navigator.tu-dresden.de/etplan/hsz/00"" | ""https://navigator.tu-dresden.de/etplan/tre/00"" | ""https://navigator.tu-dresden.de/etplan/e03/00"" | ""https://navigator.tu-dresden.de/etplan/asb/00"" | ""https://navigator.tu-dresden.de/etplan/web/00""",21-100
+buildings,website:menu,2,2,0.00100000,0.99900000,2,"""https://www.studentenwerk-dresden.de/mensen/speiseplan/neue-mensa.html"" | ""https://torwirtschaft-dd.de/speisekarten/""",2-5
+buildings,wheelchair,146,146,0.07300000,0.92700000,3,"""limited"" | ""yes"" | ""no""",>100
+buildings,wheelchair:description,5,5,0.00250000,0.99750000,5,"""Rolli-Zugang: Metalltür 3m rechts neben Eingang D ist ein Aufzug, zu dem der Euro-WC-Schlüssel passt"" | ""Hintereingang barrierefrei, Fahrstuhlschlüssel auf Anfrage im Sekretariat erhältich, Barrierefreies WC im 1. OG"" | ""Aufzug beim Eingang A, Bitte Klingeln! Behindertentoilette ist vorhanden, kein Zugang zur Unterkirche, Emporen +, Kuppel nicht Barriefrei !"" | ""keine Toilette"" | ""barrierefreier Eingang über Nebengebäude""",2-5
+buildings,wheelchair:description:de,7,7,0.00350000,0.99650000,5,"""Stufen am Eingang"" | ""Stufen am Eingang, Stufen zur Toilette"" | ""Zugang ins Gebäude nur über Stufen, Treppe zur Toilette"" | ""Stufe am Eingang"" | ""Der Zugang über eine Rampe befindet sich an der Rückseite der Kirche""",6-20
+buildings,wikidata,214,214,0.10700000,0.89300000,205,"""Q108799577"" | ""Q112225116"" | ""Q666935"" | ""Q1679651"" | ""Q111233977""",>100
+buildings,wikimedia_commons,14,14,0.00700000,0.99300000,14,"""Category:Katholische Hofkirche (Dresden)"" | ""File:Dresden-Panometer.jpg"" | ""Category:Mensagebäude, Reichenbachstraße"" | ""File:Franklinstraße 25 Dresden.JPG"" | ""Category:Lukaskirche (Dresden)""",6-20
+buildings,wikipedia,58,58,0.02900000,0.97100000,58,"""de:Katholische Hofkirche"" | ""de:Panometer Dresden"" | ""de:Kulturpalast (Dresden)"" | ""de:Johanneum (Dresden)"" | ""de:Staatsschauspiel Dresden""",21-100
+buildings,wikipedia:en,1,1,0.00050000,0.99950000,1,"""Heliatek""",1
+buildings,year_of_construction,4,4,0.00200000,0.99800000,4,"""1739 - 1755"" | ""1764 - 1769"" | ""1726..1743"" | ""1559 –1563 / 1884–1889""",2-5
+landuse,abandoned,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,abandoned:building,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,access,11,11,0.00550000,0.99450000,3,"""yes"" | ""private"" | ""no""",6-20
+landuse,addr:city,71,71,0.03550000,0.96450000,1,"""Dresden""",21-100
+landuse,addr:country,49,49,0.02450000,0.97550000,1,"""DE""",21-100
+landuse,addr:housenumber,77,77,0.03850000,0.96150000,58,"""1"" | ""22"" | ""21-25"" | ""45"" | ""9""",21-100
+landuse,addr:postcode,67,67,0.03350000,0.96650000,25,"""01097"" | ""01069"" | ""01159"" | ""01139"" | ""01259""",21-100
+landuse,addr:street,78,78,0.03900000,0.96100000,68,"""Gothaer Straße"" | ""Friedhofsweg"" | ""Ziegelstraße"" | ""Oederaner Straße"" | ""Spitzhausstraße""",21-100
+landuse,alt_name,4,4,0.00200000,0.99800000,4,"""Friedhof Serkowitzer Straße"" | ""Äußerer Katholischer Friedhof"" | ""Neuweidental"" | ""Zschonergrund""",2-5
+landuse,amenity,6,6,0.00300000,0.99700000,3,"""recycling"" | ""research_institute"" | ""grave_yard""",6-20
+landuse,animal,2,2,0.00100000,0.99900000,2,"""European mouflon;European fallow deer"" | ""school""",2-5
+landuse,architect,1,1,0.00050000,0.99950000,1,"""ZDR Architekten BDA""",1
+landuse,area,5,5,0.00250000,0.99750000,1,"""yes""",2-5
+landuse,area:highway,3,3,0.00150000,0.99850000,1,"""traffic_island""",2-5
+landuse,ast_tud:token,2,2,0.00100000,0.99900000,1,"""ast_tracker""",2-5
+landuse,barrier,71,71,0.03550000,0.96450000,3,"""fence"" | ""wall"" | ""hedge""",21-100
+landuse,boundary,1,1,0.00050000,0.99950000,1,"""protected_area""",1
+landuse,brand,1,1,0.00050000,0.99950000,1,"""Volvo""",1
+landuse,brand:wikidata,1,1,0.00050000,0.99950000,1,"""Q215293""",1
+landuse,brand:wikipedia,1,1,0.00050000,0.99950000,1,"""en:Volvo Cars""",1
+landuse,building,8,8,0.00400000,0.99600000,6,"""retail"" | ""detached"" | ""yes"" | ""warehouse"" | ""industrial""",6-20
+landuse,building:levels,1,1,0.00050000,0.99950000,1,"""1""",1
+landuse,check_date,5,5,0.00250000,0.99750000,5,"""2024-03-25"" | ""2025-03-03"" | ""2024-12-21"" | ""2024-04-04"" | ""2025-11-22""",2-5
+landuse,check_date:opening_hours,7,7,0.00350000,0.99650000,7,"""2023-07-24"" | ""2020-12-12"" | ""2022-01-05"" | ""2026-01-04"" | ""2026-08-02""",6-20
+landuse,club,4,4,0.00200000,0.99800000,2,"""allotments"" | ""gardening""",2-5
+landuse,colour,1,1,0.00050000,0.99950000,1,"""#AA8773""",1
+landuse,construction,7,7,0.00350000,0.99650000,6,"""residential"" | ""building"" | ""commercial"" | ""public"" | ""pitch""",6-20
+landuse,contact:email,5,5,0.00250000,0.99750000,5,"""geslatttauschke@aol.com"" | ""heinzmichalk@web.de"" | ""KGV.Am-Hafen@web.de"" | ""andreas.koitzsch@t-online.de"" | ""st.markusfriedhof.dresden@evlks.de""",2-5
+landuse,contact:fax,1,1,0.00050000,0.99950000,1,"""+493518567180""",1
+landuse,contact:mastodon,1,1,0.00050000,0.99950000,1,"""@hzdr@helmholtz.social""",1
+landuse,contact:phone,9,9,0.00450000,0.99550000,9,"""+49 351 8393647"" | ""+49 351 2770"" | ""+49 173 9903009"" | ""+49 351 48419250"" | ""+49 351 8495212""",6-20
+landuse,contact:website,3,3,0.00150000,0.99850000,3,"""https://www.dresdner-gartenfreunde.de/vereine/details_zum_verein/387"" | ""https://www.dresdner-gartenfreunde.de/vereine/details_zum_verein/196"" | ""https://www.laurentius-dresden.de/startseite""",2-5
+landuse,content,1,1,0.00050000,0.99950000,1,"""water""",1
+landuse,covered,5,5,0.00250000,0.99750000,1,"""yes""",2-5
+landuse,created_by,23,23,0.01150000,0.98850000,7,"""JOSM"" | ""Potlatch 0.6a"" | ""Merkaartor 0.13"" | ""Potlatch 0.7b"" | ""Potlatch 0.9c""",21-100
+landuse,crop,17,17,0.00850000,0.99150000,2,"""grape"" | ""grass""",6-20
+landuse,demolished:amenity,1,1,0.00050000,0.99950000,1,"""kindergarten""",1
+landuse,denomination,33,33,0.01650000,0.98350000,4,"""lutheran"" | ""protestant"" | ""roman_catholic"" | ""catholic""",21-100
+landuse,depot,1,1,0.00050000,0.99950000,1,"""tram""",1
+landuse,description,10,10,0.00500000,0.99500000,10,"""ehemaliger Sandsteinbruch"" | ""Die Landadligen luden hier zum Bauerntanz!"" | ""Dresden Media bietet allumfassende Marketingmaßnahmen die langfristige Ergebnisse bringen."" | ""Baumschule"" | ""landuse und ways trennen""",6-20
+landuse,description:de,2,2,0.00100000,0.99900000,2,"""Blumenbeet"" | ""Streuobstwiese""",2-5
+landuse,disused,2,2,0.00100000,0.99900000,2,"""yes"" | ""building""",2-5
+landuse,disused:landuse,1,1,0.00050000,0.99950000,1,"""landfill""",1
+landuse,disused:leisure,3,3,0.00150000,0.99850000,1,"""pitch""",2-5
+landuse,email,10,10,0.00500000,0.99500000,9,"""info@eliasfriedhof.de"" | ""schatzmeister@ostrahoehe.de"" | ""post@kjb-nickern.de"" | ""AM.Dresden-Hellerau@lasuv.sachsen.de"" | ""info@sachsengarage.de""",6-20
+landuse,fax,3,3,0.00150000,0.99850000,3,"""+49 351 884023-3"" | ""+49 351 4201159"" | ""+49 351 2078555""",2-5
+landuse,fee,2,2,0.00100000,0.99900000,2,"""yes"" | ""no""",2-5
+landuse,fence,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,fence_type,1,1,0.00050000,0.99950000,1,"""wire""",1
+landuse,fenced,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+landuse,fixme,4,4,0.00200000,0.99800000,4,"""boundaries"" | ""Check if it still exists; boundaries were approximated when the surrounding buildings were completed"" | ""Acker von Grünland trennen"" | ""Ackerland ausschneiden""",2-5
+landuse,geological,1,1,0.00050000,0.99950000,1,"""outcrop""",1
+landuse,grape_variety,1,1,0.00050000,0.99950000,1,"""Weißburgunder""",1
+landuse,height,5,5,0.00250000,0.99750000,2,"""3.2"" | ""0.2""",2-5
+landuse,heritage,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+landuse,historic,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,image,4,4,0.00200000,0.99800000,4,"""https://commons.wikimedia.org/wiki/File%3ADresden_Sowjetischer_Friedhof_21.jpg"" | ""https://commons.wikimedia.org/wiki/File%3AAlter_J%C3%BCdischer_Friedhof_2.jpg"" | ""https://commons.wikimedia.org/wiki/File:Neuer_J%C3%BCdischer_Friedhof_Dresden_(2).JPG"" | ""http://commons.wikimedia.org/wiki/File:2016_Dresden_Altmickten_(2).JPG""",2-5
+landuse,industrial,4,4,0.00200000,0.99800000,4,"""brewery"" | ""scrap_yard"" | ""depot"" | ""water""",2-5
+landuse,kerb,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+landuse,landcover,4,4,0.00200000,0.99800000,2,"""trees"" | ""grass""",2-5
+landuse,landuse,2000,2000,1.00000000,0.00000000,28,"""quarry"" | ""industrial"" | ""cemetery"" | ""retail"" | ""allotments""",>100
+landuse,layer,7,7,0.00350000,0.99650000,3,"""1"" | ""-5"" | ""-1""",6-20
+landuse,leaf_cycle,12,12,0.00600000,0.99400000,3,"""deciduous"" | ""mixed"" | ""semi_deciduous""",6-20
+landuse,leaf_type,72,72,0.03600000,0.96400000,3,"""broadleaved"" | ""mixed"" | ""needleleaved""",21-100
+landuse,leisure,7,7,0.00350000,0.99650000,4,"""water_park"" | ""park"" | ""playground"" | ""garden""",6-20
+landuse,loc_name,1,1,0.00050000,0.99950000,1,"""Zschone""",1
+landuse,man_made,8,8,0.00400000,0.99600000,6,"""works"" | ""waste_processing_plant"" | ""composting_plant"" | ""reservoir_covered"" | ""water_works""",6-20
+landuse,meadow,3,3,0.00150000,0.99850000,2,"""meadow_orchard"" | ""orchard""",2-5
+landuse,member_of,2,2,0.00100000,0.99900000,2,"""Helmholtz-Gemeinschaft"" | ""Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung""",2-5
+landuse,military,1,1,0.00050000,0.99950000,1,"""office""",1
+landuse,military_service,1,1,0.00050000,0.99950000,1,"""army""",1
+landuse,name,440,440,0.22000000,0.78000000,418,"""Bully's IFA Zentrum"" | ""Obergorbitzer Friedhof"" | ""Friedhof Cotta"" | ""Neuer Annenfriedhof"" | ""Kaditzer Flutrinne""",>100
+landuse,name:de,2,2,0.00100000,0.99900000,2,"""Collmweg e.V."" | ""Fraunhofer-Institut für Verkehrs- und Infrastruktursysteme IVI""",2-5
+landuse,name:en,2,2,0.00100000,0.99900000,2,"""Globalfoundries Fab 1"" | ""Fraunhofer Institute for Transportation and Infrastructure Systems IVI""",2-5
+landuse,name:signed,6,6,0.00300000,0.99700000,1,"""no""",6-20
+landuse,natural,13,13,0.00650000,0.99350000,5,"""grassland"" | ""scrub"" | ""wetland"" | ""water"" | ""wood""",6-20
+landuse,noname,6,6,0.00300000,0.99700000,1,"""yes""",6-20
+landuse,note,31,31,0.01550000,0.98450000,29,"""planned for use by tram"" | ""1,8 Mio hl (2002) #15 in Germany"" | ""ehemals AMD Saxony LLC & Co. KG"" | ""Iveco Dresden jetzt in Iveco Nord Ost Filiale Dresden, An der Bartlake 6, 01109 Dresden, https://iveco-nord-ost.de/de/standorte-und-kontakte/standortuebersicht/dresden"" | ""https://www.jenoptik.de/sites/hightech-fab-dresden""",21-100
+landuse,note:de,1,1,0.00050000,0.99950000,1,"""Dresdner Rennverein 1890 e.V.""",1
+landuse,nudism,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,official_name,2,2,0.00100000,0.99900000,2,"""St.-Markus-Friedhof"" | ""Berufsbildungswerk des Sächsischen Garten-, Landschafts- und Wasserbaus e.V. Dresden und Borthen & Berufsbildungswerk Borthen GmbH""",2-5
+landuse,old_name,9,9,0.00450000,0.99550000,9,"""Verbandsdeponie Langebrücker Straße"" | ""AMD"" | ""Iveco Nutzfahrzeuge"" | ""Spedition Maune/Junghanns GmbH"" | ""Äußerer Matthäusfriedhof""",6-20
+landuse,opening_hours,29,29,0.01450000,0.98550000,28,"""Dec,Jan 08:00-16:30; Feb,Nov 08:00-17:00; Mar,Oct 08:00-18:00; Apr-Sep Mo-Fr 07:00-20:00; Apr-Sep Sa,Su,PH 08:00-20:00"" | ""Mo-Su 07:00-20:00; Nov-Mar: Mo-Su 07:00-18:00"" | ""Jan: 08:00-16:30; Feb: 08:00-17:00; Mar: 08:00-18:00; Apr: 08:00-19:00; May-Aug: 08:00-20:00; Sep: 08:00-19:00; Oct: 08:00-18:00; Nov: 08:00-17:00; Dec: 08:00-16:30"" | ""Apr-Sep 08:30-18:00"" | ""Mo 07:00-16:00; Tu 07:00-17:00; We-Fr 07:00-16:00; PH off""",21-100
+landuse,opening_hours:url,1,1,0.00050000,0.99950000,1,"""http://friedhof-dresden-neustadt.de/impressum.html""",1
+landuse,operator,65,65,0.03250000,0.96750000,45,"""Volkswagen Sachsen GmbH"" | ""AMAND Umwelttechnik Lockwitz GmbH & Co. KG"" | ""Städtisches Friedhofs- und Bestattungswesen Dresden"" | ""SachsenEnergie"" | ""KGV „Nautelweg“ e.V.""",21-100
+landuse,operator:signed,1,1,0.00050000,0.99950000,1,"""Drewag""",1
+landuse,operator:type,4,4,0.00200000,0.99800000,4,"""private"" | ""association"" | ""public"" | ""registered_association""",2-5
+landuse,operator:wikidata,6,6,0.00300000,0.99700000,2,"""Q104758900"" | ""Q56010""",6-20
+landuse,orchard,1,1,0.00050000,0.99950000,1,"""meadow_orchard""",1
+landuse,phone,13,13,0.00650000,0.99350000,12,"""+49 351 5634261"" | ""+491628180711"" | ""+49 351 4537555"" | ""+49 351 2882597"" | ""+49 351 4249755""",6-20
+landuse,place,2,2,0.00100000,0.99900000,2,"""islet"" | ""isolated_dwelling""",2-5
+landuse,plant,2,2,0.00100000,0.99900000,2,"""christmas_trees"" | ""tree""",2-5
+landuse,plant:method,3,3,0.00150000,0.99850000,2,"""combustion"" | ""photovoltaic""",2-5
+landuse,plant:output:electricity,3,3,0.00150000,0.99850000,3,"""270 MW"" | ""2.1 MW"" | ""2.34 MW""",2-5
+landuse,plant:output:heat,1,1,0.00050000,0.99950000,1,"""14.8 MW""",1
+landuse,plant:output:hot_water,1,1,0.00050000,0.99950000,1,"""455 MW""",1
+landuse,plant:output:steam,1,1,0.00050000,0.99950000,1,"""25 MW""",1
+landuse,plant:source,3,3,0.00150000,0.99850000,2,"""gas"" | ""solar""",2-5
+landuse,plots,3,3,0.00150000,0.99850000,3,"""121 - 194"" | ""37"" | ""63""",2-5
+landuse,power,3,3,0.00150000,0.99850000,1,"""plant""",2-5
+landuse,produce,7,7,0.00350000,0.99650000,4,"""cherry"" | ""apple"" | ""wood"" | ""honey""",6-20
+landuse,product,1,1,0.00050000,0.99950000,1,"""cars""",1
+landuse,protect_class,1,1,0.00050000,0.99950000,1,"""7""",1
+landuse,protection_title,1,1,0.00050000,0.99950000,1,"""Flächennaturdenkmal""",1
+landuse,razed:amenity,1,1,0.00050000,0.99950000,1,"""parking""",1
+landuse,recycling:batteries,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:car_batteries,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:cds,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:clothes,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:data_media,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:electrical_items,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:electronic_scrap,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:electronics,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:garden_waste,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+landuse,recycling:green_waste,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+landuse,recycling:greencut,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:hazardous_waste,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:lamps,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:led,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:paper,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:plastic,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:printer_cartridges,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:scrap_metal,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:tyres,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:white_goods,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:wood,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling:wood_waste,1,1,0.00050000,0.99950000,1,"""yes""",1
+landuse,recycling_type,2,2,0.00100000,0.99900000,1,"""centre""",2-5
+landuse,ref:EU:ENTSOE_EIC,1,1,0.00050000,0.99950000,1,"""11WD8DRES5X---PZ""",1
+landuse,ref:gerit,1,1,0.00050000,0.99950000,1,"""10400""",1
+landuse,religion,36,36,0.01800000,0.98200000,2,"""christian"" | ""jewish""",21-100
+landuse,research,1,1,0.00050000,0.99950000,1,"""physics""",1
+landuse,resource,3,3,0.00150000,0.99850000,2,"""sand"" | ""Syenit""",2-5
+landuse,roof:colour,1,1,0.00050000,0.99950000,1,"""grey""",1
+landuse,roof:levels,2,2,0.00100000,0.99900000,2,"""1"" | ""0""",2-5
+landuse,roof:shape,2,2,0.00100000,0.99900000,1,"""flat""",2-5
+landuse,school_type,1,1,0.00050000,0.99950000,1,"""dog""",1
+landuse,second_hand,2,2,0.00100000,0.99900000,1,"""only""",2-5
+landuse,service,2,2,0.00100000,0.99900000,2,"""dealer"" | ""dealer;repair""",2-5
+landuse,shop,6,6,0.00300000,0.99700000,2,"""car_repair"" | ""car""",6-20
+landuse,short_name,3,3,0.00150000,0.99850000,3,"""Hellersiedlung"" | ""KGV Blumenhain"" | ""HZDR""",2-5
+landuse,short_protection_title,1,1,0.00050000,0.99950000,1,"""FND""",1
+landuse,social_facility,1,1,0.00050000,0.99950000,1,"""workshop""",1
+landuse,social_facility:for,1,1,0.00050000,0.99950000,1,"""disabled""",1
+landuse,source,115,115,0.05750000,0.94250000,25,"""Yahoo"" | ""yahoo"" | ""survey;https://www.zaoe.de/abfallbeseitigung/verbandsdeponien/entsorgungsanlagen/verbandsdeponie-langebrueck/"" | ""bing"" | ""Bing""",>100
+landuse,source:name,1,1,0.00050000,0.99950000,1,"""survey""",1
+landuse,sport,4,4,0.00200000,0.99800000,3,"""multi"" | ""swimming"" | ""model_aerodrome""",2-5
+landuse,start_date,11,11,0.00550000,0.99450000,10,"""1995"" | ""1929"" | ""1987"" | ""1890"" | ""1932""",6-20
+landuse,surface,4,4,0.00200000,0.99800000,4,"""grass"" | ""grass_paver"" | ""asphalt"" | ""metal_grid""",2-5
+landuse,tomb,1,1,0.00050000,0.99950000,1,"""war_grave""",1
+landuse,tourism,3,3,0.00150000,0.99850000,2,"""attraction"" | ""zoo""",2-5
+landuse,trees,6,6,0.00300000,0.99700000,2,"""apple_trees"" | ""redcurrant_plants""",6-20
+landuse,utility,2,2,0.00100000,0.99900000,1,"""water""",2-5
+landuse,water,7,7,0.00350000,0.99650000,1,"""wastewater""",6-20
+landuse,website,53,53,0.02650000,0.97350000,52,"""http://www.trabant-aufbereitung.de"" | ""https://www.annenfriedhof-dresden.de/neuer-annenfriedhof/"" | ""https://eliasfriedhof.de/"" | ""https://kirche-coschuetz-gittersee.de"" | ""https://www.feldschloesschen.de/""",21-100
+landuse,wheelchair,7,7,0.00350000,0.99650000,2,"""yes"" | ""limited""",6-20
+landuse,wikidata,44,44,0.02200000,0.97800000,44,"""Q15123267"" | ""Q123846843"" | ""Q1788117"" | ""Q1457317"" | ""Q1389609""",21-100
+landuse,wikipedia,33,33,0.01650000,0.98350000,32,"""de:Neuer Annenfriedhof"" | ""de:Friedhof Dölzschen"" | ""de:Trinitatisfriedhof (Dresden)"" | ""de:Eliasfriedhof"" | ""de:Striesener Friedhof""",21-100
+landuse,zoo,1,1,0.00050000,0.99950000,1,"""enclosure""",1
+leisure,access,751,751,0.37550000,0.62450000,7,"""yes"" | ""private"" | ""customers"" | ""permissive"" | ""permit""",>100
+leisure,addr:city,145,145,0.07250000,0.92750000,2,"""Dresden"" | ""Langebrück""",>100
+leisure,addr:country,76,76,0.03800000,0.96200000,1,"""DE""",21-100
+leisure,addr:floor,1,1,0.00050000,0.99950000,1,"""1""",1
+leisure,addr:housename,1,1,0.00050000,0.99950000,1,"""Halle 8""",1
+leisure,addr:housenumber,164,164,0.08200000,0.91800000,96,"""32"" | ""66b"" | ""28-30"" | ""138"" | ""7""",>100
+leisure,addr:postcode,145,145,0.07250000,0.92750000,28,"""01099"" | ""01109"" | ""01277"" | ""01129"" | ""01069""",>100
+leisure,addr:room,1,1,0.00050000,0.99950000,1,"""270""",1
+leisure,addr:street,168,168,0.08400000,0.91600000,134,"""Bischofsweg"" | ""Königsbrücker Landstraße"" | ""Zwinglistraße"" | ""Großenhainer Straße"" | ""Prager Straße""",>100
+leisure,addr:suburb,1,1,0.00050000,0.99950000,1,"""Klotzsche""",1
+leisure,alcohol,1,1,0.00050000,0.99950000,1,"""no""",1
+leisure,alt_name,12,12,0.00600000,0.99400000,12,"""TSC III"" | ""Tanzschule für Tango argentino und Salsa cubana"" | ""Tango und Sprachschule Maria Rosas"" | ""Weller Training"" | ""FitX - FOR ALL OF US""",6-20
+leisure,amenity,11,11,0.00550000,0.99450000,7,"""bench"" | ""campfire"" | ""coworking_space"" | ""stables"" | ""dancing_school""",6-20
+leisure,animal,1,1,0.00050000,0.99950000,1,"""school""",1
+leisure,area,17,17,0.00850000,0.99150000,1,"""yes""",6-20
+leisure,armrest,2,2,0.00100000,0.99900000,1,"""no""",2-5
+leisure,artwork_type,15,15,0.00750000,0.99250000,1,"""graffiti""",6-20
+leisure,athletics,1,1,0.00050000,0.99950000,1,"""long_jump""",1
+leisure,authorization,7,7,0.00350000,0.99650000,1,"""Stadtentwicklung & Umwelt""",6-20
+leisure,baby,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,backrest,15,15,0.00750000,0.99250000,2,"""no"" | ""yes""",6-20
+leisure,barrier,31,31,0.01550000,0.98450000,2,"""fence"" | ""wall""",21-100
+leisure,bbq,1,1,0.00050000,0.99950000,1,"""bring_your_own""",1
+leisure,bench,30,30,0.01500000,0.98500000,1,"""yes""",21-100
+leisure,bicycle,1,1,0.00050000,0.99950000,1,"""no""",1
+leisure,biergarten,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,branch,4,4,0.00200000,0.99800000,4,"""de"" | ""Dresden"" | ""Dresden Loschwitz"" | ""Club Dresden""",2-5
+leisure,brand,17,17,0.00850000,0.99150000,12,"""Kieser Training"" | ""Evo Fitness"" | ""Bodystreet"" | ""McDonald's"" | ""EasyFitness""",6-20
+leisure,brand:wikidata,16,16,0.00800000,0.99200000,11,"""Q1112367"" | ""Q117880186"" | ""Q38076"" | ""Q106166703"" | ""Q871302""",6-20
+leisure,brand:wikipedia,2,2,0.00100000,0.99900000,2,"""de:Clever fit"" | ""en:McFit""",2-5
+leisure,building,96,96,0.04800000,0.95200000,8,"""yes"" | ""school"" | ""sports_centre"" | ""sports_hall"" | ""bridge""",21-100
+leisure,building:colour,8,8,0.00400000,0.99600000,8,"""beige"" | ""#96B1D1"" | ""#aaaaaa"" | ""#FFFCCD"" | ""#eeeeee""",6-20
+leisure,building:levels,11,11,0.00550000,0.99450000,3,"""2"" | ""1"" | ""3""",6-20
+leisure,building:material,1,1,0.00050000,0.99950000,1,"""glass""",1
+leisure,building:part,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+leisure,canoe:service,1,1,0.00050000,0.99950000,1,"""boathouse""",1
+leisure,capacity,5,5,0.00250000,0.99750000,3,"""2"" | ""1"" | ""32066""",2-5
+leisure,capacity:disabled,1,1,0.00050000,0.99950000,1,"""56""",1
+leisure,charge,2,2,0.00100000,0.99900000,2,"""Aktuelle Kurspreise finden Sie auf unserer Webseite."" | ""4 EUR""",2-5
+leisure,check_date,174,174,0.08700000,0.91300000,143,"""2022-05-03"" | ""2025-10-13"" | ""2026-11-07"" | ""2023-09-17"" | ""2023-09-03""",>100
+leisure,check_date:currency:XBT,1,1,0.00050000,0.99950000,1,"""2024-10-26""",1
+leisure,check_date:opening_hours,39,39,0.01950000,0.98050000,38,"""2026-02-24"" | ""2025-05-16"" | ""2026-06-03"" | ""2026-06-02"" | ""2024-04-23""",21-100
+leisure,cliff,1,1,0.00050000,0.99950000,1,"""granit_stone""",1
+leisure,climbing:boulder,4,4,0.00200000,0.99800000,1,"""yes""",2-5
+leisure,climbing:boulder:indoor,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,climbing:speed,1,1,0.00050000,0.99950000,1,"""no""",1
+leisure,climbing:sport,2,2,0.00100000,0.99900000,2,"""no"" | ""yes""",2-5
+leisure,climbing:toprope,2,2,0.00100000,0.99900000,2,"""no"" | ""yes""",2-5
+leisure,climbing:url:thecrag,1,1,0.00050000,0.99950000,1,"""https://www.thecrag.com/en/climbing/germany/saechsisches-huegelland/area/1424676027""",1
+leisure,club,7,7,0.00350000,0.99650000,3,"""sport"" | ""doityourself"" | ""dance""",6-20
+leisure,cn_tud:token,2,2,0.00100000,0.99900000,2,"""N60"" | ""ABS""",2-5
+leisure,colour,6,6,0.00300000,0.99700000,4,"""brown"" | ""#800000"" | ""light green"" | ""green""",6-20
+leisure,contact:email,22,22,0.01100000,0.98900000,20,"""info@la-academia-tango-dresden.de"" | ""kontakt@bei-uns-tanzen.de"" | ""ts-nebl@t-online.de"" | ""info@tsk-residenz.de"" | ""tslax@me.com""",21-100
+leisure,contact:facebook,12,12,0.00600000,0.99400000,12,"""https://www.facebook.com/BOWLING-ARENA-Dresden-141999489200308"" | ""https://www.facebook.com/evofitnessgermany"" | ""http://www.facebook.com/pages/ADTV-Tanzschule-Herrmann-Nebl/183634108390291"" | ""http://de-de.facebook.com/pages/Tanzschule-Nebl/100183556730440"" | ""http://www.facebook.com/pages/TSK-Residenz-Dresden-eV/269927329003""",6-20
+leisure,contact:fax,8,8,0.00400000,0.99600000,8,"""+49 351 4135019"" | ""+49 351 2817631"" | ""+49 351 4942280"" | ""+49 351 2689223"" | ""+49 351 316 03 78""",6-20
+leisure,contact:instagram,2,2,0.00100000,0.99900000,2,"""https://www.instagram.com/superflyairsports"" | ""https://www.instagram.com/jules_yoba""",2-5
+leisure,contact:mastodon,1,1,0.00050000,0.99950000,1,"""@Turmlabor@chaos.social""",1
+leisure,contact:mobile,2,2,0.00100000,0.99900000,2,"""+49 1707 749680"" | ""+49 172 3568650""",2-5
+leisure,contact:phone,23,23,0.01150000,0.98850000,22,"""+49 351 8589466"" | ""+49 351 4706630"" | ""+49 351 4135018"" | ""+49 351 4709388"" | ""+49 351 4942296""",21-100
+leisure,contact:tiktok,1,1,0.00050000,0.99950000,1,"""https://vm.tiktok.com/J8BEMcT/""",1
+leisure,contact:website,33,33,0.01650000,0.98350000,32,"""https://www.tsc-dresden.de/"" | ""https://fitti.co/studio-dresden-mitte/"" | ""http://www.la-academia-tango.net"" | ""http://www.bei-uns-tanzen.de/"" | ""https://www.sauna-dresden.com""",21-100
+leisure,contact:youtube,2,2,0.00100000,0.99900000,2,"""https://www.youtube.com/channel/UC7ogh3lOmdbin2_AFuzPoIA"" | ""https://www.youtube.com/channel/UCnyoBg1GKVSoX_lHlO3ENXA""",2-5
+leisure,covered,106,106,0.05300000,0.94700000,2,"""no"" | ""yes""",>100
+leisure,created_by,9,9,0.00450000,0.99550000,5,"""Potlatch 0.8a"" | ""JOSM"" | ""Potlatch 0.10c"" | ""Potlatch 0.9a"" | ""Potlatch 0.10e""",6-20
+leisure,cuisine,2,2,0.00100000,0.99900000,2,"""regional"" | ""german""",2-5
+leisure,currency:XBT,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,dance:style,16,16,0.00800000,0.99200000,6,"""tango"" | ""ballroom"" | ""ballroom,swing,salsa"" | ""salsa;zouk;bachata;discofox"" | ""ballet""",6-20
+leisure,dance:teaching,25,25,0.01250000,0.98750000,2,"""yes"" | ""no""",21-100
+leisure,depth,1,1,0.00050000,0.99950000,1,"""1.8""",1
+leisure,description,70,70,0.03500000,0.96500000,61,"""table tennis table"" | ""Segelverein Pillnitzer Insel 1928 e.V."" | ""Bootssteg des Segelclub Wachwitz e. V."" | ""Dresdner Segelclub 1910 e.V."" | ""MV \""Elbflorenz\"" e.V.""",21-100
+leisure,description:de,1,1,0.00050000,0.99950000,1,"""2017 mit originalen, renovierten Spielgeräten der DDR erhaltener Spielplatz""",1
+leisure,discount:students,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,dog,7,7,0.00350000,0.99650000,1,"""no""",6-20
+leisure,drinking_water,2,2,0.00100000,0.99900000,1,"""no""",2-5
+leisure,e-cigarette,1,1,0.00050000,0.99950000,1,"""no""",1
+leisure,email,37,37,0.01850000,0.98150000,36,"""info@bouldercity.de"" | ""dresden1@kieser-training.com"" | ""info@mc-elbe-dresden.de"" | ""support@evofitness.de"" | ""dresden-blasewitzerstrasse@bodystreet.com""",21-100
+leisure,entrance,4,4,0.00200000,0.99800000,2,"""main"" | ""yes""",2-5
+leisure,fax,2,2,0.00100000,0.99900000,2,"""+49 351 451 98 64"" | ""+49 351 8802002""",2-5
+leisure,fee,30,30,0.01500000,0.98500000,2,"""yes"" | ""no""",21-100
+leisure,fence_type,3,3,0.00150000,0.99850000,2,"""wire"" | ""wood""",2-5
+leisure,fenced,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+leisure,fetish:leather,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,fetish:sm,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,fitness_centre,1,1,0.00050000,0.99950000,1,"""altitude_training""",1
+leisure,fitness_station,7,7,0.00350000,0.99650000,6,"""parallel_bars"" | ""horizontal_ladder"" | ""air_walker"" | ""rower"" | ""skitrainer""",6-20
+leisure,fixme,5,5,0.00250000,0.99750000,5,"""please set the exact position"" | ""position"" | ""Hmm, ich habe zwar eine Adressangabe aber weiß nicht genau, ob ich so richtig angegeben habe. Falls jemand dort in der Nähe sein sollte, würde ich mich über Korrektur/ Rückmeldung freuen."" | ""Position lt. Onlinequelle. Sollte jemand hier vorbeikommen, wäre es schön, dies ggf. zu korrigieren."" | ""Tagging nicht optimal""",2-5
+leisure,ft_link,6,6,0.00300000,0.99700000,6,"""www.freietonne.de?edit=879"" | ""www.freietonne.de?edit=18343"" | ""www.freietonne.de?edit=18353"" | ""www.freietonne.de?edit"" | ""www.freietonne.de?edit=18368""",6-20
+leisure,garden:type,12,12,0.00600000,0.99400000,3,"""community"" | ""botanical"" | ""residential""",6-20
+leisure,gymnastics,1,1,0.00050000,0.99950000,1,"""yoga""",1
+leisure,hackerspace,2,2,0.00100000,0.99900000,1,"""makerspace""",2-5
+leisure,healthcare,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,heating,4,4,0.00200000,0.99800000,1,"""no""",2-5
+leisure,height,9,9,0.00450000,0.99550000,8,"""9"" | ""18.5"" | ""6"" | ""4"" | ""5.5""",6-20
+leisure,heritage,5,5,0.00250000,0.99750000,1,"""yes""",2-5
+leisure,highway,3,3,0.00150000,0.99850000,1,"""path""",2-5
+leisure,historic,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,hoops,2,2,0.00100000,0.99900000,2,"""1"" | ""2""",2-5
+leisure,image,10,10,0.00500000,0.99500000,10,"""http://wiki.openstreetmap.org/wiki/File:Spielplatz_3_ums_Krankenhaus.jpg"" | ""http://wiki.openstreetmap.org/wiki/File:Spielplatz_1_ums_Krankenhaus.jpg"" | ""http://commons.wikimedia.org/wiki/File:2016_Unkersdorf_Aussichtspunkt_Steinh%C3%BCbel.jpg"" | ""http://commons.wikimedia.org/wiki/File:2016_Collmberg_Kletter-Felsen_f%C3%BCr_behinderte_Personen.jpg"" | ""https://www.stadtwikidd.de/wiki/Datei:Gondelhafen2016.JPG""",6-20
+leisure,indoor,5,5,0.00250000,0.99750000,2,"""yes"" | ""no""",2-5
+leisure,internet_access,9,9,0.00450000,0.99550000,3,"""wlan"" | ""yes"" | ""no""",6-20
+leisure,internet_access:fee,6,6,0.00300000,0.99700000,2,"""no"" | ""customers""",6-20
+leisure,internet_access:ssid,2,2,0.00100000,0.99900000,2,"""Freifunk Dresden: RW"" | ""Mandala_Gast""",2-5
+leisure,landuse,7,7,0.00350000,0.99650000,3,"""recreation_ground"" | ""grass"" | ""forest""",6-20
+leisure,lanes,1,1,0.00050000,0.99950000,1,"""2""",1
+leisure,layer,13,13,0.00650000,0.99350000,3,"""1"" | ""0"" | ""2""",6-20
+leisure,leisure,2000,2000,1.00000000,0.00000000,40,"""outdoor_seating"" | ""slipway"" | ""playground"" | ""sports_centre"" | ""bowling_alley""",>100
+leisure,length,1,1,0.00050000,0.99950000,1,"""33""",1
+leisure,level,35,35,0.01750000,0.98250000,6,"""1"" | ""0"" | ""2"" | ""3"" | ""-1""",21-100
+leisure,lgbtq,1,1,0.00050000,0.99950000,1,"""primary""",1
+leisure,lit,208,208,0.10400000,0.89600000,2,"""no"" | ""yes""",>100
+leisure,loc_name,4,4,0.00200000,0.99800000,4,"""A-Park"" | ""Russensportplatz"" | ""Bischofspark"" | ""Dynamo-Stadion""",2-5
+leisure,loc_ref,1,1,0.00050000,0.99950000,1,"""N60""",1
+leisure,location,6,6,0.00300000,0.99700000,2,"""outdoor"" | ""roof""",6-20
+leisure,mapillary,1,1,0.00050000,0.99950000,1,"""1164181727432649""",1
+leisure,material,50,50,0.02500000,0.97500000,4,"""wood"" | ""metal"" | ""concrete"" | ""stone""",21-100
+leisure,max_age,9,9,0.00450000,0.99550000,4,"""14"" | ""16"" | ""12"" | ""18""",6-20
+leisure,maxspeed,1,1,0.00050000,0.99950000,1,"""30""",1
+leisure,min_age,6,6,0.00300000,0.99700000,4,"""6"" | ""12"" | ""18"" | ""0""",6-20
+leisure,min_height,1,1,0.00050000,0.99950000,1,"""1""",1
+leisure,mobile,2,2,0.00100000,0.99900000,2,"""+49 151 47794313"" | ""+49 1742408444""",2-5
+leisure,name,532,532,0.26600000,0.73400000,501,"""Schillergarten"" | ""Würzburger Straße - Park"" | ""Bouldercity"" | ""Bowling Arena"" | ""fit+""",>100
+leisure,name:cs,1,1,0.00050000,0.99950000,1,"""Vodní hřiště""",1
+leisure,name:de,2,2,0.00100000,0.99900000,2,"""Freistil Pilates Yoga Bidywork"" | ""Kickertisch""",2-5
+leisure,name:en,1,1,0.00050000,0.99950000,1,"""Gym “Am Gorbitzbach”""",1
+leisure,name:etymology:wikidata,2,2,0.00100000,0.99900000,2,"""Q159917"" | ""Q464944""",2-5
+leisure,name:signed,2,2,0.00100000,0.99900000,1,"""no""",2-5
+leisure,natural,2,2,0.00100000,0.99900000,2,"""scrub"" | ""wood""",2-5
+leisure,naturism,2,2,0.00100000,0.99900000,2,"""preferred"" | ""no""",2-5
+leisure,network,1,1,0.00050000,0.99950000,1,"""SGSV Landesverband Sachsen""",1
+leisure,noname,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,note,18,18,0.00900000,0.99100000,17,"""Räume genutzt von Camondas, aber kein Laden"" | ""with steel net"" | ""korr. nach https://www.openstreetmap.org/note/954452"" | ""durch Kippen des Tischs einen Ball durch ein Labyrinth führen"" | ""Vier gewinnt, fest installiert, wetterfest""",6-20
+leisure,note:name,1,1,0.00050000,0.99950000,1,"""Ich denke mal, dass dieses Gebäude eher unter den Namen Margon Arena bekannt ist.""",1
+leisure,nudism,3,3,0.00150000,0.99850000,2,"""designated"" | ""yes""",2-5
+leisure,office,1,1,0.00050000,0.99950000,1,"""company""",1
+leisure,official_name,5,5,0.00250000,0.99750000,3,"""Bouldercity Dresden"" | ""Kampfkunstteam GO-JU Dresden e.V."" | ""Altstrehlen – am Kaitzbach""",2-5
+leisure,old_name,15,15,0.00750000,0.99250000,15,"""U1 Bowling"" | ""FIT/ONE"" | ""Man's Paradise"" | ""Platz der Thälmann-Pioniere;Exerzierplatz;Infanterieexerzierplatz"" | ""Schanzenpark""",6-20
+leisure,old_name:2007-2026,1,1,0.00050000,0.99950000,1,"""Margon Arena""",1
+leisure,opening_hours,146,146,0.07300000,0.92700000,116,"""Mo-Su 11:00-01:00"" | ""Mo-Su 08:00-22:00"" | ""Mo-Fr 14:00-23:00; Sa 13:00-23:59; Su 14:00-20:00"" | ""24/7"" | ""Mo-Fr 07:00-21:00, Sa,Su,PH 09:00-16:00""",>100
+leisure,opening_hours:phone,1,1,0.00050000,0.99950000,1,"""Mo-Fr 08:30-12:00, Mo, We 13:00-19:00, Tu, Th 13:00-16:00; Sa,Su,PH off""",1
+leisure,opening_hours:signed,8,8,0.00400000,0.99600000,1,"""no""",6-20
+leisure,opening_hours:url,2,2,0.00100000,0.99900000,2,"""https://bouldercity-dresden.de/preise-und-infos/preise-und-oeffnungszeiten/preise-und-oeffnungszeiten.html"" | ""https://www.elbamare.de/oeffnungszeiten-preise/""",2-5
+leisure,operator,149,149,0.07450000,0.92550000,75,"""Landeshauptstadt Dresden"" | ""Vonovia"" | ""Kümmelschänke"" | ""WGS"" | ""Segelclub Dresden-Wachwitz e.V.""",>100
+leisure,operator:email,1,1,0.00050000,0.99950000,1,"""info@wgj.de""",1
+leisure,operator:type,13,13,0.00650000,0.99350000,6,"""university"" | ""ngo"" | ""community"" | ""public"" | ""business""",6-20
+leisure,operator:wikidata,3,3,0.00150000,0.99850000,2,"""Q1731"" | ""Q1202053""",2-5
+leisure,outdoor,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,outdoor_seating,2,2,0.00100000,0.99900000,2,"""garden"" | ""yes""",2-5
+leisure,owner,2,2,0.00100000,0.99900000,2,"""Traditionelles Taekwon-Do Dresden Löbtau e. V."" | ""Stadt Dresden""",2-5
+leisure,panoramax,2,2,0.00100000,0.99900000,2,"""81dfb45d-008d-499a-a6d6-49cbae18b8d9"" | ""c6426042-2cc0-48c6-94fd-bf62a62a5ece""",2-5
+leisure,payment:cards,4,4,0.00200000,0.99800000,1,"""yes""",2-5
+leisure,payment:cash,8,8,0.00400000,0.99600000,1,"""yes""",6-20
+leisure,payment:contactless,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+leisure,payment:girocard,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+leisure,payment:invoice,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,payment:lightning,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,payment:mastercard,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,payment:onchain,1,1,0.00050000,0.99950000,1,"""no""",1
+leisure,payment:qr_code,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,payment:sodexo,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,payment:visa,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,payment:wire_transfer,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,phone,75,75,0.03750000,0.96250000,75,"""+49 351 2136950"" | ""+49 351 2501280"" | ""+49 351 8896936"" | ""+49 351 8881261"" | ""+49 351 2683676""",21-100
+leisure,pitch:net,1,1,0.00050000,0.99950000,1,"""no""",1
+leisure,place,3,3,0.00150000,0.99850000,2,"""locality"" | ""square""",2-5
+leisure,playground,17,17,0.00850000,0.99150000,8,"""swing;sandpit"" | ""climbingframe"" | ""tabletop_football"" | ""sandpit"" | ""climbingwall""",6-20
+leisure,playground:balancebeam,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,playground:basketswing,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,playground:climbingwall,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,playground:playhouse,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+leisure,playground:rope_traverse,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,playground:roundabout,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,playground:sandpit,2,2,0.00100000,0.99900000,1,"""yes""",2-5
+leisure,playground:seesaw,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,playground:slide,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+leisure,playground:springy,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,playground:swing,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,playground:theme,5,5,0.00250000,0.99750000,3,"""spiderweb"" | ""adventure"" | ""train""",2-5
+leisure,playground:trampoline,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,razed:historic,1,1,0.00050000,0.99950000,1,"""watermill""",1
+leisure,ref,1,1,0.00050000,0.99950000,1,"""Flurstück 2865/17-18""",1
+leisure,ref_ft,1,1,0.00050000,0.99950000,1,"""special""",1
+leisure,reservation,2,2,0.00100000,0.99900000,2,"""no"" | ""required""",2-5
+leisure,resort,1,1,0.00050000,0.99950000,1,"""tourist_camp""",1
+leisure,restaurant,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,roof:colour,9,9,0.00450000,0.99550000,9,"""#799BBF"" | ""#cccccc"" | ""#5D6357"" | ""white"" | ""#bbbbbb""",6-20
+leisure,roof:levels,4,4,0.00200000,0.99800000,2,"""1"" | ""0""",2-5
+leisure,roof:material,1,1,0.00050000,0.99950000,1,"""grass""",1
+leisure,roof:shape,14,14,0.00700000,0.99300000,4,"""flat"" | ""gambrel"" | ""round"" | ""gabled""",6-20
+leisure,sanitary_dump_station,2,2,0.00100000,0.99900000,1,"""no""",2-5
+leisure,sauna,5,5,0.00250000,0.99750000,1,"""yes""",2-5
+leisure,school_type,1,1,0.00050000,0.99950000,1,"""dog""",1
+leisure,seamark:harbour:category,6,6,0.00300000,0.99700000,1,"""marina""",6-20
+leisure,seamark:name,3,3,0.00150000,0.99850000,3,"""MC Elbe Dresden e.V."" | ""DSC 1910 e.V.-  Dresdner Segelclub 1910"" | ""Neustädter Hafen""",2-5
+leisure,seamark:small_craft_facility:category,4,4,0.00200000,0.99800000,1,"""slipway""",2-5
+leisure,seamark:type,10,10,0.00500000,0.99500000,2,"""small_craft_facility"" | ""harbour""",6-20
+leisure,seasonal,6,6,0.00300000,0.99700000,2,"""no"" | ""yes""",6-20
+leisure,seats,1,1,0.00050000,0.99950000,1,"""10""",1
+leisure,service,1,1,0.00050000,0.99950000,1,"""driveway""",1
+leisure,service:climbing_shoes:rental,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,service:climbing_shoes:rental:fee,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,shade,2,2,0.00100000,0.99900000,2,"""partial"" | ""no""",2-5
+leisure,shelter,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,short_name,1,1,0.00050000,0.99950000,1,"""B-Park""",1
+leisure,shower,3,3,0.00150000,0.99850000,2,"""no"" | ""hot""",2-5
+leisure,smoking,2,2,0.00100000,0.99900000,1,"""no""",2-5
+leisure,source,76,76,0.03800000,0.96200000,17,"""extrapolation"" | ""own eyes"" | ""survey"" | ""bing aerial"" | ""estimate; extrapolate; survey""",21-100
+leisure,source:height,1,1,0.00050000,0.99950000,1,"""http://web.archive.org/web/20100114095427/http://www.freiberger-arena.de/Infos/Zahlen-und-Daten.html""",1
+leisure,source:name,1,1,0.00050000,0.99950000,1,"""stadtplan.dresden.de""",1
+leisure,sport,671,671,0.33550000,0.66450000,81,"""climbing"" | ""10pin"" | ""table_tennis"" | ""yoga"" | ""multi""",>100
+leisure,start_date,5,5,0.00250000,0.99750000,5,"""2014"" | ""2015-12"" | ""1906-07-08"" | ""2024-11-09"" | ""2024-11-02""",2-5
+leisure,stroller,4,4,0.00200000,0.99800000,1,"""yes""",2-5
+leisure,surface,216,216,0.10800000,0.89200000,17,"""grass"" | ""concrete"" | ""unpaved"" | ""paving_stones"" | ""ground""",>100
+leisure,surface:colour,1,1,0.00050000,0.99950000,1,"""red""",1
+leisure,survey:date,3,3,0.00150000,0.99850000,3,"""2016-09-05"" | ""2016-09-04"" | ""2024-09-24""",2-5
+leisure,swimming_pool,2,2,0.00100000,0.99900000,2,"""wading"" | ""swimming""",2-5
+leisure,swingerclub,1,1,0.00050000,0.99950000,1,"""sauna""",1
+leisure,swingerclub:for,1,1,0.00050000,0.99950000,1,"""hetero;gay;lesbian;trans""",1
+leisure,toilets,3,3,0.00150000,0.99850000,2,"""no"" | ""yes""",2-5
+leisure,toilets:wheelchair,12,12,0.00600000,0.99400000,2,"""no"" | ""yes""",6-20
+leisure,tourism,17,17,0.00850000,0.99150000,2,"""picnic_site"" | ""artwork""",6-20
+leisure,url,5,5,0.00250000,0.99750000,2,"""https://www.segeln-dresden.de/"" | ""http://www.dresden.de/de/stadtraum/umwelt/umwelt/luft/Lagerfeuer-und-Grillen.php""",2-5
+leisure,vehicle,1,1,0.00050000,0.99950000,1,"""private""",1
+leisure,water_slide,1,1,0.00050000,0.99950000,1,"""yes""",1
+leisure,waterway:sign,1,1,0.00050000,0.99950000,1,"""ancillary_right""",1
+leisure,website,157,157,0.07850000,0.92150000,145,"""https://www.bouldercity-dresden.de/"" | ""https://www.bowlingarena-dresden.de/"" | ""http://www.mc-elbe-dresden.de/"" | ""https://www.dsc1910.de/"" | ""http://www.tres-tangos.de""",>100
+leisure,website:map,1,1,0.00050000,0.99950000,1,"""https://navigator.tu-dresden.de/etplan/abs/00""",1
+leisure,wheelchair,156,156,0.07800000,0.92200000,3,"""no"" | ""limited"" | ""yes""",>100
+leisure,wheelchair:description,1,1,0.00050000,0.99950000,1,"""extra Rollirampe + Tribüne""",1
+leisure,wheelchair:description:de,2,2,0.00100000,0.99900000,1,"""Stufen am Eingang""",2-5
+leisure,wifi,1,1,0.00050000,0.99950000,1,"""free""",1
+leisure,wikidata,32,32,0.01600000,0.98400000,32,"""Q134310407"" | ""Q131463490"" | ""Q110633946"" | ""Q2637120"" | ""Q19835432""",21-100
+leisure,wikipedia,11,11,0.00550000,0.99450000,11,"""de:Alaunplatz"" | ""de:Güntzwiesen"" | ""de:Heinz-Steyer-Stadion"" | ""de:Schwimm- und Sprunghalle Freiberger Platz"" | ""de:Joynext-Arena""",6-20
+natural,access,1,1,0.00050000,0.99950000,1,"""no""",1
+natural,alt_name,5,5,0.00250000,0.99750000,5,"""Mt. Müll"" | ""Quirl Berg"" | ""Splittereiche"" | ""Schönborner Berg"" | ""Gertrudsquelle""",2-5
+natural,amenity,1,1,0.00050000,0.99950000,1,"""bench""",1
+natural,backrest,3,3,0.00150000,0.99850000,1,"""yes""",2-5
+natural,check_date,1,1,0.00050000,0.99950000,1,"""2022-05-06""",1
+natural,circumference,1,1,0.00050000,0.99950000,1,"""3.55""",1
+natural,covered,1,1,0.00050000,0.99950000,1,"""yes""",1
+natural,denotation,321,321,0.16050000,0.83950000,4,"""urban"" | ""natural_monument"" | ""park"" | ""avenue""",>100
+natural,description,6,6,0.00300000,0.99700000,6,"""tree with bullet holes from world war 2"" | ""ND Stieleiche Rankestraße"" | ""Platane am Albertplatz in Dresden."" | ""Dies ist eine renaturierte Halde auf dem Trümmerberg. An dieser Stelle befand sich eine tiefe Senke mit einem Teich, der nach dem 2. Weltkrieg mit dem Trümmerschutt zerbombter Häuser aufgeschüttet worden bis er ca. 1975 seine heutige Höhe erreichte."" | ""Naturdenkmal seit 1958""",6-20
+natural,diameter_crown,2,2,0.00100000,0.99900000,2,"""14"" | ""16""",2-5
+natural,disused,1,1,0.00050000,0.99950000,1,"""yes""",1
+natural,drinking_water,12,12,0.00600000,0.99400000,2,"""no"" | ""yes""",6-20
+natural,drinking_water:legal,1,1,0.00050000,0.99950000,1,"""no""",1
+natural,drinking_water:signed,1,1,0.00050000,0.99950000,1,"""no""",1
+natural,ele,25,25,0.01250000,0.98750000,25,"""244"" | ""342"" | ""357.8"" | ""383.4"" | ""260""",21-100
+natural,fixme,1,1,0.00050000,0.99950000,1,"""position""",1
+natural,genus,85,85,0.04250000,0.95750000,8,"""Quercus"" | ""Camellia"" | ""Fagus"" | ""Platanus"" | ""Pinus""",21-100
+natural,genus:de,71,71,0.03550000,0.96450000,6,"""Eiche"" | ""Kamelien"" | ""Buche"" | ""Linde"" | ""Birke""",21-100
+natural,genus:en,63,63,0.03150000,0.96850000,2,"""Oak"" | ""linden tree""",21-100
+natural,height,11,11,0.00550000,0.99450000,10,"""9"" | ""12"" | ""20"" | ""30"" | ""17""",6-20
+natural,historic,1,1,0.00050000,0.99950000,1,"""yes""",1
+natural,image,4,4,0.00200000,0.99800000,4,"""http://commons.wikimedia.org/wiki/File:2016_Dresden_Stiel-Eiche_Rankestra%C3%9Fe.jpg"" | ""https://commons.wikimedia.org/wiki/File:Naturdenkmal_Platane_Albertplatz_03.JPG"" | ""https://commons.wikimedia.org/wiki/File:20230716.Junge_Heide.-016.1.jpg"" | ""http://commons.wikimedia.org/wiki/File:Seifersdorfer_Tal_-_Petrarcas_Hütte_und_Quelle_von_Vaucluse.JPG""",2-5
+natural,layer,57,57,0.02850000,0.97150000,1,"""1""",21-100
+natural,leaf_cycle,207,207,0.10350000,0.89650000,2,"""deciduous"" | ""evergreen""",>100
+natural,leaf_type,1677,1677,0.83850000,0.16150000,2,"""broadleaved"" | ""needleleaved""",>100
+natural,loc_name,3,3,0.00150000,0.99850000,3,"""Proschhübel"" | ""Räuberhöhle"" | ""Gertrudquelle""",2-5
+natural,material,1,1,0.00050000,0.99950000,1,"""wood""",1
+natural,monument,1,1,0.00050000,0.99950000,1,"""yes""",1
+natural,name,50,50,0.02500000,0.97500000,48,"""Teichgrundquelle"" | ""Halde 2"" | ""Napoleonstein"" | ""Luthereiche"" | ""Pillnitzer Kamelie""",21-100
+natural,natural,2000,2000,1.00000000,0.00000000,8,"""spring"" | ""peak"" | ""tree"" | ""tree_stump"" | ""shrub""",>100
+natural,note,19,19,0.00950000,0.99050000,4,"""Die Referenznummer ist mit einer Aluminiumplakette am Baum angebracht"" | ""Wurde 2012 gefaellt"" | ""Ehemaliges Munitionslager, evtl. auch ein ehemaliger Steinbruch?"" | ""die Aufschrift auf dem Stein lautet wirklich \""GERTRUD QUELL\"" (sah 02-2021 auch sehr neu geweißt aus)""",6-20
+natural,official_name,1,1,0.00050000,0.99950000,1,"""Halde 2""",1
+natural,old_name,2,2,0.00100000,0.99900000,2,"""Quirl Berg, Coefferberg, Köfferberg"" | ""Golk;Porsberg""",2-5
+natural,place,1,1,0.00050000,0.99950000,1,"""locality""",1
+natural,protect_class,1,1,0.00050000,0.99950000,1,"""7""",1
+natural,protected,1,1,0.00050000,0.99950000,1,"""yes""",1
+natural,protection_title,1,1,0.00050000,0.99950000,1,"""Naturdenkmal""",1
+natural,ref,18,18,0.00900000,0.99100000,16,"""61"" | ""2"" | ""9"" | ""12"" | ""11""",6-20
+natural,refitted,1,1,0.00050000,0.99950000,1,"""no""",1
+natural,seats,1,1,0.00050000,0.99950000,1,"""10""",1
+natural,short_protection_title,1,1,0.00050000,0.99950000,1,"""ND""",1
+natural,source:old_name,1,1,0.00050000,0.99950000,1,"""Der Quirl oder Coefferberg (Johann Jacob Lidl 1748/1758), Köfferberg (Topographischer Atlas des Königreichs Sachsen 1821), Napoleonstein ab 1902""",1
+natural,species,16,16,0.00800000,0.99200000,8,"""Camellia japonica"" | ""Quercus robur"" | ""Fagus sylvatica"" | ""Aesculus hippocastanum"" | ""Salix babylonica""",6-20
+natural,species:de,18,18,0.00900000,0.99100000,12,"""Stiel-Eiche"" | ""Kamelie"" | ""Rotbuche"" | ""Kiefer"" | ""Gewöhnliche Rosskastanie""",6-20
+natural,species:en,1,1,0.00050000,0.99950000,1,"""Oak""",1
+natural,species:wikidata,1,1,0.00050000,0.99950000,1,"""Q165145""",1
+natural,species:wikipedia,1,1,0.00050000,0.99950000,1,"""de:Stieleiche""",1
+natural,tourism,3,3,0.00150000,0.99850000,1,"""attraction""",2-5
+natural,wheelchair,1,1,0.00050000,0.99950000,1,"""limited""",1
+natural,wikidata,12,12,0.00600000,0.99400000,12,"""Q31300846"" | ""Q106253692"" | ""Q2095088"" | ""Q894173"" | ""Q2452825""",6-20
+natural,wikimedia_commons,4,4,0.00200000,0.99800000,4,"""Category:Splittereiche"" | ""File:2014 Priesnitz-Wasserfall in der Dresdner Heide.jpg"" | ""File:Seifersdorfer Tal Bergquelle (2).jpg"" | ""File:Gertrud Quell 03.jpg""",2-5
+natural,wikipedia,6,6,0.00300000,0.99700000,6,"""de:Proschhübel"" | ""de:Pillnitzer Kamelie"" | ""de:Borsberg (Berg)"" | ""de:Triebenberg"" | ""de:Hutberg (Dresden)""",6-20

@@ -1,0 +1,501 @@
+﻿gml_id,objectid,art,gewname,aend
+L66.15,15,sonstig,Kleines Schilfloch,2026-06-02 00:00:00
+L66.16,16,stehend,Sonnenteich,2026-06-02 00:00:00
+L66.17,17,stehend,Kranzhübelteich,2026-06-02 00:00:00
+L66.18,18,sonstig,Feuchtbiotop Schönungsteich Sc,2026-06-02 00:00:00
+L66.19,19,stehend,Storchenteich,2026-06-02 00:00:00
+L66.20,20,stehend,Laubegaster Elblache 2,2026-06-02 00:00:00
+L66.21,21,stehend,Brabschützer Bauernteich,2026-06-02 00:00:00
+L66.22,22,stehend,Nöthnitzbach Flutmulde 2,2026-06-02 00:00:00
+L66.23,23,stehend,Rodelwegteich,2026-06-02 00:00:00
+L66.1,1,sonstig,NR intern: 319396,2026-06-02 00:00:00
+L66.2,2,stehend,Biberteich,2026-06-02 00:00:00
+L66.3,3,sonstig,NR intern: 319318,2026-06-02 00:00:00
+L66.4,4,stehend,Schenkenteich,2026-06-02 00:00:00
+L66.5,5,stehend,Ruhlandteich,2026-06-02 00:00:00
+L66.6,6,stehend,Zinsteich,2026-06-02 00:00:00
+L66.7,7,stehend,Kirchteich,2026-06-02 00:00:00
+L66.8,8,stehend,Hornwegteich,2026-06-02 00:00:00
+L66.9,9,stehend,Zwergteich,2026-06-02 00:00:00
+L66.10,10,stehend,Triebenbergteich,2026-06-02 00:00:00
+L66.11,11,stehend,Zschoner Mühlteich,2026-06-02 00:00:00
+L66.12,12,stehend,Rossendorfer Quellteich,2026-06-02 00:00:00
+L66.13,13,stehend,Aspichteich,2026-06-02 00:00:00
+L66.14,14,stehend,Meußlitzer Teich,2026-06-02 00:00:00
+L66.53,53,stehend,Teich an der Meixstraße,2026-06-02 00:00:00
+L66.54,54,stehend,Oberer Fischmannsteich 1,2026-06-02 00:00:00
+L66.55,55,sonstig,NR intern: 317948,2026-06-02 00:00:00
+L66.56,56,stehend,Nilgenborn-Quellteich,2026-06-02 00:00:00
+L66.57,57,sonstig,Teichwiesenteich 9,2026-06-02 00:00:00
+L66.58,58,stehend,Kaitzgrundteich,2026-06-02 00:00:00
+L66.73,73,stehend,Mariengrabenteich 6,2026-06-02 00:00:00
+L66.74,74,stehend,Wiesensumpfteich,2026-06-02 00:00:00
+L66.75,75,stehend,Entenpfütze,2026-06-02 00:00:00
+L66.76,76,sonstig,Schenkhübelteich 4,2026-06-02 00:00:00
+L66.77,77,stehend,Rochwitzer Wiesenteich 2,2026-06-02 00:00:00
+L66.59,59,stehend,Wiesenbachweiher,2026-06-02 00:00:00
+L66.60,60,stehend,Kiessee Leuben-Nord,2026-06-02 00:00:00
+L66.61,61,sonstig,NR intern: 319306,2026-06-02 00:00:00
+L66.62,62,stehend,Forellenteich Langebrück 2,2026-06-02 00:00:00
+L66.63,63,stehend,Forellenteich Langebrück 3,2026-06-02 00:00:00
+L66.64,64,stehend,Mariengrabenteich 4,2026-06-02 00:00:00
+L66.65,65,stehend,Kleiner Harthteich,2026-06-02 00:00:00
+L66.66,66,stehend,Runder Weiher,2026-06-02 00:00:00
+L66.67,67,stehend,Fischereiteich 1,2026-06-02 00:00:00
+L66.68,68,sonstig,NR intern: 319312,2026-06-02 00:00:00
+L66.69,69,sonstig,Waldbad Klotzsche 1,2026-06-02 00:00:00
+L66.70,70,stehend,Schulteich,2026-06-02 00:00:00
+L66.71,71,stehend,Zschierener Elblache,2026-06-02 00:00:00
+L66.72,72,stehend,Mittelteich,2026-06-02 00:00:00
+L66.24,24,stehend,Kiessee Sporbitz,2026-06-02 00:00:00
+L66.25,25,stehend,Schönfelder Dorfteich,2026-06-02 00:00:00
+L66.26,26,stehend,Reiterhofteich 2,2026-06-02 00:00:00
+L66.27,27,sonstig,Feuerlöschteich DWH,2026-06-02 00:00:00
+L66.28,28,stehend,Unkersdorfer Schreiberteich,2026-06-02 00:00:00
+L66.29,29,stehend,Stetzscher Elblache 1,2026-06-02 00:00:00
+L66.30,30,stehend,Podemuser Hanggrabenteich,2026-06-02 00:00:00
+L66.31,31,sonstig,NR intern: 319355,2026-06-02 00:00:00
+L66.32,32,stehend,Grenzwasserteich 1,2026-06-02 00:00:00
+L66.33,33,stehend,Marienteich 1,2026-06-02 00:00:00
+L66.34,34,sonstig,Heinrich-Lange-Teich,2026-06-02 00:00:00
+L66.35,35,stehend,Lößnitzteich 3,2026-06-02 00:00:00
+L66.36,36,stehend,Ziegeleiteich Medingen,2026-06-02 00:00:00
+L66.37,37,stehend,Malschendorfer Becken,2026-06-02 00:00:00
+L66.38,38,sonstig,Jägerweiher,2026-06-02 00:00:00
+L66.39,39,sonstig,NR intern: 319349,2026-06-02 00:00:00
+L66.40,40,sonstig,Schenkhübelteich 3,2026-06-02 00:00:00
+L66.41,41,stehend,Schenkhübelteich 1,2026-06-02 00:00:00
+L66.42,42,stehend,Schenkhübelteich 2,2026-06-02 00:00:00
+L66.43,43,stehend,Feuerlöschteich Schönborn,2026-06-02 00:00:00
+L66.44,44,stehend,Schönborner Dorfteich,2026-06-02 00:00:00
+L66.45,45,stehend,Rähnitzteich,2026-06-02 00:00:00
+L66.46,46,stehend,Englischer Teich,2026-06-02 00:00:00
+L66.47,47,sonstig,Rockauer Kläranlage,2026-06-02 00:00:00
+L66.48,48,stehend,Marienteich 3,2026-06-02 00:00:00
+L66.49,49,stehend,Friedrichsgrundteich,2026-06-02 00:00:00
+L66.50,50,stehend,Gickelsbergteich 2,2026-06-02 00:00:00
+L66.51,51,stehend,Laubegaster Elblache 5,2026-06-02 00:00:00
+L66.52,52,stehend,Bergmolchteich Rochwitz,2026-06-02 00:00:00
+L66.131,131,stehend,Rochwitzer Wiesenteich 1,2026-06-02 00:00:00
+L66.132,132,stehend,Feuerlöschteich Meixmühle,2026-06-02 00:00:00
+L66.133,133,stehend,Mariengrabenteich 2,2026-06-02 00:00:00
+L66.134,134,stehend,Lausaer Dorftümpel,2026-06-02 00:00:00
+L66.135,135,stehend,Nöthnitzteich,2026-06-02 00:00:00
+L66.136,136,sonstig,Unkersdorfer Teichwegteich,2026-06-02 00:00:00
+L66.137,137,stehend,Steinbruchsee Schönborn,2026-06-02 00:00:00
+L66.78,78,stehend,Oberer Pfarrbuschteich,2026-06-02 00:00:00
+L66.79,79,stehend,Teichwiesenteich 11,2026-06-02 00:00:00
+L66.80,80,stehend,Teichwiesenteich 10,2026-06-02 00:00:00
+L66.81,81,stehend,Loschwitzbachteich 1,2026-06-02 00:00:00
+L66.82,82,stehend,Dorfteich Altweixdorf,2026-06-02 00:00:00
+L66.83,83,stehend,Tornaer Lehmgrubenteich,2026-06-02 00:00:00
+L66.84,84,stehend,Rotkehlchenteich,2026-06-02 00:00:00
+L66.85,85,stehend,Gickelsbergteich 3,2026-06-02 00:00:00
+L66.86,86,stehend,Erlenteich,2026-06-02 00:00:00
+L66.87,87,stehend,Forellenteich Langebrück 1,2026-06-02 00:00:00
+L66.88,88,stehend,Brauner Teich,2026-06-02 00:00:00
+L66.89,89,stehend,Grenzwasserteich 3,2026-06-02 00:00:00
+L66.90,90,stehend,Rosinenteich,2026-06-02 00:00:00
+L66.91,91,stehend,Wilder Weiher,2026-06-02 00:00:00
+L66.92,92,stehend,Krötenbruchteich,2026-06-02 00:00:00
+L66.93,93,sonstig,Kastanienteich,2026-06-02 00:00:00
+L66.15,15,sonstig,Kleines Schilfloch,2026-06-02 00:00:00
+L66.16,16,stehend,Sonnenteich,2026-06-02 00:00:00
+L66.17,17,stehend,Kranzhübelteich,2026-06-02 00:00:00
+L66.18,18,sonstig,Feuchtbiotop Schönungsteich Sc,2026-06-02 00:00:00
+L66.19,19,stehend,Storchenteich,2026-06-02 00:00:00
+L66.20,20,stehend,Laubegaster Elblache 2,2026-06-02 00:00:00
+L66.21,21,stehend,Brabschützer Bauernteich,2026-06-02 00:00:00
+L66.22,22,stehend,Nöthnitzbach Flutmulde 2,2026-06-02 00:00:00
+L66.23,23,stehend,Rodelwegteich,2026-06-02 00:00:00
+L66.1,1,sonstig,NR intern: 319396,2026-06-02 00:00:00
+L66.2,2,stehend,Biberteich,2026-06-02 00:00:00
+L66.3,3,sonstig,NR intern: 319318,2026-06-02 00:00:00
+L66.4,4,stehend,Schenkenteich,2026-06-02 00:00:00
+L66.5,5,stehend,Ruhlandteich,2026-06-02 00:00:00
+L66.6,6,stehend,Zinsteich,2026-06-02 00:00:00
+L66.7,7,stehend,Kirchteich,2026-06-02 00:00:00
+L66.8,8,stehend,Hornwegteich,2026-06-02 00:00:00
+L66.9,9,stehend,Zwergteich,2026-06-02 00:00:00
+L66.10,10,stehend,Triebenbergteich,2026-06-02 00:00:00
+L66.11,11,stehend,Zschoner Mühlteich,2026-06-02 00:00:00
+L66.12,12,stehend,Rossendorfer Quellteich,2026-06-02 00:00:00
+L66.13,13,stehend,Aspichteich,2026-06-02 00:00:00
+L66.14,14,stehend,Meußlitzer Teich,2026-06-02 00:00:00
+L66.53,53,stehend,Teich an der Meixstraße,2026-06-02 00:00:00
+L66.54,54,stehend,Oberer Fischmannsteich 1,2026-06-02 00:00:00
+L66.55,55,sonstig,NR intern: 317948,2026-06-02 00:00:00
+L66.56,56,stehend,Nilgenborn-Quellteich,2026-06-02 00:00:00
+L66.57,57,sonstig,Teichwiesenteich 9,2026-06-02 00:00:00
+L66.58,58,stehend,Kaitzgrundteich,2026-06-02 00:00:00
+L66.73,73,stehend,Mariengrabenteich 6,2026-06-02 00:00:00
+L66.74,74,stehend,Wiesensumpfteich,2026-06-02 00:00:00
+L66.75,75,stehend,Entenpfütze,2026-06-02 00:00:00
+L66.76,76,sonstig,Schenkhübelteich 4,2026-06-02 00:00:00
+L66.77,77,stehend,Rochwitzer Wiesenteich 2,2026-06-02 00:00:00
+L66.59,59,stehend,Wiesenbachweiher,2026-06-02 00:00:00
+L66.60,60,stehend,Kiessee Leuben-Nord,2026-06-02 00:00:00
+L66.61,61,sonstig,NR intern: 319306,2026-06-02 00:00:00
+L66.62,62,stehend,Forellenteich Langebrück 2,2026-06-02 00:00:00
+L66.63,63,stehend,Forellenteich Langebrück 3,2026-06-02 00:00:00
+L66.64,64,stehend,Mariengrabenteich 4,2026-06-02 00:00:00
+L66.65,65,stehend,Kleiner Harthteich,2026-06-02 00:00:00
+L66.66,66,stehend,Runder Weiher,2026-06-02 00:00:00
+L66.67,67,stehend,Fischereiteich 1,2026-06-02 00:00:00
+L66.68,68,sonstig,NR intern: 319312,2026-06-02 00:00:00
+L66.69,69,sonstig,Waldbad Klotzsche 1,2026-06-02 00:00:00
+L66.70,70,stehend,Schulteich,2026-06-02 00:00:00
+L66.71,71,stehend,Zschierener Elblache,2026-06-02 00:00:00
+L66.72,72,stehend,Mittelteich,2026-06-02 00:00:00
+L66.24,24,stehend,Kiessee Sporbitz,2026-06-02 00:00:00
+L66.25,25,stehend,Schönfelder Dorfteich,2026-06-02 00:00:00
+L66.26,26,stehend,Reiterhofteich 2,2026-06-02 00:00:00
+L66.27,27,sonstig,Feuerlöschteich DWH,2026-06-02 00:00:00
+L66.28,28,stehend,Unkersdorfer Schreiberteich,2026-06-02 00:00:00
+L66.29,29,stehend,Stetzscher Elblache 1,2026-06-02 00:00:00
+L66.30,30,stehend,Podemuser Hanggrabenteich,2026-06-02 00:00:00
+L66.31,31,sonstig,NR intern: 319355,2026-06-02 00:00:00
+L66.32,32,stehend,Grenzwasserteich 1,2026-06-02 00:00:00
+L66.33,33,stehend,Marienteich 1,2026-06-02 00:00:00
+L66.34,34,sonstig,Heinrich-Lange-Teich,2026-06-02 00:00:00
+L66.35,35,stehend,Lößnitzteich 3,2026-06-02 00:00:00
+L66.36,36,stehend,Ziegeleiteich Medingen,2026-06-02 00:00:00
+L66.37,37,stehend,Malschendorfer Becken,2026-06-02 00:00:00
+L66.38,38,sonstig,Jägerweiher,2026-06-02 00:00:00
+L66.39,39,sonstig,NR intern: 319349,2026-06-02 00:00:00
+L66.40,40,sonstig,Schenkhübelteich 3,2026-06-02 00:00:00
+L66.41,41,stehend,Schenkhübelteich 1,2026-06-02 00:00:00
+L66.42,42,stehend,Schenkhübelteich 2,2026-06-02 00:00:00
+L66.43,43,stehend,Feuerlöschteich Schönborn,2026-06-02 00:00:00
+L66.44,44,stehend,Schönborner Dorfteich,2026-06-02 00:00:00
+L66.45,45,stehend,Rähnitzteich,2026-06-02 00:00:00
+L66.46,46,stehend,Englischer Teich,2026-06-02 00:00:00
+L66.47,47,sonstig,Rockauer Kläranlage,2026-06-02 00:00:00
+L66.48,48,stehend,Marienteich 3,2026-06-02 00:00:00
+L66.49,49,stehend,Friedrichsgrundteich,2026-06-02 00:00:00
+L66.50,50,stehend,Gickelsbergteich 2,2026-06-02 00:00:00
+L66.51,51,stehend,Laubegaster Elblache 5,2026-06-02 00:00:00
+L66.52,52,stehend,Bergmolchteich Rochwitz,2026-06-02 00:00:00
+L66.131,131,stehend,Rochwitzer Wiesenteich 1,2026-06-02 00:00:00
+L66.132,132,stehend,Feuerlöschteich Meixmühle,2026-06-02 00:00:00
+L66.133,133,stehend,Mariengrabenteich 2,2026-06-02 00:00:00
+L66.134,134,stehend,Lausaer Dorftümpel,2026-06-02 00:00:00
+L66.135,135,stehend,Nöthnitzteich,2026-06-02 00:00:00
+L66.136,136,sonstig,Unkersdorfer Teichwegteich,2026-06-02 00:00:00
+L66.137,137,stehend,Steinbruchsee Schönborn,2026-06-02 00:00:00
+L66.78,78,stehend,Oberer Pfarrbuschteich,2026-06-02 00:00:00
+L66.79,79,stehend,Teichwiesenteich 11,2026-06-02 00:00:00
+L66.80,80,stehend,Teichwiesenteich 10,2026-06-02 00:00:00
+L66.81,81,stehend,Loschwitzbachteich 1,2026-06-02 00:00:00
+L66.82,82,stehend,Dorfteich Altweixdorf,2026-06-02 00:00:00
+L66.83,83,stehend,Tornaer Lehmgrubenteich,2026-06-02 00:00:00
+L66.84,84,stehend,Rotkehlchenteich,2026-06-02 00:00:00
+L66.85,85,stehend,Gickelsbergteich 3,2026-06-02 00:00:00
+L66.86,86,stehend,Erlenteich,2026-06-02 00:00:00
+L66.87,87,stehend,Forellenteich Langebrück 1,2026-06-02 00:00:00
+L66.88,88,stehend,Brauner Teich,2026-06-02 00:00:00
+L66.89,89,stehend,Grenzwasserteich 3,2026-06-02 00:00:00
+L66.90,90,stehend,Rosinenteich,2026-06-02 00:00:00
+L66.91,91,stehend,Wilder Weiher,2026-06-02 00:00:00
+L66.92,92,stehend,Krötenbruchteich,2026-06-02 00:00:00
+L66.93,93,sonstig,Kastanienteich,2026-06-02 00:00:00
+L66.15,15,sonstig,Kleines Schilfloch,2026-06-02 00:00:00
+L66.16,16,stehend,Sonnenteich,2026-06-02 00:00:00
+L66.17,17,stehend,Kranzhübelteich,2026-06-02 00:00:00
+L66.18,18,sonstig,Feuchtbiotop Schönungsteich Sc,2026-06-02 00:00:00
+L66.19,19,stehend,Storchenteich,2026-06-02 00:00:00
+L66.20,20,stehend,Laubegaster Elblache 2,2026-06-02 00:00:00
+L66.21,21,stehend,Brabschützer Bauernteich,2026-06-02 00:00:00
+L66.22,22,stehend,Nöthnitzbach Flutmulde 2,2026-06-02 00:00:00
+L66.23,23,stehend,Rodelwegteich,2026-06-02 00:00:00
+L66.1,1,sonstig,NR intern: 319396,2026-06-02 00:00:00
+L66.2,2,stehend,Biberteich,2026-06-02 00:00:00
+L66.3,3,sonstig,NR intern: 319318,2026-06-02 00:00:00
+L66.4,4,stehend,Schenkenteich,2026-06-02 00:00:00
+L66.5,5,stehend,Ruhlandteich,2026-06-02 00:00:00
+L66.6,6,stehend,Zinsteich,2026-06-02 00:00:00
+L66.7,7,stehend,Kirchteich,2026-06-02 00:00:00
+L66.8,8,stehend,Hornwegteich,2026-06-02 00:00:00
+L66.9,9,stehend,Zwergteich,2026-06-02 00:00:00
+L66.10,10,stehend,Triebenbergteich,2026-06-02 00:00:00
+L66.11,11,stehend,Zschoner Mühlteich,2026-06-02 00:00:00
+L66.12,12,stehend,Rossendorfer Quellteich,2026-06-02 00:00:00
+L66.13,13,stehend,Aspichteich,2026-06-02 00:00:00
+L66.14,14,stehend,Meußlitzer Teich,2026-06-02 00:00:00
+L66.53,53,stehend,Teich an der Meixstraße,2026-06-02 00:00:00
+L66.54,54,stehend,Oberer Fischmannsteich 1,2026-06-02 00:00:00
+L66.55,55,sonstig,NR intern: 317948,2026-06-02 00:00:00
+L66.56,56,stehend,Nilgenborn-Quellteich,2026-06-02 00:00:00
+L66.57,57,sonstig,Teichwiesenteich 9,2026-06-02 00:00:00
+L66.58,58,stehend,Kaitzgrundteich,2026-06-02 00:00:00
+L66.73,73,stehend,Mariengrabenteich 6,2026-06-02 00:00:00
+L66.74,74,stehend,Wiesensumpfteich,2026-06-02 00:00:00
+L66.75,75,stehend,Entenpfütze,2026-06-02 00:00:00
+L66.76,76,sonstig,Schenkhübelteich 4,2026-06-02 00:00:00
+L66.77,77,stehend,Rochwitzer Wiesenteich 2,2026-06-02 00:00:00
+L66.59,59,stehend,Wiesenbachweiher,2026-06-02 00:00:00
+L66.60,60,stehend,Kiessee Leuben-Nord,2026-06-02 00:00:00
+L66.61,61,sonstig,NR intern: 319306,2026-06-02 00:00:00
+L66.62,62,stehend,Forellenteich Langebrück 2,2026-06-02 00:00:00
+L66.63,63,stehend,Forellenteich Langebrück 3,2026-06-02 00:00:00
+L66.64,64,stehend,Mariengrabenteich 4,2026-06-02 00:00:00
+L66.65,65,stehend,Kleiner Harthteich,2026-06-02 00:00:00
+L66.66,66,stehend,Runder Weiher,2026-06-02 00:00:00
+L66.67,67,stehend,Fischereiteich 1,2026-06-02 00:00:00
+L66.68,68,sonstig,NR intern: 319312,2026-06-02 00:00:00
+L66.69,69,sonstig,Waldbad Klotzsche 1,2026-06-02 00:00:00
+L66.70,70,stehend,Schulteich,2026-06-02 00:00:00
+L66.71,71,stehend,Zschierener Elblache,2026-06-02 00:00:00
+L66.72,72,stehend,Mittelteich,2026-06-02 00:00:00
+L66.24,24,stehend,Kiessee Sporbitz,2026-06-02 00:00:00
+L66.25,25,stehend,Schönfelder Dorfteich,2026-06-02 00:00:00
+L66.26,26,stehend,Reiterhofteich 2,2026-06-02 00:00:00
+L66.27,27,sonstig,Feuerlöschteich DWH,2026-06-02 00:00:00
+L66.28,28,stehend,Unkersdorfer Schreiberteich,2026-06-02 00:00:00
+L66.29,29,stehend,Stetzscher Elblache 1,2026-06-02 00:00:00
+L66.30,30,stehend,Podemuser Hanggrabenteich,2026-06-02 00:00:00
+L66.31,31,sonstig,NR intern: 319355,2026-06-02 00:00:00
+L66.32,32,stehend,Grenzwasserteich 1,2026-06-02 00:00:00
+L66.33,33,stehend,Marienteich 1,2026-06-02 00:00:00
+L66.34,34,sonstig,Heinrich-Lange-Teich,2026-06-02 00:00:00
+L66.35,35,stehend,Lößnitzteich 3,2026-06-02 00:00:00
+L66.36,36,stehend,Ziegeleiteich Medingen,2026-06-02 00:00:00
+L66.37,37,stehend,Malschendorfer Becken,2026-06-02 00:00:00
+L66.38,38,sonstig,Jägerweiher,2026-06-02 00:00:00
+L66.39,39,sonstig,NR intern: 319349,2026-06-02 00:00:00
+L66.40,40,sonstig,Schenkhübelteich 3,2026-06-02 00:00:00
+L66.41,41,stehend,Schenkhübelteich 1,2026-06-02 00:00:00
+L66.42,42,stehend,Schenkhübelteich 2,2026-06-02 00:00:00
+L66.43,43,stehend,Feuerlöschteich Schönborn,2026-06-02 00:00:00
+L66.44,44,stehend,Schönborner Dorfteich,2026-06-02 00:00:00
+L66.45,45,stehend,Rähnitzteich,2026-06-02 00:00:00
+L66.46,46,stehend,Englischer Teich,2026-06-02 00:00:00
+L66.47,47,sonstig,Rockauer Kläranlage,2026-06-02 00:00:00
+L66.48,48,stehend,Marienteich 3,2026-06-02 00:00:00
+L66.49,49,stehend,Friedrichsgrundteich,2026-06-02 00:00:00
+L66.50,50,stehend,Gickelsbergteich 2,2026-06-02 00:00:00
+L66.51,51,stehend,Laubegaster Elblache 5,2026-06-02 00:00:00
+L66.52,52,stehend,Bergmolchteich Rochwitz,2026-06-02 00:00:00
+L66.131,131,stehend,Rochwitzer Wiesenteich 1,2026-06-02 00:00:00
+L66.132,132,stehend,Feuerlöschteich Meixmühle,2026-06-02 00:00:00
+L66.133,133,stehend,Mariengrabenteich 2,2026-06-02 00:00:00
+L66.134,134,stehend,Lausaer Dorftümpel,2026-06-02 00:00:00
+L66.135,135,stehend,Nöthnitzteich,2026-06-02 00:00:00
+L66.136,136,sonstig,Unkersdorfer Teichwegteich,2026-06-02 00:00:00
+L66.137,137,stehend,Steinbruchsee Schönborn,2026-06-02 00:00:00
+L66.78,78,stehend,Oberer Pfarrbuschteich,2026-06-02 00:00:00
+L66.79,79,stehend,Teichwiesenteich 11,2026-06-02 00:00:00
+L66.80,80,stehend,Teichwiesenteich 10,2026-06-02 00:00:00
+L66.81,81,stehend,Loschwitzbachteich 1,2026-06-02 00:00:00
+L66.82,82,stehend,Dorfteich Altweixdorf,2026-06-02 00:00:00
+L66.83,83,stehend,Tornaer Lehmgrubenteich,2026-06-02 00:00:00
+L66.84,84,stehend,Rotkehlchenteich,2026-06-02 00:00:00
+L66.85,85,stehend,Gickelsbergteich 3,2026-06-02 00:00:00
+L66.86,86,stehend,Erlenteich,2026-06-02 00:00:00
+L66.87,87,stehend,Forellenteich Langebrück 1,2026-06-02 00:00:00
+L66.88,88,stehend,Brauner Teich,2026-06-02 00:00:00
+L66.89,89,stehend,Grenzwasserteich 3,2026-06-02 00:00:00
+L66.90,90,stehend,Rosinenteich,2026-06-02 00:00:00
+L66.91,91,stehend,Wilder Weiher,2026-06-02 00:00:00
+L66.92,92,stehend,Krötenbruchteich,2026-06-02 00:00:00
+L66.93,93,sonstig,Kastanienteich,2026-06-02 00:00:00
+L66.15,15,sonstig,Kleines Schilfloch,2026-06-02 00:00:00
+L66.16,16,stehend,Sonnenteich,2026-06-02 00:00:00
+L66.17,17,stehend,Kranzhübelteich,2026-06-02 00:00:00
+L66.18,18,sonstig,Feuchtbiotop Schönungsteich Sc,2026-06-02 00:00:00
+L66.19,19,stehend,Storchenteich,2026-06-02 00:00:00
+L66.20,20,stehend,Laubegaster Elblache 2,2026-06-02 00:00:00
+L66.21,21,stehend,Brabschützer Bauernteich,2026-06-02 00:00:00
+L66.22,22,stehend,Nöthnitzbach Flutmulde 2,2026-06-02 00:00:00
+L66.23,23,stehend,Rodelwegteich,2026-06-02 00:00:00
+L66.1,1,sonstig,NR intern: 319396,2026-06-02 00:00:00
+L66.2,2,stehend,Biberteich,2026-06-02 00:00:00
+L66.3,3,sonstig,NR intern: 319318,2026-06-02 00:00:00
+L66.4,4,stehend,Schenkenteich,2026-06-02 00:00:00
+L66.5,5,stehend,Ruhlandteich,2026-06-02 00:00:00
+L66.6,6,stehend,Zinsteich,2026-06-02 00:00:00
+L66.7,7,stehend,Kirchteich,2026-06-02 00:00:00
+L66.8,8,stehend,Hornwegteich,2026-06-02 00:00:00
+L66.9,9,stehend,Zwergteich,2026-06-02 00:00:00
+L66.10,10,stehend,Triebenbergteich,2026-06-02 00:00:00
+L66.11,11,stehend,Zschoner Mühlteich,2026-06-02 00:00:00
+L66.12,12,stehend,Rossendorfer Quellteich,2026-06-02 00:00:00
+L66.13,13,stehend,Aspichteich,2026-06-02 00:00:00
+L66.14,14,stehend,Meußlitzer Teich,2026-06-02 00:00:00
+L66.53,53,stehend,Teich an der Meixstraße,2026-06-02 00:00:00
+L66.54,54,stehend,Oberer Fischmannsteich 1,2026-06-02 00:00:00
+L66.55,55,sonstig,NR intern: 317948,2026-06-02 00:00:00
+L66.56,56,stehend,Nilgenborn-Quellteich,2026-06-02 00:00:00
+L66.57,57,sonstig,Teichwiesenteich 9,2026-06-02 00:00:00
+L66.58,58,stehend,Kaitzgrundteich,2026-06-02 00:00:00
+L66.73,73,stehend,Mariengrabenteich 6,2026-06-02 00:00:00
+L66.74,74,stehend,Wiesensumpfteich,2026-06-02 00:00:00
+L66.75,75,stehend,Entenpfütze,2026-06-02 00:00:00
+L66.76,76,sonstig,Schenkhübelteich 4,2026-06-02 00:00:00
+L66.77,77,stehend,Rochwitzer Wiesenteich 2,2026-06-02 00:00:00
+L66.59,59,stehend,Wiesenbachweiher,2026-06-02 00:00:00
+L66.60,60,stehend,Kiessee Leuben-Nord,2026-06-02 00:00:00
+L66.61,61,sonstig,NR intern: 319306,2026-06-02 00:00:00
+L66.62,62,stehend,Forellenteich Langebrück 2,2026-06-02 00:00:00
+L66.63,63,stehend,Forellenteich Langebrück 3,2026-06-02 00:00:00
+L66.64,64,stehend,Mariengrabenteich 4,2026-06-02 00:00:00
+L66.65,65,stehend,Kleiner Harthteich,2026-06-02 00:00:00
+L66.66,66,stehend,Runder Weiher,2026-06-02 00:00:00
+L66.67,67,stehend,Fischereiteich 1,2026-06-02 00:00:00
+L66.68,68,sonstig,NR intern: 319312,2026-06-02 00:00:00
+L66.69,69,sonstig,Waldbad Klotzsche 1,2026-06-02 00:00:00
+L66.70,70,stehend,Schulteich,2026-06-02 00:00:00
+L66.71,71,stehend,Zschierener Elblache,2026-06-02 00:00:00
+L66.72,72,stehend,Mittelteich,2026-06-02 00:00:00
+L66.24,24,stehend,Kiessee Sporbitz,2026-06-02 00:00:00
+L66.25,25,stehend,Schönfelder Dorfteich,2026-06-02 00:00:00
+L66.26,26,stehend,Reiterhofteich 2,2026-06-02 00:00:00
+L66.27,27,sonstig,Feuerlöschteich DWH,2026-06-02 00:00:00
+L66.28,28,stehend,Unkersdorfer Schreiberteich,2026-06-02 00:00:00
+L66.29,29,stehend,Stetzscher Elblache 1,2026-06-02 00:00:00
+L66.30,30,stehend,Podemuser Hanggrabenteich,2026-06-02 00:00:00
+L66.31,31,sonstig,NR intern: 319355,2026-06-02 00:00:00
+L66.32,32,stehend,Grenzwasserteich 1,2026-06-02 00:00:00
+L66.33,33,stehend,Marienteich 1,2026-06-02 00:00:00
+L66.34,34,sonstig,Heinrich-Lange-Teich,2026-06-02 00:00:00
+L66.35,35,stehend,Lößnitzteich 3,2026-06-02 00:00:00
+L66.36,36,stehend,Ziegeleiteich Medingen,2026-06-02 00:00:00
+L66.37,37,stehend,Malschendorfer Becken,2026-06-02 00:00:00
+L66.38,38,sonstig,Jägerweiher,2026-06-02 00:00:00
+L66.39,39,sonstig,NR intern: 319349,2026-06-02 00:00:00
+L66.40,40,sonstig,Schenkhübelteich 3,2026-06-02 00:00:00
+L66.41,41,stehend,Schenkhübelteich 1,2026-06-02 00:00:00
+L66.42,42,stehend,Schenkhübelteich 2,2026-06-02 00:00:00
+L66.43,43,stehend,Feuerlöschteich Schönborn,2026-06-02 00:00:00
+L66.44,44,stehend,Schönborner Dorfteich,2026-06-02 00:00:00
+L66.45,45,stehend,Rähnitzteich,2026-06-02 00:00:00
+L66.46,46,stehend,Englischer Teich,2026-06-02 00:00:00
+L66.47,47,sonstig,Rockauer Kläranlage,2026-06-02 00:00:00
+L66.48,48,stehend,Marienteich 3,2026-06-02 00:00:00
+L66.49,49,stehend,Friedrichsgrundteich,2026-06-02 00:00:00
+L66.50,50,stehend,Gickelsbergteich 2,2026-06-02 00:00:00
+L66.51,51,stehend,Laubegaster Elblache 5,2026-06-02 00:00:00
+L66.52,52,stehend,Bergmolchteich Rochwitz,2026-06-02 00:00:00
+L66.131,131,stehend,Rochwitzer Wiesenteich 1,2026-06-02 00:00:00
+L66.132,132,stehend,Feuerlöschteich Meixmühle,2026-06-02 00:00:00
+L66.133,133,stehend,Mariengrabenteich 2,2026-06-02 00:00:00
+L66.134,134,stehend,Lausaer Dorftümpel,2026-06-02 00:00:00
+L66.135,135,stehend,Nöthnitzteich,2026-06-02 00:00:00
+L66.136,136,sonstig,Unkersdorfer Teichwegteich,2026-06-02 00:00:00
+L66.137,137,stehend,Steinbruchsee Schönborn,2026-06-02 00:00:00
+L66.78,78,stehend,Oberer Pfarrbuschteich,2026-06-02 00:00:00
+L66.79,79,stehend,Teichwiesenteich 11,2026-06-02 00:00:00
+L66.80,80,stehend,Teichwiesenteich 10,2026-06-02 00:00:00
+L66.81,81,stehend,Loschwitzbachteich 1,2026-06-02 00:00:00
+L66.82,82,stehend,Dorfteich Altweixdorf,2026-06-02 00:00:00
+L66.83,83,stehend,Tornaer Lehmgrubenteich,2026-06-02 00:00:00
+L66.84,84,stehend,Rotkehlchenteich,2026-06-02 00:00:00
+L66.85,85,stehend,Gickelsbergteich 3,2026-06-02 00:00:00
+L66.86,86,stehend,Erlenteich,2026-06-02 00:00:00
+L66.87,87,stehend,Forellenteich Langebrück 1,2026-06-02 00:00:00
+L66.88,88,stehend,Brauner Teich,2026-06-02 00:00:00
+L66.89,89,stehend,Grenzwasserteich 3,2026-06-02 00:00:00
+L66.90,90,stehend,Rosinenteich,2026-06-02 00:00:00
+L66.91,91,stehend,Wilder Weiher,2026-06-02 00:00:00
+L66.92,92,stehend,Krötenbruchteich,2026-06-02 00:00:00
+L66.93,93,sonstig,Kastanienteich,2026-06-02 00:00:00
+L66.15,15,sonstig,Kleines Schilfloch,2026-06-02 00:00:00
+L66.16,16,stehend,Sonnenteich,2026-06-02 00:00:00
+L66.17,17,stehend,Kranzhübelteich,2026-06-02 00:00:00
+L66.18,18,sonstig,Feuchtbiotop Schönungsteich Sc,2026-06-02 00:00:00
+L66.19,19,stehend,Storchenteich,2026-06-02 00:00:00
+L66.20,20,stehend,Laubegaster Elblache 2,2026-06-02 00:00:00
+L66.21,21,stehend,Brabschützer Bauernteich,2026-06-02 00:00:00
+L66.22,22,stehend,Nöthnitzbach Flutmulde 2,2026-06-02 00:00:00
+L66.23,23,stehend,Rodelwegteich,2026-06-02 00:00:00
+L66.1,1,sonstig,NR intern: 319396,2026-06-02 00:00:00
+L66.2,2,stehend,Biberteich,2026-06-02 00:00:00
+L66.3,3,sonstig,NR intern: 319318,2026-06-02 00:00:00
+L66.4,4,stehend,Schenkenteich,2026-06-02 00:00:00
+L66.5,5,stehend,Ruhlandteich,2026-06-02 00:00:00
+L66.6,6,stehend,Zinsteich,2026-06-02 00:00:00
+L66.7,7,stehend,Kirchteich,2026-06-02 00:00:00
+L66.8,8,stehend,Hornwegteich,2026-06-02 00:00:00
+L66.9,9,stehend,Zwergteich,2026-06-02 00:00:00
+L66.10,10,stehend,Triebenbergteich,2026-06-02 00:00:00
+L66.11,11,stehend,Zschoner Mühlteich,2026-06-02 00:00:00
+L66.12,12,stehend,Rossendorfer Quellteich,2026-06-02 00:00:00
+L66.13,13,stehend,Aspichteich,2026-06-02 00:00:00
+L66.14,14,stehend,Meußlitzer Teich,2026-06-02 00:00:00
+L66.53,53,stehend,Teich an der Meixstraße,2026-06-02 00:00:00
+L66.54,54,stehend,Oberer Fischmannsteich 1,2026-06-02 00:00:00
+L66.55,55,sonstig,NR intern: 317948,2026-06-02 00:00:00
+L66.56,56,stehend,Nilgenborn-Quellteich,2026-06-02 00:00:00
+L66.57,57,sonstig,Teichwiesenteich 9,2026-06-02 00:00:00
+L66.58,58,stehend,Kaitzgrundteich,2026-06-02 00:00:00
+L66.73,73,stehend,Mariengrabenteich 6,2026-06-02 00:00:00
+L66.74,74,stehend,Wiesensumpfteich,2026-06-02 00:00:00
+L66.75,75,stehend,Entenpfütze,2026-06-02 00:00:00
+L66.76,76,sonstig,Schenkhübelteich 4,2026-06-02 00:00:00
+L66.77,77,stehend,Rochwitzer Wiesenteich 2,2026-06-02 00:00:00
+L66.59,59,stehend,Wiesenbachweiher,2026-06-02 00:00:00
+L66.60,60,stehend,Kiessee Leuben-Nord,2026-06-02 00:00:00
+L66.61,61,sonstig,NR intern: 319306,2026-06-02 00:00:00
+L66.62,62,stehend,Forellenteich Langebrück 2,2026-06-02 00:00:00
+L66.63,63,stehend,Forellenteich Langebrück 3,2026-06-02 00:00:00
+L66.64,64,stehend,Mariengrabenteich 4,2026-06-02 00:00:00
+L66.65,65,stehend,Kleiner Harthteich,2026-06-02 00:00:00
+L66.66,66,stehend,Runder Weiher,2026-06-02 00:00:00
+L66.67,67,stehend,Fischereiteich 1,2026-06-02 00:00:00
+L66.68,68,sonstig,NR intern: 319312,2026-06-02 00:00:00
+L66.69,69,sonstig,Waldbad Klotzsche 1,2026-06-02 00:00:00
+L66.70,70,stehend,Schulteich,2026-06-02 00:00:00
+L66.71,71,stehend,Zschierener Elblache,2026-06-02 00:00:00
+L66.72,72,stehend,Mittelteich,2026-06-02 00:00:00
+L66.24,24,stehend,Kiessee Sporbitz,2026-06-02 00:00:00
+L66.25,25,stehend,Schönfelder Dorfteich,2026-06-02 00:00:00
+L66.26,26,stehend,Reiterhofteich 2,2026-06-02 00:00:00
+L66.27,27,sonstig,Feuerlöschteich DWH,2026-06-02 00:00:00
+L66.28,28,stehend,Unkersdorfer Schreiberteich,2026-06-02 00:00:00
+L66.29,29,stehend,Stetzscher Elblache 1,2026-06-02 00:00:00
+L66.30,30,stehend,Podemuser Hanggrabenteich,2026-06-02 00:00:00
+L66.31,31,sonstig,NR intern: 319355,2026-06-02 00:00:00
+L66.32,32,stehend,Grenzwasserteich 1,2026-06-02 00:00:00
+L66.33,33,stehend,Marienteich 1,2026-06-02 00:00:00
+L66.34,34,sonstig,Heinrich-Lange-Teich,2026-06-02 00:00:00
+L66.35,35,stehend,Lößnitzteich 3,2026-06-02 00:00:00
+L66.36,36,stehend,Ziegeleiteich Medingen,2026-06-02 00:00:00
+L66.37,37,stehend,Malschendorfer Becken,2026-06-02 00:00:00
+L66.38,38,sonstig,Jägerweiher,2026-06-02 00:00:00
+L66.39,39,sonstig,NR intern: 319349,2026-06-02 00:00:00
+L66.40,40,sonstig,Schenkhübelteich 3,2026-06-02 00:00:00
+L66.41,41,stehend,Schenkhübelteich 1,2026-06-02 00:00:00
+L66.42,42,stehend,Schenkhübelteich 2,2026-06-02 00:00:00
+L66.43,43,stehend,Feuerlöschteich Schönborn,2026-06-02 00:00:00
+L66.44,44,stehend,Schönborner Dorfteich,2026-06-02 00:00:00
+L66.45,45,stehend,Rähnitzteich,2026-06-02 00:00:00
+L66.46,46,stehend,Englischer Teich,2026-06-02 00:00:00
+L66.47,47,sonstig,Rockauer Kläranlage,2026-06-02 00:00:00
+L66.48,48,stehend,Marienteich 3,2026-06-02 00:00:00
+L66.49,49,stehend,Friedrichsgrundteich,2026-06-02 00:00:00
+L66.50,50,stehend,Gickelsbergteich 2,2026-06-02 00:00:00
+L66.51,51,stehend,Laubegaster Elblache 5,2026-06-02 00:00:00
+L66.52,52,stehend,Bergmolchteich Rochwitz,2026-06-02 00:00:00
+L66.131,131,stehend,Rochwitzer Wiesenteich 1,2026-06-02 00:00:00
+L66.132,132,stehend,Feuerlöschteich Meixmühle,2026-06-02 00:00:00
+L66.133,133,stehend,Mariengrabenteich 2,2026-06-02 00:00:00
+L66.134,134,stehend,Lausaer Dorftümpel,2026-06-02 00:00:00
+L66.135,135,stehend,Nöthnitzteich,2026-06-02 00:00:00
+L66.136,136,sonstig,Unkersdorfer Teichwegteich,2026-06-02 00:00:00
+L66.137,137,stehend,Steinbruchsee Schönborn,2026-06-02 00:00:00
+L66.78,78,stehend,Oberer Pfarrbuschteich,2026-06-02 00:00:00
+L66.79,79,stehend,Teichwiesenteich 11,2026-06-02 00:00:00
+L66.80,80,stehend,Teichwiesenteich 10,2026-06-02 00:00:00
+L66.81,81,stehend,Loschwitzbachteich 1,2026-06-02 00:00:00
+L66.82,82,stehend,Dorfteich Altweixdorf,2026-06-02 00:00:00
+L66.83,83,stehend,Tornaer Lehmgrubenteich,2026-06-02 00:00:00
+L66.84,84,stehend,Rotkehlchenteich,2026-06-02 00:00:00
+L66.85,85,stehend,Gickelsbergteich 3,2026-06-02 00:00:00
+L66.86,86,stehend,Erlenteich,2026-06-02 00:00:00
+L66.87,87,stehend,Forellenteich Langebrück 1,2026-06-02 00:00:00
+L66.88,88,stehend,Brauner Teich,2026-06-02 00:00:00
+L66.89,89,stehend,Grenzwasserteich 3,2026-06-02 00:00:00
+L66.90,90,stehend,Rosinenteich,2026-06-02 00:00:00
+L66.91,91,stehend,Wilder Weiher,2026-06-02 00:00:00
+L66.92,92,stehend,Krötenbruchteich,2026-06-02 00:00:00
+L66.93,93,sonstig,Kastanienteich,2026-06-02 00:00:00

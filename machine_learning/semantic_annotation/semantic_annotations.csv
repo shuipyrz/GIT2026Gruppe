@@ -1,0 +1,1205 @@
+﻿dataset,attribute,frequency,example_values,label_id,semantic_category,annotation_status,annotation_method,annotation_notes
+amenities,TMC:cid_58:tabcd_1:Class,6,Point,,,Review,unmatched,No explicit rule; manual review required.
+amenities,TMC:cid_58:tabcd_1:LCLversion,6,9.00,,,Review,unmatched,No explicit rule; manual review required.
+amenities,TMC:cid_58:tabcd_1:LocationCode,6,57101 | 57097 | 57095,,,Review,unmatched,No explicit rule; manual review required.
+amenities,access,127,customers | yes | private,L06,Access / Restrictions,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,addr:city,395,Dresden | Radebeul | Dresden-Tolkewitz,L03,Spatial / Location Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,addr:country,292,DE,,,Review,unmatched,No explicit rule; manual review required.
+amenities,addr:floor,8,0,,,Review,unmatched,No explicit rule; manual review required.
+amenities,addr:housename,3,MENS | BIOM | Haus C,,,Review,unmatched,No explicit rule; manual review required.
+amenities,addr:housenumber,400,13 | 312 | 280,,,Review,unmatched,No explicit rule; manual review required.
+amenities,addr:postcode,392,01139 | 01156 | 01257,L03,Spatial / Location Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,addr:street,405,Werftstraße | Kesselsdorfer Straße | Dohnaer Straße,L03,Spatial / Location Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,addr:suburb,7,Malschendorf | Äussere Neustadt | Klotzsche,,,Review,unmatched,No explicit rule; manual review required.
+amenities,air_conditioning,17,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,alt_name,17,Glücksgriff | Groovestation | Match,L04,Identity / Naming,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,amenity,2000,fuel | restaurant | post_box,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,architect:wikidata,1,Q76734,,,Review,unmatched,No explicit rule; manual review required.
+amenities,armrest,92,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,artist_name,1,Rolf Roeder,,,Review,unmatched,No explicit rule; manual review required.
+amenities,artwork_type,2,statue,,,Review,unmatched,No explicit rule; manual review required.
+amenities,atm,37,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,baby_feeding,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,backrest,425,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,bakehouse,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,bar,3,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,barrier,3,gate | lift_gate,,,Review,unmatched,No explicit rule; manual review required.
+amenities,bench,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,bic,8,OSDDDE81XXX,,,Review,unmatched,No explicit rule; manual review required.
+amenities,bicycle,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,bicycle:repair,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,bicycle_parking,56,wall_loops | stands | wall_loops;stands,,,Review,unmatched,No explicit rule; manual review required.
+amenities,biergarten,6,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,bin,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,bird,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,bottle,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,branch,8,Dresden Kleinpestitz | Diba | Dresden Plauen,,,Review,unmatched,No explicit rule; manual review required.
+amenities,brand,195,Aral | Deutsche Post | Greenline,,,Review,unmatched,No explicit rule; manual review required.
+amenities,brand:short,1,UCI,,,Review,unmatched,No explicit rule; manual review required.
+amenities,brand:wikidata,97,Q565734 | Q867662 | Q2036125,,,Review,unmatched,No explicit rule; manual review required.
+amenities,brand:wikipedia,12,en:Aral AG | en:Commerzbank | en:Deutsche Bank,,,Review,unmatched,No explicit rule; manual review required.
+amenities,brewery,24,Radeberger | yes;various | Feldschlösschen,,,Review,unmatched,No explicit rule; manual review required.
+amenities,cafe,2,yes | board_game,,,Review,unmatched,No explicit rule; manual review required.
+amenities,capacity,86,200 | ~50 | 4,,,Review,unmatched,No explicit rule; manual review required.
+amenities,capacity:disabled,2,unknown | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,cargo,2,passengers;bicycle,,,Review,unmatched,No explicit rule; manual review required.
+amenities,cash_in,19,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,cat,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,centralkey,1,eurokey,,,Review,unmatched,No explicit rule; manual review required.
+amenities,changing_table,33,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,changing_table:location,8,dedicated_room | wheelchair_toilet | room,,,Review,unmatched,No explicit rule; manual review required.
+amenities,charge,2,0.50 EUR | 0.5,,,Review,unmatched,No explicit rule; manual review required.
+amenities,check_date,702,2026-01-24 | 2026-10-31 | 2026-01-18,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,check_date:capacity,17,2025-03-24 | 2023-06-30 | 2026-03-24,,,Review,unmatched,No explicit rule; manual review required.
+amenities,check_date:collection_times,122,2026-10-31 | 2024-12-27 | 2026-08-01,,,Review,unmatched,No explicit rule; manual review required.
+amenities,check_date:diet:gluten_free,4,2026-05-15 | 2025-12-22 | 2026-05-25,,,Review,unmatched,No explicit rule; manual review required.
+amenities,check_date:diet:halal,1,2026-05-25,,,Review,unmatched,No explicit rule; manual review required.
+amenities,check_date:diet:kosher,1,2026-05-25,,,Review,unmatched,No explicit rule; manual review required.
+amenities,check_date:diet:vegan,4,2026-02-17 | 2025-03-01 | 2024-10-31,,,Review,unmatched,No explicit rule; manual review required.
+amenities,check_date:diet:vegetarian,8,2026-10-19 | 2025-03-01 | 2022-01-03,,,Review,unmatched,No explicit rule; manual review required.
+amenities,check_date:fee,1,2026-04-24,,,Review,unmatched,No explicit rule; manual review required.
+amenities,check_date:opening_hours,230,2026-05-20 | 2024-08-04 | 2026-10-09,,,Review,unmatched,No explicit rule; manual review required.
+amenities,check_date:recycling,132,2026-08-09 | 2025-01-09 | 2022-05-22,,,Review,unmatched,No explicit rule; manual review required.
+amenities,check_date:smoking,5,2026-10-18 | 2025-07-26 | 2026-08-25,,,Review,unmatched,No explicit rule; manual review required.
+amenities,check_date:toilets:wheelchair,1,2025-03-30,,,Review,unmatched,No explicit rule; manual review required.
+amenities,check_date:wheelchair,1,2024-03-29,,,Review,unmatched,No explicit rule; manual review required.
+amenities,club,1,bicycle,,,Review,unmatched,No explicit rule; manual review required.
+amenities,cocktails,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,cold_water,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,collection_times,203,"Mo-Fr 16:15; Sa 10:00 | Mo-Fr 16:30; Sa 11:30 | Mo-Fr 15:30, Sa 11:00",,,Review,unmatched,No explicit rule; manual review required.
+amenities,colour,140,#e2a300 | yellow | #e4003a,,,Review,unmatched,No explicit rule; manual review required.
+amenities,comment,1,"Gehört zu Nummer 12, Haus C, i.d.R. als 12c angegeben",,,Review,unmatched,No explicit rule; manual review required.
+amenities,community_centre:for,1,lgbtq,,,Review,unmatched,No explicit rule; manual review required.
+amenities,compacting,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,compressed_air,10,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,contact:city,1,Dresden,,,Review,unmatched,No explicit rule; manual review required.
+amenities,contact:email,54,restaurant-bar@villa-marie.com | info@koernergarten.de | info@wohnzimmer-dresden.de,,,Review,unmatched,No explicit rule; manual review required.
+amenities,contact:facebook,40,https://www.facebook.com/schnizz | https://www.facebook.com/p/Bottoms-Up-100054488529036/ | https://www.facebook.com/Byblos-Libanesisches-Restaurant-111977763928493,,,Review,unmatched,No explicit rule; manual review required.
+amenities,contact:fax,27,+49 351 315414 | +49 351 41736620 | +49 351 4719935,,,Review,unmatched,No explicit rule; manual review required.
+amenities,contact:housenumber,1,83,,,Review,unmatched,No explicit rule; manual review required.
+amenities,contact:instagram,14,https://www.instagram.com/schnizz.de | https://www.instagram.com/boulevardtheater | https://www.instagram.com/villa_marie.dd/,,,Review,unmatched,No explicit rule; manual review required.
+amenities,contact:mastodon,1,@kinoimkasten@mastodon.social,,,Review,unmatched,No explicit rule; manual review required.
+amenities,contact:mobile,5,+49 163 1759983 | +49 173 4783156 | +49 176 31375963,,,Review,unmatched,No explicit rule; manual review required.
+amenities,contact:phone,75,+49 351 83715450 | +49 351 899100 | +49 351 315440,,,Review,unmatched,No explicit rule; manual review required.
+amenities,contact:postcode,1,01129,,,Review,unmatched,No explicit rule; manual review required.
+amenities,contact:street,1,Weinbergstraße,,,Review,unmatched,No explicit rule; manual review required.
+amenities,contact:twitter,4,https://twitter.com/GrooveStationDD | https://twitter.com/DowntownDresden | baerenzwinger,,,Review,unmatched,No explicit rule; manual review required.
+amenities,contact:website,57,https://www.ais-auto-dresden.de/tankstelle.html | https://www.historisches-fischhaus.de | https://www.villa-marie.com/,,,Review,unmatched,No explicit rule; manual review required.
+amenities,contact:whatsapp,2,+49 173 1924072 | +49 172 6455062,,,Review,unmatched,No explicit rule; manual review required.
+amenities,contact:youtube,1,https://www.youtube.com/channel/UCWc8ywY0q0KvINOfCVD95lA,,,Review,unmatched,No explicit rule; manual review required.
+amenities,cover,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,covered,78,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,craft,1,brewery,,,Review,unmatched,No explicit rule; manual review required.
+amenities,created_by,25,Potlatch 0.10f | Potlatch 0.7b | JOSM,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,cuisine,193,schnitzel | german | chinese,,,Review,unmatched,No explicit rule; manual review required.
+amenities,currency:EUR,6,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,currency:others,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,dance:style,1,salsa,,,Review,unmatched,No explicit rule; manual review required.
+amenities,date,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,delivery,22,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,denomination,11,lutheran | protestant | new_apostolic,,,Review,unmatched,No explicit rule; manual review required.
+amenities,description,37,"Theater in Dresden mit einem Repertoire bestehend aus Komödie, Musical, Kabarett, Comedy und Konzerten. Privattheater. | Hunde erlaubt | Mo-Sa 20-6 Uhr Sa 14 Uhr - Mo 6 Uhr",,,Review,unmatched,No explicit rule; manual review required.
+amenities,description:de,2,im Deutschen Hygiene-Museum | Obwohl Eva's Pizza mit offenem Ende geöffnet hat wird der vorbereitete Pizzateig für den Tag meist gegen 22 Uhr alle.,,,Review,unmatched,No explicit rule; manual review required.
+amenities,description:en,1,"Although open end, Eva's Pizza usually runs out of prepared dough around 10pm.",,,Review,unmatched,No explicit rule; manual review required.
+amenities,description:payment,2,Kartenzahlung ab 15€ | www.dresden.de/e-parkschein,,,Review,unmatched,No explicit rule; manual review required.
+amenities,description:payment:en,1,card payment beginning from 15€,,,Review,unmatched,No explicit rule; manual review required.
+amenities,diet:alcohol_free,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,diet:gluten_free,13,yes | no | limited,,,Review,unmatched,No explicit rule; manual review required.
+amenities,diet:halal,11,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,diet:healthy,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,diet:kosher,14,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,diet:meat,2,yes | only,,,Review,unmatched,No explicit rule; manual review required.
+amenities,diet:non-vegetarian,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,diet:vegan,111,no | limited | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,diet:vegetarian,185,yes | no | limited,,,Review,unmatched,No explicit rule; manual review required.
+amenities,direction,1,180,,,Review,unmatched,No explicit rule; manual review required.
+amenities,disease:anxiety_disorder,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,disease:depression,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,dispensing,27,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,display,1,analog,,,Review,unmatched,No explicit rule; manual review required.
+amenities,disused,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,disused:addr:housenumber,1,38,,,Review,unmatched,No explicit rule; manual review required.
+amenities,disused:amenity,1,bar,,,Review,unmatched,No explicit rule; manual review required.
+amenities,dog,3,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:absinthe,1,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:ayran,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:beer,15,served | yes | bottled,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:cider,2,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:cidre,1,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:club-mate,6,yes | served | bottled,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:club-mate_cola,1,bottled,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:cocktail,12,served | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:coffee,13,yes | served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:cognac,2,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:daiquiri,2,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:fritz-kola,2,served | bottled,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:fritz-limo,1,bottled,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:fritz-mischmasch,1,bottled,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:fritz-spritz,1,bottled,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:gin,3,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:grappa,1,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:hot_chocolate,6,yes | served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:iced_tea,1,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:juice,7,yes | served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:kolle-mate,2,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:kolle-zotrine,1,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:kombucha,1,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:lassi,2,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:lemonade,5,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:lemonaid,1,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:liqueur,2,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:liquor,2,served | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:long_drink,8,served | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:margarita,2,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:milkshake,3,yes | served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:mio_mio_mate,1,bottled,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:mocktail,7,served | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:rum,5,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:sake,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:soft_drink,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:soy_milk,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:sparkling_wine,1,bottled,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:tea,6,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:tequila,3,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:vermouth,1,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:vita_cola,3,served | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:vita_limo,1,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:vodka,5,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:voelkel_biozisch,1,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:water,1,bottled,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:whisky,8,served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drink:wine,12,yes | served,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drinking_water,4,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drinking_water:legal,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drinking_water:refill,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drinking_water:refill:network,2,Refill Dresden | Refill Deutschland,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drive_in,2,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,drive_through,35,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,e-cigarette,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,education,2,kindergarten | dancing_school,,,Review,unmatched,No explicit rule; manual review required.
+amenities,email,70,post@fantankstelle.de | info@waldmax.de | karten@boulevardtheater.de,L08,Contact Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,emergency,1,fire_hydrant,,,Review,unmatched,No explicit rule; manual review required.
+amenities,entrance,18,main | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,exterior_seating,4,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,faces,1,1,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fast_food,3,cafeteria,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fax,17,+49 351 4716647 | +49 351 8119923 | +49 351 2683620,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fee,58,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,female,6,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,ferry,4,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fireplace,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fixme,1,Existiert das noch? Website löst nicht mehr auf,,,Review,unmatched,No explicit rule; manual review required.
+amenities,food,4,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,foot,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fountain,1,kugel,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fuel:1_50,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fuel:GTL_diesel,4,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fuel:HGV_diesel,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fuel:adblue,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fuel:biodiesel,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fuel:diesel,10,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fuel:e10,8,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fuel:lpg,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fuel:octane_100,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fuel:octane_102,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fuel:octane_95,9,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,fuel:octane_98,5,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,garage,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,genre,1,varieté,,,Review,unmatched,No explicit rule; manual review required.
+amenities,handwashing:soap,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,happy_hours,1,Mo-Su 19:00-20:30,,,Review,unmatched,No explicit rule; manual review required.
+amenities,health_facility:type,2,office,,,Review,unmatched,No explicit rule; manual review required.
+amenities,health_specialty:traditional_chinese_medicine,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,healthcare,101,pharmacy | doctor | dentist,,,Review,unmatched,No explicit rule; manual review required.
+amenities,healthcare:speciality,14,general | internal;cardiology;diabetology | dermatology;allergology,,,Review,unmatched,No explicit rule; manual review required.
+amenities,hearing_loop,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,height,2,4 | 3.6,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,hide,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,highchair,16,yes | 2,,,Review,unmatched,No explicit rule; manual review required.
+amenities,historic,3,memorial | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,horse,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,hot_water,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image,13,"https://de.wikipedia.org/wiki/Boulevardtheater_Dresden#/media/Datei:Boulevardtheater_Dresden,_Aussenansicht;https://_Foto_Robert_Jentzsch.jpg | File:Marie-Gey-Brunnen.jpg | File:Dresden_2012-05-22-6551.jpg",,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu,1,61c6603a-25f0-423b-b8d1-486ae902b569,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu:0,1,03f55d44-c3f2-4056-8a14-69ff0aa1b241,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu:1,1,bf69bc63-d8f3-4b29-805f-21a7093e8c9b,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu:10,1,08ca2fdd-3ce4-4154-a6eb-daf2d9042efd,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu:11,1,e31b07de-3b9a-4aac-aa72-ca37a5e0eaa9,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu:12,1,08a0db06-60cb-42ff-b289-fa9733ee2e93,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu:13,1,958fb3f7-df97-46c2-bf48-b2b219c4ee7e,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu:14,1,c64eed89-776d-4f24-8978-e1de250ff6b8,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu:2,1,f47fb324-4aa5-49d4-8fe3-d0de1ba84358,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu:3,1,c994cb39-ca73-4f84-9b68-47b61760aa21,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu:4,1,5485d06c-8ff4-4e5d-84c5-51b2089ae0b6,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu:5,1,bdb54af1-fb8a-4c25-b0df-41510c4c3cdd,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu:6,1,779aa674-512f-4bb5-bc8e-c6914ab85b22,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu:7,1,c69f4460-2bd0-44ad-b403-7118fb405b0a,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu:8,1,63fe5567-ee43-4856-8558-723ec167c79c,,,Review,unmatched,No explicit rule; manual review required.
+amenities,image:menu:9,1,e9f87723-1386-40ee-93b3-61d2cfaeb4d3,,,Review,unmatched,No explicit rule; manual review required.
+amenities,indoor,39,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,indoor_seating,215,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,instagram,1,https://www.instagram.com/club11dd,,,Review,unmatched,No explicit rule; manual review required.
+amenities,internet_access,54,wlan | no | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,internet_access:access,4,customers,,,Review,unmatched,No explicit rule; manual review required.
+amenities,internet_access:description,1,1h lang nutzbar,,,Review,unmatched,No explicit rule; manual review required.
+amenities,internet_access:fee,20,customers | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,internet_access:operator,3,vodafone | T-Mobile,,,Review,unmatched,No explicit rule; manual review required.
+amenities,internet_access:ssid,3,gast_waldmax | Dresden,,,Review,unmatched,No explicit rule; manual review required.
+amenities,is_in,1,"Dresden,Dresden,Dresden,Sachsen,Bundesrepublik Deutschland,Europe",,,Review,unmatched,No explicit rule; manual review required.
+amenities,kids_area,6,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,kids_area:fee,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,kids_area:indoor,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,kids_area:outdoor,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,kids_area:supervised,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,ladder,7,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,last_checked,1,2021-04-08,,,Review,unmatched,No explicit rule; manual review required.
+amenities,lastcheck,1,2016,,,Review,unmatched,No explicit rule; manual review required.
+amenities,layer,68,3 | -1 | 2,,,Review,unmatched,No explicit rule; manual review required.
+amenities,level,95,0 | 1 | -1,,,Review,unmatched,No explicit rule; manual review required.
+amenities,lgbtq,4,welcome | primary,,,Review,unmatched,No explicit rule; manual review required.
+amenities,license_classes,1,A;A1;A2;AM;B;BE;C;CE;D;DE,,,Review,unmatched,No explicit rule; manual review required.
+amenities,lit,8,yes | 24/7 | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,location,132,overground | outdoor | underground,,,Review,unmatched,No explicit rule; manual review required.
+amenities,lockable,6,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,male,6,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,man_made,1,water_tap,,,Review,unmatched,No explicit rule; manual review required.
+amenities,mapillary,15,https://www.mapillary.com/app/?pKey=1063041277648336 | 452582529123483 | 3965344686887193,,,Review,unmatched,No explicit rule; manual review required.
+amenities,material,251,wood | metal | stone,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,maxheight,27,2.1 | 2 | 1.9,,,Review,unmatched,No explicit rule; manual review required.
+amenities,maxheight:signed,2,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,maxspeed,1,10,,,Review,unmatched,No explicit rule; manual review required.
+amenities,medical_system:western,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,memorial,1,statue,,,Review,unmatched,No explicit rule; manual review required.
+amenities,microbrewery,8,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,min_age,8,18 | 0,,,Review,unmatched,No explicit rule; manual review required.
+amenities,mobile,2,+4915906837408 | +49 174 3057883,,,Review,unmatched,No explicit rule; manual review required.
+amenities,motorcycle,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,movable,11,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,name,713,Aral | Schnizz | Blasewitz,L04,Identity / Naming,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,name:de,1,Tickende Pfanne,,,Review,unmatched,No explicit rule; manual review required.
+amenities,name:en,1,Taiwanese Tapas,,,Review,unmatched,No explicit rule; manual review required.
+amenities,network,68,Sparkassen-Finanzgruppe | Cash Group | Verkehrsverbund Oberelbe,,,Review,unmatched,No explicit rule; manual review required.
+amenities,network:short,43,VVO,,,Review,unmatched,No explicit rule; manual review required.
+amenities,network:wikidata,43,Q1426445,,,Review,unmatched,No explicit rule; manual review required.
+amenities,network:wikipedia,43,de:Verkehrsverbund Oberelbe,,,Review,unmatched,No explicit rule; manual review required.
+amenities,noexit,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,not:name,2,Boulevard Theater;Boulevard-Theater | Arrbril Kebab Haus;Arbil Kebab Haus;Arbril Kebab Haus,,,Review,unmatched,No explicit rule; manual review required.
+amenities,note,23,"glutenfreies, unpaniertes Schnitzel möglich. | zwei getrennte Nodes für das selbe Geschäft erstellt aufgrund der aktuellen Empfehlung im Wiki, da Cafe- und Bäckereibereich gleichberechtigt auftreten | Opening Hours depends on weather and season --> see website",,,Review,unmatched,No explicit rule; manual review required.
+amenities,office,2,physician | psychologist,,,Review,unmatched,No explicit rule; manual review required.
+amenities,official_name,5,Boulevardtheater Dresden | Budget Rent a Car | Starbucks Coffee,L04,Identity / Naming,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,old:contact:email,1,info@kereta-dresden.de,,,Review,unmatched,No explicit rule; manual review required.
+amenities,old_name,23,Sofra Kebap | Alnamrud | Mensa Klinikum,,,Review,unmatched,No explicit rule; manual review required.
+amenities,openGeoDB:auto_update,1,"population,is_in",,,Review,unmatched,No explicit rule; manual review required.
+amenities,openGeoDB:community_identification_number,1,14262000,,,Review,unmatched,No explicit rule; manual review required.
+amenities,openGeoDB:is_in,1,"Dresden,Dresden,Dresden,Sachsen,Bundesrepublik Deutschland,Europe",,,Review,unmatched,No explicit rule; manual review required.
+amenities,openGeoDB:is_in_loc_id,1,15827,,,Review,unmatched,No explicit rule; manual review required.
+amenities,openGeoDB:layer,1,8,,,Review,unmatched,No explicit rule; manual review required.
+amenities,openGeoDB:license_plate_code,1,DD,,,Review,unmatched,No explicit rule; manual review required.
+amenities,openGeoDB:loc_id,1,27384,,,Review,unmatched,No explicit rule; manual review required.
+amenities,openGeoDB:name,1,Gorbitz,,,Review,unmatched,No explicit rule; manual review required.
+amenities,openGeoDB:postal_codes,1,"01067,01069,01097,01099,01109,01127,01129,01139,01157,01159,01169,01187,01189,01217,01219,01237,01239,01257,01259,01277,01279,01307,01309,01324,01326,01108,01156,01328,01462,01465,01478",,,Review,unmatched,No explicit rule; manual review required.
+amenities,openGeoDB:sort_name,1,GORBITZ,,,Review,unmatched,No explicit rule; manual review required.
+amenities,openGeoDB:version,1,0.2.6.11 / 2007-12-04 / http://fa-technik.adfc.de/code/opengeodb/dump/,,,Review,unmatched,No explicit rule; manual review required.
+amenities,opengeodb:lat,1,51.0451872,,,Review,unmatched,No explicit rule; manual review required.
+amenities,opengeodb:lon,1,13.6716703,,,Review,unmatched,No explicit rule; manual review required.
+amenities,opening_date,2,2026-03-31,,,Review,unmatched,No explicit rule; manual review required.
+amenities,opening_hours,562,24/7 | Mo-Su 11:00-23:00 | Mo-Fr 04:00-22:00; Sa 05:00-22:00; Su 06:00-22:00,L07,Temporal Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,opening_hours:atm,2,24/7,,,Review,unmatched,No explicit rule; manual review required.
+amenities,opening_hours:bar,1,Mo-Fr 15:30-22:00; PH off,,,Review,unmatched,No explicit rule; manual review required.
+amenities,opening_hours:breakfast,1,08:00-12:00,,,Review,unmatched,No explicit rule; manual review required.
+amenities,opening_hours:kitchen,6,"18:00-22:30; Fr,Sa 18:00-23:30 | 17:00-22:00 | Mo-Fr 17:00-21:00; PH off",,,Review,unmatched,No explicit rule; manual review required.
+amenities,opening_hours:mcdrive,1,24/7,,,Review,unmatched,No explicit rule; manual review required.
+amenities,opening_hours:note,1,in den vorlesungsfreien Zeiten tw. eingeschränkt,,,Review,unmatched,No explicit rule; manual review required.
+amenities,opening_hours:signed,23,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,opening_hours:url,1,https://www.rad-i-o.org/oeffnungszeiten/,,,Review,unmatched,No explicit rule; manual review required.
+amenities,operator,490,Uwe Anders | Deutsche Post | DVB AG,,,Review,unmatched,No explicit rule; manual review required.
+amenities,operator:short,1,DVB,,,Review,unmatched,No explicit rule; manual review required.
+amenities,operator:type,18,public | private | ngo,,,Review,unmatched,No explicit rule; manual review required.
+amenities,operator:wikidata,213,Q157645 | Q2036125 | Q66048,,,Review,unmatched,No explicit rule; manual review required.
+amenities,operator:wikipedia,62,de:Deutsche Post AG | en:Deutsche Bank | de:DHL,,,Review,unmatched,No explicit rule; manual review required.
+amenities,organic,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,outdoor_seating,237,yes | patio | terrace,,,Review,unmatched,No explicit rule; manual review required.
+amenities,owner,2,Jörg Ruddies | Annett Oefler,,,Review,unmatched,No explicit rule; manual review required.
+amenities,panoramax,2,68ea3faa-621b-448c-b703-53ed2295cbeb | b8a0f220-0634-4b01-a131-f0a3e61f61ad,,,Review,unmatched,No explicit rule; manual review required.
+amenities,panoramax:0,1,c4407c40-0ed4-4dda-a1b8-fdb168ca00e3,,,Review,unmatched,No explicit rule; manual review required.
+amenities,panoramax:1,1,a6987185-a982-4a7b-a4ea-13479fd584a7,,,Review,unmatched,No explicit rule; manual review required.
+amenities,panoramax:2,1,30ed134c-feed-4aef-996c-172107fd8afc,,,Review,unmatched,No explicit rule; manual review required.
+amenities,parcel_locker:type,1,cabinet,,,Review,unmatched,No explicit rule; manual review required.
+amenities,parcel_mail_in,5,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,parcel_pickup,4,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,park_ride,4,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,parking,98,multi-storey | underground | surface,,,Review,unmatched,No explicit rule; manual review required.
+amenities,pastry_shop,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment,6,none,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:account_cards,10,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:american_express,3,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:app,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:apple_pay,6,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:bank_transfer,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:cards,8,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:cash,52,yes | Nur Bargeld akzeptiert. | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:coins,58,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:coins:denominations,2,0.05 EUR;0.10 EUR;0.20 EUR;0.50 EUR;1 EUR;2 EUR,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:contactless,21,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:credit_cards,72,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:cryptocurrencies,2,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:debit_cards,67,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:diners_club,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:discover_card,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:dkv,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:electronic_purses,31,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:ep_geldkarte,3,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:girocard,40,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:girocard:min_payment,1,20,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:girocard_contactless,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:google_pay,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:maestro,12,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:mastercard,18,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:mastercard_contactless,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:none,7,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:notes,52,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:paypal,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:prepaid_ticket,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:qr_code,3,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:sodexo,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:v_pay,6,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:v_pay_contactless,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:visa,15,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:visa_contactless,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,payment:visa_debit,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,phone,249,+49 351 8496290 | +49 351 4173737 | +49 351 2882328,L08,Contact Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,phone:shop,1,+49 351 4960671,,,Review,unmatched,No explicit rule; manual review required.
+amenities,place,1,suburb,,,Review,unmatched,No explicit rule; manual review required.
+amenities,post_box:apertures,1,1,,,Review,unmatched,No explicit rule; manual review required.
+amenities,post_box:type,14,pillar | lamp | wall,,,Review,unmatched,No explicit rule; manual review required.
+amenities,post_office,1,post_partner,,,Review,unmatched,No explicit rule; manual review required.
+amenities,postal_code,8,01099 | 01159 | 01239,,,Review,unmatched,No explicit rule; manual review required.
+amenities,presence,1,24/7,,,Review,unmatched,No explicit rule; manual review required.
+amenities,public_transport,4,station,,,Review,unmatched,No explicit rule; manual review required.
+amenities,raised,6,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:batteries,46,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:books,8,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:cans,56,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:cardboard,33,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:cartons,15,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:clothes,194,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:electrical_appliances,10,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:glass,100,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:glass_bottles,285,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:glass_bottles:colour,1,green,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:green_waste,12,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:magazines,10,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:newspaper,12,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:paper,211,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:paper_packaging,14,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:plastic,12,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:plastic_bottles,8,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:plastic_packaging,9,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:scrap_metal,46,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:shoes,106,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:small_appliances,9,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:textiles,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:waste,10,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling:wood,9,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,recycling_type,319,container | centre,L05,Usage / Function,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,ref,129,"Karlsruher Straße 3, 01189 Dresden | Cämmerswalder Straße 2, 01189 Dresden | Kleinnaundorfer Straße 1, 01189 Dresden",,,Review,unmatched,No explicit rule; manual review required.
+amenities,ref:vatin,1,202/240/07761,,,Review,unmatched,No explicit rule; manual review required.
+amenities,religion,11,christian,,,Review,unmatched,No explicit rule; manual review required.
+amenities,repair,1,assisted_self_service,,,Review,unmatched,No explicit rule; manual review required.
+amenities,reptile,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,reservation,18,recommended | yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,rodent,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,rowboat_rental,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,ruins,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,screen,2,1,,,Review,unmatched,No explicit rule; manual review required.
+amenities,seasonal,3,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,seats,145,3 | 11 | 4,,,Review,unmatched,No explicit rule; manual review required.
+amenities,second_hand,1,only,,,Review,unmatched,No explicit rule; manual review required.
+amenities,self_service,5,yes | only,,,Review,unmatched,No explicit rule; manual review required.
+amenities,service:bicycle:diy,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,service:bicycle:ebike_maintenance,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,service:bicycle:pump,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,service:bicycle:repair,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,service:bicycle:retail,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,service_times,1,Mo-Fr 09:00-20:00,,,Review,unmatched,No explicit rule; manual review required.
+amenities,shelter,7,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,shelter_type,6,picnic_shelter | basic_hut | weather_shelter,,,Review,unmatched,No explicit rule; manual review required.
+amenities,shop,20,kiosk | butcher | bakery,,,Review,unmatched,No explicit rule; manual review required.
+amenities,short_name,6,UCI | BPOLI DD | DHL,,,Review,unmatched,No explicit rule; manual review required.
+amenities,smoking,138,outside | yes | nach 21 Uhr,,,Review,unmatched,No explicit rule; manual review required.
+amenities,smoking:outside,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,social_facility,4,nursing_home | group_home | office;outreach,,,Review,unmatched,No explicit rule; manual review required.
+amenities,social_facility:for,3,senior | community,,,Review,unmatched,No explicit rule; manual review required.
+amenities,socket:device:USB-A,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,socket:schuko,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,source,22,local_knowledge | knowledge | OpenStreetBugs,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,source:maxheight,1,ARCore,,,Review,unmatched,No explicit rule; manual review required.
+amenities,source:opening_hours,1,Themenstadtplan Dresden,,,Review,unmatched,No explicit rule; manual review required.
+amenities,sport,1,go,L05,Usage / Function,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,start_date,5,14.09.2014 | 1877 | 1998,L07,Temporal Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,stroller,5,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,supervised,6,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,support,5,ground | wall | wall_mounted,,,Review,unmatched,No explicit rule; manual review required.
+amenities,surface,3,asphalt | unpaved,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,survey:date,5,2020-04-10 | 2016-09-02 | 2022-10-10,,,Review,unmatched,No explicit rule; manual review required.
+amenities,takeaway,55,no | yes | only,,,Review,unmatched,No explicit rule; manual review required.
+amenities,temporary:amenity,1,cinema @ Jul-Aug,,,Review,unmatched,No explicit rule; manual review required.
+amenities,theatre:genre,1,cabaret,,,Review,unmatched,No explicit rule; manual review required.
+amenities,theatre:type,1,open_air,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets,49,yes | separate | no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:access,8,customers | permissive | yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:changing_table,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:description,1,Toilettenbenutzung für Besucher kostenpflichtig,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:disabled,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:disposal,15,flush,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:fee,2,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:gender_segregated,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:hands_drying,1,paper_towel,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:handwashing,5,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:level,6,0 | -1,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:menstrual_products,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:paper_supplied,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:position,5,seated;urinal,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:supervised,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:unisex,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:wash,1,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,toilets:wheelchair,111,yes | no | limited,,,Review,unmatched,No explicit rule; manual review required.
+amenities,tourism,9,attraction | picnic_site | artwork,,,Review,unmatched,No explicit rule; manual review required.
+amenities,url,2,https://www.moebius-baeckerei.de/Filialen/Dresden-158.html | https://zahnarzt-franck.de/,,,Review,unmatched,No explicit rule; manual review required.
+amenities,vending,88,excrement_bags | public_transport_tickets | parking_tickets,,,Review,unmatched,No explicit rule; manual review required.
+amenities,visibility,1,area,,,Review,unmatched,No explicit rule; manual review required.
+amenities,was:name,1,Café B'liebig,,,Review,unmatched,No explicit rule; manual review required.
+amenities,waste,3,trash;household;organic;plastic | dog_excrement,,,Review,unmatched,No explicit rule; manual review required.
+amenities,weather_protection,1,parasol,,,Review,unmatched,No explicit rule; manual review required.
+amenities,website,283,https://www.schnizz.de/ | https://www.dvb.de/de-de/fahrplan/haltestellenauskunft?stopid=33000406 | https://www.dvb.de/de-de/fahrplan/haltestellenauskunft?stopid=33000407,L08,Contact Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,website:menu,40,https://www.schnizz.de/img/download_lieferflyer_202503.pdf | https://www.waldmax.de/speisen-und-getraenke.html | https://www.zum-landstreicher.de/men%C3%BC.html,,,Review,unmatched,No explicit rule; manual review required.
+amenities,website:reservation,1,https://clubelf.de/club-mieten/,,,Review,unmatched,No explicit rule; manual review required.
+amenities,wheelchair,549,yes | no | limited,L06,Access / Restrictions,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,wheelchair:description,29,"Eingang über steile Rampe | Eingang über Terrasse ebenerdig barrierefrei. große Behindertentoilette vorhanden | Toilette für Rollifahrende im Erdgeschoss vorhanden, nur in die Kinos kommt man nicht. Treppen nach unten.",,,Review,unmatched,No explicit rule; manual review required.
+amenities,wheelchair:description:de,44,"Stufen am Eingang | Nicht stufenfreier Zugang, Toilette im 1. Obergeschoss nur per Treppe zugänglich. | Stufen im Eingangsbereich",,,Review,unmatched,No explicit rule; manual review required.
+amenities,wheelchair:description:en,2,mobile ramp available | steps at the entrance,,,Review,unmatched,No explicit rule; manual review required.
+amenities,wifi,3,no,,,Review,unmatched,No explicit rule; manual review required.
+amenities,wikidata,32,Q8915 | Q105541331 | Q50843771,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+amenities,wikimedia_commons,2,"Category:Trinkbrunnen Postplatz (Dresden) | File:Dresden, Pillnitzer Landstraße 152, Elefantenbrunnen, 17.6.2.40-100324.jpg",,,Review,unmatched,No explicit rule; manual review required.
+amenities,wikipedia,10,de:Gorbitz | de:Boulevardtheater Dresden | de:Schillergarten,,,Review,unmatched,No explicit rule; manual review required.
+buildings,abandoned,6,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,abandoned:man_made,1,gasometer,,,Review,unmatched,No explicit rule; manual review required.
+buildings,abbr_name,1,MPI CPfS,,,Review,unmatched,No explicit rule; manual review required.
+buildings,access,6,private | yes | customers,L06,Access / Restrictions,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,addr:city,928,Dresden,L03,Spatial / Location Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,addr:country,876,DE,,,Review,unmatched,No explicit rule; manual review required.
+buildings,addr:flats,3,52 | 642-671 | 51a,,,Review,unmatched,No explicit rule; manual review required.
+buildings,addr:housename,5,Kamerun | Ammonhof | AAS,,,Review,unmatched,No explicit rule; manual review required.
+buildings,addr:housenumber,949,6 | 86 | 25,,,Review,unmatched,No explicit rule; manual review required.
+buildings,addr:postcode,883,01465 | 01189 | 01239,L03,Spatial / Location Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,addr:state,1,Sachsen,,,Review,unmatched,No explicit rule; manual review required.
+buildings,addr:street,957,Seifersdorfer Straße | Birkigter Hang | Cornelius-Gurlitt-Straße,L03,Spatial / Location Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,addr:suburb,9,Coschütz | Wilsdruffer Vorstadt/Seevorstadt-West | Zaschendorf,,,Review,unmatched,No explicit rule; manual review required.
+buildings,admin_level,1,4,,,Review,unmatched,No explicit rule; manual review required.
+buildings,air_conditioning,5,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,alt_name,26,Kathedrale Sanctissimæ Trinitatis | Gasometer I | Großes Haus,L04,Identity / Naming,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,alt_name:de,1,Katholische Hofkirche,,,Review,unmatched,No explicit rule; manual review required.
+buildings,alt_ref,1,B,,,Review,unmatched,No explicit rule; manual review required.
+buildings,amenity,74,townhall | bicycle_parking | shelter,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,architect,6,"Gaetano Chiaveri | Wolfgang Hänsch | Architekten am Körnerweg - Siegbert L. Hatzfeldt, Dresden und wmb Architekten, Berlin",,,Review,unmatched,No explicit rule; manual review required.
+buildings,architect:wikidata,4,Q882194 | Q66169 | Q1579381,,,Review,unmatched,No explicit rule; manual review required.
+buildings,artwork_type,2,mural,,,Review,unmatched,No explicit rule; manual review required.
+buildings,beds,1,480,,,Review,unmatched,No explicit rule; manual review required.
+buildings,bicycle_parking,1,shed,,,Review,unmatched,No explicit rule; manual review required.
+buildings,biergarten,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,branch,1,Dresden,,,Review,unmatched,No explicit rule; manual review required.
+buildings,brand,31,Netto Marken-Discount | Lidl | Premier Inn,,,Review,unmatched,No explicit rule; manual review required.
+buildings,brand:wikidata,29,Q879858 | Q151954 | Q2108626,,,Review,unmatched,No explicit rule; manual review required.
+buildings,brand:wikipedia,12,de:Netto Marken-Discount | en:Lidl | de:Pitstop (Werkstattkette),,,Review,unmatched,No explicit rule; manual review required.
+buildings,brewery,2,Büble;Radeberger;Potsdamer;Freiberger | rechenberger,,,Review,unmatched,No explicit rule; manual review required.
+buildings,building,2000,yes | bunker | shed,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,building:architecture,23,baroque | modernism | neo-baroque,,,Review,unmatched,No explicit rule; manual review required.
+buildings,building:colour,245,white | #9E9FA4 | #5E5F51,,,Review,unmatched,No explicit rule; manual review required.
+buildings,building:facade:colour,5,#faf2e7,,,Review,unmatched,No explicit rule; manual review required.
+buildings,building:flats,2,40 | 10,,,Review,unmatched,No explicit rule; manual review required.
+buildings,building:levels,1524,1 | 2 | 7,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,building:levels:underground,48,1,,,Review,unmatched,No explicit rule; manual review required.
+buildings,building:material,144,brick | glass | stone,,,Review,unmatched,No explicit rule; manual review required.
+buildings,building:name,2,Johanneum | 3,,,Review,unmatched,No explicit rule; manual review required.
+buildings,building:part,5,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,building:roof,52,flat | tile | hipped,,,Review,unmatched,No explicit rule; manual review required.
+buildings,building:shape,3,flat,,,Review,unmatched,No explicit rule; manual review required.
+buildings,building:use,25,commercial | residential | office,,,Review,unmatched,No explicit rule; manual review required.
+buildings,building:use:de,1,Wärmeversorgungsanlage,,,Review,unmatched,No explicit rule; manual review required.
+buildings,bunker_type,1,command,,,Review,unmatched,No explicit rule; manual review required.
+buildings,business,1,conference_rooms,,,Review,unmatched,No explicit rule; manual review required.
+buildings,capacity,4,189 | 150 | 502,,,Review,unmatched,No explicit rule; manual review required.
+buildings,capacity:beds,1,480,,,Review,unmatched,No explicit rule; manual review required.
+buildings,capacity:note,1,189 Zimmer,,,Review,unmatched,No explicit rule; manual review required.
+buildings,castle_type,2,palace | stately,,,Review,unmatched,No explicit rule; manual review required.
+buildings,changing_table,5,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,changing_table:fee,2,no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,changing_table:location,3,wheelchair_toilet | female_toilet | unisex_toilet,,,Review,unmatched,No explicit rule; manual review required.
+buildings,changing_table:wheelchair,1,no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,check_date,60,2026-04-27 | 2025-05-01 | 2025-08-26,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,check_date:diet:vegetarian,1,2026-09-24,,,Review,unmatched,No explicit rule; manual review required.
+buildings,check_date:opening_hours,31,2025-09-16 | 2024-12-23 | 2024-04-21,,,Review,unmatched,No explicit rule; manual review required.
+buildings,check_date:service_times,1,2026-10-25,,,Review,unmatched,No explicit rule; manual review required.
+buildings,check_out,1,11:00,,,Review,unmatched,No explicit rule; manual review required.
+buildings,cn_tud:token,50,MREI | HSZ | NMEN,,,Review,unmatched,No explicit rule; manual review required.
+buildings,cn_ukd:token,26,U0030 | U0029 | U0059,,,Review,unmatched,No explicit rule; manual review required.
+buildings,colour,1,white,,,Review,unmatched,No explicit rule; manual review required.
+buildings,comment,1,"Schild an Wand: ""Eisenstuckstraße 1""",,,Review,unmatched,No explicit rule; manual review required.
+buildings,company,1,solar_energy,,,Review,unmatched,No explicit rule; manual review required.
+buildings,construction,1,retail,,,Review,unmatched,No explicit rule; manual review required.
+buildings,consulate,2,honorary_consul,,,Review,unmatched,No explicit rule; manual review required.
+buildings,contact:email,8,info@spezis-online.de | info@dresden.vitalis-senioren.de | info@aifinyo.de,,,Review,unmatched,No explicit rule; manual review required.
+buildings,contact:facebook,8,https://www.facebook.com/Verkehrsmuseum.Dresden | https://www.facebook.com/staatsschauspieldd/ | dieSpezis,,,Review,unmatched,No explicit rule; manual review required.
+buildings,contact:fax,5,+49 351 87781-32 | +49 351 65238-499 | +49 351 4926299,,,Review,unmatched,No explicit rule; manual review required.
+buildings,contact:phone,12,+49 351 31261760 | +49 351 87781-0 | +49 351 65238-0,,,Review,unmatched,No explicit rule; manual review required.
+buildings,contact:pinterest,1,https://www.pinterest.com/verkehrsmuseum/,,,Review,unmatched,No explicit rule; manual review required.
+buildings,contact:twitter,3,https://twitter.com/Verkehrsmuseum | https://twitter.com/schauspieldd/ | https://twitter.com/aifinyo,,,Review,unmatched,No explicit rule; manual review required.
+buildings,contact:website,15,https://www.igbwdresdenaltstadt.de/ | https://spezis-online.de | http://dresden.vitalis-senioren.de,,,Review,unmatched,No explicit rule; manual review required.
+buildings,contact:youtube,1,https://www.youtube.com/user/FrauenkircheDresden,,,Review,unmatched,No explicit rule; manual review required.
+buildings,content,1,oil,,,Review,unmatched,No explicit rule; manual review required.
+buildings,country,2,HR | LU,,,Review,unmatched,No explicit rule; manual review required.
+buildings,covered,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,craft,1,photographic_laboratory,,,Review,unmatched,No explicit rule; manual review required.
+buildings,created_by,52,Potlatch 0.6a | Potlatch 0.10 | Potlatch 0.7b,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,cuisine,10,kebab | ice_cream;crepe | ice_cream,,,Review,unmatched,No explicit rule; manual review required.
+buildings,delivery,3,no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,denomination,9,roman_catholic | lutheran | christian_community,,,Review,unmatched,No explicit rule; manual review required.
+buildings,denomination:de,1,Christengemeinschaft,,,Review,unmatched,No explicit rule; manual review required.
+buildings,description,20,"Ausweich-Befehlsstand der Höheren SS- und Polizeiführung Elbe, Standort Dresden | Sowohl Hotel- als auch Privatwohnungen. Die Hotelwohnungen kann man vom Aparthotel Neumarkt zugewiesen bekommen. | Hier soll ein Gründerzentrum einziehen (Stand: September 2015)",,,Review,unmatched,No explicit rule; manual review required.
+buildings,diet:gluten_free,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,diet:halal,5,only | yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,diet:kosher,6,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,diet:vegan,7,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,diet:vegetarian,13,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,diocese,4,Bistum Dresden-Meißen | Evangelisch-Lutherische Landeskirche Sachsens,,,Review,unmatched,No explicit rule; manual review required.
+buildings,diplomatic,2,consulate,,,Review,unmatched,No explicit rule; manual review required.
+buildings,disused,5,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,disused:shop,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,dormitory,17,student,,,Review,unmatched,No explicit rule; manual review required.
+buildings,drink:beer,1,served,,,Review,unmatched,No explicit rule; manual review required.
+buildings,drink:club-mate,1,bottled,,,Review,unmatched,No explicit rule; manual review required.
+buildings,drink:cocktail,1,served,,,Review,unmatched,No explicit rule; manual review required.
+buildings,drink:grappa,1,served,,,Review,unmatched,No explicit rule; manual review required.
+buildings,drink:hot_chocolate,1,served,,,Review,unmatched,No explicit rule; manual review required.
+buildings,drink:juice,1,served,,,Review,unmatched,No explicit rule; manual review required.
+buildings,drink:lemonade,1,served,,,Review,unmatched,No explicit rule; manual review required.
+buildings,drink:liqueur,1,served,,,Review,unmatched,No explicit rule; manual review required.
+buildings,drink:mocktail,1,served,,,Review,unmatched,No explicit rule; manual review required.
+buildings,drink:rum,1,served,,,Review,unmatched,No explicit rule; manual review required.
+buildings,drink:vita_cola,1,bottled,,,Review,unmatched,No explicit rule; manual review required.
+buildings,drink:vodka,1,served,,,Review,unmatched,No explicit rule; manual review required.
+buildings,drink:whisky,1,served,,,Review,unmatched,No explicit rule; manual review required.
+buildings,drink:wine,1,served,,,Review,unmatched,No explicit rule; manual review required.
+buildings,email,19,gebrauchtes@sufw.de | service@panometer-dresden.de | intendanz@dresdnerphilharmonie.de,L08,Contact Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,emergency,2,fire_detection_system,,,Review,unmatched,No explicit rule; manual review required.
+buildings,entrance,2,main,,,Review,unmatched,No explicit rule; manual review required.
+buildings,est_height,1,13.0,,,Review,unmatched,No explicit rule; manual review required.
+buildings,extinguishing:medium,1,water,,,Review,unmatched,No explicit rule; manual review required.
+buildings,extinguishing_system,1,sprinkler_system,,,Review,unmatched,No explicit rule; manual review required.
+buildings,fast_food,1,cafeteria,,,Review,unmatched,No explicit rule; manual review required.
+buildings,fax,10,+49 351 8425679 | +49 351 4856 2999 | +49 351 4692109,,,Review,unmatched,No explicit rule; manual review required.
+buildings,fee,8,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,fixme,6,"Laut OSM heißt das Gebäude ""Neumarkt Palais"", doch ich war dort und dieser Gebäudeteil nennt sich ""Blobelhaus"". Ich weiß nicht, wie ich das taggen soll. | The overall dimensions (heights) dont make sense, especially tower parts. Statues heights of 3.5m is correct! | Umriss korrigieren -- war im März 2024 noch in Bau",,,Review,unmatched,No explicit rule; manual review required.
+buildings,food,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,fuel:diesel,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,fuel:e10,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,fuel:lpg,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,fuel:octane_95,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,fuel:octane_98,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,full_name,1,Blobelhaus am Neumarkt,,,Review,unmatched,No explicit rule; manual review required.
+buildings,generator:source,1,gas,,,Review,unmatched,No explicit rule; manual review required.
+buildings,government,3,administrative | ministry | social_services,,,Review,unmatched,No explicit rule; manual review required.
+buildings,guest_house,1,hostel,,,Review,unmatched,No explicit rule; manual review required.
+buildings,healthcare,8,centre | doctor | clinic,,,Review,unmatched,No explicit rule; manual review required.
+buildings,healthcare:speciality,4,anthroposophy | ophthalmology | nephrology,,,Review,unmatched,No explicit rule; manual review required.
+buildings,height,212,3 | 4 | 13.7,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,heritage,64,yes | 4,,,Review,unmatched,No explicit rule; manual review required.
+buildings,heritage:operator,14,lfd,,,Review,unmatched,No explicit rule; manual review required.
+buildings,heritage:website,1,https://denkmalliste.denkmalpflege.sachsen.de/CardoMap/Denkmalliste_Report.aspx?HIDA_Nr=09214029%7C,,,Review,unmatched,No explicit rule; manual review required.
+buildings,highchair,2,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,historic,26,yes | building | heritage,,,Review,unmatched,No explicit rule; manual review required.
+buildings,historic:name,1,Eschebachsche Werke,,,Review,unmatched,No explicit rule; manual review required.
+buildings,house,1,detached,,,Review,unmatched,No explicit rule; manual review required.
+buildings,image,38,https://commons.wikimedia.org/wiki/File:Eisenbahnmuseum_Dresden.jpg | https://commons.wikimedia.org/wiki/File:Dresden_Hoki.JPG | https://commons.wikimedia.org/wiki/File:Kulturpalast_gesehen_vom_Altmarkt.jpg,,,Review,unmatched,No explicit rule; manual review required.
+buildings,indoor_seating,11,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,inscription_date,1,1980,,,Review,unmatched,No explicit rule; manual review required.
+buildings,int_name,4,Max Planck Institute for the Physics of Complex Systems | Guest house 1 | Guest house 2,,,Review,unmatched,No explicit rule; manual review required.
+buildings,internet_access,23,wlan | yes | no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,internet_access:fee,10,no | customers | yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,internet_access:operator,3,Virgin Media | vodafone | T-Mobile,,,Review,unmatched,No explicit rule; manual review required.
+buildings,internet_access:ssid,4,Blobel_Apartments | LidlPlusWlan | Premier Inn Free Wi-Fi,,,Review,unmatched,No explicit rule; manual review required.
+buildings,kids_area,2,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,kids_area:indoor,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,last_checked,1,2018-02-17,,,Review,unmatched,No explicit rule; manual review required.
+buildings,lastcheck,1,2025-03-18,,,Review,unmatched,No explicit rule; manual review required.
+buildings,layer,29,1 | 2 | 3,,,Review,unmatched,No explicit rule; manual review required.
+buildings,leisure,15,sports_centre | sports_hall | water_park,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,level,4,1 | 0;1,,,Review,unmatched,No explicit rule; manual review required.
+buildings,level_offset,5,1,,,Review,unmatched,No explicit rule; manual review required.
+buildings,lit,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,loc_name,2,Papierkorb | Buda 22,,,Review,unmatched,No explicit rule; manual review required.
+buildings,loc_ref,43,HSZ | TRE | WU7,,,Review,unmatched,No explicit rule; manual review required.
+buildings,location,1,underground,,,Review,unmatched,No explicit rule; manual review required.
+buildings,man_made,4,works | tower | storage_tank,,,Review,unmatched,No explicit rule; manual review required.
+buildings,max_level,6,1 | 4 | 3,,,Review,unmatched,No explicit rule; manual review required.
+buildings,military,2,bunker,,,Review,unmatched,No explicit rule; manual review required.
+buildings,min_height,3,6.4 | 2.4 | 4,,,Review,unmatched,No explicit rule; manual review required.
+buildings,min_level,6,0 | -2 | -1,,,Review,unmatched,No explicit rule; manual review required.
+buildings,mobile,1,+49170 1664714,,,Review,unmatched,No explicit rule; manual review required.
+buildings,museum,1,transport,,,Review,unmatched,No explicit rule; manual review required.
+buildings,name,389,Bürgerhaus Schönborn | A-Gebäude | B-Gebäude,L04,Identity / Naming,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,name:ar,1,محطة دريسدن المركزية,,,Review,unmatched,No explicit rule; manual review required.
+buildings,name:be,3,Палац культуры | Фраўэнкірхэ | Доўгі ход,,,Review,unmatched,No explicit rule; manual review required.
+buildings,name:de,5,Kulturpalast | Frauenkirche | Langer Gang,,,Review,unmatched,No explicit rule; manual review required.
+buildings,name:en,4,Transport Museum | Church of Our Lady | Long Arcade,,,Review,unmatched,No explicit rule; manual review required.
+buildings,name:es,2,Estación Central de Dresde | Iglesia de Nuestra Señora,,,Review,unmatched,No explicit rule; manual review required.
+buildings,name:fr,4,Cathédrale de la Sainte-Trinité | Palais de la Culture | Église Notre-Dame,,,Review,unmatched,No explicit rule; manual review required.
+buildings,name:he,1,פראואנקירכה,,,Review,unmatched,No explicit rule; manual review required.
+buildings,name:is,1,Dómkirkjan,,,Review,unmatched,No explicit rule; manual review required.
+buildings,name:nl,1,Onze-Lieve-Vrouwekerk,,,Review,unmatched,No explicit rule; manual review required.
+buildings,name:pl,2,Katedra Świętej Trójcy | Kościół Marii Panny,,,Review,unmatched,No explicit rule; manual review required.
+buildings,name:pt,1,Hofkirche,,,Review,unmatched,No explicit rule; manual review required.
+buildings,name:ru,2,Католический кафедральный собор Хофкирхе | Фрауэнкирхе,,,Review,unmatched,No explicit rule; manual review required.
+buildings,name:signed,1,no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,name:uk,1,Фрауенкірхе,,,Review,unmatched,No explicit rule; manual review required.
+buildings,name:zh,2,宫廷教堂 | 聖母教堂,,,Review,unmatched,No explicit rule; manual review required.
+buildings,named_after,1,Günter Blobel,,,Review,unmatched,No explicit rule; manual review required.
+buildings,nickname,1,Treppen-Palast,,,Review,unmatched,No explicit rule; manual review required.
+buildings,note,28,"Stand: 2018-11-03 Neueröffnung 8.11.2018 | Neuer Umriss ist eingezeichnet, Satellitenbild noch nicht aktualisiert (Stand 02-2026) | Fraunhofer- IPMS/Abt. Center Nanoelektronische Technologien",,,Review,unmatched,No explicit rule; manual review required.
+buildings,office,18,religion | logistics | financial,,,Review,unmatched,No explicit rule; manual review required.
+buildings,old_name,23,"City-Center | Kaiser-Grenadier-Kaserne, Infanterie - Kaserne | ibis-Hotel - Haus Königstein",,,Review,unmatched,No explicit rule; manual review required.
+buildings,old_ref,1,PHY,,,Review,unmatched,No explicit rule; manual review required.
+buildings,opening_date,1,2026-03-31,,,Review,unmatched,No explicit rule; manual review required.
+buildings,opening_hours,83,Mo-Fr 09:00-17:00 | Mo-Sa 07:00-22:00 | Mo-Sa 07:00-21:00,L07,Temporal Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,opening_hours:bar,1,"Mo-Fr 10:30-23:00, Sa, Su 11:30-23:00",,,Review,unmatched,No explicit rule; manual review required.
+buildings,opening_hours:breakfast,2,"Mo-Fr 06:00-09:30; Sa, Su 07:00-10:30 | 06:30-10:00",,,Review,unmatched,No explicit rule; manual review required.
+buildings,opening_hours:kitchen,1,Mo-Sa 11:00-21:00; Su 11:00-19:00,,,Review,unmatched,No explicit rule; manual review required.
+buildings,opening_hours:signed,8,no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,opening_hours:url,3,https://www.igbwdresdenaltstadt.de/index.php/de/oeffnung-und-preise | https://www.frauenkirche-dresden.de/kalender/ | https://www.elbamare.de/oeffnungszeiten-preise/,,,Review,unmatched,No explicit rule; manual review required.
+buildings,operator,144,Outlaw | Sächsisches Umschulungs- und Fortbildungswerk Dresden e. V. | IG Bahnbetriebswerk Dresden-Altstadt e.V.,,,Review,unmatched,No explicit rule; manual review required.
+buildings,operator:type,46,public | religious,,,Review,unmatched,No explicit rule; manual review required.
+buildings,operator:wikidata,7,Q1258776 | Q104758900,,,Review,unmatched,No explicit rule; manual review required.
+buildings,operator:wikipedia,4,de:Drewag,,,Review,unmatched,No explicit rule; manual review required.
+buildings,outdoor_seating,12,terrace | yes | no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,owner,2,KFA Kultur für alle gGmbH | D. und L. Setnik,,,Review,unmatched,No explicit rule; manual review required.
+buildings,parking,2,multi-storey,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:account_cards,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:american_express,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:cards,2,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:cash,5,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:coins,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:contactless,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:credit_cards,10,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:cryptocurrencies,1,no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:debit_cards,8,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:girocard,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:jcb,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:maestro,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:mastercard,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:notes,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:qr_code,1,no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,payment:visa,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,phone,49,+49 351 27206651 | +49 351 48644242 | +49 351 4866282,L08,Contact Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,power,12,substation | generator,,,Review,unmatched,No explicit rule; manual review required.
+buildings,product,1,solar_panel,,,Review,unmatched,No explicit rule; manual review required.
+buildings,railway,1,roundhouse,,,Review,unmatched,No explicit rule; manual review required.
+buildings,ref,24,Gebäude 48 | S | L,,,Review,unmatched,No explicit rule; manual review required.
+buildings,ref:lfd,9,09214029 | 09215003 | 09301700,,,Review,unmatched,No explicit rule; manual review required.
+buildings,ref:vatin,1,DE140135063,,,Review,unmatched,No explicit rule; manual review required.
+buildings,religion,11,christian | jewish | multifaith,,,Review,unmatched,No explicit rule; manual review required.
+buildings,research,2,physics;chemistry | physics,,,Review,unmatched,No explicit rule; manual review required.
+buildings,roof:colour,565,#685D49 | #A8A691 | #7C7763,,,Review,unmatched,No explicit rule; manual review required.
+buildings,roof:direction,5,129.1 | 129.3 | 308.1,,,Review,unmatched,No explicit rule; manual review required.
+buildings,roof:height,152,4 | 15 | 3.5,,,Review,unmatched,No explicit rule; manual review required.
+buildings,roof:levels,980,1 | 0 | 2,,,Review,unmatched,No explicit rule; manual review required.
+buildings,roof:material,203,gravel | roof_tiles | tar_paper,,,Review,unmatched,No explicit rule; manual review required.
+buildings,roof:orientation,51,along | across,,,Review,unmatched,No explicit rule; manual review required.
+buildings,roof:shape,1444,gabled | flat | many,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,ruins,4,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,sauna,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,self_checkout,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,service:bicycle:repair,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,service:vehicle:brakes,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,service:vehicle:car_repair,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,service:vehicle:inspection,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,service:vehicle:oil_change,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,service:vehicle:tyres,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+buildings,service_times,2,"Su 10:00 | We-Fr 09:00; Su,PH 10:00",,,Review,unmatched,No explicit rule; manual review required.
+buildings,shop,33,charity | mall | supermarket,,,Review,unmatched,No explicit rule; manual review required.
+buildings,short_name,7,die spez!s | ATU | MPI CPfS,,,Review,unmatched,No explicit rule; manual review required.
+buildings,smoking,15,no | outside | isolated,,,Review,unmatched,No explicit rule; manual review required.
+buildings,social_facility,6,nursing_home | group_home | food_bank,,,Review,unmatched,No explicit rule; manual review required.
+buildings,social_facility:for,6,senior | disabled | child,,,Review,unmatched,No explicit rule; manual review required.
+buildings,solar_panel:type,1,film,,,Review,unmatched,No explicit rule; manual review required.
+buildings,source,181,HiRes aerial imagery | survey | Bing,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,source:height,8,http://www.drewag.de/de/drewag/veranstaltungen/dg_panometer_dresden.php | Measured App | http://de.wikipedia.org/wiki/Liste_deutscher_Kraftwerke,,,Review,unmatched,No explicit rule; manual review required.
+buildings,sport,12,gymnastics | swimming | multi,L05,Usage / Function,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,stars,2,4,,,Review,unmatched,No explicit rule; manual review required.
+buildings,start_date,20,1878 | 1969 | 1969..1972,L07,Temporal Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,substation,1,traction,,,Review,unmatched,No explicit rule; manual review required.
+buildings,survey:date,1,2021-01-02,,,Review,unmatched,No explicit rule; manual review required.
+buildings,takeaway,6,yes | only,,,Review,unmatched,No explicit rule; manual review required.
+buildings,target,2,DE,,,Review,unmatched,No explicit rule; manual review required.
+buildings,theatre:genre,1,drama,,,Review,unmatched,No explicit rule; manual review required.
+buildings,toilets,7,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,toilets:wheelchair,16,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+buildings,tourism,31,hotel | museum | attraction,,,Review,unmatched,No explicit rule; manual review required.
+buildings,tower:type,1,cooling,,,Review,unmatched,No explicit rule; manual review required.
+buildings,url,6,http://tu-dresden.de/die_tu_dresden/fakultaeten/fakultaet_maschinenwesen/ilr/nwk | http://www.reifen-bortenreuter.de/ | http://www.bund.de/cln_134/DE/Behoerden/K/KWEA/KWEA-Dresden/Kreiswehrersatzamt-Dresden.html,,,Review,unmatched,No explicit rule; manual review required.
+buildings,utility,1,heating,,,Review,unmatched,No explicit rule; manual review required.
+buildings,vending,1,bottle_return,,,Review,unmatched,No explicit rule; manual review required.
+buildings,voltage:secondary,1,600,,,Review,unmatched,No explicit rule; manual review required.
+buildings,website,127,https://www.outlaw-ggmbh.de/wohngruppe-geschwisterwohnen-loebtau/unsere-einrichtung/ | https://www.sufw.de/sozialer-moebeldienst-kaufhaus.html | https://www.netto-online.de/filialen/Dresden-Coschuetz/Karlsruher-Str-46/4791/,L08,Contact Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,website:map,30,https://navigator.tu-dresden.de/etplan/hsz/00 | https://navigator.tu-dresden.de/etplan/tre/00 | https://navigator.tu-dresden.de/etplan/e03/00,,,Review,unmatched,No explicit rule; manual review required.
+buildings,website:menu,2,https://www.studentenwerk-dresden.de/mensen/speiseplan/neue-mensa.html | https://torwirtschaft-dd.de/speisekarten/,,,Review,unmatched,No explicit rule; manual review required.
+buildings,wheelchair,146,limited | yes | no,L06,Access / Restrictions,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,wheelchair:description,5,"Rolli-Zugang: Metalltür 3m rechts neben Eingang D ist ein Aufzug, zu dem der Euro-WC-Schlüssel passt | Hintereingang barrierefrei, Fahrstuhlschlüssel auf Anfrage im Sekretariat erhältich, Barrierefreies WC im 1. OG | Aufzug beim Eingang A, Bitte Klingeln! Behindertentoilette ist vorhanden, kein Zugang zur Unterkirche, Emporen +, Kuppel nicht Barriefrei !",,,Review,unmatched,No explicit rule; manual review required.
+buildings,wheelchair:description:de,7,"Stufen am Eingang | Stufen am Eingang, Stufen zur Toilette | Zugang ins Gebäude nur über Stufen, Treppe zur Toilette",,,Review,unmatched,No explicit rule; manual review required.
+buildings,wikidata,214,Q108799577 | Q112225116 | Q666935,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+buildings,wikimedia_commons,14,"Category:Katholische Hofkirche (Dresden) | File:Dresden-Panometer.jpg | Category:Mensagebäude, Reichenbachstraße",,,Review,unmatched,No explicit rule; manual review required.
+buildings,wikipedia,58,de:Katholische Hofkirche | de:Panometer Dresden | de:Kulturpalast (Dresden),,,Review,unmatched,No explicit rule; manual review required.
+buildings,wikipedia:en,1,Heliatek,,,Review,unmatched,No explicit rule; manual review required.
+buildings,year_of_construction,4,1739 - 1755 | 1764 - 1769 | 1726..1743,,,Review,unmatched,No explicit rule; manual review required.
+landuse,abandoned,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,abandoned:building,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,access,11,yes | private | no,L06,Access / Restrictions,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,addr:city,71,Dresden,L03,Spatial / Location Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,addr:country,49,DE,,,Review,unmatched,No explicit rule; manual review required.
+landuse,addr:housenumber,77,1 | 22 | 21-25,,,Review,unmatched,No explicit rule; manual review required.
+landuse,addr:postcode,67,01097 | 01069 | 01159,L03,Spatial / Location Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,addr:street,78,Gothaer Straße | Friedhofsweg | Ziegelstraße,L03,Spatial / Location Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,alt_name,4,Friedhof Serkowitzer Straße | Äußerer Katholischer Friedhof | Neuweidental,L04,Identity / Naming,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,amenity,6,recycling | research_institute | grave_yard,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,animal,2,European mouflon;European fallow deer | school,,,Review,unmatched,No explicit rule; manual review required.
+landuse,architect,1,ZDR Architekten BDA,,,Review,unmatched,No explicit rule; manual review required.
+landuse,area,5,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,area:highway,3,traffic_island,,,Review,unmatched,No explicit rule; manual review required.
+landuse,ast_tud:token,2,ast_tracker,,,Review,unmatched,No explicit rule; manual review required.
+landuse,barrier,71,fence | wall | hedge,,,Review,unmatched,No explicit rule; manual review required.
+landuse,boundary,1,protected_area,,,Review,unmatched,No explicit rule; manual review required.
+landuse,brand,1,Volvo,,,Review,unmatched,No explicit rule; manual review required.
+landuse,brand:wikidata,1,Q215293,,,Review,unmatched,No explicit rule; manual review required.
+landuse,brand:wikipedia,1,en:Volvo Cars,,,Review,unmatched,No explicit rule; manual review required.
+landuse,building,8,retail | detached | yes,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,building:levels,1,1,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,check_date,5,2024-03-25 | 2025-03-03 | 2024-12-21,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,check_date:opening_hours,7,2023-07-24 | 2020-12-12 | 2022-01-05,,,Review,unmatched,No explicit rule; manual review required.
+landuse,club,4,allotments | gardening,,,Review,unmatched,No explicit rule; manual review required.
+landuse,colour,1,#AA8773,,,Review,unmatched,No explicit rule; manual review required.
+landuse,construction,7,residential | building | commercial,,,Review,unmatched,No explicit rule; manual review required.
+landuse,contact:email,5,geslatttauschke@aol.com | heinzmichalk@web.de | KGV.Am-Hafen@web.de,,,Review,unmatched,No explicit rule; manual review required.
+landuse,contact:fax,1,+493518567180,,,Review,unmatched,No explicit rule; manual review required.
+landuse,contact:mastodon,1,@hzdr@helmholtz.social,,,Review,unmatched,No explicit rule; manual review required.
+landuse,contact:phone,9,+49 351 8393647 | +49 351 2770 | +49 173 9903009,,,Review,unmatched,No explicit rule; manual review required.
+landuse,contact:website,3,https://www.dresdner-gartenfreunde.de/vereine/details_zum_verein/387 | https://www.dresdner-gartenfreunde.de/vereine/details_zum_verein/196 | https://www.laurentius-dresden.de/startseite,,,Review,unmatched,No explicit rule; manual review required.
+landuse,content,1,water,,,Review,unmatched,No explicit rule; manual review required.
+landuse,covered,5,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,created_by,23,JOSM | Potlatch 0.6a | Merkaartor 0.13,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,crop,17,grape | grass,L05,Usage / Function,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,demolished:amenity,1,kindergarten,,,Review,unmatched,No explicit rule; manual review required.
+landuse,denomination,33,lutheran | protestant | roman_catholic,,,Review,unmatched,No explicit rule; manual review required.
+landuse,depot,1,tram,,,Review,unmatched,No explicit rule; manual review required.
+landuse,description,10,ehemaliger Sandsteinbruch | Die Landadligen luden hier zum Bauerntanz! | Dresden Media bietet allumfassende Marketingmaßnahmen die langfristige Ergebnisse bringen.,,,Review,unmatched,No explicit rule; manual review required.
+landuse,description:de,2,Blumenbeet | Streuobstwiese,,,Review,unmatched,No explicit rule; manual review required.
+landuse,disused,2,yes | building,,,Review,unmatched,No explicit rule; manual review required.
+landuse,disused:landuse,1,landfill,,,Review,unmatched,No explicit rule; manual review required.
+landuse,disused:leisure,3,pitch,,,Review,unmatched,No explicit rule; manual review required.
+landuse,email,10,info@eliasfriedhof.de | schatzmeister@ostrahoehe.de | post@kjb-nickern.de,L08,Contact Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,fax,3,+49 351 884023-3 | +49 351 4201159 | +49 351 2078555,,,Review,unmatched,No explicit rule; manual review required.
+landuse,fee,2,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+landuse,fence,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,fence_type,1,wire,,,Review,unmatched,No explicit rule; manual review required.
+landuse,fenced,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,fixme,4,boundaries | Check if it still exists; boundaries were approximated when the surrounding buildings were completed | Acker von Grünland trennen,,,Review,unmatched,No explicit rule; manual review required.
+landuse,geological,1,outcrop,,,Review,unmatched,No explicit rule; manual review required.
+landuse,grape_variety,1,Weißburgunder,,,Review,unmatched,No explicit rule; manual review required.
+landuse,height,5,3.2 | 0.2,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,heritage,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,historic,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,image,4,https://commons.wikimedia.org/wiki/File%3ADresden_Sowjetischer_Friedhof_21.jpg | https://commons.wikimedia.org/wiki/File%3AAlter_J%C3%BCdischer_Friedhof_2.jpg | https://commons.wikimedia.org/wiki/File:Neuer_J%C3%BCdischer_Friedhof_Dresden_(2).JPG,,,Review,unmatched,No explicit rule; manual review required.
+landuse,industrial,4,brewery | scrap_yard | depot,,,Review,unmatched,No explicit rule; manual review required.
+landuse,kerb,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,landcover,4,trees | grass,,,Review,unmatched,No explicit rule; manual review required.
+landuse,landuse,2000,quarry | industrial | cemetery,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,layer,7,1 | -5 | -1,,,Review,unmatched,No explicit rule; manual review required.
+landuse,leaf_cycle,12,deciduous | mixed | semi_deciduous,,,Review,unmatched,No explicit rule; manual review required.
+landuse,leaf_type,72,broadleaved | mixed | needleleaved,,,Review,unmatched,No explicit rule; manual review required.
+landuse,leisure,7,water_park | park | playground,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,loc_name,1,Zschone,,,Review,unmatched,No explicit rule; manual review required.
+landuse,man_made,8,works | waste_processing_plant | composting_plant,,,Review,unmatched,No explicit rule; manual review required.
+landuse,meadow,3,meadow_orchard | orchard,,,Review,unmatched,No explicit rule; manual review required.
+landuse,member_of,2,Helmholtz-Gemeinschaft | Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung,,,Review,unmatched,No explicit rule; manual review required.
+landuse,military,1,office,,,Review,unmatched,No explicit rule; manual review required.
+landuse,military_service,1,army,,,Review,unmatched,No explicit rule; manual review required.
+landuse,name,440,Bully's IFA Zentrum | Obergorbitzer Friedhof | Friedhof Cotta,L04,Identity / Naming,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,name:de,2,Collmweg e.V. | Fraunhofer-Institut für Verkehrs- und Infrastruktursysteme IVI,,,Review,unmatched,No explicit rule; manual review required.
+landuse,name:en,2,Globalfoundries Fab 1 | Fraunhofer Institute for Transportation and Infrastructure Systems IVI,,,Review,unmatched,No explicit rule; manual review required.
+landuse,name:signed,6,no,,,Review,unmatched,No explicit rule; manual review required.
+landuse,natural,13,grassland | scrub | wetland,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,noname,6,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,note,31,"planned for use by tram | 1,8 Mio hl (2002) #15 in Germany | ehemals AMD Saxony LLC & Co. KG",,,Review,unmatched,No explicit rule; manual review required.
+landuse,note:de,1,Dresdner Rennverein 1890 e.V.,,,Review,unmatched,No explicit rule; manual review required.
+landuse,nudism,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,official_name,2,"St.-Markus-Friedhof | Berufsbildungswerk des Sächsischen Garten-, Landschafts- und Wasserbaus e.V. Dresden und Borthen & Berufsbildungswerk Borthen GmbH",L04,Identity / Naming,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,old_name,9,Verbandsdeponie Langebrücker Straße | AMD | Iveco Nutzfahrzeuge,,,Review,unmatched,No explicit rule; manual review required.
+landuse,opening_hours,29,"Dec,Jan 08:00-16:30; Feb,Nov 08:00-17:00; Mar,Oct 08:00-18:00; Apr-Sep Mo-Fr 07:00-20:00; Apr-Sep Sa,Su,PH 08:00-20:00 | Mo-Su 07:00-20:00; Nov-Mar: Mo-Su 07:00-18:00 | Jan: 08:00-16:30; Feb: 08:00-17:00; Mar: 08:00-18:00; Apr: 08:00-19:00; May-Aug: 08:00-20:00; Sep: 08:00-19:00; Oct: 08:00-18:00; Nov: 08:00-17:00; Dec: 08:00-16:30",L07,Temporal Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,opening_hours:url,1,http://friedhof-dresden-neustadt.de/impressum.html,,,Review,unmatched,No explicit rule; manual review required.
+landuse,operator,65,Volkswagen Sachsen GmbH | AMAND Umwelttechnik Lockwitz GmbH & Co. KG | Städtisches Friedhofs- und Bestattungswesen Dresden,,,Review,unmatched,No explicit rule; manual review required.
+landuse,operator:signed,1,Drewag,,,Review,unmatched,No explicit rule; manual review required.
+landuse,operator:type,4,private | association | public,,,Review,unmatched,No explicit rule; manual review required.
+landuse,operator:wikidata,6,Q104758900 | Q56010,,,Review,unmatched,No explicit rule; manual review required.
+landuse,orchard,1,meadow_orchard,,,Review,unmatched,No explicit rule; manual review required.
+landuse,phone,13,+49 351 5634261 | +491628180711 | +49 351 4537555,L08,Contact Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,place,2,islet | isolated_dwelling,,,Review,unmatched,No explicit rule; manual review required.
+landuse,plant,2,christmas_trees | tree,,,Review,unmatched,No explicit rule; manual review required.
+landuse,plant:method,3,combustion | photovoltaic,,,Review,unmatched,No explicit rule; manual review required.
+landuse,plant:output:electricity,3,270 MW | 2.1 MW | 2.34 MW,,,Review,unmatched,No explicit rule; manual review required.
+landuse,plant:output:heat,1,14.8 MW,,,Review,unmatched,No explicit rule; manual review required.
+landuse,plant:output:hot_water,1,455 MW,,,Review,unmatched,No explicit rule; manual review required.
+landuse,plant:output:steam,1,25 MW,,,Review,unmatched,No explicit rule; manual review required.
+landuse,plant:source,3,gas | solar,,,Review,unmatched,No explicit rule; manual review required.
+landuse,plots,3,121 - 194 | 37 | 63,,,Review,unmatched,No explicit rule; manual review required.
+landuse,power,3,plant,,,Review,unmatched,No explicit rule; manual review required.
+landuse,produce,7,cherry | apple | wood,,,Review,unmatched,No explicit rule; manual review required.
+landuse,product,1,cars,,,Review,unmatched,No explicit rule; manual review required.
+landuse,protect_class,1,7,,,Review,unmatched,No explicit rule; manual review required.
+landuse,protection_title,1,Flächennaturdenkmal,,,Review,unmatched,No explicit rule; manual review required.
+landuse,razed:amenity,1,parking,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:batteries,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:car_batteries,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:cds,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:clothes,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:data_media,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:electrical_items,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:electronic_scrap,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:electronics,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:garden_waste,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:green_waste,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:greencut,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:hazardous_waste,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:lamps,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:led,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:paper,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:plastic,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:printer_cartridges,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:scrap_metal,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:tyres,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:white_goods,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:wood,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling:wood_waste,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+landuse,recycling_type,2,centre,L05,Usage / Function,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,ref:EU:ENTSOE_EIC,1,11WD8DRES5X---PZ,,,Review,unmatched,No explicit rule; manual review required.
+landuse,ref:gerit,1,10400,,,Review,unmatched,No explicit rule; manual review required.
+landuse,religion,36,christian | jewish,,,Review,unmatched,No explicit rule; manual review required.
+landuse,research,1,physics,,,Review,unmatched,No explicit rule; manual review required.
+landuse,resource,3,sand | Syenit,,,Review,unmatched,No explicit rule; manual review required.
+landuse,roof:colour,1,grey,,,Review,unmatched,No explicit rule; manual review required.
+landuse,roof:levels,2,1 | 0,,,Review,unmatched,No explicit rule; manual review required.
+landuse,roof:shape,2,flat,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,school_type,1,dog,,,Review,unmatched,No explicit rule; manual review required.
+landuse,second_hand,2,only,,,Review,unmatched,No explicit rule; manual review required.
+landuse,service,2,dealer | dealer;repair,,,Review,unmatched,No explicit rule; manual review required.
+landuse,shop,6,car_repair | car,,,Review,unmatched,No explicit rule; manual review required.
+landuse,short_name,3,Hellersiedlung | KGV Blumenhain | HZDR,,,Review,unmatched,No explicit rule; manual review required.
+landuse,short_protection_title,1,FND,,,Review,unmatched,No explicit rule; manual review required.
+landuse,social_facility,1,workshop,,,Review,unmatched,No explicit rule; manual review required.
+landuse,social_facility:for,1,disabled,,,Review,unmatched,No explicit rule; manual review required.
+landuse,source,115,Yahoo | yahoo | survey;https://www.zaoe.de/abfallbeseitigung/verbandsdeponien/entsorgungsanlagen/verbandsdeponie-langebrueck/,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,source:name,1,survey,,,Review,unmatched,No explicit rule; manual review required.
+landuse,sport,4,multi | swimming | model_aerodrome,L05,Usage / Function,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,start_date,11,1995 | 1929 | 1987,L07,Temporal Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,surface,4,grass | grass_paver | asphalt,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,tomb,1,war_grave,,,Review,unmatched,No explicit rule; manual review required.
+landuse,tourism,3,attraction | zoo,,,Review,unmatched,No explicit rule; manual review required.
+landuse,trees,6,apple_trees | redcurrant_plants,,,Review,unmatched,No explicit rule; manual review required.
+landuse,utility,2,water,,,Review,unmatched,No explicit rule; manual review required.
+landuse,water,7,wastewater,,,Review,unmatched,No explicit rule; manual review required.
+landuse,website,53,http://www.trabant-aufbereitung.de | https://www.annenfriedhof-dresden.de/neuer-annenfriedhof/ | https://eliasfriedhof.de/,L08,Contact Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,wheelchair,7,yes | limited,L06,Access / Restrictions,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,wikidata,44,Q15123267 | Q123846843 | Q1788117,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+landuse,wikipedia,33,de:Neuer Annenfriedhof | de:Friedhof Dölzschen | de:Trinitatisfriedhof (Dresden),,,Review,unmatched,No explicit rule; manual review required.
+landuse,zoo,1,enclosure,,,Review,unmatched,No explicit rule; manual review required.
+leisure,access,751,yes | private | customers,L06,Access / Restrictions,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,addr:city,145,Dresden | Langebrück,L03,Spatial / Location Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,addr:country,76,DE,,,Review,unmatched,No explicit rule; manual review required.
+leisure,addr:floor,1,1,,,Review,unmatched,No explicit rule; manual review required.
+leisure,addr:housename,1,Halle 8,,,Review,unmatched,No explicit rule; manual review required.
+leisure,addr:housenumber,164,32 | 66b | 28-30,,,Review,unmatched,No explicit rule; manual review required.
+leisure,addr:postcode,145,01099 | 01109 | 01277,L03,Spatial / Location Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,addr:room,1,270,,,Review,unmatched,No explicit rule; manual review required.
+leisure,addr:street,168,Bischofsweg | Königsbrücker Landstraße | Zwinglistraße,L03,Spatial / Location Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,addr:suburb,1,Klotzsche,,,Review,unmatched,No explicit rule; manual review required.
+leisure,alcohol,1,no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,alt_name,12,TSC III | Tanzschule für Tango argentino und Salsa cubana | Tango und Sprachschule Maria Rosas,L04,Identity / Naming,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,amenity,11,bench | campfire | coworking_space,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,animal,1,school,,,Review,unmatched,No explicit rule; manual review required.
+leisure,area,17,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,armrest,2,no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,artwork_type,15,graffiti,,,Review,unmatched,No explicit rule; manual review required.
+leisure,athletics,1,long_jump,,,Review,unmatched,No explicit rule; manual review required.
+leisure,authorization,7,Stadtentwicklung & Umwelt,,,Review,unmatched,No explicit rule; manual review required.
+leisure,baby,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,backrest,15,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,barrier,31,fence | wall,,,Review,unmatched,No explicit rule; manual review required.
+leisure,bbq,1,bring_your_own,,,Review,unmatched,No explicit rule; manual review required.
+leisure,bench,30,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,bicycle,1,no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,biergarten,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,branch,4,de | Dresden | Dresden Loschwitz,,,Review,unmatched,No explicit rule; manual review required.
+leisure,brand,17,Kieser Training | Evo Fitness | Bodystreet,,,Review,unmatched,No explicit rule; manual review required.
+leisure,brand:wikidata,16,Q1112367 | Q117880186 | Q38076,,,Review,unmatched,No explicit rule; manual review required.
+leisure,brand:wikipedia,2,de:Clever fit | en:McFit,,,Review,unmatched,No explicit rule; manual review required.
+leisure,building,96,yes | school | sports_centre,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,building:colour,8,beige | #96B1D1 | #aaaaaa,,,Review,unmatched,No explicit rule; manual review required.
+leisure,building:levels,11,2 | 1 | 3,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,building:material,1,glass,,,Review,unmatched,No explicit rule; manual review required.
+leisure,building:part,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,canoe:service,1,boathouse,,,Review,unmatched,No explicit rule; manual review required.
+leisure,capacity,5,2 | 1 | 32066,,,Review,unmatched,No explicit rule; manual review required.
+leisure,capacity:disabled,1,56,,,Review,unmatched,No explicit rule; manual review required.
+leisure,charge,2,Aktuelle Kurspreise finden Sie auf unserer Webseite. | 4 EUR,,,Review,unmatched,No explicit rule; manual review required.
+leisure,check_date,174,2022-05-03 | 2025-10-13 | 2026-11-07,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,check_date:currency:XBT,1,2024-10-26,,,Review,unmatched,No explicit rule; manual review required.
+leisure,check_date:opening_hours,39,2026-02-24 | 2025-05-16 | 2026-06-03,,,Review,unmatched,No explicit rule; manual review required.
+leisure,cliff,1,granit_stone,,,Review,unmatched,No explicit rule; manual review required.
+leisure,climbing:boulder,4,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,climbing:boulder:indoor,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,climbing:speed,1,no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,climbing:sport,2,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,climbing:toprope,2,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,climbing:url:thecrag,1,https://www.thecrag.com/en/climbing/germany/saechsisches-huegelland/area/1424676027,,,Review,unmatched,No explicit rule; manual review required.
+leisure,club,7,sport | doityourself | dance,,,Review,unmatched,No explicit rule; manual review required.
+leisure,cn_tud:token,2,N60 | ABS,,,Review,unmatched,No explicit rule; manual review required.
+leisure,colour,6,brown | #800000 | light green,,,Review,unmatched,No explicit rule; manual review required.
+leisure,contact:email,22,info@la-academia-tango-dresden.de | kontakt@bei-uns-tanzen.de | ts-nebl@t-online.de,,,Review,unmatched,No explicit rule; manual review required.
+leisure,contact:facebook,12,https://www.facebook.com/BOWLING-ARENA-Dresden-141999489200308 | https://www.facebook.com/evofitnessgermany | http://www.facebook.com/pages/ADTV-Tanzschule-Herrmann-Nebl/183634108390291,,,Review,unmatched,No explicit rule; manual review required.
+leisure,contact:fax,8,+49 351 4135019 | +49 351 2817631 | +49 351 4942280,,,Review,unmatched,No explicit rule; manual review required.
+leisure,contact:instagram,2,https://www.instagram.com/superflyairsports | https://www.instagram.com/jules_yoba,,,Review,unmatched,No explicit rule; manual review required.
+leisure,contact:mastodon,1,@Turmlabor@chaos.social,,,Review,unmatched,No explicit rule; manual review required.
+leisure,contact:mobile,2,+49 1707 749680 | +49 172 3568650,,,Review,unmatched,No explicit rule; manual review required.
+leisure,contact:phone,23,+49 351 8589466 | +49 351 4706630 | +49 351 4135018,,,Review,unmatched,No explicit rule; manual review required.
+leisure,contact:tiktok,1,https://vm.tiktok.com/J8BEMcT/,,,Review,unmatched,No explicit rule; manual review required.
+leisure,contact:website,33,https://www.tsc-dresden.de/ | https://fitti.co/studio-dresden-mitte/ | http://www.la-academia-tango.net,,,Review,unmatched,No explicit rule; manual review required.
+leisure,contact:youtube,2,https://www.youtube.com/channel/UC7ogh3lOmdbin2_AFuzPoIA | https://www.youtube.com/channel/UCnyoBg1GKVSoX_lHlO3ENXA,,,Review,unmatched,No explicit rule; manual review required.
+leisure,covered,106,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,created_by,9,Potlatch 0.8a | JOSM | Potlatch 0.10c,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,cuisine,2,regional | german,,,Review,unmatched,No explicit rule; manual review required.
+leisure,currency:XBT,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,dance:style,16,"tango | ballroom | ballroom,swing,salsa",,,Review,unmatched,No explicit rule; manual review required.
+leisure,dance:teaching,25,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,depth,1,1.8,,,Review,unmatched,No explicit rule; manual review required.
+leisure,description,70,table tennis table | Segelverein Pillnitzer Insel 1928 e.V. | Bootssteg des Segelclub Wachwitz e. V.,,,Review,unmatched,No explicit rule; manual review required.
+leisure,description:de,1,"2017 mit originalen, renovierten Spielgeräten der DDR erhaltener Spielplatz",,,Review,unmatched,No explicit rule; manual review required.
+leisure,discount:students,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,dog,7,no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,drinking_water,2,no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,e-cigarette,1,no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,email,37,info@bouldercity.de | dresden1@kieser-training.com | info@mc-elbe-dresden.de,L08,Contact Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,entrance,4,main | yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,fax,2,+49 351 451 98 64 | +49 351 8802002,,,Review,unmatched,No explicit rule; manual review required.
+leisure,fee,30,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,fence_type,3,wire | wood,,,Review,unmatched,No explicit rule; manual review required.
+leisure,fenced,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,fetish:leather,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,fetish:sm,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,fitness_centre,1,altitude_training,,,Review,unmatched,No explicit rule; manual review required.
+leisure,fitness_station,7,parallel_bars | horizontal_ladder | air_walker,,,Review,unmatched,No explicit rule; manual review required.
+leisure,fixme,5,"please set the exact position | position | Hmm, ich habe zwar eine Adressangabe aber weiß nicht genau, ob ich so richtig angegeben habe. Falls jemand dort in der Nähe sein sollte, würde ich mich über Korrektur/ Rückmeldung freuen.",,,Review,unmatched,No explicit rule; manual review required.
+leisure,ft_link,6,www.freietonne.de?edit=879 | www.freietonne.de?edit=18343 | www.freietonne.de?edit=18353,,,Review,unmatched,No explicit rule; manual review required.
+leisure,garden:type,12,community | botanical | residential,,,Review,unmatched,No explicit rule; manual review required.
+leisure,gymnastics,1,yoga,,,Review,unmatched,No explicit rule; manual review required.
+leisure,hackerspace,2,makerspace,,,Review,unmatched,No explicit rule; manual review required.
+leisure,healthcare,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,heating,4,no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,height,9,9 | 18.5 | 6,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,heritage,5,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,highway,3,path,,,Review,unmatched,No explicit rule; manual review required.
+leisure,historic,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,hoops,2,1 | 2,,,Review,unmatched,No explicit rule; manual review required.
+leisure,image,10,http://wiki.openstreetmap.org/wiki/File:Spielplatz_3_ums_Krankenhaus.jpg | http://wiki.openstreetmap.org/wiki/File:Spielplatz_1_ums_Krankenhaus.jpg | http://commons.wikimedia.org/wiki/File:2016_Unkersdorf_Aussichtspunkt_Steinh%C3%BCbel.jpg,,,Review,unmatched,No explicit rule; manual review required.
+leisure,indoor,5,yes | no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,internet_access,9,wlan | yes | no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,internet_access:fee,6,no | customers,,,Review,unmatched,No explicit rule; manual review required.
+leisure,internet_access:ssid,2,Freifunk Dresden: RW | Mandala_Gast,,,Review,unmatched,No explicit rule; manual review required.
+leisure,landuse,7,recreation_ground | grass | forest,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,lanes,1,2,,,Review,unmatched,No explicit rule; manual review required.
+leisure,layer,13,1 | 0 | 2,,,Review,unmatched,No explicit rule; manual review required.
+leisure,leisure,2000,outdoor_seating | slipway | playground,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,length,1,33,,,Review,unmatched,No explicit rule; manual review required.
+leisure,level,35,1 | 0 | 2,,,Review,unmatched,No explicit rule; manual review required.
+leisure,lgbtq,1,primary,,,Review,unmatched,No explicit rule; manual review required.
+leisure,lit,208,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,loc_name,4,A-Park | Russensportplatz | Bischofspark,,,Review,unmatched,No explicit rule; manual review required.
+leisure,loc_ref,1,N60,,,Review,unmatched,No explicit rule; manual review required.
+leisure,location,6,outdoor | roof,,,Review,unmatched,No explicit rule; manual review required.
+leisure,mapillary,1,1164181727432649,,,Review,unmatched,No explicit rule; manual review required.
+leisure,material,50,wood | metal | concrete,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,max_age,9,14 | 16 | 12,,,Review,unmatched,No explicit rule; manual review required.
+leisure,maxspeed,1,30,,,Review,unmatched,No explicit rule; manual review required.
+leisure,min_age,6,6 | 12 | 18,,,Review,unmatched,No explicit rule; manual review required.
+leisure,min_height,1,1,,,Review,unmatched,No explicit rule; manual review required.
+leisure,mobile,2,+49 151 47794313 | +49 1742408444,,,Review,unmatched,No explicit rule; manual review required.
+leisure,name,532,Schillergarten | Würzburger Straße - Park | Bouldercity,L04,Identity / Naming,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,name:cs,1,Vodní hřiště,,,Review,unmatched,No explicit rule; manual review required.
+leisure,name:de,2,Freistil Pilates Yoga Bidywork | Kickertisch,,,Review,unmatched,No explicit rule; manual review required.
+leisure,name:en,1,Gym “Am Gorbitzbach”,,,Review,unmatched,No explicit rule; manual review required.
+leisure,name:etymology:wikidata,2,Q159917 | Q464944,,,Review,unmatched,No explicit rule; manual review required.
+leisure,name:signed,2,no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,natural,2,scrub | wood,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,naturism,2,preferred | no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,network,1,SGSV Landesverband Sachsen,,,Review,unmatched,No explicit rule; manual review required.
+leisure,noname,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,note,18,"Räume genutzt von Camondas, aber kein Laden | with steel net | korr. nach https://www.openstreetmap.org/note/954452",,,Review,unmatched,No explicit rule; manual review required.
+leisure,note:name,1,"Ich denke mal, dass dieses Gebäude eher unter den Namen Margon Arena bekannt ist.",,,Review,unmatched,No explicit rule; manual review required.
+leisure,nudism,3,designated | yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,office,1,company,,,Review,unmatched,No explicit rule; manual review required.
+leisure,official_name,5,Bouldercity Dresden | Kampfkunstteam GO-JU Dresden e.V. | Altstrehlen – am Kaitzbach,L04,Identity / Naming,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,old_name,15,U1 Bowling | FIT/ONE | Man's Paradise,,,Review,unmatched,No explicit rule; manual review required.
+leisure,old_name:2007-2026,1,Margon Arena,,,Review,unmatched,No explicit rule; manual review required.
+leisure,opening_hours,146,Mo-Su 11:00-01:00 | Mo-Su 08:00-22:00 | Mo-Fr 14:00-23:00; Sa 13:00-23:59; Su 14:00-20:00,L07,Temporal Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,opening_hours:phone,1,"Mo-Fr 08:30-12:00, Mo, We 13:00-19:00, Tu, Th 13:00-16:00; Sa,Su,PH off",,,Review,unmatched,No explicit rule; manual review required.
+leisure,opening_hours:signed,8,no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,opening_hours:url,2,https://bouldercity-dresden.de/preise-und-infos/preise-und-oeffnungszeiten/preise-und-oeffnungszeiten.html | https://www.elbamare.de/oeffnungszeiten-preise/,,,Review,unmatched,No explicit rule; manual review required.
+leisure,operator,149,Landeshauptstadt Dresden | Vonovia | Kümmelschänke,,,Review,unmatched,No explicit rule; manual review required.
+leisure,operator:email,1,info@wgj.de,,,Review,unmatched,No explicit rule; manual review required.
+leisure,operator:type,13,university | ngo | community,,,Review,unmatched,No explicit rule; manual review required.
+leisure,operator:wikidata,3,Q1731 | Q1202053,,,Review,unmatched,No explicit rule; manual review required.
+leisure,outdoor,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,outdoor_seating,2,garden | yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,owner,2,Traditionelles Taekwon-Do Dresden Löbtau e. V. | Stadt Dresden,,,Review,unmatched,No explicit rule; manual review required.
+leisure,panoramax,2,81dfb45d-008d-499a-a6d6-49cbae18b8d9 | c6426042-2cc0-48c6-94fd-bf62a62a5ece,,,Review,unmatched,No explicit rule; manual review required.
+leisure,payment:cards,4,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,payment:cash,8,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,payment:contactless,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,payment:girocard,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,payment:invoice,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,payment:lightning,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,payment:mastercard,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,payment:onchain,1,no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,payment:qr_code,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,payment:sodexo,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,payment:visa,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,payment:wire_transfer,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,phone,75,+49 351 2136950 | +49 351 2501280 | +49 351 8896936,L08,Contact Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,pitch:net,1,no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,place,3,locality | square,,,Review,unmatched,No explicit rule; manual review required.
+leisure,playground,17,swing;sandpit | climbingframe | tabletop_football,,,Review,unmatched,No explicit rule; manual review required.
+leisure,playground:balancebeam,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,playground:basketswing,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,playground:climbingwall,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,playground:playhouse,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,playground:rope_traverse,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,playground:roundabout,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,playground:sandpit,2,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,playground:seesaw,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,playground:slide,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,playground:springy,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,playground:swing,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,playground:theme,5,spiderweb | adventure | train,,,Review,unmatched,No explicit rule; manual review required.
+leisure,playground:trampoline,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,razed:historic,1,watermill,,,Review,unmatched,No explicit rule; manual review required.
+leisure,ref,1,Flurstück 2865/17-18,,,Review,unmatched,No explicit rule; manual review required.
+leisure,ref_ft,1,special,,,Review,unmatched,No explicit rule; manual review required.
+leisure,reservation,2,no | required,,,Review,unmatched,No explicit rule; manual review required.
+leisure,resort,1,tourist_camp,,,Review,unmatched,No explicit rule; manual review required.
+leisure,restaurant,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,roof:colour,9,#799BBF | #cccccc | #5D6357,,,Review,unmatched,No explicit rule; manual review required.
+leisure,roof:levels,4,1 | 0,,,Review,unmatched,No explicit rule; manual review required.
+leisure,roof:material,1,grass,,,Review,unmatched,No explicit rule; manual review required.
+leisure,roof:shape,14,flat | gambrel | round,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,sanitary_dump_station,2,no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,sauna,5,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,school_type,1,dog,,,Review,unmatched,No explicit rule; manual review required.
+leisure,seamark:harbour:category,6,marina,,,Review,unmatched,No explicit rule; manual review required.
+leisure,seamark:name,3,MC Elbe Dresden e.V. | DSC 1910 e.V.-  Dresdner Segelclub 1910 | Neustädter Hafen,,,Review,unmatched,No explicit rule; manual review required.
+leisure,seamark:small_craft_facility:category,4,slipway,,,Review,unmatched,No explicit rule; manual review required.
+leisure,seamark:type,10,small_craft_facility | harbour,,,Review,unmatched,No explicit rule; manual review required.
+leisure,seasonal,6,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,seats,1,10,,,Review,unmatched,No explicit rule; manual review required.
+leisure,service,1,driveway,,,Review,unmatched,No explicit rule; manual review required.
+leisure,service:climbing_shoes:rental,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,service:climbing_shoes:rental:fee,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,shade,2,partial | no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,shelter,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,short_name,1,B-Park,,,Review,unmatched,No explicit rule; manual review required.
+leisure,shower,3,no | hot,,,Review,unmatched,No explicit rule; manual review required.
+leisure,smoking,2,no,,,Review,unmatched,No explicit rule; manual review required.
+leisure,source,76,extrapolation | own eyes | survey,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,source:height,1,http://web.archive.org/web/20100114095427/http://www.freiberger-arena.de/Infos/Zahlen-und-Daten.html,,,Review,unmatched,No explicit rule; manual review required.
+leisure,source:name,1,stadtplan.dresden.de,,,Review,unmatched,No explicit rule; manual review required.
+leisure,sport,671,climbing | 10pin | table_tennis,L05,Usage / Function,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,start_date,5,2014 | 2015-12 | 1906-07-08,L07,Temporal Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,stroller,4,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,surface,216,grass | concrete | unpaved,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,surface:colour,1,red,,,Review,unmatched,No explicit rule; manual review required.
+leisure,survey:date,3,2016-09-05 | 2016-09-04 | 2024-09-24,,,Review,unmatched,No explicit rule; manual review required.
+leisure,swimming_pool,2,wading | swimming,,,Review,unmatched,No explicit rule; manual review required.
+leisure,swingerclub,1,sauna,,,Review,unmatched,No explicit rule; manual review required.
+leisure,swingerclub:for,1,hetero;gay;lesbian;trans,,,Review,unmatched,No explicit rule; manual review required.
+leisure,toilets,3,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,toilets:wheelchair,12,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,tourism,17,picnic_site | artwork,,,Review,unmatched,No explicit rule; manual review required.
+leisure,url,5,https://www.segeln-dresden.de/ | http://www.dresden.de/de/stadtraum/umwelt/umwelt/luft/Lagerfeuer-und-Grillen.php,,,Review,unmatched,No explicit rule; manual review required.
+leisure,vehicle,1,private,,,Review,unmatched,No explicit rule; manual review required.
+leisure,water_slide,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+leisure,waterway:sign,1,ancillary_right,,,Review,unmatched,No explicit rule; manual review required.
+leisure,website,157,https://www.bouldercity-dresden.de/ | https://www.bowlingarena-dresden.de/ | http://www.mc-elbe-dresden.de/,L08,Contact Information,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,website:map,1,https://navigator.tu-dresden.de/etplan/abs/00,,,Review,unmatched,No explicit rule; manual review required.
+leisure,wheelchair,156,no | limited | yes,L06,Access / Restrictions,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,wheelchair:description,1,extra Rollirampe + Tribüne,,,Review,unmatched,No explicit rule; manual review required.
+leisure,wheelchair:description:de,2,Stufen am Eingang,,,Review,unmatched,No explicit rule; manual review required.
+leisure,wifi,1,free,,,Review,unmatched,No explicit rule; manual review required.
+leisure,wikidata,32,Q134310407 | Q131463490 | Q110633946,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+leisure,wikipedia,11,de:Alaunplatz | de:Güntzwiesen | de:Heinz-Steyer-Stadion,,,Review,unmatched,No explicit rule; manual review required.
+natural,access,1,no,L06,Access / Restrictions,Confirmed,exact_key_rule,Exact key match in rules.json.
+natural,alt_name,5,Mt. Müll | Quirl Berg | Splittereiche,L04,Identity / Naming,Confirmed,exact_key_rule,Exact key match in rules.json.
+natural,amenity,1,bench,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+natural,backrest,3,yes,,,Review,unmatched,No explicit rule; manual review required.
+natural,check_date,1,2022-05-06,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+natural,circumference,1,3.55,,,Review,unmatched,No explicit rule; manual review required.
+natural,covered,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+natural,denotation,321,urban | natural_monument | park,,,Review,unmatched,No explicit rule; manual review required.
+natural,description,6,tree with bullet holes from world war 2 | ND Stieleiche Rankestraße | Platane am Albertplatz in Dresden.,,,Review,unmatched,No explicit rule; manual review required.
+natural,diameter_crown,2,14 | 16,,,Review,unmatched,No explicit rule; manual review required.
+natural,disused,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+natural,drinking_water,12,no | yes,,,Review,unmatched,No explicit rule; manual review required.
+natural,drinking_water:legal,1,no,,,Review,unmatched,No explicit rule; manual review required.
+natural,drinking_water:signed,1,no,,,Review,unmatched,No explicit rule; manual review required.
+natural,ele,25,244 | 342 | 357.8,,,Review,unmatched,No explicit rule; manual review required.
+natural,fixme,1,position,,,Review,unmatched,No explicit rule; manual review required.
+natural,genus,85,Quercus | Camellia | Fagus,,,Review,unmatched,No explicit rule; manual review required.
+natural,genus:de,71,Eiche | Kamelien | Buche,,,Review,unmatched,No explicit rule; manual review required.
+natural,genus:en,63,Oak | linden tree,,,Review,unmatched,No explicit rule; manual review required.
+natural,height,11,9 | 12 | 20,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+natural,historic,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+natural,image,4,http://commons.wikimedia.org/wiki/File:2016_Dresden_Stiel-Eiche_Rankestra%C3%9Fe.jpg | https://commons.wikimedia.org/wiki/File:Naturdenkmal_Platane_Albertplatz_03.JPG | https://commons.wikimedia.org/wiki/File:20230716.Junge_Heide.-016.1.jpg,,,Review,unmatched,No explicit rule; manual review required.
+natural,layer,57,1,,,Review,unmatched,No explicit rule; manual review required.
+natural,leaf_cycle,207,deciduous | evergreen,,,Review,unmatched,No explicit rule; manual review required.
+natural,leaf_type,1677,broadleaved | needleleaved,,,Review,unmatched,No explicit rule; manual review required.
+natural,loc_name,3,Proschhübel | Räuberhöhle | Gertrudquelle,,,Review,unmatched,No explicit rule; manual review required.
+natural,material,1,wood,L02,Physical Characteristics,Confirmed,exact_key_rule,Exact key match in rules.json.
+natural,monument,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+natural,name,50,Teichgrundquelle | Halde 2 | Napoleonstein,L04,Identity / Naming,Confirmed,exact_key_rule,Exact key match in rules.json.
+natural,natural,2000,spring | peak | tree,L01,Feature Classification,Confirmed,exact_key_rule,Exact key match in rules.json.
+natural,note,19,"Die Referenznummer ist mit einer Aluminiumplakette am Baum angebracht | Wurde 2012 gefaellt | Ehemaliges Munitionslager, evtl. auch ein ehemaliger Steinbruch?",,,Review,unmatched,No explicit rule; manual review required.
+natural,official_name,1,Halde 2,L04,Identity / Naming,Confirmed,exact_key_rule,Exact key match in rules.json.
+natural,old_name,2,"Quirl Berg, Coefferberg, Köfferberg | Golk;Porsberg",,,Review,unmatched,No explicit rule; manual review required.
+natural,place,1,locality,,,Review,unmatched,No explicit rule; manual review required.
+natural,protect_class,1,7,,,Review,unmatched,No explicit rule; manual review required.
+natural,protected,1,yes,,,Review,unmatched,No explicit rule; manual review required.
+natural,protection_title,1,Naturdenkmal,,,Review,unmatched,No explicit rule; manual review required.
+natural,ref,18,61 | 2 | 9,,,Review,unmatched,No explicit rule; manual review required.
+natural,refitted,1,no,,,Review,unmatched,No explicit rule; manual review required.
+natural,seats,1,10,,,Review,unmatched,No explicit rule; manual review required.
+natural,short_protection_title,1,ND,,,Review,unmatched,No explicit rule; manual review required.
+natural,source:old_name,1,"Der Quirl oder Coefferberg (Johann Jacob Lidl 1748/1758), Köfferberg (Topographischer Atlas des Königreichs Sachsen 1821), Napoleonstein ab 1902",,,Review,unmatched,No explicit rule; manual review required.
+natural,species,16,Camellia japonica | Quercus robur | Fagus sylvatica,,,Review,unmatched,No explicit rule; manual review required.
+natural,species:de,18,Stiel-Eiche | Kamelie | Rotbuche,,,Review,unmatched,No explicit rule; manual review required.
+natural,species:en,1,Oak,,,Review,unmatched,No explicit rule; manual review required.
+natural,species:wikidata,1,Q165145,,,Review,unmatched,No explicit rule; manual review required.
+natural,species:wikipedia,1,de:Stieleiche,,,Review,unmatched,No explicit rule; manual review required.
+natural,tourism,3,attraction,,,Review,unmatched,No explicit rule; manual review required.
+natural,wheelchair,1,limited,L06,Access / Restrictions,Confirmed,exact_key_rule,Exact key match in rules.json.
+natural,wikidata,12,Q31300846 | Q106253692 | Q2095088,L09,Provenance / Metadata,Confirmed,exact_key_rule,Exact key match in rules.json.
+natural,wikimedia_commons,4,Category:Splittereiche | File:2014 Priesnitz-Wasserfall in der Dresdner Heide.jpg | File:Seifersdorfer Tal Bergquelle (2).jpg,,,Review,unmatched,No explicit rule; manual review required.
+natural,wikipedia,6,de:Proschhübel | de:Pillnitzer Kamelie | de:Borsberg (Berg),,,Review,unmatched,No explicit rule; manual review required.
