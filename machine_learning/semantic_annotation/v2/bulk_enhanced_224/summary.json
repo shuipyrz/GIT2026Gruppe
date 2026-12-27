@@ -1,0 +1,26 @@
+{
+  "datasets": 224,
+  "fields": 2946,
+  "effective_labels": 2556,
+  "statuses": {
+    "SUGGESTED": 1161,
+    "REVIEW": 1395,
+    "UNLABELED": 390
+  },
+  "methods": {
+    "RULE": 218,
+    "LLM": 2674,
+    "EMPTY": 54
+  },
+  "api_attempts": 564,
+  "request_statuses": {
+    "success": 545,
+    "parse_failed": 13,
+    "truncated": 6
+  },
+  "input_tokens": 2330921,
+  "output_tokens": 888276,
+  "peak_cost_usd": 1.557817548,
+  "prior_experiment_peak_usd": 0.166697604,
+  "budget_usd": 5.0
+}

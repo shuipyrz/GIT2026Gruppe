@@ -1,0 +1,59 @@
+{
+  "l1_code_to_index": {
+    "L01": 0,
+    "L02": 1,
+    "L03": 2,
+    "L04": 3,
+    "L05": 4,
+    "L06": 5,
+    "L07": 6,
+    "L08": 7,
+    "L09": 8,
+    "L10": 9,
+    "L11": 10,
+    "L12": 11,
+    "L13": 12,
+    "L15": 13,
+    "L16": 14,
+    "L17": 15
+  },
+  "l1_index_to_code": {
+    "0": "L01",
+    "1": "L02",
+    "2": "L03",
+    "3": "L04",
+    "4": "L05",
+    "5": "L06",
+    "6": "L07",
+    "7": "L08",
+    "8": "L09",
+    "9": "L10",
+    "10": "L11",
+    "11": "L12",
+    "12": "L13",
+    "13": "L15",
+    "14": "L16",
+    "15": "L17"
+  },
+  "l1_code_to_name": {
+    "L01": "Spatial & Geometric Information",
+    "L02": "Feature Classification",
+    "L03": "Land Use & Land Cover",
+    "L04": "Built Environment",
+    "L05": "Transportation & Mobility",
+    "L06": "Population & Demographics",
+    "L07": "Economy & Society",
+    "L08": "Public Services & Infrastructure",
+    "L09": "Administrative & Organizational Information",
+    "L10": "Terrain & Geology",
+    "L11": "Hydrology & Water Resources",
+    "L12": "Climate & Meteorology",
+    "L13": "Environment & Ecology",
+    "L15": "Identity & Descriptive Information",
+    "L16": "Data Metadata & Quality",
+    "L17": "Temporal Information"
+  },
+  "excluded_l1_codes": [
+    "L14"
+  ]
+}

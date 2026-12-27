@@ -1,0 +1,18 @@
+﻿l1_code,l1_name,original_previous_fields,original_new_fields,original_datasets,added_fields,added_datasets,total_fields,total_datasets
+L01,Spatial & Geometric Information,128,137,54,89,37,226,91
+L02,Feature Classification,223,89,52,45,27,134,79
+L03,Land Use & Land Cover,3,11,5,43,10,54,15
+L04,Built Environment,9,47,12,27,8,74,20
+L05,Transportation & Mobility,16,25,11,115,22,140,33
+L06,Population & Demographics,7,6,6,56,18,62,24
+L07,Economy & Society,0,1,1,91,17,92,18
+L08,Public Services & Infrastructure,45,51,11,5,4,56,15
+L09,Administrative & Organizational Information,97,69,31,94,43,163,74
+L10,Terrain & Geology,36,35,4,3,2,38,6
+L11,Hydrology & Water Resources,55,50,15,5,4,55,19
+L12,Climate & Meteorology,14,17,7,1,1,18,8
+L13,Environment & Ecology,73,81,18,7,2,88,20
+L14,Remote Sensing & Derived Products,0,0,0,0,0,0,0
+L15,Identity & Descriptive Information,747,674,126,291,65,965,191
+L16,Data Metadata & Quality,25,60,44,34,29,94,73
+L17,Temporal Information,171,121,93,176,75,297,168

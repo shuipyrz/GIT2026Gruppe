@@ -1,0 +1,501 @@
+﻿gml_id,standnr,mstnr,standbesch,t1,parameter_t1,einheit,ausw_t,pdatum,dd,kattime1,katnam1,rechts,hoch
+L960.32624,5509,4,"KGA Elbtal I, Dungerstr., BMNr 7.3/94",11.8,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,32624,67,408678.74,5660773.105
+L960.33177,11380,1,"Tiergartenstraße neben Zoo, Flst. 622/4, L 12/94",12.1,Wassertemperatur(T1) 1m unter WSP,°C,1,24.09.2013,X,33177,67,412462.166,5654715.416
+L960.36226,905,1,"Wiener Platz Dresden (B6/97), westl. Hotel Newa, Höhe Eingang Restaurant",17.2,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36226,67,411293.34,5655284.795
+L960.35657,7009,3,"Gartenanl. Nordhöhe, Weg F, BMNr 5.1/94",10.3,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35657,67,412934.737,5660667.618
+L960.38689,20103,3,WW Tolkewitz  Heber III P. Tolk 4/93,12.4,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,38689,67,418106.587,5653953.26
+L960.35009,20072,3,Pegel Glashütter Str. 54,13.0,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,35009,67,415565.39,5655149.842
+L960.35028,550,1,P. H-Kippe Hammerweg (Hy D/11/91),10.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35028,67,412304.983,5660958.495
+L960.35045,631,1,"ARAL Fischhausstr.,  Pegel  Alb 1/94",11.5,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35045,67,415072.143,5658314.335
+L960.35055,602,1,P. DpD 3/84 Baustoffdeponie; ident. mit 6458,11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35055,67,411688.223,5660610.639
+L960.35071,582,1,P. Dep. Radeburger Str. (HyD 2/91),13.3,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35071,67,411566.283,5660968.491
+L960.35072,583,1,"P2, Bautzner Straße 72, ehemalige Minol-Tankstelle",11.1,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35072,67,413383.728,5657675.562
+L960.35076,567,1,"P. HyD 16/85, Heidefriedhof",10.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35076,67,409155.244,5661878.146
+L960.35085,62,1,"Sternstraße, GW 5 (ELKO)",11.6,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35085,67,409099.397,5659343.6
+L960.39004,5949,1,"Wiener Straße 39, Minol-Tankstelle, GWM1 (der geplante Rückbau erfolgte wahrscheinlich versehentlich  für GWM 5433)",11.9,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,39004,67,412281.916,5654578.123
+L960.39023,5968,1,"Blasewitzer Straße 41-43, GWM3",13.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,39023,67,414551.037,5656519.274
+L960.36097,5239,1,WW HOSTERWITZ HY-D 2A/72,10.5,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36097,67,418857.486,5653576.593
+L960.35099,596,1,"Sportplatz Bärensteiner Str., Ausgangstor",12.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,35099,67,415812.876,5654166.373
+L960.35101,600,1,"Gabelung von Marienberger und Altenberger Straße (7a,b/94)",13.5,Wassertemperatur(T1) 1m unter WSP,°C,1,24.09.2013,X,35101,67,416528.571,5653642.605
+L960.35104,624,3,"Waldpark, in der Mitte des Westrandes",11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35104,67,415091.389,5656785.293
+L960.35107,603,3,"P. Nordfriedhof, Hy D 3/86",9.8,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35107,67,414301.187,5659482.078
+L960.35130,514,1,"Suedseite Seidnitzer Strasse, gegenüber der Berufsschule",12.6,Wassertemperatur(T1) 1m unter WSP,°C,1,23.09.2013,X,35130,67,412710.493,5655850.873
+L960.35132,559,2,"Westseite Stephaniestr., 20 m von Striesener Str. entfernt",13.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35132,67,413458.677,5655908.65
+L960.35133,570,3,"Ostseite der A.-Graff-Str., 20 m nördl. der Reinickstraße",13.0,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35133,67,414013.635,5655606.05
+L960.32973,11094,1,"GW-Meßstellen z.Gefährdungsabschätzung Deponie Langebrücker Str.,DD-Klotzsche, Lausa, Flst. 202 c, ",11.1,Wassertemperatur(T1) 1m unter WSP,°C,12,26.09.2013,X,32973,67,416588.295,5664899.811
+L960.35136,576,2,am Körnerweg bei km 53 der Elbe,12.0,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35136,67,413881.773,5657792.613
+L960.35138,585,3,"am Körnerweg bei km 51,5 der Elbe",12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,20.09.2013,X,35138,67,415481.71,5657598.997
+L960.33398,11076,1,Hertha-Lindner-Str. GWM 17/94,15.8,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,33398,67,410944.914,5656428.604
+L960.35668,11191,2,"Freiberger Straße, Schwimmhalle, 4. Stütze von links",15.3,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35668,67,410608.79000000004,5656162.16
+L960.35680,11822,1,"Wöhrl, vor UFA- Palast, P1",15.5,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,35680,67,411398.31,5655552.68
+L960.35693,5727,1,Deponie Langebrücker Str. G1,9.1,Wassertemperatur(T1) 1m unter WSP,°C,12,26.09.2013,X,35693,67,416246.431,5664409.015
+L960.35833,5578,1,"Gymnasium Reick (Hülßestr.), Flst.119/1, L 8/94",13.6,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,35833,67,415204.53,5651901.819
+L960.32881,733,1,"Kling Consult, Oskar-Röder Str. 3 (StUFA-Mst.; Ersatz f. Mst. 420)",11.6,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,32881,67,415436.653,5652783.755
+L960.35199,515,1,"P. Stadthalle, Prießnitzgrund",11.3,Wassertemperatur(T1) 1m unter WSP,°C,1,19.09.2013,X,35199,67,413382.547,5659228.196
+L960.35205,505,1,"P. WW Tännicht neben Br.8, Pegel 18",10.1,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35205,67,422843.655,5650304.699
+L960.35851,5534,1,"Prießnitztal,  Alb 4/94",10.5,Wassertemperatur(T1) 1m unter WSP,°C,1,19.09.2013,X,35851,67,413263.607,5658936.35
+L960.35854,5535,1,DD-Gittersee; P 18; Sportplatz Reifenwerk (GW-Monitoring IAA Coschütz/Gittersee P18/92),10.0,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,35854,67,409012.214,5651999.246
+L960.35857,5539,1,DD-Gittersee; P 17; SE-Ecke Reifenwerksgelände (BAB A17-P17/92),9.8,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,35857,67,408606.077,5651594.417
+L960.35863,5481,2,"Hohenthalplatz 1, Städtischer Kindergarten; B19",13.8,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35863,67,409854.963,5657089.088
+L960.35874,5489,1,"Dresden-Laubegast, Pegel 1, UVU-Leuben, grüner Kasten - kein Schlüssel",13.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,24.09.2013,X,35874,67,417258.907,5651987.072
+L960.35877,5490,1,"Dresden-Laubegast, Pegel 2, UVU-Leuben",17.6,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,35877,67,417415.95,5653307.84
+L960.35890,5474,2,"Parkanlage Altlöbtau, Ecke Lübecker Str.; B6",12.3,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35890,67,408928.28,5655826.613
+L960.36100,5242,1,WW HOSTERWITZ HY-D 5/72,11.6,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36100,67,419243.449,5653481.698
+L960.36107,5249,1,WW HOSTERWITZ HY-D 11/72,10.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36107,67,420467.629,5652254.126
+L960.36108,5250,1,WW HOSTERWITZ HY-D 13/72,11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36108,67,419936.546,5652143.074
+L960.38958,5903,1,"Zellscher Weg, Neubau SLUB, P6",14.4,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,38958,67,411397.266,5653640.46
+L960.32630,5494,3,"Johnsdorfer Str./Pflegeheim Bierweg, Flst. 82/1, BMNl 2/94",14.8,Wassertemperatur(T1) 1m unter WSP,°C,1,25.09.2013,X,32630,67,418673.004,5650490.797
+L960.32633,5495,3,"Sportplatz Narzissenweg; Flst. 322, BMNl 3/94",10.6,Wassertemperatur(T1) 1m unter WSP,°C,12,26.09.2013,X,32633,67,417789.159,5649586.837
+L960.32634,5496,1,"Dorfstraße Niedersedlitz, Flst. 534/1, L 4/94",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,32634,67,417236.293,5650284.661
+L960.32641,5497,3,"DD-.Leuben, Flst. 164/1, KIGA B.-Haupt-Str., BMNl 5/94",13.1,Wassertemperatur(T1) 1m unter WSP,°C,1,25.09.2013,X,32641,67,418124.339,5651570.8100000005
+L960.32645,5498,4,"Dobritz,Flst.99/3,Grünfl.vor Schule Zamenhofstr. BMNl 6c/94",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,32645,67,416987.666,5651628.097
+L960.32669,773,3,"Charlottenstr.,  Alb 2a/94 (i.V.m. 637)  ",10.5,Wassertemperatur(T1) 1m unter WSP,°C,1,20.09.2013,X,32669,67,414324.167,5658548.446
+L960.36104,5246,1,WW HOSTERWITZ HY-D 8/72,11.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36104,67,420482.514,5651570.807
+L960.38979,5924,1,"Dohnaer Straße 103, ARAL- Tankstelle,GWM1",15.9,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,38979,67,414078.168,5652090.055
+L960.38981,5926,1,"Dohnaer Straße 103, ARAL- Tankstelle,GWM3",16.2,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,38981,67,414007.196,5652104.05
+L960.36308,987,1,"Augustuspark, P1/96, Wachwitz",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36308,67,417246.941,5655809.527
+L960.36237,916,1,Wiener Platz Dresden (B54/97),12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,36237,67,410773.444,5655656.219
+L960.36240,919,1,Wiener Platz Dresden (B77/97),12.3,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36240,67,411688.107,5654902.153
+L960.36241,920,1,Wiener Platz Dresden (B81/97),12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,36241,67,410531.486,5655867.297
+L960.38773,898,1,"Bienertstraße 1, Schadstoffuntersuchung, B2/GWM2",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,38773,67,409163.89,5654313.856
+L960.38706,5779,1,"Tankstelle, Leipziger Straße 41, GWM4/98",14.1,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,38706,67,410897.517,5658511.489
+L960.38681,20096,2,WW Tolkewitz  Heber I-II P. Tolk 1/93 (1-93-UP),14.4,Wassertemperatur(T1) 1m unter WSP,°C,1,23.09.2013,X,38681,67,417334.903,5654630.008
+L960.38715,5788,1,Grunaer Weg (Erkundung ILKA),14.6,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,38715,67,414381.929,5653810.595
+L960.35218,20046,1,"HyD 27/77, Kleinzschachwitzer Ufer",12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35218,67,419350.072,5652133.987
+L960.35221,9834,1,WW Tolkewitz  Heber I-II P. 11,11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,35221,67,417842.694,5654102.208
+L960.35222,9836,1,"Pegel Tolkewitz, HyD 18/72",12.6,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35222,67,416931.068,5655157.802
+L960.35227,638,3,"Stauffenbergallee (DD-Meßstelle), P. Alb 3/94",11.8,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35227,67,413594.955,5658637.253
+L960.35737,5647,1,"Tankstelle Pirnaer Landstr. 224, Flst. 57, 5418-Großzschachw., GWM3",14.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35737,67,418676.55,5650902.227
+L960.35244,20036,3,"Weiß SchandauerStr.27, B6 (alt:MFP4), (Purotex)",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35244,67,415651.697,5655328.551
+L960.35251,527,1,P. WW Hosterwitz 10/78,12.1,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35251,67,419235.93,5653055.204
+L960.35256,587,1,"Bautzner Straße,  Verkehrsinsel am Waldschlößchen",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,20.09.2013,X,35256,67,414357.638,5658005.669
+L960.35259,605,1,"Grünanlage Pirnaer Landstr. gegenüber Paracelsusstr., 2mal Unterflur Fußweg",13.6,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,35259,67,416521.216,5653045.051
+L960.35260,615,1,"Tauernstraße, am Südende  vor dem 3. Garagentrakt",14.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,35260,67,417823.138,5652698.754
+L960.35294,598,2,P. HyD 24/85 nördlich Sportplatzbrunnen,10.3,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35294,67,408557.493,5661732.209
+L960.34852,6115,1,"PSW Niederwartha, P. 1652",12.9,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34852,67,403261.626,5661500.326
+L960.34853,6116,1,"PSW Niederwartha, P. 1542",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34853,67,403497.531,5661426.352
+L960.34855,6119,1,"PSW Niederwartha, P. 1242",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34855,67,403541.508,5661030.515
+L960.34856,6121,1,"PSW Niederwartha, P. 0842",14.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34856,67,403451.54000000004,5660710.649
+L960.35896,5476,3,Fußweg Gambriniusstr./Ecke Cottaer Str.; B8,14.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35896,67,409587.018,5656300.411
+L960.35897,5477,1,Waltherstr. 36; Deutsche Bahn AG; B11,11.3,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35897,67,408815.338,5656810.221
+L960.35901,5478,2,Waltherstr. 36; Deutsche Bahn AG; B13,14.0,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35901,67,409399.10000000003,5656633.28
+L960.35747,5657,1,"Tankstelle Reicker Str. 91, Flst. 86b/Reick , GWM1 (übernommen durch UA)",13.3,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,35747,67,414976.013,5652205.417
+L960.35756,5611,1,"Pegel Königsbrücker Str., 50 m südl. Moritzburger Weg",12.4,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35756,67,413797.408,5661530.249
+L960.34598,3595,1,"am Marienbrunnen, Friedrich-List-Platz (STUFA-Meßstelle)",12.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,34598,67,411198.369,5654882.963
+L960.33263,11406,1,"östl. des FSR, Karswald, Rossendorf, Flst. 76, ",9.6,Wassertemperatur(T1) 1m unter WSP,°C,12,30.09.2013,X,33263,67,427341.55700000003,5657176.998
+L960.33311,11458,1,"Deponie, FSR, Rossendorf, Flst. 67/2, ",9.3,Wassertemperatur(T1) 1m unter WSP,°C,12,30.09.2013,X,33311,67,425985.425,5656521.142
+L960.35906,5480,1,Friedrichstr. 17; B16,11.6,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35906,67,410528.657,5657056.084
+L960.35921,5462,1,"Friedrichstr. 36, Städtischer Kindergarten; B31",14.0,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35921,67,410453.688,5657164.042
+L960.35944,5418,1,DD-Gittersee; P 3; nördl. Halde F an Cunnersdorfer Str. (BAB A17-P3/92),11.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,35944,67,409351.376,5651898.385
+L960.35150,20014,1,"Pegel 15, Waltherstraße, südl. Güterhalle",11.9,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35150,67,409446.084,5656894.174
+L960.35159,633,2,"Waldpark, am Vogesenweg gegenüber dem Wasserwerk",11.3,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,35159,67,415686.487,5656532.469
+L960.35170,20099,1,WW Tolkewitz  Heber I-II P. Tolk 3/93,12.9,Wassertemperatur(T1) 1m unter WSP,°C,1,23.09.2013,X,35170,67,417733.737,5654192.175
+L960.34755,7010,1,"Heide, Prießnitzgrundweg, R 6/94",10.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,34755,67,414191.746,5660962.979
+L960.34767,20034,1,"Seidelpark/Ermelstr., B2/90 (alt:MFP2)",12.9,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,34767,67,415801.068,5655662.913
+L960.34809,6531,1,"Eissportclub Dresden, Pieschener Allee 1b, Pegel 1/91 2""",12.9,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,34809,67,411001.473,5657531.881
+L960.34813,644,3,Zittauer Str. 29/31  Pegel  B1/93 ET23,11.8,Wassertemperatur(T1) 1m unter WSP,°C,12,20.09.2013,X,34813,67,413772.89,5658162.62
+L960.36224,903,1,Wiener Platz Dresden (B1/96) (Messsonde DREWAG Monitoring KV eingebaut),14.5,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36224,67,411050.534,5655346.942
+L960.36227,906,1,Wiener Platz Dresden (B7/95),12.4,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36227,67,411408.684,5655203.648
+L960.36228,907,1,Wiener Platz Dresden (B10/97),12.8,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36228,67,411539.34,5655076.001
+L960.36229,908,1,"Wiener Platz Dresden (B12/96), nördlich Hbf. Gehweg, 20 m westl. Kino (zerstört)",14.0,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36229,67,411058.988,5655163.639
+L960.35629,11839,1,Franklinstr.17 / Ecke Schnorrstr. (Vorgarten Neubau MFH),16.6,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,35629,67,411844.14,5654317.0600000005
+L960.32624,5509,4,"KGA Elbtal I, Dungerstr., BMNr 7.3/94",11.8,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,32624,67,408678.74,5660773.105
+L960.33177,11380,1,"Tiergartenstraße neben Zoo, Flst. 622/4, L 12/94",12.1,Wassertemperatur(T1) 1m unter WSP,°C,1,24.09.2013,X,33177,67,412462.166,5654715.416
+L960.36226,905,1,"Wiener Platz Dresden (B6/97), westl. Hotel Newa, Höhe Eingang Restaurant",17.2,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36226,67,411293.34,5655284.795
+L960.35657,7009,3,"Gartenanl. Nordhöhe, Weg F, BMNr 5.1/94",10.3,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35657,67,412934.737,5660667.618
+L960.38689,20103,3,WW Tolkewitz  Heber III P. Tolk 4/93,12.4,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,38689,67,418106.587,5653953.26
+L960.35009,20072,3,Pegel Glashütter Str. 54,13.0,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,35009,67,415565.39,5655149.842
+L960.35028,550,1,P. H-Kippe Hammerweg (Hy D/11/91),10.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35028,67,412304.983,5660958.495
+L960.35045,631,1,"ARAL Fischhausstr.,  Pegel  Alb 1/94",11.5,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35045,67,415072.143,5658314.335
+L960.35055,602,1,P. DpD 3/84 Baustoffdeponie; ident. mit 6458,11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35055,67,411688.223,5660610.639
+L960.35071,582,1,P. Dep. Radeburger Str. (HyD 2/91),13.3,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35071,67,411566.283,5660968.491
+L960.35072,583,1,"P2, Bautzner Straße 72, ehemalige Minol-Tankstelle",11.1,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35072,67,413383.728,5657675.562
+L960.35076,567,1,"P. HyD 16/85, Heidefriedhof",10.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35076,67,409155.244,5661878.146
+L960.35085,62,1,"Sternstraße, GW 5 (ELKO)",11.6,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35085,67,409099.397,5659343.6
+L960.39004,5949,1,"Wiener Straße 39, Minol-Tankstelle, GWM1 (der geplante Rückbau erfolgte wahrscheinlich versehentlich  für GWM 5433)",11.9,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,39004,67,412281.916,5654578.123
+L960.39023,5968,1,"Blasewitzer Straße 41-43, GWM3",13.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,39023,67,414551.037,5656519.274
+L960.36097,5239,1,WW HOSTERWITZ HY-D 2A/72,10.5,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36097,67,418857.486,5653576.593
+L960.35099,596,1,"Sportplatz Bärensteiner Str., Ausgangstor",12.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,35099,67,415812.876,5654166.373
+L960.35101,600,1,"Gabelung von Marienberger und Altenberger Straße (7a,b/94)",13.5,Wassertemperatur(T1) 1m unter WSP,°C,1,24.09.2013,X,35101,67,416528.571,5653642.605
+L960.35104,624,3,"Waldpark, in der Mitte des Westrandes",11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35104,67,415091.389,5656785.293
+L960.35107,603,3,"P. Nordfriedhof, Hy D 3/86",9.8,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35107,67,414301.187,5659482.078
+L960.35130,514,1,"Suedseite Seidnitzer Strasse, gegenüber der Berufsschule",12.6,Wassertemperatur(T1) 1m unter WSP,°C,1,23.09.2013,X,35130,67,412710.493,5655850.873
+L960.35132,559,2,"Westseite Stephaniestr., 20 m von Striesener Str. entfernt",13.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35132,67,413458.677,5655908.65
+L960.35133,570,3,"Ostseite der A.-Graff-Str., 20 m nördl. der Reinickstraße",13.0,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35133,67,414013.635,5655606.05
+L960.32973,11094,1,"GW-Meßstellen z.Gefährdungsabschätzung Deponie Langebrücker Str.,DD-Klotzsche, Lausa, Flst. 202 c, ",11.1,Wassertemperatur(T1) 1m unter WSP,°C,12,26.09.2013,X,32973,67,416588.295,5664899.811
+L960.35136,576,2,am Körnerweg bei km 53 der Elbe,12.0,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35136,67,413881.773,5657792.613
+L960.35138,585,3,"am Körnerweg bei km 51,5 der Elbe",12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,20.09.2013,X,35138,67,415481.71,5657598.997
+L960.33398,11076,1,Hertha-Lindner-Str. GWM 17/94,15.8,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,33398,67,410944.914,5656428.604
+L960.35668,11191,2,"Freiberger Straße, Schwimmhalle, 4. Stütze von links",15.3,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35668,67,410608.79000000004,5656162.16
+L960.35680,11822,1,"Wöhrl, vor UFA- Palast, P1",15.5,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,35680,67,411398.31,5655552.68
+L960.35693,5727,1,Deponie Langebrücker Str. G1,9.1,Wassertemperatur(T1) 1m unter WSP,°C,12,26.09.2013,X,35693,67,416246.431,5664409.015
+L960.35833,5578,1,"Gymnasium Reick (Hülßestr.), Flst.119/1, L 8/94",13.6,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,35833,67,415204.53,5651901.819
+L960.32881,733,1,"Kling Consult, Oskar-Röder Str. 3 (StUFA-Mst.; Ersatz f. Mst. 420)",11.6,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,32881,67,415436.653,5652783.755
+L960.35199,515,1,"P. Stadthalle, Prießnitzgrund",11.3,Wassertemperatur(T1) 1m unter WSP,°C,1,19.09.2013,X,35199,67,413382.547,5659228.196
+L960.35205,505,1,"P. WW Tännicht neben Br.8, Pegel 18",10.1,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35205,67,422843.655,5650304.699
+L960.35851,5534,1,"Prießnitztal,  Alb 4/94",10.5,Wassertemperatur(T1) 1m unter WSP,°C,1,19.09.2013,X,35851,67,413263.607,5658936.35
+L960.35854,5535,1,DD-Gittersee; P 18; Sportplatz Reifenwerk (GW-Monitoring IAA Coschütz/Gittersee P18/92),10.0,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,35854,67,409012.214,5651999.246
+L960.35857,5539,1,DD-Gittersee; P 17; SE-Ecke Reifenwerksgelände (BAB A17-P17/92),9.8,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,35857,67,408606.077,5651594.417
+L960.35863,5481,2,"Hohenthalplatz 1, Städtischer Kindergarten; B19",13.8,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35863,67,409854.963,5657089.088
+L960.35874,5489,1,"Dresden-Laubegast, Pegel 1, UVU-Leuben, grüner Kasten - kein Schlüssel",13.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,24.09.2013,X,35874,67,417258.907,5651987.072
+L960.35877,5490,1,"Dresden-Laubegast, Pegel 2, UVU-Leuben",17.6,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,35877,67,417415.95,5653307.84
+L960.35890,5474,2,"Parkanlage Altlöbtau, Ecke Lübecker Str.; B6",12.3,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35890,67,408928.28,5655826.613
+L960.36100,5242,1,WW HOSTERWITZ HY-D 5/72,11.6,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36100,67,419243.449,5653481.698
+L960.36107,5249,1,WW HOSTERWITZ HY-D 11/72,10.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36107,67,420467.629,5652254.126
+L960.36108,5250,1,WW HOSTERWITZ HY-D 13/72,11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36108,67,419936.546,5652143.074
+L960.38958,5903,1,"Zellscher Weg, Neubau SLUB, P6",14.4,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,38958,67,411397.266,5653640.46
+L960.32630,5494,3,"Johnsdorfer Str./Pflegeheim Bierweg, Flst. 82/1, BMNl 2/94",14.8,Wassertemperatur(T1) 1m unter WSP,°C,1,25.09.2013,X,32630,67,418673.004,5650490.797
+L960.32633,5495,3,"Sportplatz Narzissenweg; Flst. 322, BMNl 3/94",10.6,Wassertemperatur(T1) 1m unter WSP,°C,12,26.09.2013,X,32633,67,417789.159,5649586.837
+L960.32634,5496,1,"Dorfstraße Niedersedlitz, Flst. 534/1, L 4/94",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,32634,67,417236.293,5650284.661
+L960.32641,5497,3,"DD-.Leuben, Flst. 164/1, KIGA B.-Haupt-Str., BMNl 5/94",13.1,Wassertemperatur(T1) 1m unter WSP,°C,1,25.09.2013,X,32641,67,418124.339,5651570.8100000005
+L960.32645,5498,4,"Dobritz,Flst.99/3,Grünfl.vor Schule Zamenhofstr. BMNl 6c/94",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,32645,67,416987.666,5651628.097
+L960.32669,773,3,"Charlottenstr.,  Alb 2a/94 (i.V.m. 637)  ",10.5,Wassertemperatur(T1) 1m unter WSP,°C,1,20.09.2013,X,32669,67,414324.167,5658548.446
+L960.36104,5246,1,WW HOSTERWITZ HY-D 8/72,11.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36104,67,420482.514,5651570.807
+L960.38979,5924,1,"Dohnaer Straße 103, ARAL- Tankstelle,GWM1",15.9,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,38979,67,414078.168,5652090.055
+L960.38981,5926,1,"Dohnaer Straße 103, ARAL- Tankstelle,GWM3",16.2,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,38981,67,414007.196,5652104.05
+L960.36308,987,1,"Augustuspark, P1/96, Wachwitz",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36308,67,417246.941,5655809.527
+L960.36237,916,1,Wiener Platz Dresden (B54/97),12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,36237,67,410773.444,5655656.219
+L960.36240,919,1,Wiener Platz Dresden (B77/97),12.3,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36240,67,411688.107,5654902.153
+L960.36241,920,1,Wiener Platz Dresden (B81/97),12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,36241,67,410531.486,5655867.297
+L960.38773,898,1,"Bienertstraße 1, Schadstoffuntersuchung, B2/GWM2",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,38773,67,409163.89,5654313.856
+L960.38706,5779,1,"Tankstelle, Leipziger Straße 41, GWM4/98",14.1,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,38706,67,410897.517,5658511.489
+L960.38681,20096,2,WW Tolkewitz  Heber I-II P. Tolk 1/93 (1-93-UP),14.4,Wassertemperatur(T1) 1m unter WSP,°C,1,23.09.2013,X,38681,67,417334.903,5654630.008
+L960.38715,5788,1,Grunaer Weg (Erkundung ILKA),14.6,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,38715,67,414381.929,5653810.595
+L960.35218,20046,1,"HyD 27/77, Kleinzschachwitzer Ufer",12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35218,67,419350.072,5652133.987
+L960.35221,9834,1,WW Tolkewitz  Heber I-II P. 11,11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,35221,67,417842.694,5654102.208
+L960.35222,9836,1,"Pegel Tolkewitz, HyD 18/72",12.6,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35222,67,416931.068,5655157.802
+L960.35227,638,3,"Stauffenbergallee (DD-Meßstelle), P. Alb 3/94",11.8,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35227,67,413594.955,5658637.253
+L960.35737,5647,1,"Tankstelle Pirnaer Landstr. 224, Flst. 57, 5418-Großzschachw., GWM3",14.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35737,67,418676.55,5650902.227
+L960.35244,20036,3,"Weiß SchandauerStr.27, B6 (alt:MFP4), (Purotex)",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35244,67,415651.697,5655328.551
+L960.35251,527,1,P. WW Hosterwitz 10/78,12.1,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35251,67,419235.93,5653055.204
+L960.35256,587,1,"Bautzner Straße,  Verkehrsinsel am Waldschlößchen",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,20.09.2013,X,35256,67,414357.638,5658005.669
+L960.35259,605,1,"Grünanlage Pirnaer Landstr. gegenüber Paracelsusstr., 2mal Unterflur Fußweg",13.6,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,35259,67,416521.216,5653045.051
+L960.35260,615,1,"Tauernstraße, am Südende  vor dem 3. Garagentrakt",14.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,35260,67,417823.138,5652698.754
+L960.35294,598,2,P. HyD 24/85 nördlich Sportplatzbrunnen,10.3,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35294,67,408557.493,5661732.209
+L960.34852,6115,1,"PSW Niederwartha, P. 1652",12.9,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34852,67,403261.626,5661500.326
+L960.34853,6116,1,"PSW Niederwartha, P. 1542",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34853,67,403497.531,5661426.352
+L960.34855,6119,1,"PSW Niederwartha, P. 1242",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34855,67,403541.508,5661030.515
+L960.34856,6121,1,"PSW Niederwartha, P. 0842",14.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34856,67,403451.54000000004,5660710.649
+L960.35896,5476,3,Fußweg Gambriniusstr./Ecke Cottaer Str.; B8,14.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35896,67,409587.018,5656300.411
+L960.35897,5477,1,Waltherstr. 36; Deutsche Bahn AG; B11,11.3,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35897,67,408815.338,5656810.221
+L960.35901,5478,2,Waltherstr. 36; Deutsche Bahn AG; B13,14.0,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35901,67,409399.10000000003,5656633.28
+L960.35747,5657,1,"Tankstelle Reicker Str. 91, Flst. 86b/Reick , GWM1 (übernommen durch UA)",13.3,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,35747,67,414976.013,5652205.417
+L960.35756,5611,1,"Pegel Königsbrücker Str., 50 m südl. Moritzburger Weg",12.4,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35756,67,413797.408,5661530.249
+L960.34598,3595,1,"am Marienbrunnen, Friedrich-List-Platz (STUFA-Meßstelle)",12.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,34598,67,411198.369,5654882.963
+L960.33263,11406,1,"östl. des FSR, Karswald, Rossendorf, Flst. 76, ",9.6,Wassertemperatur(T1) 1m unter WSP,°C,12,30.09.2013,X,33263,67,427341.55700000003,5657176.998
+L960.33311,11458,1,"Deponie, FSR, Rossendorf, Flst. 67/2, ",9.3,Wassertemperatur(T1) 1m unter WSP,°C,12,30.09.2013,X,33311,67,425985.425,5656521.142
+L960.35906,5480,1,Friedrichstr. 17; B16,11.6,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35906,67,410528.657,5657056.084
+L960.35921,5462,1,"Friedrichstr. 36, Städtischer Kindergarten; B31",14.0,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35921,67,410453.688,5657164.042
+L960.35944,5418,1,DD-Gittersee; P 3; nördl. Halde F an Cunnersdorfer Str. (BAB A17-P3/92),11.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,35944,67,409351.376,5651898.385
+L960.35150,20014,1,"Pegel 15, Waltherstraße, südl. Güterhalle",11.9,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35150,67,409446.084,5656894.174
+L960.35159,633,2,"Waldpark, am Vogesenweg gegenüber dem Wasserwerk",11.3,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,35159,67,415686.487,5656532.469
+L960.35170,20099,1,WW Tolkewitz  Heber I-II P. Tolk 3/93,12.9,Wassertemperatur(T1) 1m unter WSP,°C,1,23.09.2013,X,35170,67,417733.737,5654192.175
+L960.34755,7010,1,"Heide, Prießnitzgrundweg, R 6/94",10.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,34755,67,414191.746,5660962.979
+L960.34767,20034,1,"Seidelpark/Ermelstr., B2/90 (alt:MFP2)",12.9,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,34767,67,415801.068,5655662.913
+L960.34809,6531,1,"Eissportclub Dresden, Pieschener Allee 1b, Pegel 1/91 2""",12.9,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,34809,67,411001.473,5657531.881
+L960.34813,644,3,Zittauer Str. 29/31  Pegel  B1/93 ET23,11.8,Wassertemperatur(T1) 1m unter WSP,°C,12,20.09.2013,X,34813,67,413772.89,5658162.62
+L960.36224,903,1,Wiener Platz Dresden (B1/96) (Messsonde DREWAG Monitoring KV eingebaut),14.5,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36224,67,411050.534,5655346.942
+L960.36227,906,1,Wiener Platz Dresden (B7/95),12.4,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36227,67,411408.684,5655203.648
+L960.36228,907,1,Wiener Platz Dresden (B10/97),12.8,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36228,67,411539.34,5655076.001
+L960.36229,908,1,"Wiener Platz Dresden (B12/96), nördlich Hbf. Gehweg, 20 m westl. Kino (zerstört)",14.0,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36229,67,411058.988,5655163.639
+L960.35629,11839,1,Franklinstr.17 / Ecke Schnorrstr. (Vorgarten Neubau MFH),16.6,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,35629,67,411844.14,5654317.0600000005
+L960.32624,5509,4,"KGA Elbtal I, Dungerstr., BMNr 7.3/94",11.8,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,32624,67,408678.74,5660773.105
+L960.33177,11380,1,"Tiergartenstraße neben Zoo, Flst. 622/4, L 12/94",12.1,Wassertemperatur(T1) 1m unter WSP,°C,1,24.09.2013,X,33177,67,412462.166,5654715.416
+L960.36226,905,1,"Wiener Platz Dresden (B6/97), westl. Hotel Newa, Höhe Eingang Restaurant",17.2,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36226,67,411293.34,5655284.795
+L960.35657,7009,3,"Gartenanl. Nordhöhe, Weg F, BMNr 5.1/94",10.3,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35657,67,412934.737,5660667.618
+L960.38689,20103,3,WW Tolkewitz  Heber III P. Tolk 4/93,12.4,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,38689,67,418106.587,5653953.26
+L960.35009,20072,3,Pegel Glashütter Str. 54,13.0,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,35009,67,415565.39,5655149.842
+L960.35028,550,1,P. H-Kippe Hammerweg (Hy D/11/91),10.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35028,67,412304.983,5660958.495
+L960.35045,631,1,"ARAL Fischhausstr.,  Pegel  Alb 1/94",11.5,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35045,67,415072.143,5658314.335
+L960.35055,602,1,P. DpD 3/84 Baustoffdeponie; ident. mit 6458,11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35055,67,411688.223,5660610.639
+L960.35071,582,1,P. Dep. Radeburger Str. (HyD 2/91),13.3,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35071,67,411566.283,5660968.491
+L960.35072,583,1,"P2, Bautzner Straße 72, ehemalige Minol-Tankstelle",11.1,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35072,67,413383.728,5657675.562
+L960.35076,567,1,"P. HyD 16/85, Heidefriedhof",10.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35076,67,409155.244,5661878.146
+L960.35085,62,1,"Sternstraße, GW 5 (ELKO)",11.6,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35085,67,409099.397,5659343.6
+L960.39004,5949,1,"Wiener Straße 39, Minol-Tankstelle, GWM1 (der geplante Rückbau erfolgte wahrscheinlich versehentlich  für GWM 5433)",11.9,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,39004,67,412281.916,5654578.123
+L960.39023,5968,1,"Blasewitzer Straße 41-43, GWM3",13.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,39023,67,414551.037,5656519.274
+L960.36097,5239,1,WW HOSTERWITZ HY-D 2A/72,10.5,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36097,67,418857.486,5653576.593
+L960.35099,596,1,"Sportplatz Bärensteiner Str., Ausgangstor",12.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,35099,67,415812.876,5654166.373
+L960.35101,600,1,"Gabelung von Marienberger und Altenberger Straße (7a,b/94)",13.5,Wassertemperatur(T1) 1m unter WSP,°C,1,24.09.2013,X,35101,67,416528.571,5653642.605
+L960.35104,624,3,"Waldpark, in der Mitte des Westrandes",11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35104,67,415091.389,5656785.293
+L960.35107,603,3,"P. Nordfriedhof, Hy D 3/86",9.8,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35107,67,414301.187,5659482.078
+L960.35130,514,1,"Suedseite Seidnitzer Strasse, gegenüber der Berufsschule",12.6,Wassertemperatur(T1) 1m unter WSP,°C,1,23.09.2013,X,35130,67,412710.493,5655850.873
+L960.35132,559,2,"Westseite Stephaniestr., 20 m von Striesener Str. entfernt",13.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35132,67,413458.677,5655908.65
+L960.35133,570,3,"Ostseite der A.-Graff-Str., 20 m nördl. der Reinickstraße",13.0,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35133,67,414013.635,5655606.05
+L960.32973,11094,1,"GW-Meßstellen z.Gefährdungsabschätzung Deponie Langebrücker Str.,DD-Klotzsche, Lausa, Flst. 202 c, ",11.1,Wassertemperatur(T1) 1m unter WSP,°C,12,26.09.2013,X,32973,67,416588.295,5664899.811
+L960.35136,576,2,am Körnerweg bei km 53 der Elbe,12.0,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35136,67,413881.773,5657792.613
+L960.35138,585,3,"am Körnerweg bei km 51,5 der Elbe",12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,20.09.2013,X,35138,67,415481.71,5657598.997
+L960.33398,11076,1,Hertha-Lindner-Str. GWM 17/94,15.8,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,33398,67,410944.914,5656428.604
+L960.35668,11191,2,"Freiberger Straße, Schwimmhalle, 4. Stütze von links",15.3,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35668,67,410608.79000000004,5656162.16
+L960.35680,11822,1,"Wöhrl, vor UFA- Palast, P1",15.5,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,35680,67,411398.31,5655552.68
+L960.35693,5727,1,Deponie Langebrücker Str. G1,9.1,Wassertemperatur(T1) 1m unter WSP,°C,12,26.09.2013,X,35693,67,416246.431,5664409.015
+L960.35833,5578,1,"Gymnasium Reick (Hülßestr.), Flst.119/1, L 8/94",13.6,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,35833,67,415204.53,5651901.819
+L960.32881,733,1,"Kling Consult, Oskar-Röder Str. 3 (StUFA-Mst.; Ersatz f. Mst. 420)",11.6,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,32881,67,415436.653,5652783.755
+L960.35199,515,1,"P. Stadthalle, Prießnitzgrund",11.3,Wassertemperatur(T1) 1m unter WSP,°C,1,19.09.2013,X,35199,67,413382.547,5659228.196
+L960.35205,505,1,"P. WW Tännicht neben Br.8, Pegel 18",10.1,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35205,67,422843.655,5650304.699
+L960.35851,5534,1,"Prießnitztal,  Alb 4/94",10.5,Wassertemperatur(T1) 1m unter WSP,°C,1,19.09.2013,X,35851,67,413263.607,5658936.35
+L960.35854,5535,1,DD-Gittersee; P 18; Sportplatz Reifenwerk (GW-Monitoring IAA Coschütz/Gittersee P18/92),10.0,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,35854,67,409012.214,5651999.246
+L960.35857,5539,1,DD-Gittersee; P 17; SE-Ecke Reifenwerksgelände (BAB A17-P17/92),9.8,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,35857,67,408606.077,5651594.417
+L960.35863,5481,2,"Hohenthalplatz 1, Städtischer Kindergarten; B19",13.8,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35863,67,409854.963,5657089.088
+L960.35874,5489,1,"Dresden-Laubegast, Pegel 1, UVU-Leuben, grüner Kasten - kein Schlüssel",13.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,24.09.2013,X,35874,67,417258.907,5651987.072
+L960.35877,5490,1,"Dresden-Laubegast, Pegel 2, UVU-Leuben",17.6,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,35877,67,417415.95,5653307.84
+L960.35890,5474,2,"Parkanlage Altlöbtau, Ecke Lübecker Str.; B6",12.3,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35890,67,408928.28,5655826.613
+L960.36100,5242,1,WW HOSTERWITZ HY-D 5/72,11.6,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36100,67,419243.449,5653481.698
+L960.36107,5249,1,WW HOSTERWITZ HY-D 11/72,10.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36107,67,420467.629,5652254.126
+L960.36108,5250,1,WW HOSTERWITZ HY-D 13/72,11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36108,67,419936.546,5652143.074
+L960.38958,5903,1,"Zellscher Weg, Neubau SLUB, P6",14.4,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,38958,67,411397.266,5653640.46
+L960.32630,5494,3,"Johnsdorfer Str./Pflegeheim Bierweg, Flst. 82/1, BMNl 2/94",14.8,Wassertemperatur(T1) 1m unter WSP,°C,1,25.09.2013,X,32630,67,418673.004,5650490.797
+L960.32633,5495,3,"Sportplatz Narzissenweg; Flst. 322, BMNl 3/94",10.6,Wassertemperatur(T1) 1m unter WSP,°C,12,26.09.2013,X,32633,67,417789.159,5649586.837
+L960.32634,5496,1,"Dorfstraße Niedersedlitz, Flst. 534/1, L 4/94",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,32634,67,417236.293,5650284.661
+L960.32641,5497,3,"DD-.Leuben, Flst. 164/1, KIGA B.-Haupt-Str., BMNl 5/94",13.1,Wassertemperatur(T1) 1m unter WSP,°C,1,25.09.2013,X,32641,67,418124.339,5651570.8100000005
+L960.32645,5498,4,"Dobritz,Flst.99/3,Grünfl.vor Schule Zamenhofstr. BMNl 6c/94",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,32645,67,416987.666,5651628.097
+L960.32669,773,3,"Charlottenstr.,  Alb 2a/94 (i.V.m. 637)  ",10.5,Wassertemperatur(T1) 1m unter WSP,°C,1,20.09.2013,X,32669,67,414324.167,5658548.446
+L960.36104,5246,1,WW HOSTERWITZ HY-D 8/72,11.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36104,67,420482.514,5651570.807
+L960.38979,5924,1,"Dohnaer Straße 103, ARAL- Tankstelle,GWM1",15.9,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,38979,67,414078.168,5652090.055
+L960.38981,5926,1,"Dohnaer Straße 103, ARAL- Tankstelle,GWM3",16.2,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,38981,67,414007.196,5652104.05
+L960.36308,987,1,"Augustuspark, P1/96, Wachwitz",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36308,67,417246.941,5655809.527
+L960.36237,916,1,Wiener Platz Dresden (B54/97),12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,36237,67,410773.444,5655656.219
+L960.36240,919,1,Wiener Platz Dresden (B77/97),12.3,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36240,67,411688.107,5654902.153
+L960.36241,920,1,Wiener Platz Dresden (B81/97),12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,36241,67,410531.486,5655867.297
+L960.38773,898,1,"Bienertstraße 1, Schadstoffuntersuchung, B2/GWM2",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,38773,67,409163.89,5654313.856
+L960.38706,5779,1,"Tankstelle, Leipziger Straße 41, GWM4/98",14.1,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,38706,67,410897.517,5658511.489
+L960.38681,20096,2,WW Tolkewitz  Heber I-II P. Tolk 1/93 (1-93-UP),14.4,Wassertemperatur(T1) 1m unter WSP,°C,1,23.09.2013,X,38681,67,417334.903,5654630.008
+L960.38715,5788,1,Grunaer Weg (Erkundung ILKA),14.6,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,38715,67,414381.929,5653810.595
+L960.35218,20046,1,"HyD 27/77, Kleinzschachwitzer Ufer",12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35218,67,419350.072,5652133.987
+L960.35221,9834,1,WW Tolkewitz  Heber I-II P. 11,11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,35221,67,417842.694,5654102.208
+L960.35222,9836,1,"Pegel Tolkewitz, HyD 18/72",12.6,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35222,67,416931.068,5655157.802
+L960.35227,638,3,"Stauffenbergallee (DD-Meßstelle), P. Alb 3/94",11.8,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35227,67,413594.955,5658637.253
+L960.35737,5647,1,"Tankstelle Pirnaer Landstr. 224, Flst. 57, 5418-Großzschachw., GWM3",14.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35737,67,418676.55,5650902.227
+L960.35244,20036,3,"Weiß SchandauerStr.27, B6 (alt:MFP4), (Purotex)",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35244,67,415651.697,5655328.551
+L960.35251,527,1,P. WW Hosterwitz 10/78,12.1,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35251,67,419235.93,5653055.204
+L960.35256,587,1,"Bautzner Straße,  Verkehrsinsel am Waldschlößchen",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,20.09.2013,X,35256,67,414357.638,5658005.669
+L960.35259,605,1,"Grünanlage Pirnaer Landstr. gegenüber Paracelsusstr., 2mal Unterflur Fußweg",13.6,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,35259,67,416521.216,5653045.051
+L960.35260,615,1,"Tauernstraße, am Südende  vor dem 3. Garagentrakt",14.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,35260,67,417823.138,5652698.754
+L960.35294,598,2,P. HyD 24/85 nördlich Sportplatzbrunnen,10.3,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35294,67,408557.493,5661732.209
+L960.34852,6115,1,"PSW Niederwartha, P. 1652",12.9,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34852,67,403261.626,5661500.326
+L960.34853,6116,1,"PSW Niederwartha, P. 1542",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34853,67,403497.531,5661426.352
+L960.34855,6119,1,"PSW Niederwartha, P. 1242",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34855,67,403541.508,5661030.515
+L960.34856,6121,1,"PSW Niederwartha, P. 0842",14.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34856,67,403451.54000000004,5660710.649
+L960.35896,5476,3,Fußweg Gambriniusstr./Ecke Cottaer Str.; B8,14.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35896,67,409587.018,5656300.411
+L960.35897,5477,1,Waltherstr. 36; Deutsche Bahn AG; B11,11.3,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35897,67,408815.338,5656810.221
+L960.35901,5478,2,Waltherstr. 36; Deutsche Bahn AG; B13,14.0,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35901,67,409399.10000000003,5656633.28
+L960.35747,5657,1,"Tankstelle Reicker Str. 91, Flst. 86b/Reick , GWM1 (übernommen durch UA)",13.3,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,35747,67,414976.013,5652205.417
+L960.35756,5611,1,"Pegel Königsbrücker Str., 50 m südl. Moritzburger Weg",12.4,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35756,67,413797.408,5661530.249
+L960.34598,3595,1,"am Marienbrunnen, Friedrich-List-Platz (STUFA-Meßstelle)",12.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,34598,67,411198.369,5654882.963
+L960.33263,11406,1,"östl. des FSR, Karswald, Rossendorf, Flst. 76, ",9.6,Wassertemperatur(T1) 1m unter WSP,°C,12,30.09.2013,X,33263,67,427341.55700000003,5657176.998
+L960.33311,11458,1,"Deponie, FSR, Rossendorf, Flst. 67/2, ",9.3,Wassertemperatur(T1) 1m unter WSP,°C,12,30.09.2013,X,33311,67,425985.425,5656521.142
+L960.35906,5480,1,Friedrichstr. 17; B16,11.6,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35906,67,410528.657,5657056.084
+L960.35921,5462,1,"Friedrichstr. 36, Städtischer Kindergarten; B31",14.0,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35921,67,410453.688,5657164.042
+L960.35944,5418,1,DD-Gittersee; P 3; nördl. Halde F an Cunnersdorfer Str. (BAB A17-P3/92),11.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,35944,67,409351.376,5651898.385
+L960.35150,20014,1,"Pegel 15, Waltherstraße, südl. Güterhalle",11.9,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35150,67,409446.084,5656894.174
+L960.35159,633,2,"Waldpark, am Vogesenweg gegenüber dem Wasserwerk",11.3,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,35159,67,415686.487,5656532.469
+L960.35170,20099,1,WW Tolkewitz  Heber I-II P. Tolk 3/93,12.9,Wassertemperatur(T1) 1m unter WSP,°C,1,23.09.2013,X,35170,67,417733.737,5654192.175
+L960.34755,7010,1,"Heide, Prießnitzgrundweg, R 6/94",10.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,34755,67,414191.746,5660962.979
+L960.34767,20034,1,"Seidelpark/Ermelstr., B2/90 (alt:MFP2)",12.9,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,34767,67,415801.068,5655662.913
+L960.34809,6531,1,"Eissportclub Dresden, Pieschener Allee 1b, Pegel 1/91 2""",12.9,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,34809,67,411001.473,5657531.881
+L960.34813,644,3,Zittauer Str. 29/31  Pegel  B1/93 ET23,11.8,Wassertemperatur(T1) 1m unter WSP,°C,12,20.09.2013,X,34813,67,413772.89,5658162.62
+L960.36224,903,1,Wiener Platz Dresden (B1/96) (Messsonde DREWAG Monitoring KV eingebaut),14.5,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36224,67,411050.534,5655346.942
+L960.36227,906,1,Wiener Platz Dresden (B7/95),12.4,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36227,67,411408.684,5655203.648
+L960.36228,907,1,Wiener Platz Dresden (B10/97),12.8,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36228,67,411539.34,5655076.001
+L960.36229,908,1,"Wiener Platz Dresden (B12/96), nördlich Hbf. Gehweg, 20 m westl. Kino (zerstört)",14.0,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36229,67,411058.988,5655163.639
+L960.35629,11839,1,Franklinstr.17 / Ecke Schnorrstr. (Vorgarten Neubau MFH),16.6,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,35629,67,411844.14,5654317.0600000005
+L960.32624,5509,4,"KGA Elbtal I, Dungerstr., BMNr 7.3/94",11.8,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,32624,67,408678.74,5660773.105
+L960.33177,11380,1,"Tiergartenstraße neben Zoo, Flst. 622/4, L 12/94",12.1,Wassertemperatur(T1) 1m unter WSP,°C,1,24.09.2013,X,33177,67,412462.166,5654715.416
+L960.36226,905,1,"Wiener Platz Dresden (B6/97), westl. Hotel Newa, Höhe Eingang Restaurant",17.2,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36226,67,411293.34,5655284.795
+L960.35657,7009,3,"Gartenanl. Nordhöhe, Weg F, BMNr 5.1/94",10.3,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35657,67,412934.737,5660667.618
+L960.38689,20103,3,WW Tolkewitz  Heber III P. Tolk 4/93,12.4,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,38689,67,418106.587,5653953.26
+L960.35009,20072,3,Pegel Glashütter Str. 54,13.0,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,35009,67,415565.39,5655149.842
+L960.35028,550,1,P. H-Kippe Hammerweg (Hy D/11/91),10.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35028,67,412304.983,5660958.495
+L960.35045,631,1,"ARAL Fischhausstr.,  Pegel  Alb 1/94",11.5,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35045,67,415072.143,5658314.335
+L960.35055,602,1,P. DpD 3/84 Baustoffdeponie; ident. mit 6458,11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35055,67,411688.223,5660610.639
+L960.35071,582,1,P. Dep. Radeburger Str. (HyD 2/91),13.3,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35071,67,411566.283,5660968.491
+L960.35072,583,1,"P2, Bautzner Straße 72, ehemalige Minol-Tankstelle",11.1,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35072,67,413383.728,5657675.562
+L960.35076,567,1,"P. HyD 16/85, Heidefriedhof",10.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35076,67,409155.244,5661878.146
+L960.35085,62,1,"Sternstraße, GW 5 (ELKO)",11.6,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35085,67,409099.397,5659343.6
+L960.39004,5949,1,"Wiener Straße 39, Minol-Tankstelle, GWM1 (der geplante Rückbau erfolgte wahrscheinlich versehentlich  für GWM 5433)",11.9,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,39004,67,412281.916,5654578.123
+L960.39023,5968,1,"Blasewitzer Straße 41-43, GWM3",13.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,39023,67,414551.037,5656519.274
+L960.36097,5239,1,WW HOSTERWITZ HY-D 2A/72,10.5,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36097,67,418857.486,5653576.593
+L960.35099,596,1,"Sportplatz Bärensteiner Str., Ausgangstor",12.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,35099,67,415812.876,5654166.373
+L960.35101,600,1,"Gabelung von Marienberger und Altenberger Straße (7a,b/94)",13.5,Wassertemperatur(T1) 1m unter WSP,°C,1,24.09.2013,X,35101,67,416528.571,5653642.605
+L960.35104,624,3,"Waldpark, in der Mitte des Westrandes",11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35104,67,415091.389,5656785.293
+L960.35107,603,3,"P. Nordfriedhof, Hy D 3/86",9.8,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35107,67,414301.187,5659482.078
+L960.35130,514,1,"Suedseite Seidnitzer Strasse, gegenüber der Berufsschule",12.6,Wassertemperatur(T1) 1m unter WSP,°C,1,23.09.2013,X,35130,67,412710.493,5655850.873
+L960.35132,559,2,"Westseite Stephaniestr., 20 m von Striesener Str. entfernt",13.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35132,67,413458.677,5655908.65
+L960.35133,570,3,"Ostseite der A.-Graff-Str., 20 m nördl. der Reinickstraße",13.0,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35133,67,414013.635,5655606.05
+L960.32973,11094,1,"GW-Meßstellen z.Gefährdungsabschätzung Deponie Langebrücker Str.,DD-Klotzsche, Lausa, Flst. 202 c, ",11.1,Wassertemperatur(T1) 1m unter WSP,°C,12,26.09.2013,X,32973,67,416588.295,5664899.811
+L960.35136,576,2,am Körnerweg bei km 53 der Elbe,12.0,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35136,67,413881.773,5657792.613
+L960.35138,585,3,"am Körnerweg bei km 51,5 der Elbe",12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,20.09.2013,X,35138,67,415481.71,5657598.997
+L960.33398,11076,1,Hertha-Lindner-Str. GWM 17/94,15.8,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,33398,67,410944.914,5656428.604
+L960.35668,11191,2,"Freiberger Straße, Schwimmhalle, 4. Stütze von links",15.3,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35668,67,410608.79000000004,5656162.16
+L960.35680,11822,1,"Wöhrl, vor UFA- Palast, P1",15.5,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,35680,67,411398.31,5655552.68
+L960.35693,5727,1,Deponie Langebrücker Str. G1,9.1,Wassertemperatur(T1) 1m unter WSP,°C,12,26.09.2013,X,35693,67,416246.431,5664409.015
+L960.35833,5578,1,"Gymnasium Reick (Hülßestr.), Flst.119/1, L 8/94",13.6,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,35833,67,415204.53,5651901.819
+L960.32881,733,1,"Kling Consult, Oskar-Röder Str. 3 (StUFA-Mst.; Ersatz f. Mst. 420)",11.6,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,32881,67,415436.653,5652783.755
+L960.35199,515,1,"P. Stadthalle, Prießnitzgrund",11.3,Wassertemperatur(T1) 1m unter WSP,°C,1,19.09.2013,X,35199,67,413382.547,5659228.196
+L960.35205,505,1,"P. WW Tännicht neben Br.8, Pegel 18",10.1,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35205,67,422843.655,5650304.699
+L960.35851,5534,1,"Prießnitztal,  Alb 4/94",10.5,Wassertemperatur(T1) 1m unter WSP,°C,1,19.09.2013,X,35851,67,413263.607,5658936.35
+L960.35854,5535,1,DD-Gittersee; P 18; Sportplatz Reifenwerk (GW-Monitoring IAA Coschütz/Gittersee P18/92),10.0,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,35854,67,409012.214,5651999.246
+L960.35857,5539,1,DD-Gittersee; P 17; SE-Ecke Reifenwerksgelände (BAB A17-P17/92),9.8,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,35857,67,408606.077,5651594.417
+L960.35863,5481,2,"Hohenthalplatz 1, Städtischer Kindergarten; B19",13.8,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35863,67,409854.963,5657089.088
+L960.35874,5489,1,"Dresden-Laubegast, Pegel 1, UVU-Leuben, grüner Kasten - kein Schlüssel",13.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,24.09.2013,X,35874,67,417258.907,5651987.072
+L960.35877,5490,1,"Dresden-Laubegast, Pegel 2, UVU-Leuben",17.6,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,35877,67,417415.95,5653307.84
+L960.35890,5474,2,"Parkanlage Altlöbtau, Ecke Lübecker Str.; B6",12.3,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35890,67,408928.28,5655826.613
+L960.36100,5242,1,WW HOSTERWITZ HY-D 5/72,11.6,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36100,67,419243.449,5653481.698
+L960.36107,5249,1,WW HOSTERWITZ HY-D 11/72,10.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36107,67,420467.629,5652254.126
+L960.36108,5250,1,WW HOSTERWITZ HY-D 13/72,11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36108,67,419936.546,5652143.074
+L960.38958,5903,1,"Zellscher Weg, Neubau SLUB, P6",14.4,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,38958,67,411397.266,5653640.46
+L960.32630,5494,3,"Johnsdorfer Str./Pflegeheim Bierweg, Flst. 82/1, BMNl 2/94",14.8,Wassertemperatur(T1) 1m unter WSP,°C,1,25.09.2013,X,32630,67,418673.004,5650490.797
+L960.32633,5495,3,"Sportplatz Narzissenweg; Flst. 322, BMNl 3/94",10.6,Wassertemperatur(T1) 1m unter WSP,°C,12,26.09.2013,X,32633,67,417789.159,5649586.837
+L960.32634,5496,1,"Dorfstraße Niedersedlitz, Flst. 534/1, L 4/94",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,32634,67,417236.293,5650284.661
+L960.32641,5497,3,"DD-.Leuben, Flst. 164/1, KIGA B.-Haupt-Str., BMNl 5/94",13.1,Wassertemperatur(T1) 1m unter WSP,°C,1,25.09.2013,X,32641,67,418124.339,5651570.8100000005
+L960.32645,5498,4,"Dobritz,Flst.99/3,Grünfl.vor Schule Zamenhofstr. BMNl 6c/94",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,32645,67,416987.666,5651628.097
+L960.32669,773,3,"Charlottenstr.,  Alb 2a/94 (i.V.m. 637)  ",10.5,Wassertemperatur(T1) 1m unter WSP,°C,1,20.09.2013,X,32669,67,414324.167,5658548.446
+L960.36104,5246,1,WW HOSTERWITZ HY-D 8/72,11.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36104,67,420482.514,5651570.807
+L960.38979,5924,1,"Dohnaer Straße 103, ARAL- Tankstelle,GWM1",15.9,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,38979,67,414078.168,5652090.055
+L960.38981,5926,1,"Dohnaer Straße 103, ARAL- Tankstelle,GWM3",16.2,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,38981,67,414007.196,5652104.05
+L960.36308,987,1,"Augustuspark, P1/96, Wachwitz",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36308,67,417246.941,5655809.527
+L960.36237,916,1,Wiener Platz Dresden (B54/97),12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,36237,67,410773.444,5655656.219
+L960.36240,919,1,Wiener Platz Dresden (B77/97),12.3,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36240,67,411688.107,5654902.153
+L960.36241,920,1,Wiener Platz Dresden (B81/97),12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,36241,67,410531.486,5655867.297
+L960.38773,898,1,"Bienertstraße 1, Schadstoffuntersuchung, B2/GWM2",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,38773,67,409163.89,5654313.856
+L960.38706,5779,1,"Tankstelle, Leipziger Straße 41, GWM4/98",14.1,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,38706,67,410897.517,5658511.489
+L960.38681,20096,2,WW Tolkewitz  Heber I-II P. Tolk 1/93 (1-93-UP),14.4,Wassertemperatur(T1) 1m unter WSP,°C,1,23.09.2013,X,38681,67,417334.903,5654630.008
+L960.38715,5788,1,Grunaer Weg (Erkundung ILKA),14.6,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,38715,67,414381.929,5653810.595
+L960.35218,20046,1,"HyD 27/77, Kleinzschachwitzer Ufer",12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35218,67,419350.072,5652133.987
+L960.35221,9834,1,WW Tolkewitz  Heber I-II P. 11,11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,35221,67,417842.694,5654102.208
+L960.35222,9836,1,"Pegel Tolkewitz, HyD 18/72",12.6,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35222,67,416931.068,5655157.802
+L960.35227,638,3,"Stauffenbergallee (DD-Meßstelle), P. Alb 3/94",11.8,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35227,67,413594.955,5658637.253
+L960.35737,5647,1,"Tankstelle Pirnaer Landstr. 224, Flst. 57, 5418-Großzschachw., GWM3",14.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35737,67,418676.55,5650902.227
+L960.35244,20036,3,"Weiß SchandauerStr.27, B6 (alt:MFP4), (Purotex)",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35244,67,415651.697,5655328.551
+L960.35251,527,1,P. WW Hosterwitz 10/78,12.1,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35251,67,419235.93,5653055.204
+L960.35256,587,1,"Bautzner Straße,  Verkehrsinsel am Waldschlößchen",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,20.09.2013,X,35256,67,414357.638,5658005.669
+L960.35259,605,1,"Grünanlage Pirnaer Landstr. gegenüber Paracelsusstr., 2mal Unterflur Fußweg",13.6,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,35259,67,416521.216,5653045.051
+L960.35260,615,1,"Tauernstraße, am Südende  vor dem 3. Garagentrakt",14.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,35260,67,417823.138,5652698.754
+L960.35294,598,2,P. HyD 24/85 nördlich Sportplatzbrunnen,10.3,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35294,67,408557.493,5661732.209
+L960.34852,6115,1,"PSW Niederwartha, P. 1652",12.9,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34852,67,403261.626,5661500.326
+L960.34853,6116,1,"PSW Niederwartha, P. 1542",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34853,67,403497.531,5661426.352
+L960.34855,6119,1,"PSW Niederwartha, P. 1242",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34855,67,403541.508,5661030.515
+L960.34856,6121,1,"PSW Niederwartha, P. 0842",14.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34856,67,403451.54000000004,5660710.649
+L960.35896,5476,3,Fußweg Gambriniusstr./Ecke Cottaer Str.; B8,14.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35896,67,409587.018,5656300.411
+L960.35897,5477,1,Waltherstr. 36; Deutsche Bahn AG; B11,11.3,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35897,67,408815.338,5656810.221
+L960.35901,5478,2,Waltherstr. 36; Deutsche Bahn AG; B13,14.0,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35901,67,409399.10000000003,5656633.28
+L960.35747,5657,1,"Tankstelle Reicker Str. 91, Flst. 86b/Reick , GWM1 (übernommen durch UA)",13.3,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,35747,67,414976.013,5652205.417
+L960.35756,5611,1,"Pegel Königsbrücker Str., 50 m südl. Moritzburger Weg",12.4,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35756,67,413797.408,5661530.249
+L960.34598,3595,1,"am Marienbrunnen, Friedrich-List-Platz (STUFA-Meßstelle)",12.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,34598,67,411198.369,5654882.963
+L960.33263,11406,1,"östl. des FSR, Karswald, Rossendorf, Flst. 76, ",9.6,Wassertemperatur(T1) 1m unter WSP,°C,12,30.09.2013,X,33263,67,427341.55700000003,5657176.998
+L960.33311,11458,1,"Deponie, FSR, Rossendorf, Flst. 67/2, ",9.3,Wassertemperatur(T1) 1m unter WSP,°C,12,30.09.2013,X,33311,67,425985.425,5656521.142
+L960.35906,5480,1,Friedrichstr. 17; B16,11.6,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35906,67,410528.657,5657056.084
+L960.35921,5462,1,"Friedrichstr. 36, Städtischer Kindergarten; B31",14.0,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35921,67,410453.688,5657164.042
+L960.35944,5418,1,DD-Gittersee; P 3; nördl. Halde F an Cunnersdorfer Str. (BAB A17-P3/92),11.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,35944,67,409351.376,5651898.385
+L960.35150,20014,1,"Pegel 15, Waltherstraße, südl. Güterhalle",11.9,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35150,67,409446.084,5656894.174
+L960.35159,633,2,"Waldpark, am Vogesenweg gegenüber dem Wasserwerk",11.3,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,35159,67,415686.487,5656532.469
+L960.35170,20099,1,WW Tolkewitz  Heber I-II P. Tolk 3/93,12.9,Wassertemperatur(T1) 1m unter WSP,°C,1,23.09.2013,X,35170,67,417733.737,5654192.175
+L960.34755,7010,1,"Heide, Prießnitzgrundweg, R 6/94",10.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,34755,67,414191.746,5660962.979
+L960.34767,20034,1,"Seidelpark/Ermelstr., B2/90 (alt:MFP2)",12.9,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,34767,67,415801.068,5655662.913
+L960.34809,6531,1,"Eissportclub Dresden, Pieschener Allee 1b, Pegel 1/91 2""",12.9,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,34809,67,411001.473,5657531.881
+L960.34813,644,3,Zittauer Str. 29/31  Pegel  B1/93 ET23,11.8,Wassertemperatur(T1) 1m unter WSP,°C,12,20.09.2013,X,34813,67,413772.89,5658162.62
+L960.36224,903,1,Wiener Platz Dresden (B1/96) (Messsonde DREWAG Monitoring KV eingebaut),14.5,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36224,67,411050.534,5655346.942
+L960.36227,906,1,Wiener Platz Dresden (B7/95),12.4,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36227,67,411408.684,5655203.648
+L960.36228,907,1,Wiener Platz Dresden (B10/97),12.8,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36228,67,411539.34,5655076.001
+L960.36229,908,1,"Wiener Platz Dresden (B12/96), nördlich Hbf. Gehweg, 20 m westl. Kino (zerstört)",14.0,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36229,67,411058.988,5655163.639
+L960.35629,11839,1,Franklinstr.17 / Ecke Schnorrstr. (Vorgarten Neubau MFH),16.6,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,35629,67,411844.14,5654317.0600000005
+L960.32624,5509,4,"KGA Elbtal I, Dungerstr., BMNr 7.3/94",11.8,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,32624,67,408678.74,5660773.105
+L960.33177,11380,1,"Tiergartenstraße neben Zoo, Flst. 622/4, L 12/94",12.1,Wassertemperatur(T1) 1m unter WSP,°C,1,24.09.2013,X,33177,67,412462.166,5654715.416
+L960.36226,905,1,"Wiener Platz Dresden (B6/97), westl. Hotel Newa, Höhe Eingang Restaurant",17.2,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36226,67,411293.34,5655284.795
+L960.35657,7009,3,"Gartenanl. Nordhöhe, Weg F, BMNr 5.1/94",10.3,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35657,67,412934.737,5660667.618
+L960.38689,20103,3,WW Tolkewitz  Heber III P. Tolk 4/93,12.4,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,38689,67,418106.587,5653953.26
+L960.35009,20072,3,Pegel Glashütter Str. 54,13.0,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,35009,67,415565.39,5655149.842
+L960.35028,550,1,P. H-Kippe Hammerweg (Hy D/11/91),10.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35028,67,412304.983,5660958.495
+L960.35045,631,1,"ARAL Fischhausstr.,  Pegel  Alb 1/94",11.5,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35045,67,415072.143,5658314.335
+L960.35055,602,1,P. DpD 3/84 Baustoffdeponie; ident. mit 6458,11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35055,67,411688.223,5660610.639
+L960.35071,582,1,P. Dep. Radeburger Str. (HyD 2/91),13.3,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35071,67,411566.283,5660968.491
+L960.35072,583,1,"P2, Bautzner Straße 72, ehemalige Minol-Tankstelle",11.1,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35072,67,413383.728,5657675.562
+L960.35076,567,1,"P. HyD 16/85, Heidefriedhof",10.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35076,67,409155.244,5661878.146
+L960.35085,62,1,"Sternstraße, GW 5 (ELKO)",11.6,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35085,67,409099.397,5659343.6
+L960.39004,5949,1,"Wiener Straße 39, Minol-Tankstelle, GWM1 (der geplante Rückbau erfolgte wahrscheinlich versehentlich  für GWM 5433)",11.9,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,39004,67,412281.916,5654578.123
+L960.39023,5968,1,"Blasewitzer Straße 41-43, GWM3",13.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,39023,67,414551.037,5656519.274
+L960.36097,5239,1,WW HOSTERWITZ HY-D 2A/72,10.5,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36097,67,418857.486,5653576.593
+L960.35099,596,1,"Sportplatz Bärensteiner Str., Ausgangstor",12.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,35099,67,415812.876,5654166.373
+L960.35101,600,1,"Gabelung von Marienberger und Altenberger Straße (7a,b/94)",13.5,Wassertemperatur(T1) 1m unter WSP,°C,1,24.09.2013,X,35101,67,416528.571,5653642.605
+L960.35104,624,3,"Waldpark, in der Mitte des Westrandes",11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35104,67,415091.389,5656785.293
+L960.35107,603,3,"P. Nordfriedhof, Hy D 3/86",9.8,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35107,67,414301.187,5659482.078
+L960.35130,514,1,"Suedseite Seidnitzer Strasse, gegenüber der Berufsschule",12.6,Wassertemperatur(T1) 1m unter WSP,°C,1,23.09.2013,X,35130,67,412710.493,5655850.873
+L960.35132,559,2,"Westseite Stephaniestr., 20 m von Striesener Str. entfernt",13.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35132,67,413458.677,5655908.65
+L960.35133,570,3,"Ostseite der A.-Graff-Str., 20 m nördl. der Reinickstraße",13.0,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35133,67,414013.635,5655606.05
+L960.32973,11094,1,"GW-Meßstellen z.Gefährdungsabschätzung Deponie Langebrücker Str.,DD-Klotzsche, Lausa, Flst. 202 c, ",11.1,Wassertemperatur(T1) 1m unter WSP,°C,12,26.09.2013,X,32973,67,416588.295,5664899.811
+L960.35136,576,2,am Körnerweg bei km 53 der Elbe,12.0,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35136,67,413881.773,5657792.613
+L960.35138,585,3,"am Körnerweg bei km 51,5 der Elbe",12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,20.09.2013,X,35138,67,415481.71,5657598.997
+L960.33398,11076,1,Hertha-Lindner-Str. GWM 17/94,15.8,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,33398,67,410944.914,5656428.604
+L960.35668,11191,2,"Freiberger Straße, Schwimmhalle, 4. Stütze von links",15.3,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35668,67,410608.79000000004,5656162.16
+L960.35680,11822,1,"Wöhrl, vor UFA- Palast, P1",15.5,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,35680,67,411398.31,5655552.68
+L960.35693,5727,1,Deponie Langebrücker Str. G1,9.1,Wassertemperatur(T1) 1m unter WSP,°C,12,26.09.2013,X,35693,67,416246.431,5664409.015
+L960.35833,5578,1,"Gymnasium Reick (Hülßestr.), Flst.119/1, L 8/94",13.6,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,35833,67,415204.53,5651901.819
+L960.32881,733,1,"Kling Consult, Oskar-Röder Str. 3 (StUFA-Mst.; Ersatz f. Mst. 420)",11.6,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,32881,67,415436.653,5652783.755
+L960.35199,515,1,"P. Stadthalle, Prießnitzgrund",11.3,Wassertemperatur(T1) 1m unter WSP,°C,1,19.09.2013,X,35199,67,413382.547,5659228.196
+L960.35205,505,1,"P. WW Tännicht neben Br.8, Pegel 18",10.1,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35205,67,422843.655,5650304.699
+L960.35851,5534,1,"Prießnitztal,  Alb 4/94",10.5,Wassertemperatur(T1) 1m unter WSP,°C,1,19.09.2013,X,35851,67,413263.607,5658936.35
+L960.35854,5535,1,DD-Gittersee; P 18; Sportplatz Reifenwerk (GW-Monitoring IAA Coschütz/Gittersee P18/92),10.0,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,35854,67,409012.214,5651999.246
+L960.35857,5539,1,DD-Gittersee; P 17; SE-Ecke Reifenwerksgelände (BAB A17-P17/92),9.8,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,35857,67,408606.077,5651594.417
+L960.35863,5481,2,"Hohenthalplatz 1, Städtischer Kindergarten; B19",13.8,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35863,67,409854.963,5657089.088
+L960.35874,5489,1,"Dresden-Laubegast, Pegel 1, UVU-Leuben, grüner Kasten - kein Schlüssel",13.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,24.09.2013,X,35874,67,417258.907,5651987.072
+L960.35877,5490,1,"Dresden-Laubegast, Pegel 2, UVU-Leuben",17.6,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,35877,67,417415.95,5653307.84
+L960.35890,5474,2,"Parkanlage Altlöbtau, Ecke Lübecker Str.; B6",12.3,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,35890,67,408928.28,5655826.613
+L960.36100,5242,1,WW HOSTERWITZ HY-D 5/72,11.6,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36100,67,419243.449,5653481.698
+L960.36107,5249,1,WW HOSTERWITZ HY-D 11/72,10.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36107,67,420467.629,5652254.126
+L960.36108,5250,1,WW HOSTERWITZ HY-D 13/72,11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36108,67,419936.546,5652143.074
+L960.38958,5903,1,"Zellscher Weg, Neubau SLUB, P6",14.4,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,38958,67,411397.266,5653640.46
+L960.32630,5494,3,"Johnsdorfer Str./Pflegeheim Bierweg, Flst. 82/1, BMNl 2/94",14.8,Wassertemperatur(T1) 1m unter WSP,°C,1,25.09.2013,X,32630,67,418673.004,5650490.797
+L960.32633,5495,3,"Sportplatz Narzissenweg; Flst. 322, BMNl 3/94",10.6,Wassertemperatur(T1) 1m unter WSP,°C,12,26.09.2013,X,32633,67,417789.159,5649586.837
+L960.32634,5496,1,"Dorfstraße Niedersedlitz, Flst. 534/1, L 4/94",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,32634,67,417236.293,5650284.661
+L960.32641,5497,3,"DD-.Leuben, Flst. 164/1, KIGA B.-Haupt-Str., BMNl 5/94",13.1,Wassertemperatur(T1) 1m unter WSP,°C,1,25.09.2013,X,32641,67,418124.339,5651570.8100000005
+L960.32645,5498,4,"Dobritz,Flst.99/3,Grünfl.vor Schule Zamenhofstr. BMNl 6c/94",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,32645,67,416987.666,5651628.097
+L960.32669,773,3,"Charlottenstr.,  Alb 2a/94 (i.V.m. 637)  ",10.5,Wassertemperatur(T1) 1m unter WSP,°C,1,20.09.2013,X,32669,67,414324.167,5658548.446
+L960.36104,5246,1,WW HOSTERWITZ HY-D 8/72,11.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36104,67,420482.514,5651570.807
+L960.38979,5924,1,"Dohnaer Straße 103, ARAL- Tankstelle,GWM1",15.9,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,38979,67,414078.168,5652090.055
+L960.38981,5926,1,"Dohnaer Straße 103, ARAL- Tankstelle,GWM3",16.2,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,38981,67,414007.196,5652104.05
+L960.36308,987,1,"Augustuspark, P1/96, Wachwitz",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,36308,67,417246.941,5655809.527
+L960.36237,916,1,Wiener Platz Dresden (B54/97),12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,36237,67,410773.444,5655656.219
+L960.36240,919,1,Wiener Platz Dresden (B77/97),12.3,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36240,67,411688.107,5654902.153
+L960.36241,920,1,Wiener Platz Dresden (B81/97),12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,36241,67,410531.486,5655867.297
+L960.38773,898,1,"Bienertstraße 1, Schadstoffuntersuchung, B2/GWM2",13.1,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,38773,67,409163.89,5654313.856
+L960.38706,5779,1,"Tankstelle, Leipziger Straße 41, GWM4/98",14.1,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,38706,67,410897.517,5658511.489
+L960.38681,20096,2,WW Tolkewitz  Heber I-II P. Tolk 1/93 (1-93-UP),14.4,Wassertemperatur(T1) 1m unter WSP,°C,1,23.09.2013,X,38681,67,417334.903,5654630.008
+L960.38715,5788,1,Grunaer Weg (Erkundung ILKA),14.6,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,38715,67,414381.929,5653810.595
+L960.35218,20046,1,"HyD 27/77, Kleinzschachwitzer Ufer",12.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35218,67,419350.072,5652133.987
+L960.35221,9834,1,WW Tolkewitz  Heber I-II P. 11,11.0,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,35221,67,417842.694,5654102.208
+L960.35222,9836,1,"Pegel Tolkewitz, HyD 18/72",12.6,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35222,67,416931.068,5655157.802
+L960.35227,638,3,"Stauffenbergallee (DD-Meßstelle), P. Alb 3/94",11.8,Wassertemperatur(T1) 1m unter WSP,°C,12,19.09.2013,X,35227,67,413594.955,5658637.253
+L960.35737,5647,1,"Tankstelle Pirnaer Landstr. 224, Flst. 57, 5418-Großzschachw., GWM3",14.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35737,67,418676.55,5650902.227
+L960.35244,20036,3,"Weiß SchandauerStr.27, B6 (alt:MFP4), (Purotex)",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35244,67,415651.697,5655328.551
+L960.35251,527,1,P. WW Hosterwitz 10/78,12.1,Wassertemperatur(T1) 1m unter WSP,°C,12,25.09.2013,X,35251,67,419235.93,5653055.204
+L960.35256,587,1,"Bautzner Straße,  Verkehrsinsel am Waldschlößchen",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,20.09.2013,X,35256,67,414357.638,5658005.669
+L960.35259,605,1,"Grünanlage Pirnaer Landstr. gegenüber Paracelsusstr., 2mal Unterflur Fußweg",13.6,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,35259,67,416521.216,5653045.051
+L960.35260,615,1,"Tauernstraße, am Südende  vor dem 3. Garagentrakt",14.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,24.09.2013,X,35260,67,417823.138,5652698.754
+L960.35294,598,2,P. HyD 24/85 nördlich Sportplatzbrunnen,10.3,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35294,67,408557.493,5661732.209
+L960.34852,6115,1,"PSW Niederwartha, P. 1652",12.9,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34852,67,403261.626,5661500.326
+L960.34853,6116,1,"PSW Niederwartha, P. 1542",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34853,67,403497.531,5661426.352
+L960.34855,6119,1,"PSW Niederwartha, P. 1242",12.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34855,67,403541.508,5661030.515
+L960.34856,6121,1,"PSW Niederwartha, P. 0842",14.5,Wassertemperatur(T1) 1m unter WSP,°C,12,16.09.2013,X,34856,67,403451.54000000004,5660710.649
+L960.35896,5476,3,Fußweg Gambriniusstr./Ecke Cottaer Str.; B8,14.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35896,67,409587.018,5656300.411
+L960.35897,5477,1,Waltherstr. 36; Deutsche Bahn AG; B11,11.3,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35897,67,408815.338,5656810.221
+L960.35901,5478,2,Waltherstr. 36; Deutsche Bahn AG; B13,14.0,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35901,67,409399.10000000003,5656633.28
+L960.35747,5657,1,"Tankstelle Reicker Str. 91, Flst. 86b/Reick , GWM1 (übernommen durch UA)",13.3,Wassertemperatur(T1) 1m unter WSP,°C,12,27.09.2013,X,35747,67,414976.013,5652205.417
+L960.35756,5611,1,"Pegel Königsbrücker Str., 50 m südl. Moritzburger Weg",12.4,Wassertemperatur(T1) 1m unter WSP,°C,12,18.09.2013,X,35756,67,413797.408,5661530.249
+L960.34598,3595,1,"am Marienbrunnen, Friedrich-List-Platz (STUFA-Meßstelle)",12.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,34598,67,411198.369,5654882.963
+L960.33263,11406,1,"östl. des FSR, Karswald, Rossendorf, Flst. 76, ",9.6,Wassertemperatur(T1) 1m unter WSP,°C,12,30.09.2013,X,33263,67,427341.55700000003,5657176.998
+L960.33311,11458,1,"Deponie, FSR, Rossendorf, Flst. 67/2, ",9.3,Wassertemperatur(T1) 1m unter WSP,°C,12,30.09.2013,X,33311,67,425985.425,5656521.142
+L960.35906,5480,1,Friedrichstr. 17; B16,11.6,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35906,67,410528.657,5657056.084
+L960.35921,5462,1,"Friedrichstr. 36, Städtischer Kindergarten; B31",14.0,Wassertemperatur(T1) 1m unter WSP,°C,1,17.09.2013,X,35921,67,410453.688,5657164.042
+L960.35944,5418,1,DD-Gittersee; P 3; nördl. Halde F an Cunnersdorfer Str. (BAB A17-P3/92),11.200000000000001,Wassertemperatur(T1) 1m unter WSP,°C,12,01.10.2013,X,35944,67,409351.376,5651898.385
+L960.35150,20014,1,"Pegel 15, Waltherstraße, südl. Güterhalle",11.9,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,35150,67,409446.084,5656894.174
+L960.35159,633,2,"Waldpark, am Vogesenweg gegenüber dem Wasserwerk",11.3,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,35159,67,415686.487,5656532.469
+L960.35170,20099,1,WW Tolkewitz  Heber I-II P. Tolk 3/93,12.9,Wassertemperatur(T1) 1m unter WSP,°C,1,23.09.2013,X,35170,67,417733.737,5654192.175
+L960.34755,7010,1,"Heide, Prießnitzgrundweg, R 6/94",10.700000000000001,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,34755,67,414191.746,5660962.979
+L960.34767,20034,1,"Seidelpark/Ermelstr., B2/90 (alt:MFP2)",12.9,Wassertemperatur(T1) 1m unter WSP,°C,1,18.09.2013,X,34767,67,415801.068,5655662.913
+L960.34809,6531,1,"Eissportclub Dresden, Pieschener Allee 1b, Pegel 1/91 2""",12.9,Wassertemperatur(T1) 1m unter WSP,°C,12,17.09.2013,X,34809,67,411001.473,5657531.881
+L960.34813,644,3,Zittauer Str. 29/31  Pegel  B1/93 ET23,11.8,Wassertemperatur(T1) 1m unter WSP,°C,12,20.09.2013,X,34813,67,413772.89,5658162.62
+L960.36224,903,1,Wiener Platz Dresden (B1/96) (Messsonde DREWAG Monitoring KV eingebaut),14.5,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36224,67,411050.534,5655346.942
+L960.36227,906,1,Wiener Platz Dresden (B7/95),12.4,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36227,67,411408.684,5655203.648
+L960.36228,907,1,Wiener Platz Dresden (B10/97),12.8,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36228,67,411539.34,5655076.001
+L960.36229,908,1,"Wiener Platz Dresden (B12/96), nördlich Hbf. Gehweg, 20 m westl. Kino (zerstört)",14.0,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,36229,67,411058.988,5655163.639
+L960.35629,11839,1,Franklinstr.17 / Ecke Schnorrstr. (Vorgarten Neubau MFH),16.6,Wassertemperatur(T1) 1m unter WSP,°C,12,23.09.2013,X,35629,67,411844.14,5654317.0600000005

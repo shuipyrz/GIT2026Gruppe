@@ -1,0 +1,501 @@
+﻿gml_id,objectid,kategorie,benennung,h_hauptziel,r_hauptziel,ds_modified
+L1670.2,2,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,"Zentrum, Gorbitz",
+L1670.9,9,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Moritzburg,
+L1670.17,17,SachsenNetz Rad,,Zentrum,Radebeul,
+L1670.23,23,SachsenNetz Rad,,,,
+L1670.21,21,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,,,2026-01-27 10:50:14.553000
+L1670.3,3,SachsenNetz Rad,SNR Il-01 Elberadweg links,Pirna,Zentrum,2026-01-27 10:53:14.008000
+L1670.5,5,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.13,13,SachsenNetz Rad,SNR I-8 SNR Il-20 Städteroute,Kamenz,Moritzburg,2026-01-27 13:53:56.344000
+L1670.7,7,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.22,22,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.8,8,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Hellerau,Zentrum,2026-01-27 13:06:19.023000
+L1670.10,10,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Radeberg,Moritzburg,2026-01-27 13:06:19.023000
+L1670.11,11,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Moritzburg,Radeberg,2026-01-27 13:06:19.023000
+L1670.26,26,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.023000
+L1670.25,25,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:16:38.302000
+L1670.15,15,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.12,12,SachsenNetz Rad,SNR I-8 SNR Il-20 Städteroute,Kamenz,Moritzburg,2026-01-27 13:57:56.847000
+L1670.37,37,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,Zentrum,
+L1670.38,38,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,"Zentrum, Gorbitz",
+L1670.41,41,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.42,42,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.46,46,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,,,2025-04-08 11:21:38.935000
+L1670.30,30,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.31,31,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.27,27,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.33,33,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.34,34,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.43,43,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.24,24,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.50,50,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.51,51,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.48,48,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.39,39,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.40,40,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.63,63,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Moritzburg,
+L1670.70,70,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.71,71,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.72,72,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.78,78,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.57,57,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-02-11 12:42:11.264000
+L1670.59,59,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.53,53,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.54,54,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.66,66,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.68,68,SachsenNetz Rad,SNR Il-01 Elberadweg links,Pirna,Zentrum,2026-01-27 10:53:14.008000
+L1670.52,52,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.64,64,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,"Klotzsche, Alaunplatz",Zentrum,2026-01-27 13:06:19.023000
+L1670.73,73,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:06:19.023000
+L1670.80,80,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.87,87,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.114,114,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Hellerau,Zentrum,2026-01-27 13:06:19.039000
+L1670.74,74,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.039000
+L1670.75,75,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:06:19.039000
+L1670.56,56,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.58,58,geplante Erweiterung/Ergänzung für SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-02-11 12:50:49.582000
+L1670.95,95,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,"Bühlau, Striesen","Langebrück, Radeberg",
+L1670.89,89,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Weißig,Striesen,2025-04-08 11:20:04.925000
+L1670.96,96,SachsenNetz Rad,,Pillnitz,Moritzburg,
+L1670.138,138,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Striesen,
+L1670.99,99,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,"Striesen, Zentrum","Olbrichtplatz, Radeberg",
+L1670.103,103,SachsenNetz Rad,,,,
+L1670.84,84,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.140,140,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pillnitz,Radeberg,2026-01-27 10:50:14.553000
+L1670.90,90,SachsenNetz Rad,SNR Il-01 Elberadweg links,"Pirna, Pillnitz",Zentrum,2026-01-27 10:53:14.008000
+L1670.93,93,SachsenNetz Rad,SNR Il-01 Elberadweg links,Pirna,Zentrum,2026-01-27 10:53:14.008000
+L1670.139,139,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.115,115,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.039000
+L1670.104,104,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.105,105,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.97,97,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,"Radeberg, Weixdorf",2026-01-27 13:38:59.682000
+L1670.106,106,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.94,94,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:15:06.395000
+L1670.82,82,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 13:45:09.453000
+L1670.113,113,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,Zentrum,
+L1670.111,111,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Weißig,Zentrum,2025-04-08 11:19:26.737000
+L1670.117,117,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Moritzburg,
+L1670.118,118,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,,,
+L1670.119,119,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Klotzsche,
+L1670.107,107,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.108,108,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.125,125,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.127,127,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.110,110,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.039000
+L1670.120,120,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.121,121,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.124,124,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.133,133,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.134,134,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Klotzsche,,
+L1670.135,135,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Bühlau,Langebrück,
+L1670.136,136,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.137,137,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Striesen,
+L1670.143,143,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.144,144,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.14,14,SachsenNetz Rad,,Zentrum,Radebeul,2023-07-18 15:12:50.897000
+L1670.131,131,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Zentrum,Radebeul,2026-01-27 10:50:14.553000
+L1670.65,65,geplante Erweiterung/Ergänzung für SachsenNetz Rad,SNR Il-01 Elberadweg links,,,2026-01-27 10:53:14.008000
+L1670.142,142,SachsenNetz Rad,SNR Il-01 Elberadweg links,Löbtau,Wilder Mann,2026-01-27 10:53:14.008000
+L1670.132,132,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.141,141,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.148,148,SachsenNetz Rad,,Radebeul,Zentrum,2025-04-01 08:05:03.199000
+L1670.2,2,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,"Zentrum, Gorbitz",
+L1670.9,9,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Moritzburg,
+L1670.17,17,SachsenNetz Rad,,Zentrum,Radebeul,
+L1670.23,23,SachsenNetz Rad,,,,
+L1670.21,21,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,,,2026-01-27 10:50:14.553000
+L1670.3,3,SachsenNetz Rad,SNR Il-01 Elberadweg links,Pirna,Zentrum,2026-01-27 10:53:14.008000
+L1670.5,5,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.13,13,SachsenNetz Rad,SNR I-8 SNR Il-20 Städteroute,Kamenz,Moritzburg,2026-01-27 13:53:56.344000
+L1670.7,7,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.22,22,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.8,8,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Hellerau,Zentrum,2026-01-27 13:06:19.023000
+L1670.10,10,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Radeberg,Moritzburg,2026-01-27 13:06:19.023000
+L1670.11,11,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Moritzburg,Radeberg,2026-01-27 13:06:19.023000
+L1670.26,26,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.023000
+L1670.25,25,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:16:38.302000
+L1670.15,15,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.12,12,SachsenNetz Rad,SNR I-8 SNR Il-20 Städteroute,Kamenz,Moritzburg,2026-01-27 13:57:56.847000
+L1670.37,37,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,Zentrum,
+L1670.38,38,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,"Zentrum, Gorbitz",
+L1670.41,41,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.42,42,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.46,46,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,,,2025-04-08 11:21:38.935000
+L1670.30,30,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.31,31,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.27,27,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.33,33,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.34,34,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.43,43,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.24,24,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.50,50,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.51,51,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.48,48,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.39,39,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.40,40,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.63,63,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Moritzburg,
+L1670.70,70,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.71,71,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.72,72,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.78,78,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.57,57,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-02-11 12:42:11.264000
+L1670.59,59,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.53,53,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.54,54,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.66,66,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.68,68,SachsenNetz Rad,SNR Il-01 Elberadweg links,Pirna,Zentrum,2026-01-27 10:53:14.008000
+L1670.52,52,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.64,64,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,"Klotzsche, Alaunplatz",Zentrum,2026-01-27 13:06:19.023000
+L1670.73,73,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:06:19.023000
+L1670.80,80,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.87,87,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.114,114,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Hellerau,Zentrum,2026-01-27 13:06:19.039000
+L1670.74,74,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.039000
+L1670.75,75,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:06:19.039000
+L1670.56,56,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.58,58,geplante Erweiterung/Ergänzung für SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-02-11 12:50:49.582000
+L1670.95,95,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,"Bühlau, Striesen","Langebrück, Radeberg",
+L1670.89,89,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Weißig,Striesen,2025-04-08 11:20:04.925000
+L1670.96,96,SachsenNetz Rad,,Pillnitz,Moritzburg,
+L1670.138,138,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Striesen,
+L1670.99,99,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,"Striesen, Zentrum","Olbrichtplatz, Radeberg",
+L1670.103,103,SachsenNetz Rad,,,,
+L1670.84,84,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.140,140,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pillnitz,Radeberg,2026-01-27 10:50:14.553000
+L1670.90,90,SachsenNetz Rad,SNR Il-01 Elberadweg links,"Pirna, Pillnitz",Zentrum,2026-01-27 10:53:14.008000
+L1670.93,93,SachsenNetz Rad,SNR Il-01 Elberadweg links,Pirna,Zentrum,2026-01-27 10:53:14.008000
+L1670.139,139,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.115,115,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.039000
+L1670.104,104,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.105,105,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.97,97,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,"Radeberg, Weixdorf",2026-01-27 13:38:59.682000
+L1670.106,106,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.94,94,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:15:06.395000
+L1670.82,82,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 13:45:09.453000
+L1670.113,113,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,Zentrum,
+L1670.111,111,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Weißig,Zentrum,2025-04-08 11:19:26.737000
+L1670.117,117,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Moritzburg,
+L1670.118,118,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,,,
+L1670.119,119,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Klotzsche,
+L1670.107,107,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.108,108,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.125,125,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.127,127,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.110,110,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.039000
+L1670.120,120,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.121,121,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.124,124,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.133,133,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.134,134,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Klotzsche,,
+L1670.135,135,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Bühlau,Langebrück,
+L1670.136,136,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.137,137,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Striesen,
+L1670.143,143,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.144,144,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.14,14,SachsenNetz Rad,,Zentrum,Radebeul,2023-07-18 15:12:50.897000
+L1670.131,131,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Zentrum,Radebeul,2026-01-27 10:50:14.553000
+L1670.65,65,geplante Erweiterung/Ergänzung für SachsenNetz Rad,SNR Il-01 Elberadweg links,,,2026-01-27 10:53:14.008000
+L1670.142,142,SachsenNetz Rad,SNR Il-01 Elberadweg links,Löbtau,Wilder Mann,2026-01-27 10:53:14.008000
+L1670.132,132,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.141,141,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.148,148,SachsenNetz Rad,,Radebeul,Zentrum,2025-04-01 08:05:03.199000
+L1670.2,2,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,"Zentrum, Gorbitz",
+L1670.9,9,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Moritzburg,
+L1670.17,17,SachsenNetz Rad,,Zentrum,Radebeul,
+L1670.23,23,SachsenNetz Rad,,,,
+L1670.21,21,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,,,2026-01-27 10:50:14.553000
+L1670.3,3,SachsenNetz Rad,SNR Il-01 Elberadweg links,Pirna,Zentrum,2026-01-27 10:53:14.008000
+L1670.5,5,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.13,13,SachsenNetz Rad,SNR I-8 SNR Il-20 Städteroute,Kamenz,Moritzburg,2026-01-27 13:53:56.344000
+L1670.7,7,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.22,22,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.8,8,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Hellerau,Zentrum,2026-01-27 13:06:19.023000
+L1670.10,10,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Radeberg,Moritzburg,2026-01-27 13:06:19.023000
+L1670.11,11,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Moritzburg,Radeberg,2026-01-27 13:06:19.023000
+L1670.26,26,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.023000
+L1670.25,25,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:16:38.302000
+L1670.15,15,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.12,12,SachsenNetz Rad,SNR I-8 SNR Il-20 Städteroute,Kamenz,Moritzburg,2026-01-27 13:57:56.847000
+L1670.37,37,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,Zentrum,
+L1670.38,38,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,"Zentrum, Gorbitz",
+L1670.41,41,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.42,42,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.46,46,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,,,2025-04-08 11:21:38.935000
+L1670.30,30,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.31,31,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.27,27,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.33,33,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.34,34,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.43,43,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.24,24,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.50,50,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.51,51,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.48,48,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.39,39,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.40,40,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.63,63,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Moritzburg,
+L1670.70,70,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.71,71,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.72,72,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.78,78,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.57,57,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-02-11 12:42:11.264000
+L1670.59,59,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.53,53,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.54,54,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.66,66,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.68,68,SachsenNetz Rad,SNR Il-01 Elberadweg links,Pirna,Zentrum,2026-01-27 10:53:14.008000
+L1670.52,52,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.64,64,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,"Klotzsche, Alaunplatz",Zentrum,2026-01-27 13:06:19.023000
+L1670.73,73,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:06:19.023000
+L1670.80,80,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.87,87,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.114,114,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Hellerau,Zentrum,2026-01-27 13:06:19.039000
+L1670.74,74,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.039000
+L1670.75,75,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:06:19.039000
+L1670.56,56,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.58,58,geplante Erweiterung/Ergänzung für SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-02-11 12:50:49.582000
+L1670.95,95,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,"Bühlau, Striesen","Langebrück, Radeberg",
+L1670.89,89,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Weißig,Striesen,2025-04-08 11:20:04.925000
+L1670.96,96,SachsenNetz Rad,,Pillnitz,Moritzburg,
+L1670.138,138,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Striesen,
+L1670.99,99,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,"Striesen, Zentrum","Olbrichtplatz, Radeberg",
+L1670.103,103,SachsenNetz Rad,,,,
+L1670.84,84,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.140,140,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pillnitz,Radeberg,2026-01-27 10:50:14.553000
+L1670.90,90,SachsenNetz Rad,SNR Il-01 Elberadweg links,"Pirna, Pillnitz",Zentrum,2026-01-27 10:53:14.008000
+L1670.93,93,SachsenNetz Rad,SNR Il-01 Elberadweg links,Pirna,Zentrum,2026-01-27 10:53:14.008000
+L1670.139,139,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.115,115,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.039000
+L1670.104,104,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.105,105,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.97,97,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,"Radeberg, Weixdorf",2026-01-27 13:38:59.682000
+L1670.106,106,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.94,94,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:15:06.395000
+L1670.82,82,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 13:45:09.453000
+L1670.113,113,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,Zentrum,
+L1670.111,111,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Weißig,Zentrum,2025-04-08 11:19:26.737000
+L1670.117,117,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Moritzburg,
+L1670.118,118,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,,,
+L1670.119,119,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Klotzsche,
+L1670.107,107,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.108,108,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.125,125,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.127,127,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.110,110,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.039000
+L1670.120,120,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.121,121,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.124,124,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.133,133,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.134,134,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Klotzsche,,
+L1670.135,135,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Bühlau,Langebrück,
+L1670.136,136,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.137,137,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Striesen,
+L1670.143,143,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.144,144,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.14,14,SachsenNetz Rad,,Zentrum,Radebeul,2023-07-18 15:12:50.897000
+L1670.131,131,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Zentrum,Radebeul,2026-01-27 10:50:14.553000
+L1670.65,65,geplante Erweiterung/Ergänzung für SachsenNetz Rad,SNR Il-01 Elberadweg links,,,2026-01-27 10:53:14.008000
+L1670.142,142,SachsenNetz Rad,SNR Il-01 Elberadweg links,Löbtau,Wilder Mann,2026-01-27 10:53:14.008000
+L1670.132,132,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.141,141,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.148,148,SachsenNetz Rad,,Radebeul,Zentrum,2025-04-01 08:05:03.199000
+L1670.2,2,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,"Zentrum, Gorbitz",
+L1670.9,9,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Moritzburg,
+L1670.17,17,SachsenNetz Rad,,Zentrum,Radebeul,
+L1670.23,23,SachsenNetz Rad,,,,
+L1670.21,21,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,,,2026-01-27 10:50:14.553000
+L1670.3,3,SachsenNetz Rad,SNR Il-01 Elberadweg links,Pirna,Zentrum,2026-01-27 10:53:14.008000
+L1670.5,5,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.13,13,SachsenNetz Rad,SNR I-8 SNR Il-20 Städteroute,Kamenz,Moritzburg,2026-01-27 13:53:56.344000
+L1670.7,7,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.22,22,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.8,8,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Hellerau,Zentrum,2026-01-27 13:06:19.023000
+L1670.10,10,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Radeberg,Moritzburg,2026-01-27 13:06:19.023000
+L1670.11,11,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Moritzburg,Radeberg,2026-01-27 13:06:19.023000
+L1670.26,26,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.023000
+L1670.25,25,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:16:38.302000
+L1670.15,15,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.12,12,SachsenNetz Rad,SNR I-8 SNR Il-20 Städteroute,Kamenz,Moritzburg,2026-01-27 13:57:56.847000
+L1670.37,37,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,Zentrum,
+L1670.38,38,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,"Zentrum, Gorbitz",
+L1670.41,41,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.42,42,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.46,46,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,,,2025-04-08 11:21:38.935000
+L1670.30,30,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.31,31,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.27,27,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.33,33,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.34,34,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.43,43,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.24,24,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.50,50,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.51,51,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.48,48,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.39,39,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.40,40,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.63,63,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Moritzburg,
+L1670.70,70,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.71,71,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.72,72,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.78,78,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.57,57,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-02-11 12:42:11.264000
+L1670.59,59,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.53,53,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.54,54,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.66,66,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.68,68,SachsenNetz Rad,SNR Il-01 Elberadweg links,Pirna,Zentrum,2026-01-27 10:53:14.008000
+L1670.52,52,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.64,64,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,"Klotzsche, Alaunplatz",Zentrum,2026-01-27 13:06:19.023000
+L1670.73,73,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:06:19.023000
+L1670.80,80,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.87,87,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.114,114,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Hellerau,Zentrum,2026-01-27 13:06:19.039000
+L1670.74,74,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.039000
+L1670.75,75,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:06:19.039000
+L1670.56,56,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.58,58,geplante Erweiterung/Ergänzung für SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-02-11 12:50:49.582000
+L1670.95,95,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,"Bühlau, Striesen","Langebrück, Radeberg",
+L1670.89,89,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Weißig,Striesen,2025-04-08 11:20:04.925000
+L1670.96,96,SachsenNetz Rad,,Pillnitz,Moritzburg,
+L1670.138,138,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Striesen,
+L1670.99,99,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,"Striesen, Zentrum","Olbrichtplatz, Radeberg",
+L1670.103,103,SachsenNetz Rad,,,,
+L1670.84,84,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.140,140,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pillnitz,Radeberg,2026-01-27 10:50:14.553000
+L1670.90,90,SachsenNetz Rad,SNR Il-01 Elberadweg links,"Pirna, Pillnitz",Zentrum,2026-01-27 10:53:14.008000
+L1670.93,93,SachsenNetz Rad,SNR Il-01 Elberadweg links,Pirna,Zentrum,2026-01-27 10:53:14.008000
+L1670.139,139,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.115,115,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.039000
+L1670.104,104,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.105,105,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.97,97,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,"Radeberg, Weixdorf",2026-01-27 13:38:59.682000
+L1670.106,106,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.94,94,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:15:06.395000
+L1670.82,82,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 13:45:09.453000
+L1670.113,113,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,Zentrum,
+L1670.111,111,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Weißig,Zentrum,2025-04-08 11:19:26.737000
+L1670.117,117,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Moritzburg,
+L1670.118,118,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,,,
+L1670.119,119,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Klotzsche,
+L1670.107,107,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.108,108,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.125,125,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.127,127,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.110,110,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.039000
+L1670.120,120,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.121,121,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.124,124,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.133,133,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.134,134,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Klotzsche,,
+L1670.135,135,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Bühlau,Langebrück,
+L1670.136,136,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.137,137,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Striesen,
+L1670.143,143,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.144,144,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.14,14,SachsenNetz Rad,,Zentrum,Radebeul,2023-07-18 15:12:50.897000
+L1670.131,131,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Zentrum,Radebeul,2026-01-27 10:50:14.553000
+L1670.65,65,geplante Erweiterung/Ergänzung für SachsenNetz Rad,SNR Il-01 Elberadweg links,,,2026-01-27 10:53:14.008000
+L1670.142,142,SachsenNetz Rad,SNR Il-01 Elberadweg links,Löbtau,Wilder Mann,2026-01-27 10:53:14.008000
+L1670.132,132,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.141,141,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.148,148,SachsenNetz Rad,,Radebeul,Zentrum,2025-04-01 08:05:03.199000
+L1670.2,2,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,"Zentrum, Gorbitz",
+L1670.9,9,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Moritzburg,
+L1670.17,17,SachsenNetz Rad,,Zentrum,Radebeul,
+L1670.23,23,SachsenNetz Rad,,,,
+L1670.21,21,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,,,2026-01-27 10:50:14.553000
+L1670.3,3,SachsenNetz Rad,SNR Il-01 Elberadweg links,Pirna,Zentrum,2026-01-27 10:53:14.008000
+L1670.5,5,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.13,13,SachsenNetz Rad,SNR I-8 SNR Il-20 Städteroute,Kamenz,Moritzburg,2026-01-27 13:53:56.344000
+L1670.7,7,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.22,22,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.8,8,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Hellerau,Zentrum,2026-01-27 13:06:19.023000
+L1670.10,10,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Radeberg,Moritzburg,2026-01-27 13:06:19.023000
+L1670.11,11,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Moritzburg,Radeberg,2026-01-27 13:06:19.023000
+L1670.26,26,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.023000
+L1670.25,25,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:16:38.302000
+L1670.15,15,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.12,12,SachsenNetz Rad,SNR I-8 SNR Il-20 Städteroute,Kamenz,Moritzburg,2026-01-27 13:57:56.847000
+L1670.37,37,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,Zentrum,
+L1670.38,38,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,"Zentrum, Gorbitz",
+L1670.41,41,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.42,42,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.46,46,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,,,2025-04-08 11:21:38.935000
+L1670.30,30,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.31,31,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.27,27,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.33,33,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.34,34,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.43,43,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.24,24,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.50,50,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.51,51,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.48,48,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.39,39,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.40,40,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.63,63,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Moritzburg,
+L1670.70,70,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.71,71,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.72,72,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Gorbitz,
+L1670.78,78,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.57,57,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-02-11 12:42:11.264000
+L1670.59,59,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.53,53,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.54,54,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.66,66,SachsenNetz Rad,SNR Il-01 Elberadweg links,Zentrum,Meißen,2026-01-27 10:53:14.008000
+L1670.68,68,SachsenNetz Rad,SNR Il-01 Elberadweg links,Pirna,Zentrum,2026-01-27 10:53:14.008000
+L1670.52,52,SachsenNetz Rad,SNR Il-31 Dresden<>Bastei,Dürrröhrsdorf,Pillnitz,2026-01-27 12:55:29.529000
+L1670.64,64,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,"Klotzsche, Alaunplatz",Zentrum,2026-01-27 13:06:19.023000
+L1670.73,73,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:06:19.023000
+L1670.80,80,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.87,87,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.114,114,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Hellerau,Zentrum,2026-01-27 13:06:19.039000
+L1670.74,74,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.039000
+L1670.75,75,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:06:19.039000
+L1670.56,56,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.58,58,geplante Erweiterung/Ergänzung für SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-02-11 12:50:49.582000
+L1670.95,95,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,"Bühlau, Striesen","Langebrück, Radeberg",
+L1670.89,89,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Weißig,Striesen,2025-04-08 11:20:04.925000
+L1670.96,96,SachsenNetz Rad,,Pillnitz,Moritzburg,
+L1670.138,138,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Striesen,
+L1670.99,99,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,"Striesen, Zentrum","Olbrichtplatz, Radeberg",
+L1670.103,103,SachsenNetz Rad,,,,
+L1670.84,84,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pirna,Zentrum,2026-01-27 10:50:14.553000
+L1670.140,140,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Pillnitz,Radeberg,2026-01-27 10:50:14.553000
+L1670.90,90,SachsenNetz Rad,SNR Il-01 Elberadweg links,"Pirna, Pillnitz",Zentrum,2026-01-27 10:53:14.008000
+L1670.93,93,SachsenNetz Rad,SNR Il-01 Elberadweg links,Pirna,Zentrum,2026-01-27 10:53:14.008000
+L1670.139,139,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.115,115,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.039000
+L1670.104,104,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.105,105,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.97,97,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,"Radeberg, Weixdorf",2026-01-27 13:38:59.682000
+L1670.106,106,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.94,94,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Klotzsche,Zentrum,2026-01-27 13:15:06.395000
+L1670.82,82,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 13:45:09.453000
+L1670.113,113,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Wilsdruff,Zentrum,
+L1670.111,111,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Weißig,Zentrum,2025-04-08 11:19:26.737000
+L1670.117,117,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Zentrum,Moritzburg,
+L1670.118,118,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,,,
+L1670.119,119,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Klotzsche,
+L1670.107,107,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.108,108,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.125,125,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.127,127,SachsenNetz Rad,SNR Il-08 An der Silberstraße,Freital,Dresden-Zentrum,2026-01-27 12:48:26.276000
+L1670.110,110,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,,,2026-01-27 13:06:19.039000
+L1670.120,120,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.121,121,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.124,124,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.133,133,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.134,134,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Klotzsche,,
+L1670.135,135,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Bühlau,Langebrück,
+L1670.136,136,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.137,137,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Striesen,
+L1670.143,143,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.144,144,geplante Erweiterung/Ergänzung für SachsenNetz Rad,,Radeberg,Zentrum,
+L1670.14,14,SachsenNetz Rad,,Zentrum,Radebeul,2023-07-18 15:12:50.897000
+L1670.131,131,SachsenNetz Rad,SNR Ir-01 Elberadweg rechts,Zentrum,Radebeul,2026-01-27 10:50:14.553000
+L1670.65,65,geplante Erweiterung/Ergänzung für SachsenNetz Rad,SNR Il-01 Elberadweg links,,,2026-01-27 10:53:14.008000
+L1670.142,142,SachsenNetz Rad,SNR Il-01 Elberadweg links,Löbtau,Wilder Mann,2026-01-27 10:53:14.008000
+L1670.132,132,SachsenNetz Rad,SNR Il-66 Dresden<>Berlin,Zentrum,Radeburg,2026-01-27 13:06:19.039000
+L1670.141,141,SachsenNetz Rad,SNR Il-15 Pillnitz-Städteroute,Pillnitz,Radeberg,2026-01-27 13:38:59.682000
+L1670.148,148,SachsenNetz Rad,,Radebeul,Zentrum,2025-04-01 08:05:03.199000

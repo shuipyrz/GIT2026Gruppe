@@ -1,0 +1,121 @@
+﻿dataset_id,field_name,node_id,stratum,selection_reason,current_status,current_method,current_l1_code,current_l2_code,has_example_values
+26415857-86dd-49ae-af24-0ff9cbc062a2,status,12,REVIEW,priority class,REVIEW,LLM,L05,L05.01,true
+0ae9f6c0-703e-4358-946a-57be16bd07d5,zugang_cs,12,REVIEW,priority class,REVIEW,LLM,L04,L04.04,true
+ef00da43-70ee-479b-9343-7b44bf1df50b,quelle,3,REVIEW,priority class,REVIEW,LLM,L16,L16.01,true
+3e189603-822a-41b4-9161-88a2ce25dfd1,DTV_LK2022,3,REVIEW,priority class,REVIEW,LLM,L05,L05.03,true
+f252a4cd-1f4c-482e-be23-215d972aba2b,zugang_cs,12,REVIEW,priority class,REVIEW,LLM,L04,L04.04,true
+0a03f86d-da2a-4ba6-bfcd-7fb1066483c5,Metadaten_URL,27,REVIEW,priority class,REVIEW,LLM,L16,L16.01,true
+474:6408,Editor,27,REVIEW,priority class,REVIEW,LLM,L16,L16.01,true
+c2709926-777a-4ba9-935e-87940e58cb92,TEMPLATE,9,REVIEW,priority class,REVIEW,LLM,L16,L16.01,true
+231423da-90eb-496a-9920-a41bb8a95a12,weiblich,9,REVIEW,priority class,REVIEW,LLM,L06,L06.04,true
+e747277c-f61d-4549-b7df-991df5c740f4,zugang_cs,12,REVIEW,priority class,REVIEW,LLM,L04,L04.04,true
+dbab359a-d656-4a4d-8471-debf9872061a,zugang_cs,24,REVIEW,priority class,REVIEW,LLM,L05,L05.04,true
+aee2721a-52e5-471b-ad0f-a3399bb45962,winkel,3,REVIEW,priority class,REVIEW,LLM,L12,L12.04,true
+912cff6a-30ad-441f-a0d0-4f71ec0f6b85,grundlage,23,REVIEW,priority class,REVIEW,LLM,L16,L16.01,true
+cee75d75-4b4e-4bea-9d24-8b5993b54479,fme_tstamp,20,REVIEW,priority class,REVIEW,LLM,L16,L16.01,true
+6b4898b6-fddb-422c-b4b5-5a6ac50285ff,metadaten,12,REVIEW,priority class,REVIEW,LLM,L16,L16.01,true
+875ff936-075a-46f6-84ab-a5b7454717e4,status,6,REVIEW,priority class,REVIEW,LLM,L16,L16.03,true
+df4be99c-11e4-4a57-b2c5-9e72176bba2d,dachflaeche_ausrichtung,13,REVIEW,priority class,REVIEW,LLM,L04,L04.02,true
+d8a0011d-c3cd-4814-a661-a850ba66ee4a,straba,14,REVIEW,priority class,REVIEW,LLM,L05,L05.02,true
+26415857-86dd-49ae-af24-0ff9cbc062a2,straba,14,REVIEW,priority class,REVIEW,LLM,L05,L05.02,true
+9249685b-3d85-4ba5-9db9-14a8d0a49c42,vvo_url,39,REVIEW,priority class,REVIEW,LLM,L05,L05.02,true
+dbab359a-d656-4a4d-8471-debf9872061a,zugang_de,18,REVIEW,priority class,REVIEW,LLM,L05,L05.04,true
+6b4898b6-fddb-422c-b4b5-5a6ac50285ff,kalib_syst,4,REVIEW,priority class,REVIEW,LLM,L16,L16.01,true
+d3c737e5-27bc-4e18-ac71-449335e51069,grundlage,5,REVIEW,priority class,REVIEW,LLM,L16,L16.01,true
+5ffa0fe0-99e6-49b8-bc12-acf78b35043c,straba,12,REVIEW,priority class,REVIEW,LLM,L05,L05.02,true
+c2709926-777a-4ba9-935e-87940e58cb92,METADATA,6,REVIEW,priority class,REVIEW,LLM,L16,L16.01,true
+912cff6a-30ad-441f-a0d0-4f71ec0f6b85,quelle,22,REVIEW,priority class,REVIEW,LLM,L16,L16.01,true
+8e6dc4b9-528a-437e-a0dd-204fa38ae55c,GEW_NUTZ,26,REVIEW,priority class,REVIEW,LLM,L03,L03.02,true
+6fa5c770-a671-4868-bdf9-770d4d8c21e0,kat_sstrgs,11,REVIEW,priority class,REVIEW,LLM,L05,L05.01,true
+48d7b7e1-c0f9-4659-84d7-79513793a2c0,Metadaten_URL,27,REVIEW,priority class,REVIEW,LLM,L16,L16.01,true
+129c2584-61e1-4f24-868e-f5eedc81248c,winkel,5,REVIEW,priority class,REVIEW,LLM,L12,L12.04,true
+df4be99c-11e4-4a57-b2c5-9e72176bba2d,leistung_maximal,9,REVIEW,priority class,REVIEW,LLM,L12,L12.05,true
+b7120008-0264-44cf-81b1-1b414d8a9f63,Vorhanden,16,REVIEW,priority class,REVIEW,LLM,L16,L16.03,true
+dbab359a-d656-4a4d-8471-debf9872061a,zugang_en,21,REVIEW,priority class,REVIEW,LLM,L05,L05.04,true
+dacd2e21-64a5-441c-af7b-d04d19f1625d,winkel,3,REVIEW,priority class,REVIEW,LLM,L12,L12.04,true
+dbab359a-d656-4a4d-8471-debf9872061a,hoerschleife_cs,26,REVIEW,other review,REVIEW,LLM,L08,L08.04,true
+9cd24fef-88e3-44db-89c9-a2c5f1692f78,massn_grp_symbol,7,REVIEW,other review,REVIEW,LLM,L02,L02.06,true
+2744c523-eb59-4047-9dca-75bf316b3b0a,jalter,5,REVIEW,other review,REVIEW,LLM,L13,L13.03,true
+26415857-86dd-49ae-af24-0ff9cbc062a2,schluessel,2,REVIEW,other review,REVIEW,LLM,L02,L02.06,true
+8e6dc4b9-528a-437e-a0dd-204fa38ae55c,LAND_R,17,REVIEW,other review,REVIEW,LLM,L02,L02.06,true
+cfb221a2-da7a-48a4-a264-46c279532410,admUnit,8,REVIEW,other review,REVIEW,LLM,L09,L09.01,false
+c829eed8-7cdc-4322-8a80-136b8726e144,fontname,8,UNLABELED,missing examples,UNLABELED,LLM,,,false
+232e24a8-cb02-48b1-8c83-0700534dd910,lage,5,UNLABELED,missing examples,UNLABELED,LLM,,,false
+c829eed8-7cdc-4322-8a80-136b8726e144,fontstyle,23,UNLABELED,missing examples,UNLABELED,LLM,,,false
+794ae5bf-8a05-4faa-8133-951c26559456,foto,26,UNLABELED,missing examples,UNLABELED,LLM,,,false
+d8a0011d-c3cd-4814-a661-a850ba66ee4a,s_kln_klar,10,UNLABELED,missing examples,UNLABELED,LLM,,,false
+9f521fb4-6f38-4cec-90e6-4723383cbe19,percentage,5,UNLABELED,missing examples,UNLABELED,LLM,,,false
+c829eed8-7cdc-4322-8a80-136b8726e144,status,6,UNLABELED,missing examples,UNLABELED,LLM,,,false
+d8a0011d-c3cd-4814-a661-a850ba66ee4a,folge,16,UNLABELED,missing examples,UNLABELED,LLM,,,false
+c829eed8-7cdc-4322-8a80-136b8726e144,zorder,3,UNLABELED,missing examples,UNLABELED,LLM,,,false
+427adea1-9417-4c69-831d-428bd8cc4567,zorder,3,UNLABELED,missing examples,UNLABELED,LLM,,,false
+3e725326-116b-4723-95fe-37250e89a4cb,mosaic,5,UNLABELED,missing examples,UNLABELED,LLM,,,false
+427adea1-9417-4c69-831d-428bd8cc4567,annotationclassid,4,UNLABELED,other unlabeled,UNLABELED,LLM,,,true
+9b7d0ec8-bfd5-46b6-a9f6-af23b68bf0ce,winkel,3,UNLABELED,other unlabeled,UNLABELED,LLM,,,true
+875ff936-075a-46f6-84ab-a5b7454717e4,xoffset,14,UNLABELED,other unlabeled,UNLABELED,LLM,,,true
+794ae5bf-8a05-4faa-8133-951c26559456,a12_im2,24,UNLABELED,other unlabeled,UNLABELED,LLM,,,true
+31019f3f-b1be-44fc-9b17-888f1060b11c,status,3,UNLABELED,other unlabeled,UNLABELED,LLM,L15,L15.03,true
+b6e0da1a-ac49-4fa3-8a19-2b5eae309290,deskn1,7,UNLABELED,other unlabeled,UNLABELED,LLM,L15,L15.01,true
+427adea1-9417-4c69-831d-428bd8cc4567,fontname,8,UNLABELED,other unlabeled,UNLABELED,LLM,,,true
+3BA4C5DD-510E-4F79-8CF8-641E0259AD41,B,23,UNLABELED,other unlabeled,UNLABELED,LLM,,,true
+6fee5275-30b2-4295-b08a-2f57c0ef0fb8,tbart,14,UNLABELED,other unlabeled,UNLABELED,LLM,L02,L02.06,true
+039c6685-1b2f-407c-b3a6-c4e63fb3e22a,NUTZUNG_Kurz,25,BOUNDARY,L02/L03/L05,SUGGESTED,LLM,L03,L03.02,true
+26415857-86dd-49ae-af24-0ff9cbc062a2,s_kln_klar,10,BOUNDARY,L02/L03/L05,SUGGESTED,LLM,L05,L05.01,true
+06ed080e-542f-4a5b-86d2-ac061a4a1423,desk1,4,BOUNDARY,L02/L03/L05,SUGGESTED,LLM,L02,L02.06,true
+6fa5c770-a671-4868-bdf9-770d4d8c21e0,sstrgsname,12,BOUNDARY,L02/L03/L05,SUGGESTED,LLM,L05,L05.01,true
+e71e4b33-be55-49c7-b4bf-1bed2ecf9151,verdeckt,4,BOUNDARY,L02/L03/L05,REVIEW,LLM,L02,L02.03,true
+26415857-86dd-49ae-af24-0ff9cbc062a2,wdm,7,BOUNDARY,L02/L03/L05,SUGGESTED,LLM,L05,L05.01,true
+e71e4b33-be55-49c7-b4bf-1bed2ecf9151,os_1,3,BOUNDARY,L02/L03/L05,REVIEW,LLM,L02,L02.06,true
+26415857-86dd-49ae-af24-0ff9cbc062a2,s_kln,9,BOUNDARY,L02/L03/L05,SUGGESTED,LLM,L05,L05.01,true
+4b84167a-3c46-41eb-8e2a-ed4e4d63b9d7,Kategorie,4,BOUNDARY,L02/L03/L05,SUGGESTED,LLM,L02,L02.06,true
+6fa5c770-a671-4868-bdf9-770d4d8c21e0,klass_netz,10,BOUNDARY,L02/L03/L05,SUGGESTED,LLM,L05,L05.01,true
+df4be99c-11e4-4a57-b2c5-9e72176bba2d,dachtyp_en,12,BOUNDARY,L04/L08,SUGGESTED,LLM,L04,L04.02,true
+dbab359a-d656-4a4d-8471-debf9872061a,hoerschleife_en,23,BOUNDARY,L04/L08,REVIEW,LLM,L08,L08.04,true
+df4be99c-11e4-4a57-b2c5-9e72176bba2d,dachflaeche_neigung,10,BOUNDARY,L04/L08,SUGGESTED,LLM,L04,L04.02,true
+74e57316-067e-4ac3-b4b7-dc008c8d99e9,wc_de,19,BOUNDARY,L04/L08,REVIEW,LLM,L08,L08.06,true
+df4be99c-11e4-4a57-b2c5-9e72176bba2d,modulflaeche_geeignet,4,BOUNDARY,L04/L08,SUGGESTED,LLM,L04,L04.01,true
+794ae5bf-8a05-4faa-8133-951c26559456,gesamtkap,8,BOUNDARY,L04/L08,REVIEW,LLM,L08,L08.02,true
+df4be99c-11e4-4a57-b2c5-9e72176bba2d,dachtyp,11,BOUNDARY,L04/L08,SUGGESTED,LLM,L04,L04.02,true
+74e57316-067e-4ac3-b4b7-dc008c8d99e9,wc_id,16,BOUNDARY,L04/L08,REVIEW,LLM,L08,L08.06,true
+ef00da43-70ee-479b-9343-7b44bf1df50b,grundlage,2,BOUNDARY,L16/L17,SUGGESTED,LLM,L16,L16.01,true
+6fee5275-30b2-4295-b08a-2f57c0ef0fb8,grafik,2,BOUNDARY,L16/L17,SUGGESTED,LLM,L17,L17.01,true
+474:6408,Creator,25,BOUNDARY,L16/L17,SUGGESTED,LLM,L16,L16.01,true
+2744c523-eb59-4047-9dca-75bf316b3b0a,aend_dat,12,BOUNDARY,L16/L17,SUGGESTED,LLM,L17,L17.01,true
+9f521fb4-6f38-4cec-90e6-4723383cbe19,horizontalGeometryEstimatedAccuracy,7,BOUNDARY,L16/L17,SUGGESTED,LLM,L16,L16.03,false
+ceb7baab-53ba-4052-9f17-bd6eca61627b,aenddat,43,BOUNDARY,L16/L17,SUGGESTED,LLM,L17,L17.01,true
+e8aef314-ff51-42a0-9c48-5e3985c51488,ebene,2,BOUNDARY,L16/L17,UNLABELED,LLM,L16,L16.01,true
+3BA4C5DD-510E-4F79-8CF8-641E0259AD41,KA_INBETR,9,BOUNDARY,L16/L17,SUGGESTED,LLM,L17,L17.01,true
+359d70b0-0d3f-47cf-94a8-c9b228ef1a5b,Durchgaengigkeit,13,BOUNDARY,additional review ambiguity,REVIEW,LLM,L11,L11.03,true
+74b342a9-7db7-45a3-8404-944442a24d51,OT,0,BOUNDARY,additional review ambiguity,REVIEW,LLM,L15,L15.01,true
+9249685b-3d85-4ba5-9db9-14a8d0a49c42,maptip_de,40,BOUNDARY,additional review ambiguity,REVIEW,LLM,L15,L15.03,true
+833c0958-94c5-4d76-87f7-e02e7faef33c,sortierung,4,BOUNDARY,additional review ambiguity,REVIEW,LLM,L15,L15.03,true
+74e57316-067e-4ac3-b4b7-dc008c8d99e9,zugang_cs,24,HOMONYM,zugang_cs,REVIEW,LLM,L08,L08.06,true
+ceb7baab-53ba-4052-9f17-bd6eca61627b,zugang_cs,24,HOMONYM,zugang_cs,REVIEW,LLM,L02,L02.03,true
+427adea1-9417-4c69-831d-428bd8cc4567,flipangle,21,HOMONYM,flipangle,REVIEW,LLM,L15,L15.03,true
+c829eed8-7cdc-4322-8a80-136b8726e144,flipangle,20,HOMONYM,flipangle,REVIEW,LLM,L01,L01.04,true
+caa94d38-aa7d-4cd1-b4d0-cabef937ec8c,STATUS,5,HOMONYM,status,REVIEW,LLM,L11,L11.01,true
+027fd03f-7e41-4342-b2e2-86c8938c1ed5,status,3,HOMONYM,status,REVIEW,LLM,L02,L02.06,true
+427adea1-9417-4c69-831d-428bd8cc4567,yoffset,15,HOMONYM,yoffset,REVIEW,LLM,L15,L15.03,true
+c829eed8-7cdc-4322-8a80-136b8726e144,yoffset,14,HOMONYM,yoffset,REVIEW,LLM,L01,L01.01,true
+ceb7baab-53ba-4052-9f17-bd6eca61627b,wc_id,16,HOMONYM,wc_id,REVIEW,LLM,L02,L02.03,true
+dbab359a-d656-4a4d-8471-debf9872061a,wc_id,16,HOMONYM,wc_id,REVIEW,LLM,L08,L08.04,true
+74e57316-067e-4ac3-b4b7-dc008c8d99e9,hoerschleife_de,20,HOMONYM,hoerschleife_de,REVIEW,LLM,L08,L08.06,true
+ceb7baab-53ba-4052-9f17-bd6eca61627b,hoerschleife_de,20,HOMONYM,hoerschleife_de,REVIEW,LLM,L02,L02.03,true
+cee75d75-4b4e-4bea-9d24-8b5993b54479,strasse,11,HOMONYM,strasse,SUGGESTED,LLM,L01,L01.06,true
+d8a0011d-c3cd-4814-a661-a850ba66ee4a,strasse,11,HOMONYM,strasse,SUGGESTED,LLM,L02,L02.03,true
+b7120008-0264-44cf-81b1-1b414d8a9f63,Rechtswert_DHDN4,18,CONTROL,ordinary suggested,SUGGESTED,LLM,L01,L01.01,true
+e8aef314-ff51-42a0-9c48-5e3985c51488,os_klar,5,CONTROL,ordinary suggested,SUGGESTED,LLM,L02,L02.03,true
+26415857-86dd-49ae-af24-0ff9cbc062a2,wdm_klar,8,CONTROL,ordinary suggested,SUGGESTED,LLM,L05,L05.01,true
+697b5ed3-231f-4772-8993-6bec288960c7,betroffene_Einwohner,4,CONTROL,ordinary suggested,SUGGESTED,LLM,L06,L06.01,true
+3b55d166-554f-4023-b539-060dcfa0b388,plaetze_kita,10,CONTROL,ordinary suggested,SUGGESTED,LLM,L08,L08.02,true
+9249685b-3d85-4ba5-9db9-14a8d0a49c42,website,10,CONTROL,ordinary suggested,SUGGESTED,LLM,L09,L09.04,true
+4FA30354-50C3-4DA2-91B0-B667FA17183F,PETVERB_1,11,CONTROL,ordinary suggested,SUGGESTED,LLM,L10,L10.02,true
+0a03f86d-da2a-4ba6-bfcd-7fb1066483c5,Alarmstufe2_Wasserstand_cm,6,CONTROL,ordinary suggested,SUGGESTED,LLM,L11,L11.02,true
+aee2721a-52e5-471b-ad0f-a3399bb45962,vol_strom_in_kbm_pro_m_und_s,1,CONTROL,ordinary suggested,SUGGESTED,LLM,L12,L12.04,true
+300a9242-55d1-4e6e-9b39-9d8cb7ef3370,Phytoplankton,7,CONTROL,ordinary suggested,SUGGESTED,LLM,L13,L13.04,true
+31019f3f-b1be-44fc-9b17-888f1060b11c,gml_id,0,CONTROL,ordinary suggested,SUGGESTED,LLM,L15,L15.01,true
+14bd9db0-104a-42b4-b6c6-84786b8be520,METADATEN_URL,15,CONTROL,ordinary suggested,SUGGESTED,LLM,L16,L16.01,true
+109311a4-08df-478e-adc5-4ee1b9622ab5,Datenstand,4,CONTROL,ordinary suggested,SUGGESTED,LLM,L17,L17.01,true
+4FA30354-50C3-4DA2-91B0-B667FA17183F,SHAPE.AREA,16,CONTROL,ordinary suggested,SUGGESTED,LLM,L01,L01.03,true
+9d4892bd-de07-4a12-ad7c-f42d77288554,hauptbiotoptyp,4,CONTROL,ordinary suggested,SUGGESTED,LLM,L02,L02.06,true
+109311a4-08df-478e-adc5-4ee1b9622ab5,betroffene_Einwohner,6,CONTROL,ordinary suggested,SUGGESTED,LLM,L06,L06.01,true

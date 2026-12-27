@@ -1,0 +1,568 @@
+﻿OBJECTID,NAME,TYPE,ORIENTATION
+1,PA 504 An der Markthalle,Parkscheinautomat,193.866
+2,PA 509 Fabrikstraße,Parkscheinautomat,5.261
+3,PA 601 Am Walkgraben,Parkscheinautomat,68.745
+4,PA 701 Karl-Liebknecht-Straße,Parkscheinautomat,27.984
+5,PA 703 Karl-Liebknecht-Straße,Parkscheinautomat,-65.274
+6,PA 706 Käthe-Kollwitz-Straße,Parkscheinautomat,33.263
+7,PA 903 Moritzstraße,Parkscheinautomat,57.583
+8,PA 906 Moritzstraße,Parkscheinautomat,241.509
+9,,Parkscheinautomat geplant,278.516
+10,,Parkscheinautomat geplant,25.905
+11,,Parkscheinautomat geplant,129.65
+12,,Parkscheinautomat geplant,289.0
+13,,Parkscheinautomat geplant,200.0
+14,,Parkscheinautomat geplant,20.0
+15,,Parkscheinautomat geplant,252.129
+16,,Parkscheinautomat geplant,225.0
+17,,Parkscheinautomat geplant,223.693
+18,,Parkscheinautomat geplant,75.687
+19,,Parkscheinautomat geplant,209.0
+20,,Parkscheinautomat geplant,178.0
+21,,Parkscheinautomat geplant,200.0
+22,,Parkscheinautomat geplant,73.0
+23,,Parkscheinautomat geplant,154.991
+24,,Parkscheinautomat geplant,18.0
+25,,Parkscheinautomat geplant,108.428
+26,,Parkscheinautomat geplant,108.0
+27,,Parkscheinautomat geplant,14.589
+28,,Parkscheinautomat geplant,255.989
+29,,Parkscheinautomat geplant,208.062
+30,,Parkscheinautomat geplant,28.0
+31,,Parkscheinautomat geplant,20.839
+32,,Parkscheinautomat geplant,207.0
+33,,Parkscheinautomat geplant,22.529
+34,,Parkscheinautomat geplant,109.0
+35,,Parkscheinautomat geplant,22.0
+36,,Parkscheinautomat geplant,110.0
+37,,Parkscheinautomat geplant,-14.723
+38,,Parkscheinautomat geplant,257.675
+39,,Parkscheinautomat geplant,98.501
+40,,Parkscheinautomat geplant,15.466
+41,,Parkscheinautomat geplant,175.0
+42,,Parkscheinautomat geplant,198.671
+43,,Parkscheinautomat geplant,227.866
+44,,Parkscheinautomat geplant,47.0
+45,,Parkscheinautomat geplant,72.129
+46,,Parkscheinautomat geplant,199.0
+47,,Parkscheinautomat geplant,43.163
+48,,Parkscheinautomat geplant,198.0
+49,,Parkscheinautomat geplant,42.0
+50,,Parkscheinautomat geplant,108.0
+51,,Parkscheinautomat geplant,198.0
+52,,Parkscheinautomat geplant,280.0
+53,,Parkscheinautomat geplant,287.0
+54,,Parkscheinautomat geplant,14.0
+55,,Parkscheinautomat geplant,108.0
+56,,Parkscheinautomat geplant,198.0
+57,,Parkscheinautomat geplant,199.0
+58,,Parkscheinautomat geplant,109.0
+59,,Parkscheinautomat geplant,289.0
+60,,Parkscheinautomat geplant,110.0
+61,,Parkscheinautomat geplant,20.0
+62,,Parkscheinautomat geplant,5.0
+63,,Parkscheinautomat geplant,290.526
+64,,Parkscheinautomat geplant,199.545
+65,,Parkscheinautomat geplant,290.0
+66,,Parkscheinautomat geplant,20.0
+67,,Parkscheinautomat geplant,19.545
+68,,Parkscheinautomat geplant,109.545
+69,,Parkscheinautomat geplant,289.545
+70,,Parkscheinautomat geplant,201.182
+71,,Parkscheinautomat geplant,201.182
+72,,Parkscheinautomat geplant,258.499
+73,,Parkscheinautomat geplant,109.433
+74,,Parkscheinautomat geplant,290.0
+75,,Parkscheinautomat geplant,199.569
+76,,Parkscheinautomat geplant,19.099
+77,,Parkscheinautomat geplant,199.099
+78,,Parkscheinautomat geplant,246.0
+79,,Parkscheinautomat geplant,180.0
+80,,Parkscheinautomat geplant,359.655
+81,,Parkscheinautomat geplant,270.0
+82,,Parkscheinautomat geplant,360.0
+83,,Parkscheinautomat geplant,270.0
+84,,Parkscheinautomat geplant,87.949
+85,,Parkscheinautomat geplant,51.186
+86,,Parkscheinautomat geplant,330.191
+87,,Parkscheinautomat geplant,208.0
+88,,Parkscheinautomat geplant,344.112
+89,,Parkscheinautomat geplant,110.0
+90,,Parkscheinautomat geplant,290.0
+91,,Parkscheinautomat geplant,110.0
+92,,Parkscheinautomat geplant,106.0
+93,,Parkscheinautomat geplant,202.0
+94,,Parkscheinautomat geplant,290.0
+95,,Parkscheinautomat geplant,200.0
+96,PA 201 Augustusburger Straße,Parkscheinautomat,-62.235
+97,PA 202 Augustusburger Straße,Parkscheinautomat,-54.787
+98,PA 104 Am Gablenzer Bad,Parkscheinautomat,245.853
+99,PA 411 Theaterstraße,Parkscheinautomat,56.724
+100,PA 904 Reitbahnstraße,Parkscheinautomat,158.066
+101,PA 902 Reitbahnstraße,Parkscheinautomat,157.433
+102,PA 901 Moritzstraße,Parkscheinautomat,240.826
+103,PA 301 Nicolaimühlgäßchen,Parkscheinautomat,81.321
+104,PA 602 Am Walkgraben,Parkscheinautomat,69.531
+105,PA 603 Gerichtsstraße,Parkscheinautomat,94.408
+106,PA 405 Theaterstraße/Pfortensteg,Parkscheinautomat,173.941
+107,PA 408 Getreidemarkt,Parkscheinautomat,-89.303
+108,PA 406 Getreidemarkt,Parkscheinautomat,-4.78
+109,PA 510 Fabrikstraße,Parkscheinautomat,185.437
+110,PA 508 Fabrikstraße,Parkscheinautomat,5.048
+111,PA 506 Fabrikstraße,Parkscheinautomat,5.14
+112,PA 503 An der Markthalle,Parkscheinautomat,193.534
+113,PA 501 Am alten Bad,Parkscheinautomat,112.991
+114,PA 500 Hartmannstraße,Parkscheinautomat,133.213
+115,PA 511 Hartmannstraße,Parkscheinautomat,129.535
+116,PA 208 Brückenstraße,Parkscheinautomat,217.63
+117,PA 209 Brückenstraße,Parkscheinautomat,128.701
+118,PA 211 Brückenstraße,Parkscheinautomat,132.256
+119,PA 205 Brückenstraße,Parkscheinautomat,221.301
+120,PA 203 Brückenstraße,Parkscheinautomat,129.521
+121,PA 210 Brückenstraße,Parkscheinautomat,-51.59
+122,PA 206 Brückenstraße,Parkscheinautomat,129.512
+123,PA 401 Mühlenstraße/Stadtbad,Parkscheinautomat,183.668
+124,PA 417 Rochlitzer Straße,Parkscheinautomat,37.775
+125,PA 416 Rochlitzer Straße,Parkscheinautomat,22.071
+126,PA 403 Mühlenstraße,Parkscheinautomat,40.768
+127,PA 204 Brückenstraße,Parkscheinautomat,-50.411
+128,PA 702 Karl-Liebknecht-Straße,Parkscheinautomat,203.275
+129,PA 705 Käthe-Kollwitz-Straße,Parkscheinautomat,-61.975
+130,PA 704 Karl-Liebknecht-Straße,Parkscheinautomat,117.791
+131,PA 110 Straße der Nationen,Parkscheinautomat,22.044
+132,PA 108 Straße der Nationen,Parkscheinautomat,203.403
+133,PA 106 Straße der Nationen,Parkscheinautomat,118.557
+134,PA 111 Straße der Nationen,Parkscheinautomat,204.994
+135,PA 112 Straße der Nationen,Parkscheinautomat,31.605
+136,PA 105 Straße der Nationen,Parkscheinautomat,119.579
+137,PA 207 Brückenstraße,Parkscheinautomat,129.418
+138,PA 323 Waisenstraße,Parkscheinautomat,-74.156
+139,PA 313 Waisenstraße,Parkscheinautomat,26.952
+140,PA 325 Waisenstraße,Parkscheinautomat,170.939
+141,PA 410 Carolastraße,Parkscheinautomat,-75.122
+142,PA 318 Carolastraße,Parkscheinautomat,103.292
+143,PA 321 Bahnhofstraße,Parkscheinautomat,194.425
+144,PA 320 Bahnhofstraße,Parkscheinautomat,196.004
+145,PA 303 Bahnhofsvorplatz,Parkscheinautomat,14.979
+146,PA 332 Park der Opfer des Faschismus,Parkscheinautomat,212.491
+147,PA 329 Theresenstraße,Parkscheinautomat,-20.213
+148,PA 330 Park der Opfer des Faschismus,Parkscheinautomat,76.546
+149,PA 340 Rembrandtstraße,Parkscheinautomat,69.243
+150,PA 341 Rembrandtstraße,Parkscheinautomat,69.273
+151,PA 335 Zieschestraße,Parkscheinautomat,-25.772
+152,PA 345 Zieschestraße,Parkscheinautomat,70.178
+153,PA 338 Rembrandtstraße,Parkscheinautomat,201.19
+154,PA 337 Rembrandtstraße,Parkscheinautomat,199.012
+155,PA 333 Zieschestraße,Parkscheinautomat,-23.711
+156,PA 213 Uferstraße,Parkscheinautomat,108.622
+157,PA 805 Jägerstraße/Dammstraße,Parkscheinautomat,145.731
+158,PA 806 Dammstraße,Parkscheinautomat,16.332
+159,PA 808 Hainstraße,Parkscheinautomat,199.501
+160,PA 807 Hainstraße,Parkscheinautomat,20.137
+161,PA 804 Jägerstraße,Parkscheinautomat,-78.737
+162,PA 801 Jägerstraße,Parkscheinautomat,-80.323
+163,PA 802 Jägerstraße,Parkscheinautomat,-49.553
+164,PA 803 Dresdner Straße,Parkscheinautomat,66.115
+165,PA 305 Bahnhofsvorplatz,Parkscheinautomat,195.841
+166,PA 319 Carolastraße,Parkscheinautomat,105.274
+167,PA 322 Waisenstraße,Parkscheinautomat,118.109
+168,PA 324 Waisenstraße,Parkscheinautomat,-74.348
+169,PA 328 Theresenstraße,Parkscheinautomat,48.038
+170,PA 331 Park der Opfer des Faschismus,Parkscheinautomat,-17.772
+171,PA 334 Zieschestraße,Parkscheinautomat,-23.064
+172,PA 336 Holbeinstraße/Rembrandtstraße,Parkscheinautomat,-50.382
+173,PA 339 Holbeinstraße,Parkscheinautomat,68.876
+174,PA 342 Rembrandtstraße,Parkscheinautomat,68.986
+175,PA 402 Mühlenstraße,Parkscheinautomat,42.059
+176,PA 404 Mühlenstraße,Parkscheinautomat,-85.573
+177,PA 407 Getreidemarkt,Parkscheinautomat,0.149
+178,PA 409 Mühlenstraße/Georgstraße,Parkscheinautomat,203.509
+179,PA 415 Rochlitzer Straße,Parkscheinautomat,-55.563
+180,PA 418 Rochlitzer Straße,Parkscheinautomat,34.717
+181,PA 502 An der Markthalle,Parkscheinautomat,192.487
+182,PA 116 Minna-Simon-Straße,Parkscheinautomat,108.616
+183,PA 115 Straße der Nationen,Parkscheinautomat,21.863
+184,PA 747 Hauboldstraße,Parkscheinautomat,5.911
+185,PA 741 Mühlenstraße,Parkscheinautomat,203.271
+186,PA 711 Georgstraße,Parkscheinautomat,-69.015
+187,PA 712 Karl-Liebknecht-Straße,Parkscheinautomat,24.206
+188,PA 714 Karl-Liebknecht-Straße,Parkscheinautomat,201.714
+189,PA 715 Hermannstraße,Parkscheinautomat,111.78
+190,PA 743 Hermannstraße,Parkscheinautomat,-69.633
+191,PA 744 Mühlenstraße,Parkscheinautomat,204.465
+192,PA 717 Heinrich-Zille-Straße,Parkscheinautomat,110.385
+193,PA 719 Elisenstraße/Johann-von-Zimmermann-Straße,Parkscheinautomat,-68.735
+194,PA 720 Elisenstraße/Karl-Liebknecht-Straße,Parkscheinautomat,203.268
+195,PA 512 Schloßstraße,Parkscheinautomat,210.224
+196,PA 550 Matthesstraße,Parkscheinautomat,87.3
+197,PA 524 Nordstraße,Parkscheinautomat,182.862
+198,PA 523 Nordstraße,Parkscheinautomat,2.415
+199,PA 522 Seumestraße,Parkscheinautomat,-87.641
+200,PA 521 Nordstraße,Parkscheinautomat,2.571
+201,PA 519 Georgstraße,Parkscheinautomat,-88.447
+202,PA 518 Georgstraße/Schloßstraße,Parkscheinautomat,90.0
+203,PA 515 Schloßstraße,Parkscheinautomat,44.994
+204,PA 516 Arndtstraße,Parkscheinautomat,-28.234
+205,PA 537 Promenadenstraße,Parkscheinautomat,211.355
+206,PA 542 Promenadenstraße,Parkscheinautomat,-13.265
+207,PA 725 Zöllnerplatz,Parkscheinautomat,110.898
+208,PA 724 Zöllnerstraße,Parkscheinautomat,-69.396
+209,PA 129 August-Bebel-Straße,Parkscheinautomat,106.728
+210,PA 127 Lerchenstraße,Parkscheinautomat,204.81
+211,PA 126 Zöllnerstraße,Parkscheinautomat,-69.805
+212,PA 118 Straße der Nationen,Parkscheinautomat,-157.842
+213,PA 201 Augustusburger Straße,Parkscheinautomat,-62.235
+214,PA 202 Augustusburger Straße,Parkscheinautomat,-54.787
+215,PA 104 Am Gablenzer Bad,Parkscheinautomat,245.853
+216,PA 411 Theaterstraße,Parkscheinautomat,56.724
+217,PA 904 Reitbahnstraße,Parkscheinautomat,158.066
+218,PA 902 Reitbahnstraße,Parkscheinautomat,157.433
+219,PA 901 Moritzstraße,Parkscheinautomat,240.826
+220,PA 301 Nicolaimühlgäßchen,Parkscheinautomat,81.321
+221,PA 602 Am Walkgraben,Parkscheinautomat,69.531
+222,PA 701 Karl-Liebknecht-Straße,Parkscheinautomat,27.984
+223,PA 703 Karl-Liebknecht-Straße,Parkscheinautomat,-65.274
+224,PA 706 Käthe-Kollwitz-Straße,Parkscheinautomat,33.263
+225,PA 903 Moritzstraße,Parkscheinautomat,57.583
+226,PA 906 Moritzstraße,Parkscheinautomat,241.509
+227,PA 530 Promenadenstraße,Parkscheinautomat,20.191
+228,PA 531 Promenadenstraße,Parkscheinautomat,200.597
+229,PA 538 Promenadenstraße,Parkscheinautomat,31.398
+230,PA 541 Promenadenstraße,Parkscheinautomat,167.494
+231,PA 117 Straße der Nationen,Parkscheinautomat,21.444
+232,PA 718 Karl-Liebknecht-Straße/Heinrich-Zille-Straß,Parkscheinautomat,202.732
+233,PA 722 Zöllnerstraße,Parkscheinautomat,111.0
+234,PA 723 Zöllnerstraße/Johann-von-Zimmermann-Straße,Parkscheinautomat,109.513
+235,PA 726 Johann-von-Zimmermann-Straße,Parkscheinautomat,201.486
+236,PA 730 Müllerstraße,Parkscheinautomat,171.729
+237,PA 733 Müllerstraße,Parkscheinautomat,261.696
+238,PA 745 Mühlenstraße/Elisenstraße,Parkscheinautomat,200.293
+239,PA 746 Hauboldstraße,Parkscheinautomat,-73.184
+240,PA 811 Dresdner Platz,Parkscheinautomat,-77.989
+241,PA 813 Dresdner Straße,Parkscheinautomat,-74.333
+242,PA 814 Dresdner Straße,Parkscheinautomat,-25.775
+243,PA 817 Dresdner Straße,Parkscheinautomat,227.361
+244,PA 819 Dresdner Straße,Parkscheinautomat,199.068
+245,PA 820 Sonnenstraße,Parkscheinautomat,101.539
+246,PA 824 Gießerstraße,Parkscheinautomat,109.886
+247,PA 827 Peterstraße,Parkscheinautomat,-72.295
+248,PA 831 Hainstraße,Parkscheinautomat,21.015
+249,PA 835 Hainstraße,Parkscheinautomat,20.639
+250,PA 836 Hainstraße,Parkscheinautomat,202.324
+251,PA 837 Hainstraße,Parkscheinautomat,20.747
+252,PA 839 Hainstraße,Parkscheinautomat,20.088
+253,PA 505 Hartmannfabrik,Parkscheinautomat,6.422
+254,PA 103 Bernsdorfer Straße,Parkscheinautomat,-58.122
+255,PA 603 Gerichtsstraße,Parkscheinautomat,94.408
+256,PA 405 Theaterstraße/Pfortensteg,Parkscheinautomat,173.941
+257,PA 408 Getreidemarkt,Parkscheinautomat,-89.303
+258,PA 406 Getreidemarkt,Parkscheinautomat,-4.78
+259,PA 510 Fabrikstraße,Parkscheinautomat,185.437
+260,PA 508 Fabrikstraße,Parkscheinautomat,5.048
+261,PA 506 Fabrikstraße,Parkscheinautomat,5.14
+262,PA 503 An der Markthalle,Parkscheinautomat,193.534
+263,PA 501 Am alten Bad,Parkscheinautomat,112.991
+264,PA 500 Hartmannstraße,Parkscheinautomat,133.213
+265,PA 511 Hartmannstraße,Parkscheinautomat,129.535
+266,PA 208 Brückenstraße,Parkscheinautomat,217.63
+267,PA 209 Brückenstraße,Parkscheinautomat,128.701
+268,PA 211 Brückenstraße,Parkscheinautomat,132.256
+269,PA 205 Brückenstraße,Parkscheinautomat,221.301
+270,PA 203 Brückenstraße,Parkscheinautomat,129.521
+271,PA 210 Brückenstraße,Parkscheinautomat,-51.59
+272,PA 206 Brückenstraße,Parkscheinautomat,129.512
+273,PA 401 Mühlenstraße/Stadtbad,Parkscheinautomat,183.668
+274,PA 417 Rochlitzer Straße,Parkscheinautomat,37.775
+275,PA 416 Rochlitzer Straße,Parkscheinautomat,22.071
+276,PA 403 Mühlenstraße,Parkscheinautomat,40.768
+277,PA 204 Brückenstraße,Parkscheinautomat,-50.411
+278,PA 702 Karl-Liebknecht-Straße,Parkscheinautomat,203.275
+279,PA 705 Käthe-Kollwitz-Straße,Parkscheinautomat,-61.975
+280,PA 704 Karl-Liebknecht-Straße,Parkscheinautomat,117.791
+281,PA 110 Straße der Nationen,Parkscheinautomat,22.044
+282,PA 108 Straße der Nationen,Parkscheinautomat,203.403
+283,PA 106 Straße der Nationen,Parkscheinautomat,118.557
+284,PA 111 Straße der Nationen,Parkscheinautomat,204.994
+285,PA 112 Straße der Nationen,Parkscheinautomat,31.605
+286,PA 105 Straße der Nationen,Parkscheinautomat,119.579
+287,PA 207 Brückenstraße,Parkscheinautomat,129.418
+288,PA 323 Waisenstraße,Parkscheinautomat,-74.156
+289,PA 313 Waisenstraße,Parkscheinautomat,26.952
+290,PA 325 Waisenstraße,Parkscheinautomat,170.939
+291,PA 410 Carolastraße,Parkscheinautomat,-75.122
+292,PA 318 Carolastraße,Parkscheinautomat,103.292
+293,PA 321 Bahnhofstraße,Parkscheinautomat,194.425
+294,PA 320 Bahnhofstraße,Parkscheinautomat,196.004
+295,PA 303 Bahnhofsvorplatz,Parkscheinautomat,14.979
+296,PA 332 Park der Opfer des Faschismus,Parkscheinautomat,212.491
+297,PA 329 Theresenstraße,Parkscheinautomat,-20.213
+298,PA 330 Park der Opfer des Faschismus,Parkscheinautomat,76.546
+299,PA 340 Rembrandtstraße,Parkscheinautomat,69.243
+300,PA 341 Rembrandtstraße,Parkscheinautomat,69.273
+301,PA 335 Zieschestraße,Parkscheinautomat,-25.772
+302,PA 345 Zieschestraße,Parkscheinautomat,70.178
+303,PA 338 Rembrandtstraße,Parkscheinautomat,201.19
+304,PA 337 Rembrandtstraße,Parkscheinautomat,199.012
+305,PA 333 Zieschestraße,Parkscheinautomat,-23.711
+306,PA 213 Uferstraße,Parkscheinautomat,108.622
+307,PA 805 Jägerstraße/Dammstraße,Parkscheinautomat,145.731
+308,PA 806 Dammstraße,Parkscheinautomat,16.332
+309,PA 808 Hainstraße,Parkscheinautomat,199.501
+310,PA 807 Hainstraße,Parkscheinautomat,20.137
+311,PA 804 Jägerstraße,Parkscheinautomat,-78.737
+312,PA 801 Jägerstraße,Parkscheinautomat,-80.323
+313,PA 802 Jägerstraße,Parkscheinautomat,-49.553
+314,PA 803 Dresdner Straße,Parkscheinautomat,66.115
+315,PA 305 Bahnhofsvorplatz,Parkscheinautomat,195.841
+316,PA 319 Carolastraße,Parkscheinautomat,105.274
+317,PA 322 Waisenstraße,Parkscheinautomat,118.109
+318,PA 324 Waisenstraße,Parkscheinautomat,-74.348
+319,PA 328 Theresenstraße,Parkscheinautomat,48.038
+320,PA 331 Park der Opfer des Faschismus,Parkscheinautomat,-17.772
+321,PA 334 Zieschestraße,Parkscheinautomat,-23.064
+322,PA 336 Holbeinstraße/Rembrandtstraße,Parkscheinautomat,-50.382
+323,PA 339 Holbeinstraße,Parkscheinautomat,68.876
+324,PA 342 Rembrandtstraße,Parkscheinautomat,68.986
+325,PA 402 Mühlenstraße,Parkscheinautomat,42.059
+326,PA 404 Mühlenstraße,Parkscheinautomat,-85.573
+327,PA 407 Getreidemarkt,Parkscheinautomat,0.149
+328,PA 409 Mühlenstraße/Georgstraße,Parkscheinautomat,203.509
+329,PA 415 Rochlitzer Straße,Parkscheinautomat,-55.563
+330,PA 418 Rochlitzer Straße,Parkscheinautomat,34.717
+331,PA 502 An der Markthalle,Parkscheinautomat,192.487
+332,PA 504 An der Markthalle,Parkscheinautomat,193.866
+333,PA 509 Fabrikstraße,Parkscheinautomat,5.261
+334,PA 601 Am Walkgraben,Parkscheinautomat,68.745
+335,PA 520 Georgstraße,Parkscheinautomat,92.135
+336,PA 832 Hainstraße,Parkscheinautomat,202.209
+337,PA 748 Hauboldstraße/Elisenstraße,Parkscheinautomat,-67.401
+338,PA 119 Straße der Nationen,Parkscheinautomat,203.482
+339,PA 532 Erich-Schmidt-Straße,Parkscheinautomat,77.77
+340,PA 517 Schloßstraße,Parkscheinautomat,45.0
+341,PA 514 Schloßstraße,Parkscheinautomat,3.692
+342,PA 513 Schloßstraße/Theunertstraße,Parkscheinautomat,78.668
+343,PA 539 Promenadenstraße,Parkscheinautomat,90.0
+344,PA 540 Promenadenstraße,Parkscheinautomat,183.675
+345,PA 120 Straße der Nationen,Parkscheinautomat,203.342
+346,PA 534 Erich-Schmidt-Straße,Parkscheinautomat,256.498
+347,PA 818 Dresdner Straße/Lessingstraße,Parkscheinautomat,-70.156
+348,PA 828 Lessingstraße,Parkscheinautomat,110.262
+349,PA 825 Gießerstraße,Parkscheinautomat,110.489
+350,PA 815 Dresdner Straße,Parkscheinautomat,15.228
+351,PA 554 Schloßteichstraße,Parkscheinautomat,258.344
+352,PA 536 Promenadenstraße,Parkscheinautomat,212.386
+353,PA 535 Promenadenstraße,Parkscheinautomat,30.76
+354,PA 742 Mühlenstraße/Hermannstraße,Parkscheinautomat,23.857
+355,PA 716 Karl-Liebknecht-Straße/Hermannstraße,Parkscheinautomat,22.37
+356,PA 713 Untere Aktienstraße,Parkscheinautomat,110.099
+357,PA 128 Lerchenstraße,Parkscheinautomat,23.09
+358,PA 721 Elisenstraße,Parkscheinautomat,110.489
+359,PA 732 Müllerstraße,Parkscheinautomat,260.412
+360,PA 830 Jakobstraße,Parkscheinautomat,100.585
+361,PA 731 Müllerstraße,Parkscheinautomat,-5.983
+362,PA 553 Schloßteichstraße,Parkscheinautomat,201.068
+363,PA 552 Schloßteichstraße,Parkscheinautomat,229.882
+364,PA 551 Schloßteichstraße,Parkscheinautomat,50.081
+365,PA 533 Erich-Schmidt-Straße,Parkscheinautomat,257.316
+366,PA 834 Hainstraße,Parkscheinautomat,200.187
+367,PA 840 Hainstraße,Parkscheinautomat,202.447
+368,PA 816 Dresdner Straße,Parkscheinautomat,46.249
+369,PA 822 Glockenstraße,Parkscheinautomat,108.586
+370,PA 833 Hainstraße,Parkscheinautomat,201.615
+371,PA 821 Sonnenstraße,Parkscheinautomat,-78.194
+372,PA 812 Dresdner Straße/Glockenstraße,Parkscheinautomat,-71.945
+373,PA 838 Hainstraße,Parkscheinautomat,200.265
+374,PA 826 Peterstraße,Parkscheinautomat,109.686
+375,PA 116 Minna-Simon-Straße,Parkscheinautomat,108.616
+376,PA 115 Straße der Nationen,Parkscheinautomat,21.863
+377,PA 747 Hauboldstraße,Parkscheinautomat,5.911
+378,PA 741 Mühlenstraße,Parkscheinautomat,203.271
+379,PA 711 Georgstraße,Parkscheinautomat,-69.015
+380,PA 712 Karl-Liebknecht-Straße,Parkscheinautomat,24.206
+381,PA 714 Karl-Liebknecht-Straße,Parkscheinautomat,201.714
+382,PA 715 Hermannstraße,Parkscheinautomat,111.78
+383,PA 743 Hermannstraße,Parkscheinautomat,-69.633
+384,PA 744 Mühlenstraße,Parkscheinautomat,204.465
+385,PA 717 Heinrich-Zille-Straße,Parkscheinautomat,110.385
+386,PA 719 Elisenstraße/Johann-von-Zimmermann-Straße,Parkscheinautomat,-68.735
+387,PA 720 Elisenstraße/Karl-Liebknecht-Straße,Parkscheinautomat,203.268
+388,PA 512 Schloßstraße,Parkscheinautomat,210.224
+389,PA 550 Matthesstraße,Parkscheinautomat,87.3
+390,PA 524 Nordstraße,Parkscheinautomat,182.862
+391,PA 523 Nordstraße,Parkscheinautomat,2.415
+392,PA 522 Seumestraße,Parkscheinautomat,-87.641
+393,PA 521 Nordstraße,Parkscheinautomat,2.571
+394,PA 519 Georgstraße,Parkscheinautomat,-88.447
+395,PA 518 Georgstraße/Schloßstraße,Parkscheinautomat,90.0
+396,PA 515 Schloßstraße,Parkscheinautomat,44.994
+397,PA 516 Arndtstraße,Parkscheinautomat,-28.234
+398,PA 537 Promenadenstraße,Parkscheinautomat,211.355
+399,PA 542 Promenadenstraße,Parkscheinautomat,-13.265
+400,PA 725 Zöllnerplatz,Parkscheinautomat,110.898
+401,PA 724 Zöllnerstraße,Parkscheinautomat,-69.396
+402,PA 129 August-Bebel-Straße,Parkscheinautomat,106.728
+403,PA 127 Lerchenstraße,Parkscheinautomat,204.81
+404,PA 126 Zöllnerstraße,Parkscheinautomat,-69.805
+405,PA 118 Straße der Nationen,Parkscheinautomat,-157.842
+406,PA 201 Augustusburger Straße,Parkscheinautomat,-62.235
+407,PA 202 Augustusburger Straße,Parkscheinautomat,-54.787
+408,PA 104 Am Gablenzer Bad,Parkscheinautomat,245.853
+409,PA 411 Theaterstraße,Parkscheinautomat,56.724
+410,PA 904 Reitbahnstraße,Parkscheinautomat,158.066
+411,PA 902 Reitbahnstraße,Parkscheinautomat,157.433
+412,PA 901 Moritzstraße,Parkscheinautomat,240.826
+413,PA 301 Nicolaimühlgäßchen,Parkscheinautomat,81.321
+414,PA 602 Am Walkgraben,Parkscheinautomat,69.531
+415,PA 603 Gerichtsstraße,Parkscheinautomat,94.408
+416,PA 405 Theaterstraße/Pfortensteg,Parkscheinautomat,173.941
+417,PA 408 Getreidemarkt,Parkscheinautomat,-89.303
+418,PA 406 Getreidemarkt,Parkscheinautomat,-4.78
+419,PA 510 Fabrikstraße,Parkscheinautomat,185.437
+420,PA 508 Fabrikstraße,Parkscheinautomat,5.048
+421,PA 506 Fabrikstraße,Parkscheinautomat,5.14
+422,PA 503 An der Markthalle,Parkscheinautomat,193.534
+423,PA 501 Am alten Bad,Parkscheinautomat,112.991
+424,PA 500 Hartmannstraße,Parkscheinautomat,133.213
+425,PA 511 Hartmannstraße,Parkscheinautomat,129.535
+426,PA 208 Brückenstraße,Parkscheinautomat,217.63
+427,PA 209 Brückenstraße,Parkscheinautomat,128.701
+428,PA 211 Brückenstraße,Parkscheinautomat,132.256
+429,PA 205 Brückenstraße,Parkscheinautomat,221.301
+430,PA 203 Brückenstraße,Parkscheinautomat,129.521
+431,PA 210 Brückenstraße,Parkscheinautomat,-51.59
+432,PA 206 Brückenstraße,Parkscheinautomat,129.512
+433,PA 401 Mühlenstraße/Stadtbad,Parkscheinautomat,183.668
+434,PA 417 Rochlitzer Straße,Parkscheinautomat,37.775
+435,PA 416 Rochlitzer Straße,Parkscheinautomat,22.071
+436,PA 403 Mühlenstraße,Parkscheinautomat,40.768
+437,PA 204 Brückenstraße,Parkscheinautomat,-50.411
+438,PA 702 Karl-Liebknecht-Straße,Parkscheinautomat,203.275
+439,PA 705 Käthe-Kollwitz-Straße,Parkscheinautomat,-61.975
+440,PA 704 Karl-Liebknecht-Straße,Parkscheinautomat,117.791
+441,PA 110 Straße der Nationen,Parkscheinautomat,22.044
+442,PA 108 Straße der Nationen,Parkscheinautomat,203.403
+443,PA 106 Straße der Nationen,Parkscheinautomat,118.557
+444,PA 111 Straße der Nationen,Parkscheinautomat,204.994
+445,PA 112 Straße der Nationen,Parkscheinautomat,31.605
+446,PA 105 Straße der Nationen,Parkscheinautomat,119.579
+447,PA 207 Brückenstraße,Parkscheinautomat,129.418
+448,PA 323 Waisenstraße,Parkscheinautomat,-74.156
+449,PA 313 Waisenstraße,Parkscheinautomat,26.952
+450,PA 325 Waisenstraße,Parkscheinautomat,170.939
+451,PA 410 Carolastraße,Parkscheinautomat,-75.122
+452,PA 318 Carolastraße,Parkscheinautomat,103.292
+453,PA 321 Bahnhofstraße,Parkscheinautomat,194.425
+454,PA 320 Bahnhofstraße,Parkscheinautomat,196.004
+455,PA 303 Bahnhofsvorplatz,Parkscheinautomat,14.979
+456,PA 332 Park der Opfer des Faschismus,Parkscheinautomat,212.491
+457,PA 329 Theresenstraße,Parkscheinautomat,-20.213
+458,PA 330 Park der Opfer des Faschismus,Parkscheinautomat,76.546
+459,PA 340 Rembrandtstraße,Parkscheinautomat,69.243
+460,PA 341 Rembrandtstraße,Parkscheinautomat,69.273
+461,PA 335 Zieschestraße,Parkscheinautomat,-25.772
+462,PA 345 Zieschestraße,Parkscheinautomat,70.178
+463,PA 338 Rembrandtstraße,Parkscheinautomat,201.19
+464,PA 337 Rembrandtstraße,Parkscheinautomat,199.012
+465,PA 333 Zieschestraße,Parkscheinautomat,-23.711
+466,PA 213 Uferstraße,Parkscheinautomat,108.622
+467,PA 805 Jägerstraße/Dammstraße,Parkscheinautomat,145.731
+468,PA 806 Dammstraße,Parkscheinautomat,16.332
+469,PA 808 Hainstraße,Parkscheinautomat,199.501
+470,PA 807 Hainstraße,Parkscheinautomat,20.137
+471,PA 804 Jägerstraße,Parkscheinautomat,-78.737
+472,PA 801 Jägerstraße,Parkscheinautomat,-80.323
+473,PA 802 Jägerstraße,Parkscheinautomat,-49.553
+474,PA 803 Dresdner Straße,Parkscheinautomat,66.115
+475,PA 305 Bahnhofsvorplatz,Parkscheinautomat,195.841
+476,PA 319 Carolastraße,Parkscheinautomat,105.274
+477,PA 322 Waisenstraße,Parkscheinautomat,118.109
+478,PA 324 Waisenstraße,Parkscheinautomat,-74.348
+479,PA 328 Theresenstraße,Parkscheinautomat,48.038
+480,PA 331 Park der Opfer des Faschismus,Parkscheinautomat,-17.772
+481,PA 334 Zieschestraße,Parkscheinautomat,-23.064
+482,PA 336 Holbeinstraße/Rembrandtstraße,Parkscheinautomat,-50.382
+483,PA 339 Holbeinstraße,Parkscheinautomat,68.876
+484,PA 342 Rembrandtstraße,Parkscheinautomat,68.986
+485,PA 402 Mühlenstraße,Parkscheinautomat,42.059
+486,PA 404 Mühlenstraße,Parkscheinautomat,-85.573
+487,PA 407 Getreidemarkt,Parkscheinautomat,0.149
+488,PA 409 Mühlenstraße/Georgstraße,Parkscheinautomat,203.509
+489,PA 415 Rochlitzer Straße,Parkscheinautomat,-55.563
+490,PA 418 Rochlitzer Straße,Parkscheinautomat,34.717
+491,PA 502 An der Markthalle,Parkscheinautomat,192.487
+492,PA 504 An der Markthalle,Parkscheinautomat,193.866
+493,PA 509 Fabrikstraße,Parkscheinautomat,5.261
+494,PA 601 Am Walkgraben,Parkscheinautomat,68.745
+495,PA 701 Karl-Liebknecht-Straße,Parkscheinautomat,27.984
+496,PA 703 Karl-Liebknecht-Straße,Parkscheinautomat,-65.274
+497,PA 706 Käthe-Kollwitz-Straße,Parkscheinautomat,33.263
+498,PA 903 Moritzstraße,Parkscheinautomat,57.583
+499,PA 906 Moritzstraße,Parkscheinautomat,241.509
+500,PA 530 Promenadenstraße,Parkscheinautomat,20.191
+501,PA 531 Promenadenstraße,Parkscheinautomat,200.597
+502,PA 538 Promenadenstraße,Parkscheinautomat,31.398
+503,PA 541 Promenadenstraße,Parkscheinautomat,167.494
+504,PA 117 Straße der Nationen,Parkscheinautomat,21.444
+505,PA 718 Karl-Liebknecht-Straße/Heinrich-Zille-Straß,Parkscheinautomat,202.732
+506,PA 722 Zöllnerstraße,Parkscheinautomat,111.0
+507,PA 723 Zöllnerstraße/Johann-von-Zimmermann-Straße,Parkscheinautomat,109.513
+508,PA 726 Johann-von-Zimmermann-Straße,Parkscheinautomat,201.486
+509,PA 730 Müllerstraße,Parkscheinautomat,171.729
+510,PA 733 Müllerstraße,Parkscheinautomat,261.696
+511,PA 745 Mühlenstraße/Elisenstraße,Parkscheinautomat,200.293
+512,PA 746 Hauboldstraße,Parkscheinautomat,-73.184
+513,PA 811 Dresdner Platz,Parkscheinautomat,-77.989
+514,PA 813 Dresdner Straße,Parkscheinautomat,-74.333
+515,PA 814 Dresdner Straße,Parkscheinautomat,-25.775
+516,PA 817 Dresdner Straße,Parkscheinautomat,227.361
+517,PA 819 Dresdner Straße,Parkscheinautomat,199.068
+518,PA 820 Sonnenstraße,Parkscheinautomat,101.539
+519,PA 824 Gießerstraße,Parkscheinautomat,109.886
+520,PA 827 Peterstraße,Parkscheinautomat,-72.295
+521,PA 831 Hainstraße,Parkscheinautomat,21.015
+522,PA 835 Hainstraße,Parkscheinautomat,20.639
+523,PA 836 Hainstraße,Parkscheinautomat,202.324
+524,PA 837 Hainstraße,Parkscheinautomat,20.747
+525,PA 839 Hainstraße,Parkscheinautomat,20.088
+526,PA 505 Hartmannfabrik,Parkscheinautomat,6.422
+527,PA 103 Bernsdorfer Straße,Parkscheinautomat,-58.122
+528,PA 520 Georgstraße,Parkscheinautomat,92.135
+529,PA 832 Hainstraße,Parkscheinautomat,202.209
+530,PA 748 Hauboldstraße/Elisenstraße,Parkscheinautomat,-67.401
+531,PA 119 Straße der Nationen,Parkscheinautomat,203.482
+532,PA 532 Erich-Schmidt-Straße,Parkscheinautomat,77.77
+533,PA 517 Schloßstraße,Parkscheinautomat,45.0
+534,PA 514 Schloßstraße,Parkscheinautomat,3.692
+535,PA 513 Schloßstraße/Theunertstraße,Parkscheinautomat,78.668
+536,PA 539 Promenadenstraße,Parkscheinautomat,90.0
+537,PA 540 Promenadenstraße,Parkscheinautomat,183.675
+538,PA 120 Straße der Nationen,Parkscheinautomat,203.342
+539,PA 534 Erich-Schmidt-Straße,Parkscheinautomat,256.498
+540,PA 818 Dresdner Straße/Lessingstraße,Parkscheinautomat,-70.156
+541,PA 828 Lessingstraße,Parkscheinautomat,110.262
+542,PA 825 Gießerstraße,Parkscheinautomat,110.489
+543,PA 815 Dresdner Straße,Parkscheinautomat,15.228
+544,PA 554 Schloßteichstraße,Parkscheinautomat,258.344
+545,PA 536 Promenadenstraße,Parkscheinautomat,212.386
+546,PA 535 Promenadenstraße,Parkscheinautomat,30.76
+547,PA 742 Mühlenstraße/Hermannstraße,Parkscheinautomat,23.857
+548,PA 716 Karl-Liebknecht-Straße/Hermannstraße,Parkscheinautomat,22.37
+549,PA 713 Untere Aktienstraße,Parkscheinautomat,110.099
+550,PA 128 Lerchenstraße,Parkscheinautomat,23.09
+551,PA 721 Elisenstraße,Parkscheinautomat,110.489
+552,PA 732 Müllerstraße,Parkscheinautomat,260.412
+553,PA 830 Jakobstraße,Parkscheinautomat,100.585
+554,PA 731 Müllerstraße,Parkscheinautomat,-5.983
+555,PA 553 Schloßteichstraße,Parkscheinautomat,201.068
+556,PA 552 Schloßteichstraße,Parkscheinautomat,229.882
+557,PA 551 Schloßteichstraße,Parkscheinautomat,50.081
+558,PA 533 Erich-Schmidt-Straße,Parkscheinautomat,257.316
+559,PA 834 Hainstraße,Parkscheinautomat,200.187
+560,PA 840 Hainstraße,Parkscheinautomat,202.447
+561,PA 816 Dresdner Straße,Parkscheinautomat,46.249
+562,PA 822 Glockenstraße,Parkscheinautomat,108.586
+563,PA 833 Hainstraße,Parkscheinautomat,201.615
+564,PA 821 Sonnenstraße,Parkscheinautomat,-78.194
+565,PA 812 Dresdner Straße/Glockenstraße,Parkscheinautomat,-71.945
+566,PA 838 Hainstraße,Parkscheinautomat,200.265
+567,PA 826 Peterstraße,Parkscheinautomat,109.686

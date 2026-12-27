@@ -10,6 +10,7 @@ from typing import Any
 
 from machine_learning.dataset_discovery.manifest import DEFAULT_MANIFEST, DatasetManifest, import_candidate_manifest
 from machine_learning.dataset_discovery.validate_samples import run_manifest_validation
+from machine_learning.graph_assembly.assemble_graphs import OUTPUT_DIR as DEFAULT_GRAPH_OUTPUT_DIR
 from machine_learning.graph_assembly.assemble_graphs import assemble_graphs
 from machine_learning.semantic_annotation.batch_annotator import run_batch
 
@@ -49,6 +50,7 @@ def _record_stage_error(manifest_path: Path, stage: str, ids: set[str] | None, e
 def run_pipeline(*, mode: str, manifest_path: Path = DEFAULT_MANIFEST,
                  dataset_ids: set[str] | None = None, retry_failed: bool = False,
                  report_path: Path = DEFAULT_REPORT,
+                 graph_output_dir: Path = DEFAULT_GRAPH_OUTPUT_DIR,
                  import_candidates: bool = False) -> list[dict[str, str]]:
     """Run validation, annotation, and/or graph assembly in dependency order."""
     if mode not in {"all", "validate", "annotate", "assemble"}:
@@ -114,11 +116,12 @@ def run_pipeline(*, mode: str, manifest_path: Path = DEFAULT_MANIFEST,
                     }
                     outcomes, _ = assemble_graphs(
                         manifest_path=manifest_path, dataset_ids=graph_ids,
+                        output_dir=graph_output_dir,
                     )
                 else:
                     outcomes, _ = assemble_graphs(
                         manifest_path=manifest_path, dataset_ids=selected_ids,
-                        retry_failed=retry_failed,
+                        output_dir=graph_output_dir, retry_failed=retry_failed,
                     )
                 collected.extend(_report_rows(stage, outcomes))
             except Exception as exc:
@@ -159,11 +162,14 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--import-candidates", action="store_true",
                         help="On --validate, import the existing Sachsen candidate CSV before processing")
     parser.add_argument("--report", type=Path, default=DEFAULT_REPORT)
+    parser.add_argument("--graph-output-dir", type=Path, default=DEFAULT_GRAPH_OUTPUT_DIR,
+                        help="Graph samples and metadata output directory for --assemble or --all")
     args = parser.parse_args(argv)
     mode = "all" if args.all else "validate" if args.validate else "annotate" if args.annotate else "assemble"
     rows = run_pipeline(mode=mode, manifest_path=args.manifest,
                         dataset_ids=set(args.dataset_ids) if args.dataset_ids else None,
                         retry_failed=args.retry_failed, report_path=args.report,
+                        graph_output_dir=args.graph_output_dir,
                         import_candidates=args.import_candidates)
     failed = sum(row["status"].startswith("Failed") for row in rows)
     print(f"Pipeline mode: {mode}; stage records: {len(rows)}; failures: {failed}")

@@ -216,3 +216,52 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# GeoDienst local credentials and temporary files
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.tmp
+*.bak
+
+# External reference projects
+machine_learning/_external_reference/
+
+# Generated model runs and checkpoints
+machine_learning/models/*_runs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# LLM request/response intermediates
+machine_learning/semantic_annotation/v2/bulk_enhanced_224/checkpoints/
+machine_learning/semantic_annotation/v2/bulk_enhanced_224/raw_responses/
+machine_learning/semantic_annotation/v2/verified_pro_review/checkpoints/
+machine_learning/semantic_annotation/v2/verified_pro_review/raw_responses/
+machine_learning/semantic_annotation/v2/prompt_experiment/output/
+machine_learning/semantic_annotation/v2/bulk_enhanced_224/usage_ledger.json
+machine_learning/semantic_annotation/v2/bulk_enhanced_224/request_log.csv
+machine_learning/semantic_annotation/v2/verified_pro_review/usage_ledger.json
+machine_learning/semantic_annotation/v2/output/
+
+# Older generated graphs and rejected data
+machine_learning/graph_assembly/output_v2/
+machine_learning/dataset_discovery/output/targeted_collection_v1/quality_quarantine/
+
+# Older split and diagnostic outputs
+machine_learning/graph_split_analysis/cross_series_candidate/
+machine_learning/graph_split_analysis/graph_groups.csv
+machine_learning/graph_split_analysis/graph_split_manifest.csv
+machine_learning/graph_split_analysis/graph_statistics.csv
+machine_learning/graph_split_analysis/split_statistics.csv
+machine_learning/graph_assembly/output_verified_224/samples/.474
+machine_learning/training_data/output/
+machine_learning/validation_error_analysis/run_*/
+machine_learning/validation_error_analysis/joint_epoch*/
+machine_learning/experiment_visualization/
+
+# Keep output_verified_224, verified_224 splits and the selected CSV data.

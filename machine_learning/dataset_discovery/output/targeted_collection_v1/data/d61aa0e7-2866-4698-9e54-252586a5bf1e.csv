@@ -1,0 +1,501 @@
+﻿gml_id,blocknr,obj_id,kattime_brutto,kattime,katnam,typ,sst_liste,sst_lv_2_liste,sst_lv_3_liste,deskn1_liste,flaeche,aend
+L788.916774,945525,16284a,895678,916774,90,EBK_NETTO,F   Grün- und Freiflächen,F3   Verkehrsbegleitgrün,F31   Verkehrsbegleitgrün,VSG-Grad 41 - 60 %,2185.72232292,2025-04-02 00:00:00
+L788.916572,945250,16282a,886533,916572,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,8498.50946995,2026-02-20 00:00:00
+L788.916776,852030,2969a,893658,916776,90,EBK_NETTO,Q   Unbebaute Siedlungsfläche und Brachflächen,Q1   Unbebaute Siedlungsflächen in Nutzung,Q11   Unbebaute Siedlungsflächen in Nutzung,VSG-Grad 41 - 60 %,2644.13430235,2025-04-02 00:00:00
+L788.916950,945510,17295a,895468,916950,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),23867.22987657,2022-05-20 00:00:00
+L788.916864,945265,11079a,895586,916864,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,3111.8610555,2022-05-20 00:00:00
+L788.917013,945495,3264a,886653,917013,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),6316.33837721,2018-12-10 00:00:00
+L788.916773,852130,5144a,886578,916773,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H4   Grünland,H41   Grünland,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),11876.61503294,2018-12-10 00:00:00
+L788.917851,945230,2512a,887255,917851,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,4069.08742247,2018-12-10 00:00:00
+L788.916616,945235,16281a,894144,916616,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,4124.23564501,2018-12-10 00:00:00
+L788.916619,945205,7858a,886797,916619,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 61 - 80 %,5562.29162077,2018-12-10 00:00:00
+L788.926739,852160,18319a,894228,926739,90,EBK_NETTO,L   Wald / Gehölz,L2   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,L22   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),6029.99293136,2025-06-10 00:00:00
+L788.917872,945480,6796a,895388,917872,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,9030.74778251,2018-12-10 00:00:00
+L788.916860,945475,4656a,894212,916860,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,11974.13906352,2018-12-10 00:00:00
+L788.926740,945505,21392a,895723,926740,90,EBK_NETTO,L   Wald / Gehölz,L2   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,L22   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,VSG-Grad 10 - 20 %,7447.93279315,2026-02-20 00:00:00
+L788.917853,945485,940a,886604,917853,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,3491.00569137,2026-02-20 00:00:00
+L788.917868,945220,17617a,894245,917868,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,6735.32950848,2026-02-20 00:00:00
+L788.917865,945490,4242a,896001,917865,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 10 - 20 %,3915.08221514,2018-12-10 00:00:00
+L788.917847,945240,17618a,896048,917847,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,5930.3655015,2022-05-20 00:00:00
+L788.926762,945500,7930a,895511,926762,90,EBK_NETTO,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,3511.41059536,2025-04-02 00:00:00
+L788.916975,995010,2269a,889580,916975,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H1   Ackerflächen,H11   Ackerflächen,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),162081.0662759,2025-06-25 00:00:00
+L788.916939,995040,9603a,888645,916939,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H1   Ackerflächen,H11   Ackerflächen,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),467535.39645579,2024-03-22 00:00:00
+L788.916901,997310,8523a,889287,916901,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H1   Ackerflächen,H11   Ackerflächen,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),323752.40909306,2023-09-22 00:00:00
+L788.916905,997320,7658a,888114,916905,90,EBK_NETTO,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 41 - 60 %,3773.26995731,2018-12-10 00:00:00
+L788.927351,868050,9562a,895420,927351,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,2906.07325177,2025-05-06 00:00:00
+L788.926804,868030,8915a,894041,926804,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H4   Grünland,H41   Grünland,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),17244.74517522,2025-04-02 00:00:00
+L788.914603,868130,11172a,896061,914603,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,14131.19849015,2022-05-20 00:00:00
+L788.916231,868060,7986a,895965,916231,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,11595.78407603,2026-02-20 00:00:00
+L788.919856,868120,826a,886920,919856,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4188.03320452,2026-02-20 00:00:00
+L788.914604,868150,19507a,894407,914604,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,6580.36422246,2026-02-20 00:00:00
+L788.926787,868110,15827a,886106,926787,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,7877.90677677,2025-04-02 00:00:00
+L788.914560,868140,19506a,886058,914560,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,1867.07445671,2022-05-20 00:00:00
+L788.926646,868040,21659a,895588,926646,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,9129.67738836,2025-05-06 00:00:00
+L788.914565,868140,19506a,885982,914565,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,2573.1127132,2022-05-20 00:00:00
+L788.919860,868090,4768a,895485,919860,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,10363.19065632,2022-05-20 00:00:00
+L788.916225,868070,5734a,895989,916225,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,11449.65898962,2022-05-20 00:00:00
+L788.926794,868010,2068a,893954,926794,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,2860.85747005,2025-05-06 00:00:00
+L788.926805,868020,9462a,895547,926805,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),14880.61864358,2025-04-02 00:00:00
+L788.919857,868080,10201a,895486,919857,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,7666.24272802,2022-05-20 00:00:00
+L788.927306,868050,9562a,893894,927306,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,5803.25737353,2026-02-20 00:00:00
+L788.926793,852540,18349a,885360,926793,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,2667.87587444,2026-02-20 00:00:00
+L788.926644,852230,11428a,895359,926644,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),2815.19726225,2025-04-02 00:00:00
+L788.926808,868100,4479a,893852,926808,90,EBK_NETTO,F   Grün- und Freiflächen,F2   Sonstige Gärten,F21   Klein- und Wochenendgärten,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),11255.25375204,2025-04-02 00:00:00
+L788.927302,868050,9562a,886647,927302,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,11924.72349094,2025-05-06 00:00:00
+L788.926664,852530,7380a,894005,926664,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,4508.22915749,2025-04-02 00:00:00
+L788.926657,852520,21663a,894278,926657,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4989.39777882,2025-06-03 00:00:00
+L788.926791,851030,9980a,896025,926791,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 41 - 60 %,2190.69135949,2025-06-03 00:00:00
+L788.926783,851020,4658a,893752,926783,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4173.86248966,2025-06-03 00:00:00
+L788.926789,851020,4658a,893957,926789,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,3620.7839938,2025-06-03 00:00:00
+L788.926784,851010,11230a,895314,926784,90,EBK_NETTO,F   Grün- und Freiflächen,F4   Sonstige Grünflächen im urbanen Raum,F41   Begrünte Stadtplätze,VSG-Grad 21 - 40 %,778.92646,2026-02-20 00:00:00
+L788.926785,851030,9980a,885833,926785,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,11676.91870597,2025-06-03 00:00:00
+L788.926666,852550,3832a,896026,926666,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,2709.87852054,2025-06-03 00:00:00
+L788.926653,852540,18349a,895271,926653,90,EBK_NETTO,F   Grün- und Freiflächen,F1   Kleingärten,F11   Kleingärten,VSG-Grad 10 - 20 %,7966.56989806,2026-02-20 00:00:00
+L788.926652,852550,3832a,894141,926652,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,7965.69506115,2025-06-03 00:00:00
+L788.926667,852600,9866a,894163,926667,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,2138.40643366,2025-06-03 00:00:00
+L788.926786,851020,4658a,893786,926786,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,2958.87634306,2025-06-03 00:00:00
+L788.927376,851050,584a,895728,927376,90,EBK_NETTO,K   Friedhöfe,K1   Friedhöfe,K11   Friedhöfe,VSG-Grad 10 - 20 %,12251.64508102,2025-04-02 00:00:00
+L788.914609,868140,19506a,901022,914609,90,EBK_NETTO,C   Geschlossene Bebauung,C3   Öffentliche Gebäude,C31   Öffentliche Gebäude,VSG-Grad 61 - 80 %,4818.74998967,2022-07-13 00:00:00
+L788.926790,852610,16300a,894320,926790,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,2018.666236,2025-04-02 00:00:00
+L788.926782,852620,3237a,895368,926782,90,EBK_NETTO,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,697.00916199,2026-02-20 00:00:00
+L788.926668,852560,16299a,895774,926668,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 81 - 100 %,1611.86309954,2025-04-02 00:00:00
+L788.926792,851040,6352a,894167,926792,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,9879.49267144,2018-12-10 00:00:00
+L788.914563,851060,15145a,896082,914563,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,10882.89021879,2022-05-20 00:00:00
+L788.926663,852520,21663a,895773,926663,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,4243.68242598,2025-06-03 00:00:00
+L788.916806,852680,1515a,897091,916806,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,3159.76892382,2018-12-10 00:00:00
+L788.916743,852590,11300a,894172,916743,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,3367.59070307,2022-05-20 00:00:00
+L788.914612,851310,8413a,897287,914612,90,EBK_NETTO,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,8167.43980288,2018-12-10 00:00:00
+L788.914567,851100,924a,894063,914567,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,11821.55752418,2018-12-10 00:00:00
+L788.916746,852570,7275a,894161,916746,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,8446.19660815,2018-12-10 00:00:00
+L788.916709,851270,1185a,894117,916709,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,1765.37944927,2018-12-10 00:00:00
+L788.930939,851070,5289a,886021,930939,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,10655.20454126,2026-02-20 00:00:00
+L788.916710,851280,8468a,894264,916710,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,4582.3078892,2018-12-10 00:00:00
+L788.926655,852580,901a,886044,926655,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,7516.0643655,2022-05-20 00:00:00
+L788.916715,851080,3307a,886387,916715,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,10162.57168848,2018-12-10 00:00:00
+L788.916808,851220,8539a,887164,916808,90,EBK_NETTO,F   Grün- und Freiflächen,F2   Sonstige Gärten,F21   Klein- und Wochenendgärten,VSG-Grad 10 - 20 %,4700.9023082,2018-12-10 00:00:00
+L788.916711,851250,11186a,894316,916711,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,17479.43265299,2018-12-10 00:00:00
+L788.917043,851070,5289a,886020,917043,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,5357.79074925,2018-12-10 00:00:00
+L788.914569,851100,924a,886027,914569,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4064.68598398,2018-12-10 00:00:00
+L788.916705,851090,15153a,896073,916705,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,7926.43925883,2018-12-10 00:00:00
+L788.926662,852600,9866a,894116,926662,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,13572.62860591,2025-06-03 00:00:00
+L788.916748,851210,263a,897288,916748,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,3549.59404245,2018-12-10 00:00:00
+L788.916716,851270,1185a,894313,916716,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,5364.11971566,2018-12-10 00:00:00
+L788.916749,851200,6704a,894102,916749,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,1969.46668871,2018-12-10 00:00:00
+L788.930938,852720,18927a,886023,930938,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,17425.79940724,2026-02-20 00:00:00
+L788.916811,852650,4435a,895454,916811,90,EBK_NETTO,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,6802.48098015,2018-12-10 00:00:00
+L788.930937,852440,15996a,897277,930937,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 61 - 80 %,9812.31450673,2025-05-15 00:00:00
+L788.919760,852460,16301a,893759,919760,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,3902.40769309,2026-02-20 00:00:00
+L788.926760,852260,21661a,893805,926760,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),12489.65239984,2025-04-02 00:00:00
+L788.930941,852630,7711a,922936,930941,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,16293.31481811,2025-06-10 00:00:00
+L788.926734,852270,7621b,886041,926734,90,EBK_NETTO,F   Grün- und Freiflächen,F3   Verkehrsbegleitgrün,F31   Verkehrsbegleitgrün,VSG-Grad 41 - 60 %,374.25397146,2026-02-20 00:00:00
+L788.930936,852660,15151a,893804,930936,90,EBK_NETTO,D   Sonstige (großflächige) Bebauung,D1   Wohnbebauung,D11   Wohnbebauung,VSG-Grad 61 - 80 %,3843.16161144,2025-05-15 00:00:00
+L788.916747,852640,16302a,895792,916747,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 61 - 80 %,2562.44966389,2018-12-10 00:00:00
+L788.930942,852700,184a,894304,930942,90,EBK_NETTO,F   Grün- und Freiflächen,F4   Sonstige Grünflächen im urbanen Raum,F43   Sonstige Grün- und Freiflächen,VSG-Grad 10 - 20 %,2110.53673408,2026-02-20 00:00:00
+L788.930940,852710,18350a,893843,930940,90,EBK_NETTO,E   Sport- und Freizeitanlagen,E3   Sonstige Sport- und Freizeitanlagen,"E31   Sonstige Sport- und Freizeitanlagen, unbebaut",VSG-Grad 21 - 40 %,1813.40264181,2022-05-20 00:00:00
+L788.930943,852440,15996a,894309,930943,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 41 - 60 %,3633.23845818,2025-05-15 00:00:00
+L788.930944,852690,18926a,893798,930944,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,7826.78208348,2025-05-15 00:00:00
+L788.926660,852270,7621a,895879,926660,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,5027.74353689,2025-06-03 00:00:00
+L788.926651,852250,4362a,894026,926651,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,25408.0009409,2025-04-02 00:00:00
+L788.926654,852280,21662a,894222,926654,90,EBK_NETTO,F   Grün- und Freiflächen,F2   Sonstige Gärten,F21   Klein- und Wochenendgärten,VSG-Grad 10 - 20 %,4057.75215036,2025-04-02 00:00:00
+L788.916740,852510,15148a,885258,916740,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 81 - 100 %,1604.31701731,2018-12-10 00:00:00
+L788.926658,852500,3039a,885968,926658,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,13691.74661523,2025-04-02 00:00:00
+L788.916774,945525,16284a,895678,916774,90,EBK_NETTO,F   Grün- und Freiflächen,F3   Verkehrsbegleitgrün,F31   Verkehrsbegleitgrün,VSG-Grad 41 - 60 %,2185.72232292,2025-04-02 00:00:00
+L788.916572,945250,16282a,886533,916572,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,8498.50946995,2026-02-20 00:00:00
+L788.916776,852030,2969a,893658,916776,90,EBK_NETTO,Q   Unbebaute Siedlungsfläche und Brachflächen,Q1   Unbebaute Siedlungsflächen in Nutzung,Q11   Unbebaute Siedlungsflächen in Nutzung,VSG-Grad 41 - 60 %,2644.13430235,2025-04-02 00:00:00
+L788.916950,945510,17295a,895468,916950,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),23867.22987657,2022-05-20 00:00:00
+L788.916864,945265,11079a,895586,916864,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,3111.8610555,2022-05-20 00:00:00
+L788.917013,945495,3264a,886653,917013,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),6316.33837721,2018-12-10 00:00:00
+L788.916773,852130,5144a,886578,916773,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H4   Grünland,H41   Grünland,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),11876.61503294,2018-12-10 00:00:00
+L788.917851,945230,2512a,887255,917851,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,4069.08742247,2018-12-10 00:00:00
+L788.916616,945235,16281a,894144,916616,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,4124.23564501,2018-12-10 00:00:00
+L788.916619,945205,7858a,886797,916619,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 61 - 80 %,5562.29162077,2018-12-10 00:00:00
+L788.926739,852160,18319a,894228,926739,90,EBK_NETTO,L   Wald / Gehölz,L2   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,L22   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),6029.99293136,2025-06-10 00:00:00
+L788.917872,945480,6796a,895388,917872,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,9030.74778251,2018-12-10 00:00:00
+L788.916860,945475,4656a,894212,916860,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,11974.13906352,2018-12-10 00:00:00
+L788.926740,945505,21392a,895723,926740,90,EBK_NETTO,L   Wald / Gehölz,L2   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,L22   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,VSG-Grad 10 - 20 %,7447.93279315,2026-02-20 00:00:00
+L788.917853,945485,940a,886604,917853,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,3491.00569137,2026-02-20 00:00:00
+L788.917868,945220,17617a,894245,917868,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,6735.32950848,2026-02-20 00:00:00
+L788.917865,945490,4242a,896001,917865,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 10 - 20 %,3915.08221514,2018-12-10 00:00:00
+L788.917847,945240,17618a,896048,917847,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,5930.3655015,2022-05-20 00:00:00
+L788.926762,945500,7930a,895511,926762,90,EBK_NETTO,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,3511.41059536,2025-04-02 00:00:00
+L788.916975,995010,2269a,889580,916975,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H1   Ackerflächen,H11   Ackerflächen,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),162081.0662759,2025-06-25 00:00:00
+L788.916939,995040,9603a,888645,916939,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H1   Ackerflächen,H11   Ackerflächen,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),467535.39645579,2024-03-22 00:00:00
+L788.916901,997310,8523a,889287,916901,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H1   Ackerflächen,H11   Ackerflächen,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),323752.40909306,2023-09-22 00:00:00
+L788.916905,997320,7658a,888114,916905,90,EBK_NETTO,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 41 - 60 %,3773.26995731,2018-12-10 00:00:00
+L788.927351,868050,9562a,895420,927351,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,2906.07325177,2025-05-06 00:00:00
+L788.926804,868030,8915a,894041,926804,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H4   Grünland,H41   Grünland,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),17244.74517522,2025-04-02 00:00:00
+L788.914603,868130,11172a,896061,914603,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,14131.19849015,2022-05-20 00:00:00
+L788.916231,868060,7986a,895965,916231,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,11595.78407603,2026-02-20 00:00:00
+L788.919856,868120,826a,886920,919856,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4188.03320452,2026-02-20 00:00:00
+L788.914604,868150,19507a,894407,914604,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,6580.36422246,2026-02-20 00:00:00
+L788.926787,868110,15827a,886106,926787,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,7877.90677677,2025-04-02 00:00:00
+L788.914560,868140,19506a,886058,914560,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,1867.07445671,2022-05-20 00:00:00
+L788.926646,868040,21659a,895588,926646,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,9129.67738836,2025-05-06 00:00:00
+L788.914565,868140,19506a,885982,914565,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,2573.1127132,2022-05-20 00:00:00
+L788.919860,868090,4768a,895485,919860,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,10363.19065632,2022-05-20 00:00:00
+L788.916225,868070,5734a,895989,916225,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,11449.65898962,2022-05-20 00:00:00
+L788.926794,868010,2068a,893954,926794,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,2860.85747005,2025-05-06 00:00:00
+L788.926805,868020,9462a,895547,926805,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),14880.61864358,2025-04-02 00:00:00
+L788.919857,868080,10201a,895486,919857,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,7666.24272802,2022-05-20 00:00:00
+L788.927306,868050,9562a,893894,927306,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,5803.25737353,2026-02-20 00:00:00
+L788.926793,852540,18349a,885360,926793,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,2667.87587444,2026-02-20 00:00:00
+L788.926644,852230,11428a,895359,926644,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),2815.19726225,2025-04-02 00:00:00
+L788.926808,868100,4479a,893852,926808,90,EBK_NETTO,F   Grün- und Freiflächen,F2   Sonstige Gärten,F21   Klein- und Wochenendgärten,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),11255.25375204,2025-04-02 00:00:00
+L788.927302,868050,9562a,886647,927302,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,11924.72349094,2025-05-06 00:00:00
+L788.926664,852530,7380a,894005,926664,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,4508.22915749,2025-04-02 00:00:00
+L788.926657,852520,21663a,894278,926657,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4989.39777882,2025-06-03 00:00:00
+L788.926791,851030,9980a,896025,926791,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 41 - 60 %,2190.69135949,2025-06-03 00:00:00
+L788.926783,851020,4658a,893752,926783,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4173.86248966,2025-06-03 00:00:00
+L788.926789,851020,4658a,893957,926789,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,3620.7839938,2025-06-03 00:00:00
+L788.926784,851010,11230a,895314,926784,90,EBK_NETTO,F   Grün- und Freiflächen,F4   Sonstige Grünflächen im urbanen Raum,F41   Begrünte Stadtplätze,VSG-Grad 21 - 40 %,778.92646,2026-02-20 00:00:00
+L788.926785,851030,9980a,885833,926785,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,11676.91870597,2025-06-03 00:00:00
+L788.926666,852550,3832a,896026,926666,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,2709.87852054,2025-06-03 00:00:00
+L788.926653,852540,18349a,895271,926653,90,EBK_NETTO,F   Grün- und Freiflächen,F1   Kleingärten,F11   Kleingärten,VSG-Grad 10 - 20 %,7966.56989806,2026-02-20 00:00:00
+L788.926652,852550,3832a,894141,926652,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,7965.69506115,2025-06-03 00:00:00
+L788.926667,852600,9866a,894163,926667,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,2138.40643366,2025-06-03 00:00:00
+L788.926786,851020,4658a,893786,926786,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,2958.87634306,2025-06-03 00:00:00
+L788.927376,851050,584a,895728,927376,90,EBK_NETTO,K   Friedhöfe,K1   Friedhöfe,K11   Friedhöfe,VSG-Grad 10 - 20 %,12251.64508102,2025-04-02 00:00:00
+L788.914609,868140,19506a,901022,914609,90,EBK_NETTO,C   Geschlossene Bebauung,C3   Öffentliche Gebäude,C31   Öffentliche Gebäude,VSG-Grad 61 - 80 %,4818.74998967,2022-07-13 00:00:00
+L788.926790,852610,16300a,894320,926790,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,2018.666236,2025-04-02 00:00:00
+L788.926782,852620,3237a,895368,926782,90,EBK_NETTO,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,697.00916199,2026-02-20 00:00:00
+L788.926668,852560,16299a,895774,926668,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 81 - 100 %,1611.86309954,2025-04-02 00:00:00
+L788.926792,851040,6352a,894167,926792,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,9879.49267144,2018-12-10 00:00:00
+L788.914563,851060,15145a,896082,914563,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,10882.89021879,2022-05-20 00:00:00
+L788.926663,852520,21663a,895773,926663,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,4243.68242598,2025-06-03 00:00:00
+L788.916806,852680,1515a,897091,916806,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,3159.76892382,2018-12-10 00:00:00
+L788.916743,852590,11300a,894172,916743,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,3367.59070307,2022-05-20 00:00:00
+L788.914612,851310,8413a,897287,914612,90,EBK_NETTO,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,8167.43980288,2018-12-10 00:00:00
+L788.914567,851100,924a,894063,914567,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,11821.55752418,2018-12-10 00:00:00
+L788.916746,852570,7275a,894161,916746,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,8446.19660815,2018-12-10 00:00:00
+L788.916709,851270,1185a,894117,916709,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,1765.37944927,2018-12-10 00:00:00
+L788.930939,851070,5289a,886021,930939,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,10655.20454126,2026-02-20 00:00:00
+L788.916710,851280,8468a,894264,916710,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,4582.3078892,2018-12-10 00:00:00
+L788.926655,852580,901a,886044,926655,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,7516.0643655,2022-05-20 00:00:00
+L788.916715,851080,3307a,886387,916715,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,10162.57168848,2018-12-10 00:00:00
+L788.916808,851220,8539a,887164,916808,90,EBK_NETTO,F   Grün- und Freiflächen,F2   Sonstige Gärten,F21   Klein- und Wochenendgärten,VSG-Grad 10 - 20 %,4700.9023082,2018-12-10 00:00:00
+L788.916711,851250,11186a,894316,916711,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,17479.43265299,2018-12-10 00:00:00
+L788.917043,851070,5289a,886020,917043,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,5357.79074925,2018-12-10 00:00:00
+L788.914569,851100,924a,886027,914569,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4064.68598398,2018-12-10 00:00:00
+L788.916705,851090,15153a,896073,916705,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,7926.43925883,2018-12-10 00:00:00
+L788.926662,852600,9866a,894116,926662,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,13572.62860591,2025-06-03 00:00:00
+L788.916748,851210,263a,897288,916748,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,3549.59404245,2018-12-10 00:00:00
+L788.916716,851270,1185a,894313,916716,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,5364.11971566,2018-12-10 00:00:00
+L788.916749,851200,6704a,894102,916749,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,1969.46668871,2018-12-10 00:00:00
+L788.930938,852720,18927a,886023,930938,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,17425.79940724,2026-02-20 00:00:00
+L788.916811,852650,4435a,895454,916811,90,EBK_NETTO,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,6802.48098015,2018-12-10 00:00:00
+L788.930937,852440,15996a,897277,930937,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 61 - 80 %,9812.31450673,2025-05-15 00:00:00
+L788.919760,852460,16301a,893759,919760,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,3902.40769309,2026-02-20 00:00:00
+L788.926760,852260,21661a,893805,926760,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),12489.65239984,2025-04-02 00:00:00
+L788.930941,852630,7711a,922936,930941,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,16293.31481811,2025-06-10 00:00:00
+L788.926734,852270,7621b,886041,926734,90,EBK_NETTO,F   Grün- und Freiflächen,F3   Verkehrsbegleitgrün,F31   Verkehrsbegleitgrün,VSG-Grad 41 - 60 %,374.25397146,2026-02-20 00:00:00
+L788.930936,852660,15151a,893804,930936,90,EBK_NETTO,D   Sonstige (großflächige) Bebauung,D1   Wohnbebauung,D11   Wohnbebauung,VSG-Grad 61 - 80 %,3843.16161144,2025-05-15 00:00:00
+L788.916747,852640,16302a,895792,916747,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 61 - 80 %,2562.44966389,2018-12-10 00:00:00
+L788.930942,852700,184a,894304,930942,90,EBK_NETTO,F   Grün- und Freiflächen,F4   Sonstige Grünflächen im urbanen Raum,F43   Sonstige Grün- und Freiflächen,VSG-Grad 10 - 20 %,2110.53673408,2026-02-20 00:00:00
+L788.930940,852710,18350a,893843,930940,90,EBK_NETTO,E   Sport- und Freizeitanlagen,E3   Sonstige Sport- und Freizeitanlagen,"E31   Sonstige Sport- und Freizeitanlagen, unbebaut",VSG-Grad 21 - 40 %,1813.40264181,2022-05-20 00:00:00
+L788.930943,852440,15996a,894309,930943,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 41 - 60 %,3633.23845818,2025-05-15 00:00:00
+L788.930944,852690,18926a,893798,930944,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,7826.78208348,2025-05-15 00:00:00
+L788.926660,852270,7621a,895879,926660,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,5027.74353689,2025-06-03 00:00:00
+L788.926651,852250,4362a,894026,926651,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,25408.0009409,2025-04-02 00:00:00
+L788.926654,852280,21662a,894222,926654,90,EBK_NETTO,F   Grün- und Freiflächen,F2   Sonstige Gärten,F21   Klein- und Wochenendgärten,VSG-Grad 10 - 20 %,4057.75215036,2025-04-02 00:00:00
+L788.916740,852510,15148a,885258,916740,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 81 - 100 %,1604.31701731,2018-12-10 00:00:00
+L788.926658,852500,3039a,885968,926658,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,13691.74661523,2025-04-02 00:00:00
+L788.916774,945525,16284a,895678,916774,90,EBK_NETTO,F   Grün- und Freiflächen,F3   Verkehrsbegleitgrün,F31   Verkehrsbegleitgrün,VSG-Grad 41 - 60 %,2185.72232292,2025-04-02 00:00:00
+L788.916572,945250,16282a,886533,916572,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,8498.50946995,2026-02-20 00:00:00
+L788.916776,852030,2969a,893658,916776,90,EBK_NETTO,Q   Unbebaute Siedlungsfläche und Brachflächen,Q1   Unbebaute Siedlungsflächen in Nutzung,Q11   Unbebaute Siedlungsflächen in Nutzung,VSG-Grad 41 - 60 %,2644.13430235,2025-04-02 00:00:00
+L788.916950,945510,17295a,895468,916950,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),23867.22987657,2022-05-20 00:00:00
+L788.916864,945265,11079a,895586,916864,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,3111.8610555,2022-05-20 00:00:00
+L788.917013,945495,3264a,886653,917013,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),6316.33837721,2018-12-10 00:00:00
+L788.916773,852130,5144a,886578,916773,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H4   Grünland,H41   Grünland,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),11876.61503294,2018-12-10 00:00:00
+L788.917851,945230,2512a,887255,917851,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,4069.08742247,2018-12-10 00:00:00
+L788.916616,945235,16281a,894144,916616,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,4124.23564501,2018-12-10 00:00:00
+L788.916619,945205,7858a,886797,916619,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 61 - 80 %,5562.29162077,2018-12-10 00:00:00
+L788.926739,852160,18319a,894228,926739,90,EBK_NETTO,L   Wald / Gehölz,L2   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,L22   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),6029.99293136,2025-06-10 00:00:00
+L788.917872,945480,6796a,895388,917872,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,9030.74778251,2018-12-10 00:00:00
+L788.916860,945475,4656a,894212,916860,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,11974.13906352,2018-12-10 00:00:00
+L788.926740,945505,21392a,895723,926740,90,EBK_NETTO,L   Wald / Gehölz,L2   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,L22   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,VSG-Grad 10 - 20 %,7447.93279315,2026-02-20 00:00:00
+L788.917853,945485,940a,886604,917853,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,3491.00569137,2026-02-20 00:00:00
+L788.917868,945220,17617a,894245,917868,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,6735.32950848,2026-02-20 00:00:00
+L788.917865,945490,4242a,896001,917865,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 10 - 20 %,3915.08221514,2018-12-10 00:00:00
+L788.917847,945240,17618a,896048,917847,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,5930.3655015,2022-05-20 00:00:00
+L788.926762,945500,7930a,895511,926762,90,EBK_NETTO,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,3511.41059536,2025-04-02 00:00:00
+L788.916975,995010,2269a,889580,916975,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H1   Ackerflächen,H11   Ackerflächen,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),162081.0662759,2025-06-25 00:00:00
+L788.916939,995040,9603a,888645,916939,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H1   Ackerflächen,H11   Ackerflächen,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),467535.39645579,2024-03-22 00:00:00
+L788.916901,997310,8523a,889287,916901,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H1   Ackerflächen,H11   Ackerflächen,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),323752.40909306,2023-09-22 00:00:00
+L788.916905,997320,7658a,888114,916905,90,EBK_NETTO,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 41 - 60 %,3773.26995731,2018-12-10 00:00:00
+L788.927351,868050,9562a,895420,927351,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,2906.07325177,2025-05-06 00:00:00
+L788.926804,868030,8915a,894041,926804,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H4   Grünland,H41   Grünland,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),17244.74517522,2025-04-02 00:00:00
+L788.914603,868130,11172a,896061,914603,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,14131.19849015,2022-05-20 00:00:00
+L788.916231,868060,7986a,895965,916231,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,11595.78407603,2026-02-20 00:00:00
+L788.919856,868120,826a,886920,919856,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4188.03320452,2026-02-20 00:00:00
+L788.914604,868150,19507a,894407,914604,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,6580.36422246,2026-02-20 00:00:00
+L788.926787,868110,15827a,886106,926787,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,7877.90677677,2025-04-02 00:00:00
+L788.914560,868140,19506a,886058,914560,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,1867.07445671,2022-05-20 00:00:00
+L788.926646,868040,21659a,895588,926646,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,9129.67738836,2025-05-06 00:00:00
+L788.914565,868140,19506a,885982,914565,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,2573.1127132,2022-05-20 00:00:00
+L788.919860,868090,4768a,895485,919860,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,10363.19065632,2022-05-20 00:00:00
+L788.916225,868070,5734a,895989,916225,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,11449.65898962,2022-05-20 00:00:00
+L788.926794,868010,2068a,893954,926794,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,2860.85747005,2025-05-06 00:00:00
+L788.926805,868020,9462a,895547,926805,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),14880.61864358,2025-04-02 00:00:00
+L788.919857,868080,10201a,895486,919857,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,7666.24272802,2022-05-20 00:00:00
+L788.927306,868050,9562a,893894,927306,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,5803.25737353,2026-02-20 00:00:00
+L788.926793,852540,18349a,885360,926793,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,2667.87587444,2026-02-20 00:00:00
+L788.926644,852230,11428a,895359,926644,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),2815.19726225,2025-04-02 00:00:00
+L788.926808,868100,4479a,893852,926808,90,EBK_NETTO,F   Grün- und Freiflächen,F2   Sonstige Gärten,F21   Klein- und Wochenendgärten,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),11255.25375204,2025-04-02 00:00:00
+L788.927302,868050,9562a,886647,927302,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,11924.72349094,2025-05-06 00:00:00
+L788.926664,852530,7380a,894005,926664,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,4508.22915749,2025-04-02 00:00:00
+L788.926657,852520,21663a,894278,926657,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4989.39777882,2025-06-03 00:00:00
+L788.926791,851030,9980a,896025,926791,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 41 - 60 %,2190.69135949,2025-06-03 00:00:00
+L788.926783,851020,4658a,893752,926783,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4173.86248966,2025-06-03 00:00:00
+L788.926789,851020,4658a,893957,926789,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,3620.7839938,2025-06-03 00:00:00
+L788.926784,851010,11230a,895314,926784,90,EBK_NETTO,F   Grün- und Freiflächen,F4   Sonstige Grünflächen im urbanen Raum,F41   Begrünte Stadtplätze,VSG-Grad 21 - 40 %,778.92646,2026-02-20 00:00:00
+L788.926785,851030,9980a,885833,926785,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,11676.91870597,2025-06-03 00:00:00
+L788.926666,852550,3832a,896026,926666,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,2709.87852054,2025-06-03 00:00:00
+L788.926653,852540,18349a,895271,926653,90,EBK_NETTO,F   Grün- und Freiflächen,F1   Kleingärten,F11   Kleingärten,VSG-Grad 10 - 20 %,7966.56989806,2026-02-20 00:00:00
+L788.926652,852550,3832a,894141,926652,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,7965.69506115,2025-06-03 00:00:00
+L788.926667,852600,9866a,894163,926667,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,2138.40643366,2025-06-03 00:00:00
+L788.926786,851020,4658a,893786,926786,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,2958.87634306,2025-06-03 00:00:00
+L788.927376,851050,584a,895728,927376,90,EBK_NETTO,K   Friedhöfe,K1   Friedhöfe,K11   Friedhöfe,VSG-Grad 10 - 20 %,12251.64508102,2025-04-02 00:00:00
+L788.914609,868140,19506a,901022,914609,90,EBK_NETTO,C   Geschlossene Bebauung,C3   Öffentliche Gebäude,C31   Öffentliche Gebäude,VSG-Grad 61 - 80 %,4818.74998967,2022-07-13 00:00:00
+L788.926790,852610,16300a,894320,926790,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,2018.666236,2025-04-02 00:00:00
+L788.926782,852620,3237a,895368,926782,90,EBK_NETTO,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,697.00916199,2026-02-20 00:00:00
+L788.926668,852560,16299a,895774,926668,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 81 - 100 %,1611.86309954,2025-04-02 00:00:00
+L788.926792,851040,6352a,894167,926792,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,9879.49267144,2018-12-10 00:00:00
+L788.914563,851060,15145a,896082,914563,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,10882.89021879,2022-05-20 00:00:00
+L788.926663,852520,21663a,895773,926663,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,4243.68242598,2025-06-03 00:00:00
+L788.916806,852680,1515a,897091,916806,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,3159.76892382,2018-12-10 00:00:00
+L788.916743,852590,11300a,894172,916743,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,3367.59070307,2022-05-20 00:00:00
+L788.914612,851310,8413a,897287,914612,90,EBK_NETTO,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,8167.43980288,2018-12-10 00:00:00
+L788.914567,851100,924a,894063,914567,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,11821.55752418,2018-12-10 00:00:00
+L788.916746,852570,7275a,894161,916746,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,8446.19660815,2018-12-10 00:00:00
+L788.916709,851270,1185a,894117,916709,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,1765.37944927,2018-12-10 00:00:00
+L788.930939,851070,5289a,886021,930939,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,10655.20454126,2026-02-20 00:00:00
+L788.916710,851280,8468a,894264,916710,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,4582.3078892,2018-12-10 00:00:00
+L788.926655,852580,901a,886044,926655,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,7516.0643655,2022-05-20 00:00:00
+L788.916715,851080,3307a,886387,916715,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,10162.57168848,2018-12-10 00:00:00
+L788.916808,851220,8539a,887164,916808,90,EBK_NETTO,F   Grün- und Freiflächen,F2   Sonstige Gärten,F21   Klein- und Wochenendgärten,VSG-Grad 10 - 20 %,4700.9023082,2018-12-10 00:00:00
+L788.916711,851250,11186a,894316,916711,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,17479.43265299,2018-12-10 00:00:00
+L788.917043,851070,5289a,886020,917043,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,5357.79074925,2018-12-10 00:00:00
+L788.914569,851100,924a,886027,914569,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4064.68598398,2018-12-10 00:00:00
+L788.916705,851090,15153a,896073,916705,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,7926.43925883,2018-12-10 00:00:00
+L788.926662,852600,9866a,894116,926662,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,13572.62860591,2025-06-03 00:00:00
+L788.916748,851210,263a,897288,916748,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,3549.59404245,2018-12-10 00:00:00
+L788.916716,851270,1185a,894313,916716,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,5364.11971566,2018-12-10 00:00:00
+L788.916749,851200,6704a,894102,916749,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,1969.46668871,2018-12-10 00:00:00
+L788.930938,852720,18927a,886023,930938,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,17425.79940724,2026-02-20 00:00:00
+L788.916811,852650,4435a,895454,916811,90,EBK_NETTO,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,6802.48098015,2018-12-10 00:00:00
+L788.930937,852440,15996a,897277,930937,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 61 - 80 %,9812.31450673,2025-05-15 00:00:00
+L788.919760,852460,16301a,893759,919760,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,3902.40769309,2026-02-20 00:00:00
+L788.926760,852260,21661a,893805,926760,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),12489.65239984,2025-04-02 00:00:00
+L788.930941,852630,7711a,922936,930941,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,16293.31481811,2025-06-10 00:00:00
+L788.926734,852270,7621b,886041,926734,90,EBK_NETTO,F   Grün- und Freiflächen,F3   Verkehrsbegleitgrün,F31   Verkehrsbegleitgrün,VSG-Grad 41 - 60 %,374.25397146,2026-02-20 00:00:00
+L788.930936,852660,15151a,893804,930936,90,EBK_NETTO,D   Sonstige (großflächige) Bebauung,D1   Wohnbebauung,D11   Wohnbebauung,VSG-Grad 61 - 80 %,3843.16161144,2025-05-15 00:00:00
+L788.916747,852640,16302a,895792,916747,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 61 - 80 %,2562.44966389,2018-12-10 00:00:00
+L788.930942,852700,184a,894304,930942,90,EBK_NETTO,F   Grün- und Freiflächen,F4   Sonstige Grünflächen im urbanen Raum,F43   Sonstige Grün- und Freiflächen,VSG-Grad 10 - 20 %,2110.53673408,2026-02-20 00:00:00
+L788.930940,852710,18350a,893843,930940,90,EBK_NETTO,E   Sport- und Freizeitanlagen,E3   Sonstige Sport- und Freizeitanlagen,"E31   Sonstige Sport- und Freizeitanlagen, unbebaut",VSG-Grad 21 - 40 %,1813.40264181,2022-05-20 00:00:00
+L788.930943,852440,15996a,894309,930943,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 41 - 60 %,3633.23845818,2025-05-15 00:00:00
+L788.930944,852690,18926a,893798,930944,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,7826.78208348,2025-05-15 00:00:00
+L788.926660,852270,7621a,895879,926660,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,5027.74353689,2025-06-03 00:00:00
+L788.926651,852250,4362a,894026,926651,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,25408.0009409,2025-04-02 00:00:00
+L788.926654,852280,21662a,894222,926654,90,EBK_NETTO,F   Grün- und Freiflächen,F2   Sonstige Gärten,F21   Klein- und Wochenendgärten,VSG-Grad 10 - 20 %,4057.75215036,2025-04-02 00:00:00
+L788.916740,852510,15148a,885258,916740,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 81 - 100 %,1604.31701731,2018-12-10 00:00:00
+L788.926658,852500,3039a,885968,926658,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,13691.74661523,2025-04-02 00:00:00
+L788.916774,945525,16284a,895678,916774,90,EBK_NETTO,F   Grün- und Freiflächen,F3   Verkehrsbegleitgrün,F31   Verkehrsbegleitgrün,VSG-Grad 41 - 60 %,2185.72232292,2025-04-02 00:00:00
+L788.916572,945250,16282a,886533,916572,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,8498.50946995,2026-02-20 00:00:00
+L788.916776,852030,2969a,893658,916776,90,EBK_NETTO,Q   Unbebaute Siedlungsfläche und Brachflächen,Q1   Unbebaute Siedlungsflächen in Nutzung,Q11   Unbebaute Siedlungsflächen in Nutzung,VSG-Grad 41 - 60 %,2644.13430235,2025-04-02 00:00:00
+L788.916950,945510,17295a,895468,916950,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),23867.22987657,2022-05-20 00:00:00
+L788.916864,945265,11079a,895586,916864,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,3111.8610555,2022-05-20 00:00:00
+L788.917013,945495,3264a,886653,917013,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),6316.33837721,2018-12-10 00:00:00
+L788.916773,852130,5144a,886578,916773,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H4   Grünland,H41   Grünland,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),11876.61503294,2018-12-10 00:00:00
+L788.917851,945230,2512a,887255,917851,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,4069.08742247,2018-12-10 00:00:00
+L788.916616,945235,16281a,894144,916616,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,4124.23564501,2018-12-10 00:00:00
+L788.916619,945205,7858a,886797,916619,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 61 - 80 %,5562.29162077,2018-12-10 00:00:00
+L788.926739,852160,18319a,894228,926739,90,EBK_NETTO,L   Wald / Gehölz,L2   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,L22   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),6029.99293136,2025-06-10 00:00:00
+L788.917872,945480,6796a,895388,917872,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,9030.74778251,2018-12-10 00:00:00
+L788.916860,945475,4656a,894212,916860,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,11974.13906352,2018-12-10 00:00:00
+L788.926740,945505,21392a,895723,926740,90,EBK_NETTO,L   Wald / Gehölz,L2   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,L22   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,VSG-Grad 10 - 20 %,7447.93279315,2026-02-20 00:00:00
+L788.917853,945485,940a,886604,917853,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,3491.00569137,2026-02-20 00:00:00
+L788.917868,945220,17617a,894245,917868,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,6735.32950848,2026-02-20 00:00:00
+L788.917865,945490,4242a,896001,917865,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 10 - 20 %,3915.08221514,2018-12-10 00:00:00
+L788.917847,945240,17618a,896048,917847,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,5930.3655015,2022-05-20 00:00:00
+L788.926762,945500,7930a,895511,926762,90,EBK_NETTO,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,3511.41059536,2025-04-02 00:00:00
+L788.916975,995010,2269a,889580,916975,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H1   Ackerflächen,H11   Ackerflächen,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),162081.0662759,2025-06-25 00:00:00
+L788.916939,995040,9603a,888645,916939,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H1   Ackerflächen,H11   Ackerflächen,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),467535.39645579,2024-03-22 00:00:00
+L788.916901,997310,8523a,889287,916901,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H1   Ackerflächen,H11   Ackerflächen,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),323752.40909306,2023-09-22 00:00:00
+L788.916905,997320,7658a,888114,916905,90,EBK_NETTO,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 41 - 60 %,3773.26995731,2018-12-10 00:00:00
+L788.927351,868050,9562a,895420,927351,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,2906.07325177,2025-05-06 00:00:00
+L788.926804,868030,8915a,894041,926804,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H4   Grünland,H41   Grünland,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),17244.74517522,2025-04-02 00:00:00
+L788.914603,868130,11172a,896061,914603,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,14131.19849015,2022-05-20 00:00:00
+L788.916231,868060,7986a,895965,916231,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,11595.78407603,2026-02-20 00:00:00
+L788.919856,868120,826a,886920,919856,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4188.03320452,2026-02-20 00:00:00
+L788.914604,868150,19507a,894407,914604,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,6580.36422246,2026-02-20 00:00:00
+L788.926787,868110,15827a,886106,926787,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,7877.90677677,2025-04-02 00:00:00
+L788.914560,868140,19506a,886058,914560,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,1867.07445671,2022-05-20 00:00:00
+L788.926646,868040,21659a,895588,926646,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,9129.67738836,2025-05-06 00:00:00
+L788.914565,868140,19506a,885982,914565,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,2573.1127132,2022-05-20 00:00:00
+L788.919860,868090,4768a,895485,919860,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,10363.19065632,2022-05-20 00:00:00
+L788.916225,868070,5734a,895989,916225,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,11449.65898962,2022-05-20 00:00:00
+L788.926794,868010,2068a,893954,926794,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,2860.85747005,2025-05-06 00:00:00
+L788.926805,868020,9462a,895547,926805,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),14880.61864358,2025-04-02 00:00:00
+L788.919857,868080,10201a,895486,919857,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,7666.24272802,2022-05-20 00:00:00
+L788.927306,868050,9562a,893894,927306,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,5803.25737353,2026-02-20 00:00:00
+L788.926793,852540,18349a,885360,926793,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,2667.87587444,2026-02-20 00:00:00
+L788.926644,852230,11428a,895359,926644,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),2815.19726225,2025-04-02 00:00:00
+L788.926808,868100,4479a,893852,926808,90,EBK_NETTO,F   Grün- und Freiflächen,F2   Sonstige Gärten,F21   Klein- und Wochenendgärten,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),11255.25375204,2025-04-02 00:00:00
+L788.927302,868050,9562a,886647,927302,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,11924.72349094,2025-05-06 00:00:00
+L788.926664,852530,7380a,894005,926664,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,4508.22915749,2025-04-02 00:00:00
+L788.926657,852520,21663a,894278,926657,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4989.39777882,2025-06-03 00:00:00
+L788.926791,851030,9980a,896025,926791,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 41 - 60 %,2190.69135949,2025-06-03 00:00:00
+L788.926783,851020,4658a,893752,926783,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4173.86248966,2025-06-03 00:00:00
+L788.926789,851020,4658a,893957,926789,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,3620.7839938,2025-06-03 00:00:00
+L788.926784,851010,11230a,895314,926784,90,EBK_NETTO,F   Grün- und Freiflächen,F4   Sonstige Grünflächen im urbanen Raum,F41   Begrünte Stadtplätze,VSG-Grad 21 - 40 %,778.92646,2026-02-20 00:00:00
+L788.926785,851030,9980a,885833,926785,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,11676.91870597,2025-06-03 00:00:00
+L788.926666,852550,3832a,896026,926666,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,2709.87852054,2025-06-03 00:00:00
+L788.926653,852540,18349a,895271,926653,90,EBK_NETTO,F   Grün- und Freiflächen,F1   Kleingärten,F11   Kleingärten,VSG-Grad 10 - 20 %,7966.56989806,2026-02-20 00:00:00
+L788.926652,852550,3832a,894141,926652,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,7965.69506115,2025-06-03 00:00:00
+L788.926667,852600,9866a,894163,926667,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,2138.40643366,2025-06-03 00:00:00
+L788.926786,851020,4658a,893786,926786,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,2958.87634306,2025-06-03 00:00:00
+L788.927376,851050,584a,895728,927376,90,EBK_NETTO,K   Friedhöfe,K1   Friedhöfe,K11   Friedhöfe,VSG-Grad 10 - 20 %,12251.64508102,2025-04-02 00:00:00
+L788.914609,868140,19506a,901022,914609,90,EBK_NETTO,C   Geschlossene Bebauung,C3   Öffentliche Gebäude,C31   Öffentliche Gebäude,VSG-Grad 61 - 80 %,4818.74998967,2022-07-13 00:00:00
+L788.926790,852610,16300a,894320,926790,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,2018.666236,2025-04-02 00:00:00
+L788.926782,852620,3237a,895368,926782,90,EBK_NETTO,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,697.00916199,2026-02-20 00:00:00
+L788.926668,852560,16299a,895774,926668,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 81 - 100 %,1611.86309954,2025-04-02 00:00:00
+L788.926792,851040,6352a,894167,926792,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,9879.49267144,2018-12-10 00:00:00
+L788.914563,851060,15145a,896082,914563,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,10882.89021879,2022-05-20 00:00:00
+L788.926663,852520,21663a,895773,926663,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,4243.68242598,2025-06-03 00:00:00
+L788.916806,852680,1515a,897091,916806,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,3159.76892382,2018-12-10 00:00:00
+L788.916743,852590,11300a,894172,916743,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,3367.59070307,2022-05-20 00:00:00
+L788.914612,851310,8413a,897287,914612,90,EBK_NETTO,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,8167.43980288,2018-12-10 00:00:00
+L788.914567,851100,924a,894063,914567,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,11821.55752418,2018-12-10 00:00:00
+L788.916746,852570,7275a,894161,916746,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,8446.19660815,2018-12-10 00:00:00
+L788.916709,851270,1185a,894117,916709,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,1765.37944927,2018-12-10 00:00:00
+L788.930939,851070,5289a,886021,930939,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,10655.20454126,2026-02-20 00:00:00
+L788.916710,851280,8468a,894264,916710,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,4582.3078892,2018-12-10 00:00:00
+L788.926655,852580,901a,886044,926655,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,7516.0643655,2022-05-20 00:00:00
+L788.916715,851080,3307a,886387,916715,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,10162.57168848,2018-12-10 00:00:00
+L788.916808,851220,8539a,887164,916808,90,EBK_NETTO,F   Grün- und Freiflächen,F2   Sonstige Gärten,F21   Klein- und Wochenendgärten,VSG-Grad 10 - 20 %,4700.9023082,2018-12-10 00:00:00
+L788.916711,851250,11186a,894316,916711,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,17479.43265299,2018-12-10 00:00:00
+L788.917043,851070,5289a,886020,917043,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,5357.79074925,2018-12-10 00:00:00
+L788.914569,851100,924a,886027,914569,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4064.68598398,2018-12-10 00:00:00
+L788.916705,851090,15153a,896073,916705,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,7926.43925883,2018-12-10 00:00:00
+L788.926662,852600,9866a,894116,926662,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,13572.62860591,2025-06-03 00:00:00
+L788.916748,851210,263a,897288,916748,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,3549.59404245,2018-12-10 00:00:00
+L788.916716,851270,1185a,894313,916716,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,5364.11971566,2018-12-10 00:00:00
+L788.916749,851200,6704a,894102,916749,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,1969.46668871,2018-12-10 00:00:00
+L788.930938,852720,18927a,886023,930938,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,17425.79940724,2026-02-20 00:00:00
+L788.916811,852650,4435a,895454,916811,90,EBK_NETTO,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,6802.48098015,2018-12-10 00:00:00
+L788.930937,852440,15996a,897277,930937,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 61 - 80 %,9812.31450673,2025-05-15 00:00:00
+L788.919760,852460,16301a,893759,919760,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,3902.40769309,2026-02-20 00:00:00
+L788.926760,852260,21661a,893805,926760,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),12489.65239984,2025-04-02 00:00:00
+L788.930941,852630,7711a,922936,930941,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,16293.31481811,2025-06-10 00:00:00
+L788.926734,852270,7621b,886041,926734,90,EBK_NETTO,F   Grün- und Freiflächen,F3   Verkehrsbegleitgrün,F31   Verkehrsbegleitgrün,VSG-Grad 41 - 60 %,374.25397146,2026-02-20 00:00:00
+L788.930936,852660,15151a,893804,930936,90,EBK_NETTO,D   Sonstige (großflächige) Bebauung,D1   Wohnbebauung,D11   Wohnbebauung,VSG-Grad 61 - 80 %,3843.16161144,2025-05-15 00:00:00
+L788.916747,852640,16302a,895792,916747,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 61 - 80 %,2562.44966389,2018-12-10 00:00:00
+L788.930942,852700,184a,894304,930942,90,EBK_NETTO,F   Grün- und Freiflächen,F4   Sonstige Grünflächen im urbanen Raum,F43   Sonstige Grün- und Freiflächen,VSG-Grad 10 - 20 %,2110.53673408,2026-02-20 00:00:00
+L788.930940,852710,18350a,893843,930940,90,EBK_NETTO,E   Sport- und Freizeitanlagen,E3   Sonstige Sport- und Freizeitanlagen,"E31   Sonstige Sport- und Freizeitanlagen, unbebaut",VSG-Grad 21 - 40 %,1813.40264181,2022-05-20 00:00:00
+L788.930943,852440,15996a,894309,930943,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 41 - 60 %,3633.23845818,2025-05-15 00:00:00
+L788.930944,852690,18926a,893798,930944,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,7826.78208348,2025-05-15 00:00:00
+L788.926660,852270,7621a,895879,926660,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,5027.74353689,2025-06-03 00:00:00
+L788.926651,852250,4362a,894026,926651,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,25408.0009409,2025-04-02 00:00:00
+L788.926654,852280,21662a,894222,926654,90,EBK_NETTO,F   Grün- und Freiflächen,F2   Sonstige Gärten,F21   Klein- und Wochenendgärten,VSG-Grad 10 - 20 %,4057.75215036,2025-04-02 00:00:00
+L788.916740,852510,15148a,885258,916740,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 81 - 100 %,1604.31701731,2018-12-10 00:00:00
+L788.926658,852500,3039a,885968,926658,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,13691.74661523,2025-04-02 00:00:00
+L788.916774,945525,16284a,895678,916774,90,EBK_NETTO,F   Grün- und Freiflächen,F3   Verkehrsbegleitgrün,F31   Verkehrsbegleitgrün,VSG-Grad 41 - 60 %,2185.72232292,2025-04-02 00:00:00
+L788.916572,945250,16282a,886533,916572,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,8498.50946995,2026-02-20 00:00:00
+L788.916776,852030,2969a,893658,916776,90,EBK_NETTO,Q   Unbebaute Siedlungsfläche und Brachflächen,Q1   Unbebaute Siedlungsflächen in Nutzung,Q11   Unbebaute Siedlungsflächen in Nutzung,VSG-Grad 41 - 60 %,2644.13430235,2025-04-02 00:00:00
+L788.916950,945510,17295a,895468,916950,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),23867.22987657,2022-05-20 00:00:00
+L788.916864,945265,11079a,895586,916864,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,3111.8610555,2022-05-20 00:00:00
+L788.917013,945495,3264a,886653,917013,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),6316.33837721,2018-12-10 00:00:00
+L788.916773,852130,5144a,886578,916773,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H4   Grünland,H41   Grünland,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),11876.61503294,2018-12-10 00:00:00
+L788.917851,945230,2512a,887255,917851,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,4069.08742247,2018-12-10 00:00:00
+L788.916616,945235,16281a,894144,916616,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,4124.23564501,2018-12-10 00:00:00
+L788.916619,945205,7858a,886797,916619,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 61 - 80 %,5562.29162077,2018-12-10 00:00:00
+L788.926739,852160,18319a,894228,926739,90,EBK_NETTO,L   Wald / Gehölz,L2   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,L22   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),6029.99293136,2025-06-10 00:00:00
+L788.917872,945480,6796a,895388,917872,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,9030.74778251,2018-12-10 00:00:00
+L788.916860,945475,4656a,894212,916860,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,11974.13906352,2018-12-10 00:00:00
+L788.926740,945505,21392a,895723,926740,90,EBK_NETTO,L   Wald / Gehölz,L2   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,L22   Wald-/Gehölzflächen außerhalb sächs. Waldgesetz,VSG-Grad 10 - 20 %,7447.93279315,2026-02-20 00:00:00
+L788.917853,945485,940a,886604,917853,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,3491.00569137,2026-02-20 00:00:00
+L788.917868,945220,17617a,894245,917868,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,6735.32950848,2026-02-20 00:00:00
+L788.917865,945490,4242a,896001,917865,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 10 - 20 %,3915.08221514,2018-12-10 00:00:00
+L788.917847,945240,17618a,896048,917847,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,5930.3655015,2022-05-20 00:00:00
+L788.926762,945500,7930a,895511,926762,90,EBK_NETTO,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,3511.41059536,2025-04-02 00:00:00
+L788.916975,995010,2269a,889580,916975,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H1   Ackerflächen,H11   Ackerflächen,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),162081.0662759,2025-06-25 00:00:00
+L788.916939,995040,9603a,888645,916939,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H1   Ackerflächen,H11   Ackerflächen,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),467535.39645579,2024-03-22 00:00:00
+L788.916901,997310,8523a,889287,916901,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H1   Ackerflächen,H11   Ackerflächen,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),323752.40909306,2023-09-22 00:00:00
+L788.916905,997320,7658a,888114,916905,90,EBK_NETTO,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 41 - 60 %,3773.26995731,2018-12-10 00:00:00
+L788.927351,868050,9562a,895420,927351,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,2906.07325177,2025-05-06 00:00:00
+L788.926804,868030,8915a,894041,926804,90,EBK_NETTO,"H   Landwirtschaftlich genutzte Flächen, Erwerbsgartenbau",H4   Grünland,H41   Grünland,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),17244.74517522,2025-04-02 00:00:00
+L788.914603,868130,11172a,896061,914603,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,14131.19849015,2022-05-20 00:00:00
+L788.916231,868060,7986a,895965,916231,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,11595.78407603,2026-02-20 00:00:00
+L788.919856,868120,826a,886920,919856,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4188.03320452,2026-02-20 00:00:00
+L788.914604,868150,19507a,894407,914604,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,6580.36422246,2026-02-20 00:00:00
+L788.926787,868110,15827a,886106,926787,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,7877.90677677,2025-04-02 00:00:00
+L788.914560,868140,19506a,886058,914560,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,1867.07445671,2022-05-20 00:00:00
+L788.926646,868040,21659a,895588,926646,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,9129.67738836,2025-05-06 00:00:00
+L788.914565,868140,19506a,885982,914565,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,2573.1127132,2022-05-20 00:00:00
+L788.919860,868090,4768a,895485,919860,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,10363.19065632,2022-05-20 00:00:00
+L788.916225,868070,5734a,895989,916225,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,11449.65898962,2022-05-20 00:00:00
+L788.926794,868010,2068a,893954,926794,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,2860.85747005,2025-05-06 00:00:00
+L788.926805,868020,9462a,895547,926805,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),14880.61864358,2025-04-02 00:00:00
+L788.919857,868080,10201a,895486,919857,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,7666.24272802,2022-05-20 00:00:00
+L788.927306,868050,9562a,893894,927306,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,5803.25737353,2026-02-20 00:00:00
+L788.926793,852540,18349a,885360,926793,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,2667.87587444,2026-02-20 00:00:00
+L788.926644,852230,11428a,895359,926644,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),2815.19726225,2025-04-02 00:00:00
+L788.926808,868100,4479a,893852,926808,90,EBK_NETTO,F   Grün- und Freiflächen,F2   Sonstige Gärten,F21   Klein- und Wochenendgärten,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),11255.25375204,2025-04-02 00:00:00
+L788.927302,868050,9562a,886647,927302,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,11924.72349094,2025-05-06 00:00:00
+L788.926664,852530,7380a,894005,926664,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,4508.22915749,2025-04-02 00:00:00
+L788.926657,852520,21663a,894278,926657,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4989.39777882,2025-06-03 00:00:00
+L788.926791,851030,9980a,896025,926791,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 41 - 60 %,2190.69135949,2025-06-03 00:00:00
+L788.926783,851020,4658a,893752,926783,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4173.86248966,2025-06-03 00:00:00
+L788.926789,851020,4658a,893957,926789,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,3620.7839938,2025-06-03 00:00:00
+L788.926784,851010,11230a,895314,926784,90,EBK_NETTO,F   Grün- und Freiflächen,F4   Sonstige Grünflächen im urbanen Raum,F41   Begrünte Stadtplätze,VSG-Grad 21 - 40 %,778.92646,2026-02-20 00:00:00
+L788.926785,851030,9980a,885833,926785,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,11676.91870597,2025-06-03 00:00:00
+L788.926666,852550,3832a,896026,926666,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,2709.87852054,2025-06-03 00:00:00
+L788.926653,852540,18349a,895271,926653,90,EBK_NETTO,F   Grün- und Freiflächen,F1   Kleingärten,F11   Kleingärten,VSG-Grad 10 - 20 %,7966.56989806,2026-02-20 00:00:00
+L788.926652,852550,3832a,894141,926652,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,7965.69506115,2025-06-03 00:00:00
+L788.926667,852600,9866a,894163,926667,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,2138.40643366,2025-06-03 00:00:00
+L788.926786,851020,4658a,893786,926786,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,2958.87634306,2025-06-03 00:00:00
+L788.927376,851050,584a,895728,927376,90,EBK_NETTO,K   Friedhöfe,K1   Friedhöfe,K11   Friedhöfe,VSG-Grad 10 - 20 %,12251.64508102,2025-04-02 00:00:00
+L788.914609,868140,19506a,901022,914609,90,EBK_NETTO,C   Geschlossene Bebauung,C3   Öffentliche Gebäude,C31   Öffentliche Gebäude,VSG-Grad 61 - 80 %,4818.74998967,2022-07-13 00:00:00
+L788.926790,852610,16300a,894320,926790,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,2018.666236,2025-04-02 00:00:00
+L788.926782,852620,3237a,895368,926782,90,EBK_NETTO,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,697.00916199,2026-02-20 00:00:00
+L788.926668,852560,16299a,895774,926668,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 81 - 100 %,1611.86309954,2025-04-02 00:00:00
+L788.926792,851040,6352a,894167,926792,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,9879.49267144,2018-12-10 00:00:00
+L788.914563,851060,15145a,896082,914563,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,10882.89021879,2022-05-20 00:00:00
+L788.926663,852520,21663a,895773,926663,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,4243.68242598,2025-06-03 00:00:00
+L788.916806,852680,1515a,897091,916806,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,3159.76892382,2018-12-10 00:00:00
+L788.916743,852590,11300a,894172,916743,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,3367.59070307,2022-05-20 00:00:00
+L788.914612,851310,8413a,897287,914612,90,EBK_NETTO,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,8167.43980288,2018-12-10 00:00:00
+L788.914567,851100,924a,894063,914567,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,11821.55752418,2018-12-10 00:00:00
+L788.916746,852570,7275a,894161,916746,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,8446.19660815,2018-12-10 00:00:00
+L788.916709,851270,1185a,894117,916709,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,1765.37944927,2018-12-10 00:00:00
+L788.930939,851070,5289a,886021,930939,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,10655.20454126,2026-02-20 00:00:00
+L788.916710,851280,8468a,894264,916710,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,4582.3078892,2018-12-10 00:00:00
+L788.926655,852580,901a,886044,926655,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,7516.0643655,2022-05-20 00:00:00
+L788.916715,851080,3307a,886387,916715,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,10162.57168848,2018-12-10 00:00:00
+L788.916808,851220,8539a,887164,916808,90,EBK_NETTO,F   Grün- und Freiflächen,F2   Sonstige Gärten,F21   Klein- und Wochenendgärten,VSG-Grad 10 - 20 %,4700.9023082,2018-12-10 00:00:00
+L788.916711,851250,11186a,894316,916711,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,17479.43265299,2018-12-10 00:00:00
+L788.917043,851070,5289a,886020,917043,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,5357.79074925,2018-12-10 00:00:00
+L788.914569,851100,924a,886027,914569,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,4064.68598398,2018-12-10 00:00:00
+L788.916705,851090,15153a,896073,916705,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,7926.43925883,2018-12-10 00:00:00
+L788.926662,852600,9866a,894116,926662,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,13572.62860591,2025-06-03 00:00:00
+L788.916748,851210,263a,897288,916748,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,3549.59404245,2018-12-10 00:00:00
+L788.916716,851270,1185a,894313,916716,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,5364.11971566,2018-12-10 00:00:00
+L788.916749,851200,6704a,894102,916749,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,1969.46668871,2018-12-10 00:00:00
+L788.930938,852720,18927a,886023,930938,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,17425.79940724,2026-02-20 00:00:00
+L788.916811,852650,4435a,895454,916811,90,EBK_NETTO,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,6802.48098015,2018-12-10 00:00:00
+L788.930937,852440,15996a,897277,930937,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 61 - 80 %,9812.31450673,2025-05-15 00:00:00
+L788.919760,852460,16301a,893759,919760,90,EBK_NETTO,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,3902.40769309,2026-02-20 00:00:00
+L788.926760,852260,21661a,893805,926760,90,EBK_NETTO,L   Wald / Gehölz,L1   Wald nach sächs. Waldgesetz,L11   Wald nach sächs. Waldgesetz,unversiegelt (naturnahe Flächen mit VSG-Grad kleiner 10%),12489.65239984,2025-04-02 00:00:00
+L788.930941,852630,7711a,922936,930941,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,16293.31481811,2025-06-10 00:00:00
+L788.926734,852270,7621b,886041,926734,90,EBK_NETTO,F   Grün- und Freiflächen,F3   Verkehrsbegleitgrün,F31   Verkehrsbegleitgrün,VSG-Grad 41 - 60 %,374.25397146,2026-02-20 00:00:00
+L788.930936,852660,15151a,893804,930936,90,EBK_NETTO,D   Sonstige (großflächige) Bebauung,D1   Wohnbebauung,D11   Wohnbebauung,VSG-Grad 61 - 80 %,3843.16161144,2025-05-15 00:00:00
+L788.916747,852640,16302a,895792,916747,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 61 - 80 %,2562.44966389,2018-12-10 00:00:00
+L788.930942,852700,184a,894304,930942,90,EBK_NETTO,F   Grün- und Freiflächen,F4   Sonstige Grünflächen im urbanen Raum,F43   Sonstige Grün- und Freiflächen,VSG-Grad 10 - 20 %,2110.53673408,2026-02-20 00:00:00
+L788.930940,852710,18350a,893843,930940,90,EBK_NETTO,E   Sport- und Freizeitanlagen,E3   Sonstige Sport- und Freizeitanlagen,"E31   Sonstige Sport- und Freizeitanlagen, unbebaut",VSG-Grad 21 - 40 %,1813.40264181,2022-05-20 00:00:00
+L788.930943,852440,15996a,894309,930943,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 41 - 60 %,3633.23845818,2025-05-15 00:00:00
+L788.930944,852690,18926a,893798,930944,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,7826.78208348,2025-05-15 00:00:00
+L788.926660,852270,7621a,895879,926660,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,5027.74353689,2025-06-03 00:00:00
+L788.926651,852250,4362a,894026,926651,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,25408.0009409,2025-04-02 00:00:00
+L788.926654,852280,21662a,894222,926654,90,EBK_NETTO,F   Grün- und Freiflächen,F2   Sonstige Gärten,F21   Klein- und Wochenendgärten,VSG-Grad 10 - 20 %,4057.75215036,2025-04-02 00:00:00
+L788.916740,852510,15148a,885258,916740,90,EBK_NETTO,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 81 - 100 %,1604.31701731,2018-12-10 00:00:00
+L788.926658,852500,3039a,885968,926658,90,EBK_NETTO,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,13691.74661523,2025-04-02 00:00:00

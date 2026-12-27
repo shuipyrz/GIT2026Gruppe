@@ -1,0 +1,501 @@
+﻿gml_id,row_id,flaech_sch,flaech_sch_erl,beschreibg,massn_grp,massn_grp_erl,massn_grp_symbol,aend,katnam,kattime
+L1074.1,1,33-1000,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,Rückhalteteich H.-Lange-Strasse,3,Massnahmen an Gewässern,7,2024-07-19 11:27:54,30,94
+L1074.2,2,36-1001,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 2",3,Massnahmen an Gewässern,7,2025-07-10 10:02:00,30,95
+L1074.3,3,36-1002,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 3",3,Massnahmen an Gewässern,7,2012-05-15 11:13:27,30,96
+L1074.4,4,36-1003,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 1",3,Massnahmen an Gewässern,7,2012-05-15 11:13:27,30,97
+L1074.5,5,36-1004,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 0",3,Massnahmen an Gewässern,7,2012-05-15 11:13:26,30,98
+L1074.6,6,82-1005,Erholungsflächen: Herstellung Spielplatz,priv. Kinderspielplatz (öffentl. Widmung lt. Plan),8,Erholungsflächen,12,2015-02-26 11:06:28,30,99
+L1074.7,7,70-1006,Grünflächen: Grünflächen,private Fläche mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,100
+L1074.8,8,70-1007,Grünflächen: Grünflächen,private Fläche mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,101
+L1074.9,9,70-1008,Grünflächen: Grünflächen,private Flächen mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,102
+L1074.10,10,82-1009,Erholungsflächen: Herstellung Spielplatz,privater Kinderspielplatz,8,Erholungsflächen,12,2015-02-26 11:06:28,30,103
+L1074.11,11,70-1010,Grünflächen: Grünflächen,private Fläche mit Pflanzgebot H.-Lange-Str.,7,Grünflächen,11,2015-02-23 10:12:45,30,104
+L1074.12,12,70-1011,Grünflächen: Grünflächen,private Flächen mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,105
+L1074.13,13,70-1012,Grünflächen: Grünflächen,"private Fläche mit Pflanzgebot, westl. Plangrenze",7,Grünflächen,11,2025-07-10 10:05:30,30,106
+L1074.14,14,70-1013,Grünflächen: Grünflächen,"private Fläche mit Pflanzgebot, Heinrich-Lange-Str.",7,Grünflächen,11,2015-02-26 11:06:28,30,107
+L1074.15,15,70-1014,Grünflächen: Grünflächen,"Fläche mit Pflanzgebot, Heinrich-Lange-Str.",7,Grünflächen,11,2015-02-26 11:06:28,30,108
+L1074.16,16,42-1016,spezielle Biotopverbundmaßnahmen: Wiedervernässung ehemaliger Feuchtgebiete,öffentl Grünfläche/Schutz und Entwicklung Feuchtbiotop,4,spezielle Biotopverbundmassnahmen,8,2015-02-23 10:12:45,30,110
+L1074.17,17,74-1017,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-23 10:12:45,30,111
+L1074.18,18,74-1018,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-23 10:12:45,30,112
+L1074.19,19,74-1019,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-23 10:12:45,30,113
+L1074.20,20,74-1020,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-26 11:06:28,30,114
+L1074.21,21,74-1021,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-26 11:06:28,30,115
+L1074.22,22,74-1022,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-26 11:06:28,30,116
+L1074.23,23,10-1023,Gehölzflächen: Erhalt Einzelbäume,Grünfläche mit Regenrückhaltung am Aussenrand des Plangebiets,1,Gehölzflächen,5,2025-07-10 10:13:04,30,117
+L1074.24,24,16-1024,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Anpflanzung Streuobstwiese,1,Gehölzflächen,5,2015-02-23 10:12:45,30,118
+L1074.25,25,23-1025,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukkzession,2,Waldflächen,6,2025-04-08 13:50:54,30,119
+L1074.26,26,23-1025,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukkzession,2,Waldflächen,6,2025-04-08 13:50:54,30,119
+L1074.27,27,23-1026,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukzession,2,Waldflächen,6,2025-04-08 13:45:53,30,120
+L1074.28,28,23-1026,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukzession,2,Waldflächen,6,2025-04-08 13:45:53,30,120
+L1074.29,29,14-1027,Gehölzflächen: Gehölzpflanzung,"Gehölzpflanzung: Hecke, Gehölzinseln mit Großgehölzen",1,Gehölzflächen,5,2025-04-09 11:07:31,30,121
+L1074.30,30,14-1027,Gehölzflächen: Gehölzpflanzung,"Gehölzpflanzung: Hecke, Gehölzinseln mit Großgehölzen",1,Gehölzflächen,5,2025-04-09 11:07:31,30,121
+L1074.31,31,14-1027,Gehölzflächen: Gehölzpflanzung,"Gehölzpflanzung: Hecke, Gehölzinseln mit Großgehölzen",1,Gehölzflächen,5,2025-04-09 11:07:31,30,121
+L1074.32,32,14-1028,Gehölzflächen: Gehölzpflanzung,Gehölzpflanzung auf Lärmschutzwall,1,Gehölzflächen,5,2025-04-09 11:03:07,30,122
+L1074.33,33,14-1028,Gehölzflächen: Gehölzpflanzung,Gehölzpflanzung auf Lärmschutzwall,1,Gehölzflächen,5,2025-04-09 11:03:07,30,122
+L1074.34,34,70-1029,Grünflächen: Grünflächen,Private Grünfläche zwischen Baufeldern,7,Grünflächen,11,2025-05-15 08:44:24,30,123
+L1074.35,35,14-1030,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, Revitalisierung ext. Grünland",1,Gehölzflächen,5,2025-04-08 14:14:05,30,124
+L1074.36,36,14-1030,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, Revitalisierung ext. Grünland",1,Gehölzflächen,5,2025-04-08 14:14:05,30,124
+L1074.37,37,14-1031,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, ext. Grünland ",1,Gehölzflächen,5,2025-04-08 14:21:14,30,125
+L1074.38,38,14-1031,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, ext. Grünland ",1,Gehölzflächen,5,2025-04-08 14:21:14,30,125
+L1074.39,39,21-1032,Wald: Waldrandgestaltung,Fläche zum Anpflanzen eines gestuften Waldsaumes,2,Waldflächen,6,2015-02-26 11:06:28,30,126
+L1074.40,40,16-1033,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Anpflanzung u. Entwicklung einer Streuobstwiese (insg. 6 Bäume),1,Gehölzflächen,5,2015-02-26 11:06:28,30,127
+L1074.41,41,14-1034,Gehölzflächen: Gehölzpflanzung,Pflanzung von insg. 8 Bäumen (einschl. Stellplatzbegrünung) sowie 18 Sträuchern,1,Gehölzflächen,5,2015-02-26 11:06:28,30,128
+L1074.42,42,16-1035,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Nachpflanzung von 20 Obstbäumen auf best. Obstwiese,1,Gehölzflächen,5,2026-11-11 14:12:01,30,129
+L1074.43,43,70-1036,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,130
+L1074.44,44,70-1037,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,131
+L1074.45,45,70-1038,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,132
+L1074.46,46,70-1039,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,133
+L1074.47,47,37-1040,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,Feuerlöschteich und Regenrückhaltung 2,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,134
+L1074.48,48,37-1041,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,Feuerlöschteich und Regenrückhaltung 1,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,135
+L1074.49,49,70-1042,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,136
+L1074.50,50,70-1043,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,137
+L1074.51,51,12-1044,Gehölzflächen: Erhaltung Gehölzbestand,Erhaltung einer Reihe Pappeln,1,Gehölzflächen,5,2015-02-26 11:06:28,30,138
+L1074.52,52,70-1045,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,139
+L1074.53,53,70-1046,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,140
+L1074.54,54,70-1047,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,141
+L1074.55,55,70-1048,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,142
+L1074.56,56,15-1049,Gehölzflächen: Erhaltung Obstbäume/ Streuobstwiese,Erhaltung Streuobstwiese (private Grünfläche),1,Gehölzflächen,5,2015-02-23 10:12:45,30,143
+L1074.57,57,33-1050,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,Bepflanzung Gewässerrandstreifen; öffentl. Grünfläche am Weissiger Dorfbach,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,144
+L1074.58,58,15-1051,Gehölzflächen: Erhaltung Obstbäume/ Streuobstwiese,Erhaltg priv. Streuobstwiese (auch Graben vorhanden),1,Gehölzflächen,5,2015-02-23 10:12:45,30,145
+L1074.59,59,33-1052,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,öffentl. Grünfläche mit Gewaesser,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,146
+L1074.60,60,82-1053,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfläche mit Spielfläche,8,Erholungsflächen,12,2015-02-26 11:06:28,30,147
+L1074.61,61,33-1054,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,öffentl. Grünfläche mit Gewässer,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,148
+L1074.62,62,70-1055,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,149
+L1074.63,63,70-1056,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,150
+L1074.64,64,70-1057,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,151
+L1074.65,65,70-1058,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,152
+L1074.66,66,16-1059,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Verlängerung der best. Obstbaumallee,1,Gehölzflächen,5,2015-02-26 11:06:28,30,153
+L1074.67,67,18-1060,Gehölzflächen: Straßenbaumpflanzung,Pflanzung von strassenbegleitenden 19 Bäumen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,154
+L1074.68,68,76-1061,Grünflächen: Herstellung Parkanlage,Gestaltung Brachfläche als Erholungsbereich,7,Grünflächen,11,2015-02-26 11:06:28,30,155
+L1074.69,69,15-1062,Gehölzflächen: Erhaltung Obstbäume/ Streuobstwiese,öffentl. Grünfläche / Massnahme G1,1,Gehölzflächen,5,2015-02-23 10:12:45,30,156
+L1074.70,70,73-1063,Grünflächen: extensiv Erhalt,öffentl. Grünfläche / Massnahme G2,7,Grünflächen,11,2015-02-26 11:06:28,30,157
+L1074.71,71,37-1064,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,öffentl. Grünfläche / Regenrückhaltebecken 2,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,158
+L1074.72,72,76-1065,Grünflächen: Herstellung Parkanlage,öffentl. Grünfläche / Massnahme G3,7,Grünflächen,11,2015-02-26 11:06:28,30,159
+L1074.73,73,61-1066,Kombination verschiedener Maßnahmen: Wiesenflächen mit Gehölzinseln und Tümpeln,private Grünfläche mit textl Festsetzg I.5,6,Kombination verschiedener Massnahmen,10,2015-02-23 10:12:45,30,160
+L1074.74,74,11-1067,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit 5 Baumpflanzungen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,161
+L1074.75,75,82-1068,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfläche mit Kinderspielplatz,8,Erholungsflächen,12,2015-02-26 11:06:28,30,162
+L1074.76,76,11-1069,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit 9 Baumpflanzungen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,163
+L1074.77,77,11-1070,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit 9 Baumpflanzungen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,164
+L1074.78,78,82-1071,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfläche mit Kinderspielplatz,8,Erholungsflächen,12,2015-02-26 11:06:28,30,165
+L1074.79,79,37-1072,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,öffentl. Grünfläche mit Regenrückhaltebecken 1,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,166
+L1074.80,80,14-1073,Gehölzflächen: Gehölzpflanzung,öffentl. Grünfläche/ Massnahme G 4 u. 19 Bäumen,1,Gehölzflächen,5,2015-02-23 10:12:45,30,167
+L1074.81,81,13-1074,Gehölzflächen: Sicherung Sukzession,naturbelass. öffentl. Grünfläche mit textl. Festset,1,Gehölzflächen,5,2015-02-26 11:06:28,30,168
+L1074.82,82,11-1075,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit Wegeführung u. 20 Bäumen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,169
+L1074.83,83,11-1076,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit Wegeführung u. 8 Bäumen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,170
+L1074.84,84,14-1077,Gehölzflächen: Gehölzpflanzung,private Grünfläche / Massnahme G 3,1,Gehölzflächen,5,2015-02-23 10:12:45,30,171
+L1074.85,85,41-1078,spezielle Biotopverbundmaßnahmen: Amphibientunnel,"Amphibientunnel, Wert: 20.000 DM (genaue Lage n. b.)",4,spezielle Biotopverbundmassnahmen,8,2015-02-26 11:06:28,30,172
+L1074.86,86,70-1079,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-23 10:12:45,30,173
+L1074.87,87,70-1080,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,174
+L1074.88,88,70-1081,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-23 10:12:45,30,175
+L1074.89,89,70-1082,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-23 10:12:45,30,176
+L1074.90,90,70-1083,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,177
+L1074.91,91,70-1084,Grünflächen: Grünflächen,private Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,178
+L1074.92,92,70-1085,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,179
+L1074.93,93,70-1086,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,180
+L1074.94,94,33-1087,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,private Grünfläche entlang des Weissiger Dorfbaches,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,181
+L1074.95,95,14-1088,Gehölzflächen: Gehölzpflanzung,private Grünfläche/ Pflanzstreifen Plangebietsgrenze,1,Gehölzflächen,5,2015-02-23 10:12:45,30,182
+L1074.96,96,14-1089,Gehölzflächen: Gehölzpflanzung,private Grünfläche/ Pflanzstreifen Plangebietsgrenze,1,Gehölzflächen,5,2015-02-23 10:12:45,30,183
+L1074.97,97,37-1092,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,naturnahes Regenrueckhaltebecken,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,186
+L1074.98,98,37-1093,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,Vorbehaltsfläche für Regenrückhaltung,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,187
+L1074.99,99,11-1094,Gehölzflächen: Baumpflanzungen,Baumpflanzung entlang der Forststrasse,1,Gehölzflächen,5,2015-02-23 10:12:45,30,188
+L1074.100,100,82-1095,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfleache mit PFG 3,8,Erholungsflächen,12,2015-02-26 11:06:28,30,189
+L1074.1,1,33-1000,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,Rückhalteteich H.-Lange-Strasse,3,Massnahmen an Gewässern,7,2024-07-19 11:27:54,30,94
+L1074.2,2,36-1001,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 2",3,Massnahmen an Gewässern,7,2025-07-10 10:02:00,30,95
+L1074.3,3,36-1002,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 3",3,Massnahmen an Gewässern,7,2012-05-15 11:13:27,30,96
+L1074.4,4,36-1003,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 1",3,Massnahmen an Gewässern,7,2012-05-15 11:13:27,30,97
+L1074.5,5,36-1004,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 0",3,Massnahmen an Gewässern,7,2012-05-15 11:13:26,30,98
+L1074.6,6,82-1005,Erholungsflächen: Herstellung Spielplatz,priv. Kinderspielplatz (öffentl. Widmung lt. Plan),8,Erholungsflächen,12,2015-02-26 11:06:28,30,99
+L1074.7,7,70-1006,Grünflächen: Grünflächen,private Fläche mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,100
+L1074.8,8,70-1007,Grünflächen: Grünflächen,private Fläche mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,101
+L1074.9,9,70-1008,Grünflächen: Grünflächen,private Flächen mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,102
+L1074.10,10,82-1009,Erholungsflächen: Herstellung Spielplatz,privater Kinderspielplatz,8,Erholungsflächen,12,2015-02-26 11:06:28,30,103
+L1074.11,11,70-1010,Grünflächen: Grünflächen,private Fläche mit Pflanzgebot H.-Lange-Str.,7,Grünflächen,11,2015-02-23 10:12:45,30,104
+L1074.12,12,70-1011,Grünflächen: Grünflächen,private Flächen mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,105
+L1074.13,13,70-1012,Grünflächen: Grünflächen,"private Fläche mit Pflanzgebot, westl. Plangrenze",7,Grünflächen,11,2025-07-10 10:05:30,30,106
+L1074.14,14,70-1013,Grünflächen: Grünflächen,"private Fläche mit Pflanzgebot, Heinrich-Lange-Str.",7,Grünflächen,11,2015-02-26 11:06:28,30,107
+L1074.15,15,70-1014,Grünflächen: Grünflächen,"Fläche mit Pflanzgebot, Heinrich-Lange-Str.",7,Grünflächen,11,2015-02-26 11:06:28,30,108
+L1074.16,16,42-1016,spezielle Biotopverbundmaßnahmen: Wiedervernässung ehemaliger Feuchtgebiete,öffentl Grünfläche/Schutz und Entwicklung Feuchtbiotop,4,spezielle Biotopverbundmassnahmen,8,2015-02-23 10:12:45,30,110
+L1074.17,17,74-1017,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-23 10:12:45,30,111
+L1074.18,18,74-1018,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-23 10:12:45,30,112
+L1074.19,19,74-1019,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-23 10:12:45,30,113
+L1074.20,20,74-1020,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-26 11:06:28,30,114
+L1074.21,21,74-1021,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-26 11:06:28,30,115
+L1074.22,22,74-1022,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-26 11:06:28,30,116
+L1074.23,23,10-1023,Gehölzflächen: Erhalt Einzelbäume,Grünfläche mit Regenrückhaltung am Aussenrand des Plangebiets,1,Gehölzflächen,5,2025-07-10 10:13:04,30,117
+L1074.24,24,16-1024,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Anpflanzung Streuobstwiese,1,Gehölzflächen,5,2015-02-23 10:12:45,30,118
+L1074.25,25,23-1025,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukkzession,2,Waldflächen,6,2025-04-08 13:50:54,30,119
+L1074.26,26,23-1025,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukkzession,2,Waldflächen,6,2025-04-08 13:50:54,30,119
+L1074.27,27,23-1026,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukzession,2,Waldflächen,6,2025-04-08 13:45:53,30,120
+L1074.28,28,23-1026,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukzession,2,Waldflächen,6,2025-04-08 13:45:53,30,120
+L1074.29,29,14-1027,Gehölzflächen: Gehölzpflanzung,"Gehölzpflanzung: Hecke, Gehölzinseln mit Großgehölzen",1,Gehölzflächen,5,2025-04-09 11:07:31,30,121
+L1074.30,30,14-1027,Gehölzflächen: Gehölzpflanzung,"Gehölzpflanzung: Hecke, Gehölzinseln mit Großgehölzen",1,Gehölzflächen,5,2025-04-09 11:07:31,30,121
+L1074.31,31,14-1027,Gehölzflächen: Gehölzpflanzung,"Gehölzpflanzung: Hecke, Gehölzinseln mit Großgehölzen",1,Gehölzflächen,5,2025-04-09 11:07:31,30,121
+L1074.32,32,14-1028,Gehölzflächen: Gehölzpflanzung,Gehölzpflanzung auf Lärmschutzwall,1,Gehölzflächen,5,2025-04-09 11:03:07,30,122
+L1074.33,33,14-1028,Gehölzflächen: Gehölzpflanzung,Gehölzpflanzung auf Lärmschutzwall,1,Gehölzflächen,5,2025-04-09 11:03:07,30,122
+L1074.34,34,70-1029,Grünflächen: Grünflächen,Private Grünfläche zwischen Baufeldern,7,Grünflächen,11,2025-05-15 08:44:24,30,123
+L1074.35,35,14-1030,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, Revitalisierung ext. Grünland",1,Gehölzflächen,5,2025-04-08 14:14:05,30,124
+L1074.36,36,14-1030,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, Revitalisierung ext. Grünland",1,Gehölzflächen,5,2025-04-08 14:14:05,30,124
+L1074.37,37,14-1031,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, ext. Grünland ",1,Gehölzflächen,5,2025-04-08 14:21:14,30,125
+L1074.38,38,14-1031,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, ext. Grünland ",1,Gehölzflächen,5,2025-04-08 14:21:14,30,125
+L1074.39,39,21-1032,Wald: Waldrandgestaltung,Fläche zum Anpflanzen eines gestuften Waldsaumes,2,Waldflächen,6,2015-02-26 11:06:28,30,126
+L1074.40,40,16-1033,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Anpflanzung u. Entwicklung einer Streuobstwiese (insg. 6 Bäume),1,Gehölzflächen,5,2015-02-26 11:06:28,30,127
+L1074.41,41,14-1034,Gehölzflächen: Gehölzpflanzung,Pflanzung von insg. 8 Bäumen (einschl. Stellplatzbegrünung) sowie 18 Sträuchern,1,Gehölzflächen,5,2015-02-26 11:06:28,30,128
+L1074.42,42,16-1035,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Nachpflanzung von 20 Obstbäumen auf best. Obstwiese,1,Gehölzflächen,5,2026-11-11 14:12:01,30,129
+L1074.43,43,70-1036,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,130
+L1074.44,44,70-1037,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,131
+L1074.45,45,70-1038,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,132
+L1074.46,46,70-1039,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,133
+L1074.47,47,37-1040,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,Feuerlöschteich und Regenrückhaltung 2,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,134
+L1074.48,48,37-1041,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,Feuerlöschteich und Regenrückhaltung 1,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,135
+L1074.49,49,70-1042,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,136
+L1074.50,50,70-1043,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,137
+L1074.51,51,12-1044,Gehölzflächen: Erhaltung Gehölzbestand,Erhaltung einer Reihe Pappeln,1,Gehölzflächen,5,2015-02-26 11:06:28,30,138
+L1074.52,52,70-1045,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,139
+L1074.53,53,70-1046,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,140
+L1074.54,54,70-1047,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,141
+L1074.55,55,70-1048,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,142
+L1074.56,56,15-1049,Gehölzflächen: Erhaltung Obstbäume/ Streuobstwiese,Erhaltung Streuobstwiese (private Grünfläche),1,Gehölzflächen,5,2015-02-23 10:12:45,30,143
+L1074.57,57,33-1050,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,Bepflanzung Gewässerrandstreifen; öffentl. Grünfläche am Weissiger Dorfbach,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,144
+L1074.58,58,15-1051,Gehölzflächen: Erhaltung Obstbäume/ Streuobstwiese,Erhaltg priv. Streuobstwiese (auch Graben vorhanden),1,Gehölzflächen,5,2015-02-23 10:12:45,30,145
+L1074.59,59,33-1052,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,öffentl. Grünfläche mit Gewaesser,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,146
+L1074.60,60,82-1053,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfläche mit Spielfläche,8,Erholungsflächen,12,2015-02-26 11:06:28,30,147
+L1074.61,61,33-1054,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,öffentl. Grünfläche mit Gewässer,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,148
+L1074.62,62,70-1055,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,149
+L1074.63,63,70-1056,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,150
+L1074.64,64,70-1057,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,151
+L1074.65,65,70-1058,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,152
+L1074.66,66,16-1059,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Verlängerung der best. Obstbaumallee,1,Gehölzflächen,5,2015-02-26 11:06:28,30,153
+L1074.67,67,18-1060,Gehölzflächen: Straßenbaumpflanzung,Pflanzung von strassenbegleitenden 19 Bäumen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,154
+L1074.68,68,76-1061,Grünflächen: Herstellung Parkanlage,Gestaltung Brachfläche als Erholungsbereich,7,Grünflächen,11,2015-02-26 11:06:28,30,155
+L1074.69,69,15-1062,Gehölzflächen: Erhaltung Obstbäume/ Streuobstwiese,öffentl. Grünfläche / Massnahme G1,1,Gehölzflächen,5,2015-02-23 10:12:45,30,156
+L1074.70,70,73-1063,Grünflächen: extensiv Erhalt,öffentl. Grünfläche / Massnahme G2,7,Grünflächen,11,2015-02-26 11:06:28,30,157
+L1074.71,71,37-1064,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,öffentl. Grünfläche / Regenrückhaltebecken 2,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,158
+L1074.72,72,76-1065,Grünflächen: Herstellung Parkanlage,öffentl. Grünfläche / Massnahme G3,7,Grünflächen,11,2015-02-26 11:06:28,30,159
+L1074.73,73,61-1066,Kombination verschiedener Maßnahmen: Wiesenflächen mit Gehölzinseln und Tümpeln,private Grünfläche mit textl Festsetzg I.5,6,Kombination verschiedener Massnahmen,10,2015-02-23 10:12:45,30,160
+L1074.74,74,11-1067,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit 5 Baumpflanzungen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,161
+L1074.75,75,82-1068,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfläche mit Kinderspielplatz,8,Erholungsflächen,12,2015-02-26 11:06:28,30,162
+L1074.76,76,11-1069,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit 9 Baumpflanzungen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,163
+L1074.77,77,11-1070,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit 9 Baumpflanzungen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,164
+L1074.78,78,82-1071,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfläche mit Kinderspielplatz,8,Erholungsflächen,12,2015-02-26 11:06:28,30,165
+L1074.79,79,37-1072,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,öffentl. Grünfläche mit Regenrückhaltebecken 1,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,166
+L1074.80,80,14-1073,Gehölzflächen: Gehölzpflanzung,öffentl. Grünfläche/ Massnahme G 4 u. 19 Bäumen,1,Gehölzflächen,5,2015-02-23 10:12:45,30,167
+L1074.81,81,13-1074,Gehölzflächen: Sicherung Sukzession,naturbelass. öffentl. Grünfläche mit textl. Festset,1,Gehölzflächen,5,2015-02-26 11:06:28,30,168
+L1074.82,82,11-1075,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit Wegeführung u. 20 Bäumen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,169
+L1074.83,83,11-1076,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit Wegeführung u. 8 Bäumen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,170
+L1074.84,84,14-1077,Gehölzflächen: Gehölzpflanzung,private Grünfläche / Massnahme G 3,1,Gehölzflächen,5,2015-02-23 10:12:45,30,171
+L1074.85,85,41-1078,spezielle Biotopverbundmaßnahmen: Amphibientunnel,"Amphibientunnel, Wert: 20.000 DM (genaue Lage n. b.)",4,spezielle Biotopverbundmassnahmen,8,2015-02-26 11:06:28,30,172
+L1074.86,86,70-1079,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-23 10:12:45,30,173
+L1074.87,87,70-1080,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,174
+L1074.88,88,70-1081,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-23 10:12:45,30,175
+L1074.89,89,70-1082,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-23 10:12:45,30,176
+L1074.90,90,70-1083,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,177
+L1074.91,91,70-1084,Grünflächen: Grünflächen,private Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,178
+L1074.92,92,70-1085,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,179
+L1074.93,93,70-1086,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,180
+L1074.94,94,33-1087,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,private Grünfläche entlang des Weissiger Dorfbaches,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,181
+L1074.95,95,14-1088,Gehölzflächen: Gehölzpflanzung,private Grünfläche/ Pflanzstreifen Plangebietsgrenze,1,Gehölzflächen,5,2015-02-23 10:12:45,30,182
+L1074.96,96,14-1089,Gehölzflächen: Gehölzpflanzung,private Grünfläche/ Pflanzstreifen Plangebietsgrenze,1,Gehölzflächen,5,2015-02-23 10:12:45,30,183
+L1074.97,97,37-1092,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,naturnahes Regenrueckhaltebecken,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,186
+L1074.98,98,37-1093,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,Vorbehaltsfläche für Regenrückhaltung,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,187
+L1074.99,99,11-1094,Gehölzflächen: Baumpflanzungen,Baumpflanzung entlang der Forststrasse,1,Gehölzflächen,5,2015-02-23 10:12:45,30,188
+L1074.100,100,82-1095,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfleache mit PFG 3,8,Erholungsflächen,12,2015-02-26 11:06:28,30,189
+L1074.1,1,33-1000,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,Rückhalteteich H.-Lange-Strasse,3,Massnahmen an Gewässern,7,2024-07-19 11:27:54,30,94
+L1074.2,2,36-1001,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 2",3,Massnahmen an Gewässern,7,2025-07-10 10:02:00,30,95
+L1074.3,3,36-1002,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 3",3,Massnahmen an Gewässern,7,2012-05-15 11:13:27,30,96
+L1074.4,4,36-1003,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 1",3,Massnahmen an Gewässern,7,2012-05-15 11:13:27,30,97
+L1074.5,5,36-1004,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 0",3,Massnahmen an Gewässern,7,2012-05-15 11:13:26,30,98
+L1074.6,6,82-1005,Erholungsflächen: Herstellung Spielplatz,priv. Kinderspielplatz (öffentl. Widmung lt. Plan),8,Erholungsflächen,12,2015-02-26 11:06:28,30,99
+L1074.7,7,70-1006,Grünflächen: Grünflächen,private Fläche mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,100
+L1074.8,8,70-1007,Grünflächen: Grünflächen,private Fläche mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,101
+L1074.9,9,70-1008,Grünflächen: Grünflächen,private Flächen mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,102
+L1074.10,10,82-1009,Erholungsflächen: Herstellung Spielplatz,privater Kinderspielplatz,8,Erholungsflächen,12,2015-02-26 11:06:28,30,103
+L1074.11,11,70-1010,Grünflächen: Grünflächen,private Fläche mit Pflanzgebot H.-Lange-Str.,7,Grünflächen,11,2015-02-23 10:12:45,30,104
+L1074.12,12,70-1011,Grünflächen: Grünflächen,private Flächen mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,105
+L1074.13,13,70-1012,Grünflächen: Grünflächen,"private Fläche mit Pflanzgebot, westl. Plangrenze",7,Grünflächen,11,2025-07-10 10:05:30,30,106
+L1074.14,14,70-1013,Grünflächen: Grünflächen,"private Fläche mit Pflanzgebot, Heinrich-Lange-Str.",7,Grünflächen,11,2015-02-26 11:06:28,30,107
+L1074.15,15,70-1014,Grünflächen: Grünflächen,"Fläche mit Pflanzgebot, Heinrich-Lange-Str.",7,Grünflächen,11,2015-02-26 11:06:28,30,108
+L1074.16,16,42-1016,spezielle Biotopverbundmaßnahmen: Wiedervernässung ehemaliger Feuchtgebiete,öffentl Grünfläche/Schutz und Entwicklung Feuchtbiotop,4,spezielle Biotopverbundmassnahmen,8,2015-02-23 10:12:45,30,110
+L1074.17,17,74-1017,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-23 10:12:45,30,111
+L1074.18,18,74-1018,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-23 10:12:45,30,112
+L1074.19,19,74-1019,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-23 10:12:45,30,113
+L1074.20,20,74-1020,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-26 11:06:28,30,114
+L1074.21,21,74-1021,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-26 11:06:28,30,115
+L1074.22,22,74-1022,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-26 11:06:28,30,116
+L1074.23,23,10-1023,Gehölzflächen: Erhalt Einzelbäume,Grünfläche mit Regenrückhaltung am Aussenrand des Plangebiets,1,Gehölzflächen,5,2025-07-10 10:13:04,30,117
+L1074.24,24,16-1024,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Anpflanzung Streuobstwiese,1,Gehölzflächen,5,2015-02-23 10:12:45,30,118
+L1074.25,25,23-1025,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukkzession,2,Waldflächen,6,2025-04-08 13:50:54,30,119
+L1074.26,26,23-1025,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukkzession,2,Waldflächen,6,2025-04-08 13:50:54,30,119
+L1074.27,27,23-1026,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukzession,2,Waldflächen,6,2025-04-08 13:45:53,30,120
+L1074.28,28,23-1026,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukzession,2,Waldflächen,6,2025-04-08 13:45:53,30,120
+L1074.29,29,14-1027,Gehölzflächen: Gehölzpflanzung,"Gehölzpflanzung: Hecke, Gehölzinseln mit Großgehölzen",1,Gehölzflächen,5,2025-04-09 11:07:31,30,121
+L1074.30,30,14-1027,Gehölzflächen: Gehölzpflanzung,"Gehölzpflanzung: Hecke, Gehölzinseln mit Großgehölzen",1,Gehölzflächen,5,2025-04-09 11:07:31,30,121
+L1074.31,31,14-1027,Gehölzflächen: Gehölzpflanzung,"Gehölzpflanzung: Hecke, Gehölzinseln mit Großgehölzen",1,Gehölzflächen,5,2025-04-09 11:07:31,30,121
+L1074.32,32,14-1028,Gehölzflächen: Gehölzpflanzung,Gehölzpflanzung auf Lärmschutzwall,1,Gehölzflächen,5,2025-04-09 11:03:07,30,122
+L1074.33,33,14-1028,Gehölzflächen: Gehölzpflanzung,Gehölzpflanzung auf Lärmschutzwall,1,Gehölzflächen,5,2025-04-09 11:03:07,30,122
+L1074.34,34,70-1029,Grünflächen: Grünflächen,Private Grünfläche zwischen Baufeldern,7,Grünflächen,11,2025-05-15 08:44:24,30,123
+L1074.35,35,14-1030,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, Revitalisierung ext. Grünland",1,Gehölzflächen,5,2025-04-08 14:14:05,30,124
+L1074.36,36,14-1030,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, Revitalisierung ext. Grünland",1,Gehölzflächen,5,2025-04-08 14:14:05,30,124
+L1074.37,37,14-1031,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, ext. Grünland ",1,Gehölzflächen,5,2025-04-08 14:21:14,30,125
+L1074.38,38,14-1031,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, ext. Grünland ",1,Gehölzflächen,5,2025-04-08 14:21:14,30,125
+L1074.39,39,21-1032,Wald: Waldrandgestaltung,Fläche zum Anpflanzen eines gestuften Waldsaumes,2,Waldflächen,6,2015-02-26 11:06:28,30,126
+L1074.40,40,16-1033,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Anpflanzung u. Entwicklung einer Streuobstwiese (insg. 6 Bäume),1,Gehölzflächen,5,2015-02-26 11:06:28,30,127
+L1074.41,41,14-1034,Gehölzflächen: Gehölzpflanzung,Pflanzung von insg. 8 Bäumen (einschl. Stellplatzbegrünung) sowie 18 Sträuchern,1,Gehölzflächen,5,2015-02-26 11:06:28,30,128
+L1074.42,42,16-1035,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Nachpflanzung von 20 Obstbäumen auf best. Obstwiese,1,Gehölzflächen,5,2026-11-11 14:12:01,30,129
+L1074.43,43,70-1036,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,130
+L1074.44,44,70-1037,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,131
+L1074.45,45,70-1038,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,132
+L1074.46,46,70-1039,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,133
+L1074.47,47,37-1040,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,Feuerlöschteich und Regenrückhaltung 2,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,134
+L1074.48,48,37-1041,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,Feuerlöschteich und Regenrückhaltung 1,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,135
+L1074.49,49,70-1042,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,136
+L1074.50,50,70-1043,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,137
+L1074.51,51,12-1044,Gehölzflächen: Erhaltung Gehölzbestand,Erhaltung einer Reihe Pappeln,1,Gehölzflächen,5,2015-02-26 11:06:28,30,138
+L1074.52,52,70-1045,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,139
+L1074.53,53,70-1046,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,140
+L1074.54,54,70-1047,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,141
+L1074.55,55,70-1048,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,142
+L1074.56,56,15-1049,Gehölzflächen: Erhaltung Obstbäume/ Streuobstwiese,Erhaltung Streuobstwiese (private Grünfläche),1,Gehölzflächen,5,2015-02-23 10:12:45,30,143
+L1074.57,57,33-1050,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,Bepflanzung Gewässerrandstreifen; öffentl. Grünfläche am Weissiger Dorfbach,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,144
+L1074.58,58,15-1051,Gehölzflächen: Erhaltung Obstbäume/ Streuobstwiese,Erhaltg priv. Streuobstwiese (auch Graben vorhanden),1,Gehölzflächen,5,2015-02-23 10:12:45,30,145
+L1074.59,59,33-1052,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,öffentl. Grünfläche mit Gewaesser,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,146
+L1074.60,60,82-1053,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfläche mit Spielfläche,8,Erholungsflächen,12,2015-02-26 11:06:28,30,147
+L1074.61,61,33-1054,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,öffentl. Grünfläche mit Gewässer,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,148
+L1074.62,62,70-1055,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,149
+L1074.63,63,70-1056,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,150
+L1074.64,64,70-1057,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,151
+L1074.65,65,70-1058,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,152
+L1074.66,66,16-1059,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Verlängerung der best. Obstbaumallee,1,Gehölzflächen,5,2015-02-26 11:06:28,30,153
+L1074.67,67,18-1060,Gehölzflächen: Straßenbaumpflanzung,Pflanzung von strassenbegleitenden 19 Bäumen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,154
+L1074.68,68,76-1061,Grünflächen: Herstellung Parkanlage,Gestaltung Brachfläche als Erholungsbereich,7,Grünflächen,11,2015-02-26 11:06:28,30,155
+L1074.69,69,15-1062,Gehölzflächen: Erhaltung Obstbäume/ Streuobstwiese,öffentl. Grünfläche / Massnahme G1,1,Gehölzflächen,5,2015-02-23 10:12:45,30,156
+L1074.70,70,73-1063,Grünflächen: extensiv Erhalt,öffentl. Grünfläche / Massnahme G2,7,Grünflächen,11,2015-02-26 11:06:28,30,157
+L1074.71,71,37-1064,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,öffentl. Grünfläche / Regenrückhaltebecken 2,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,158
+L1074.72,72,76-1065,Grünflächen: Herstellung Parkanlage,öffentl. Grünfläche / Massnahme G3,7,Grünflächen,11,2015-02-26 11:06:28,30,159
+L1074.73,73,61-1066,Kombination verschiedener Maßnahmen: Wiesenflächen mit Gehölzinseln und Tümpeln,private Grünfläche mit textl Festsetzg I.5,6,Kombination verschiedener Massnahmen,10,2015-02-23 10:12:45,30,160
+L1074.74,74,11-1067,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit 5 Baumpflanzungen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,161
+L1074.75,75,82-1068,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfläche mit Kinderspielplatz,8,Erholungsflächen,12,2015-02-26 11:06:28,30,162
+L1074.76,76,11-1069,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit 9 Baumpflanzungen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,163
+L1074.77,77,11-1070,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit 9 Baumpflanzungen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,164
+L1074.78,78,82-1071,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfläche mit Kinderspielplatz,8,Erholungsflächen,12,2015-02-26 11:06:28,30,165
+L1074.79,79,37-1072,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,öffentl. Grünfläche mit Regenrückhaltebecken 1,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,166
+L1074.80,80,14-1073,Gehölzflächen: Gehölzpflanzung,öffentl. Grünfläche/ Massnahme G 4 u. 19 Bäumen,1,Gehölzflächen,5,2015-02-23 10:12:45,30,167
+L1074.81,81,13-1074,Gehölzflächen: Sicherung Sukzession,naturbelass. öffentl. Grünfläche mit textl. Festset,1,Gehölzflächen,5,2015-02-26 11:06:28,30,168
+L1074.82,82,11-1075,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit Wegeführung u. 20 Bäumen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,169
+L1074.83,83,11-1076,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit Wegeführung u. 8 Bäumen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,170
+L1074.84,84,14-1077,Gehölzflächen: Gehölzpflanzung,private Grünfläche / Massnahme G 3,1,Gehölzflächen,5,2015-02-23 10:12:45,30,171
+L1074.85,85,41-1078,spezielle Biotopverbundmaßnahmen: Amphibientunnel,"Amphibientunnel, Wert: 20.000 DM (genaue Lage n. b.)",4,spezielle Biotopverbundmassnahmen,8,2015-02-26 11:06:28,30,172
+L1074.86,86,70-1079,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-23 10:12:45,30,173
+L1074.87,87,70-1080,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,174
+L1074.88,88,70-1081,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-23 10:12:45,30,175
+L1074.89,89,70-1082,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-23 10:12:45,30,176
+L1074.90,90,70-1083,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,177
+L1074.91,91,70-1084,Grünflächen: Grünflächen,private Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,178
+L1074.92,92,70-1085,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,179
+L1074.93,93,70-1086,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,180
+L1074.94,94,33-1087,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,private Grünfläche entlang des Weissiger Dorfbaches,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,181
+L1074.95,95,14-1088,Gehölzflächen: Gehölzpflanzung,private Grünfläche/ Pflanzstreifen Plangebietsgrenze,1,Gehölzflächen,5,2015-02-23 10:12:45,30,182
+L1074.96,96,14-1089,Gehölzflächen: Gehölzpflanzung,private Grünfläche/ Pflanzstreifen Plangebietsgrenze,1,Gehölzflächen,5,2015-02-23 10:12:45,30,183
+L1074.97,97,37-1092,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,naturnahes Regenrueckhaltebecken,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,186
+L1074.98,98,37-1093,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,Vorbehaltsfläche für Regenrückhaltung,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,187
+L1074.99,99,11-1094,Gehölzflächen: Baumpflanzungen,Baumpflanzung entlang der Forststrasse,1,Gehölzflächen,5,2015-02-23 10:12:45,30,188
+L1074.100,100,82-1095,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfleache mit PFG 3,8,Erholungsflächen,12,2015-02-26 11:06:28,30,189
+L1074.1,1,33-1000,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,Rückhalteteich H.-Lange-Strasse,3,Massnahmen an Gewässern,7,2024-07-19 11:27:54,30,94
+L1074.2,2,36-1001,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 2",3,Massnahmen an Gewässern,7,2025-07-10 10:02:00,30,95
+L1074.3,3,36-1002,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 3",3,Massnahmen an Gewässern,7,2012-05-15 11:13:27,30,96
+L1074.4,4,36-1003,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 1",3,Massnahmen an Gewässern,7,2012-05-15 11:13:27,30,97
+L1074.5,5,36-1004,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 0",3,Massnahmen an Gewässern,7,2012-05-15 11:13:26,30,98
+L1074.6,6,82-1005,Erholungsflächen: Herstellung Spielplatz,priv. Kinderspielplatz (öffentl. Widmung lt. Plan),8,Erholungsflächen,12,2015-02-26 11:06:28,30,99
+L1074.7,7,70-1006,Grünflächen: Grünflächen,private Fläche mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,100
+L1074.8,8,70-1007,Grünflächen: Grünflächen,private Fläche mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,101
+L1074.9,9,70-1008,Grünflächen: Grünflächen,private Flächen mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,102
+L1074.10,10,82-1009,Erholungsflächen: Herstellung Spielplatz,privater Kinderspielplatz,8,Erholungsflächen,12,2015-02-26 11:06:28,30,103
+L1074.11,11,70-1010,Grünflächen: Grünflächen,private Fläche mit Pflanzgebot H.-Lange-Str.,7,Grünflächen,11,2015-02-23 10:12:45,30,104
+L1074.12,12,70-1011,Grünflächen: Grünflächen,private Flächen mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,105
+L1074.13,13,70-1012,Grünflächen: Grünflächen,"private Fläche mit Pflanzgebot, westl. Plangrenze",7,Grünflächen,11,2025-07-10 10:05:30,30,106
+L1074.14,14,70-1013,Grünflächen: Grünflächen,"private Fläche mit Pflanzgebot, Heinrich-Lange-Str.",7,Grünflächen,11,2015-02-26 11:06:28,30,107
+L1074.15,15,70-1014,Grünflächen: Grünflächen,"Fläche mit Pflanzgebot, Heinrich-Lange-Str.",7,Grünflächen,11,2015-02-26 11:06:28,30,108
+L1074.16,16,42-1016,spezielle Biotopverbundmaßnahmen: Wiedervernässung ehemaliger Feuchtgebiete,öffentl Grünfläche/Schutz und Entwicklung Feuchtbiotop,4,spezielle Biotopverbundmassnahmen,8,2015-02-23 10:12:45,30,110
+L1074.17,17,74-1017,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-23 10:12:45,30,111
+L1074.18,18,74-1018,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-23 10:12:45,30,112
+L1074.19,19,74-1019,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-23 10:12:45,30,113
+L1074.20,20,74-1020,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-26 11:06:28,30,114
+L1074.21,21,74-1021,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-26 11:06:28,30,115
+L1074.22,22,74-1022,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-26 11:06:28,30,116
+L1074.23,23,10-1023,Gehölzflächen: Erhalt Einzelbäume,Grünfläche mit Regenrückhaltung am Aussenrand des Plangebiets,1,Gehölzflächen,5,2025-07-10 10:13:04,30,117
+L1074.24,24,16-1024,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Anpflanzung Streuobstwiese,1,Gehölzflächen,5,2015-02-23 10:12:45,30,118
+L1074.25,25,23-1025,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukkzession,2,Waldflächen,6,2025-04-08 13:50:54,30,119
+L1074.26,26,23-1025,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukkzession,2,Waldflächen,6,2025-04-08 13:50:54,30,119
+L1074.27,27,23-1026,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukzession,2,Waldflächen,6,2025-04-08 13:45:53,30,120
+L1074.28,28,23-1026,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukzession,2,Waldflächen,6,2025-04-08 13:45:53,30,120
+L1074.29,29,14-1027,Gehölzflächen: Gehölzpflanzung,"Gehölzpflanzung: Hecke, Gehölzinseln mit Großgehölzen",1,Gehölzflächen,5,2025-04-09 11:07:31,30,121
+L1074.30,30,14-1027,Gehölzflächen: Gehölzpflanzung,"Gehölzpflanzung: Hecke, Gehölzinseln mit Großgehölzen",1,Gehölzflächen,5,2025-04-09 11:07:31,30,121
+L1074.31,31,14-1027,Gehölzflächen: Gehölzpflanzung,"Gehölzpflanzung: Hecke, Gehölzinseln mit Großgehölzen",1,Gehölzflächen,5,2025-04-09 11:07:31,30,121
+L1074.32,32,14-1028,Gehölzflächen: Gehölzpflanzung,Gehölzpflanzung auf Lärmschutzwall,1,Gehölzflächen,5,2025-04-09 11:03:07,30,122
+L1074.33,33,14-1028,Gehölzflächen: Gehölzpflanzung,Gehölzpflanzung auf Lärmschutzwall,1,Gehölzflächen,5,2025-04-09 11:03:07,30,122
+L1074.34,34,70-1029,Grünflächen: Grünflächen,Private Grünfläche zwischen Baufeldern,7,Grünflächen,11,2025-05-15 08:44:24,30,123
+L1074.35,35,14-1030,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, Revitalisierung ext. Grünland",1,Gehölzflächen,5,2025-04-08 14:14:05,30,124
+L1074.36,36,14-1030,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, Revitalisierung ext. Grünland",1,Gehölzflächen,5,2025-04-08 14:14:05,30,124
+L1074.37,37,14-1031,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, ext. Grünland ",1,Gehölzflächen,5,2025-04-08 14:21:14,30,125
+L1074.38,38,14-1031,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, ext. Grünland ",1,Gehölzflächen,5,2025-04-08 14:21:14,30,125
+L1074.39,39,21-1032,Wald: Waldrandgestaltung,Fläche zum Anpflanzen eines gestuften Waldsaumes,2,Waldflächen,6,2015-02-26 11:06:28,30,126
+L1074.40,40,16-1033,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Anpflanzung u. Entwicklung einer Streuobstwiese (insg. 6 Bäume),1,Gehölzflächen,5,2015-02-26 11:06:28,30,127
+L1074.41,41,14-1034,Gehölzflächen: Gehölzpflanzung,Pflanzung von insg. 8 Bäumen (einschl. Stellplatzbegrünung) sowie 18 Sträuchern,1,Gehölzflächen,5,2015-02-26 11:06:28,30,128
+L1074.42,42,16-1035,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Nachpflanzung von 20 Obstbäumen auf best. Obstwiese,1,Gehölzflächen,5,2026-11-11 14:12:01,30,129
+L1074.43,43,70-1036,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,130
+L1074.44,44,70-1037,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,131
+L1074.45,45,70-1038,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,132
+L1074.46,46,70-1039,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,133
+L1074.47,47,37-1040,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,Feuerlöschteich und Regenrückhaltung 2,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,134
+L1074.48,48,37-1041,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,Feuerlöschteich und Regenrückhaltung 1,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,135
+L1074.49,49,70-1042,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,136
+L1074.50,50,70-1043,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,137
+L1074.51,51,12-1044,Gehölzflächen: Erhaltung Gehölzbestand,Erhaltung einer Reihe Pappeln,1,Gehölzflächen,5,2015-02-26 11:06:28,30,138
+L1074.52,52,70-1045,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,139
+L1074.53,53,70-1046,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,140
+L1074.54,54,70-1047,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,141
+L1074.55,55,70-1048,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,142
+L1074.56,56,15-1049,Gehölzflächen: Erhaltung Obstbäume/ Streuobstwiese,Erhaltung Streuobstwiese (private Grünfläche),1,Gehölzflächen,5,2015-02-23 10:12:45,30,143
+L1074.57,57,33-1050,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,Bepflanzung Gewässerrandstreifen; öffentl. Grünfläche am Weissiger Dorfbach,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,144
+L1074.58,58,15-1051,Gehölzflächen: Erhaltung Obstbäume/ Streuobstwiese,Erhaltg priv. Streuobstwiese (auch Graben vorhanden),1,Gehölzflächen,5,2015-02-23 10:12:45,30,145
+L1074.59,59,33-1052,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,öffentl. Grünfläche mit Gewaesser,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,146
+L1074.60,60,82-1053,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfläche mit Spielfläche,8,Erholungsflächen,12,2015-02-26 11:06:28,30,147
+L1074.61,61,33-1054,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,öffentl. Grünfläche mit Gewässer,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,148
+L1074.62,62,70-1055,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,149
+L1074.63,63,70-1056,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,150
+L1074.64,64,70-1057,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,151
+L1074.65,65,70-1058,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,152
+L1074.66,66,16-1059,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Verlängerung der best. Obstbaumallee,1,Gehölzflächen,5,2015-02-26 11:06:28,30,153
+L1074.67,67,18-1060,Gehölzflächen: Straßenbaumpflanzung,Pflanzung von strassenbegleitenden 19 Bäumen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,154
+L1074.68,68,76-1061,Grünflächen: Herstellung Parkanlage,Gestaltung Brachfläche als Erholungsbereich,7,Grünflächen,11,2015-02-26 11:06:28,30,155
+L1074.69,69,15-1062,Gehölzflächen: Erhaltung Obstbäume/ Streuobstwiese,öffentl. Grünfläche / Massnahme G1,1,Gehölzflächen,5,2015-02-23 10:12:45,30,156
+L1074.70,70,73-1063,Grünflächen: extensiv Erhalt,öffentl. Grünfläche / Massnahme G2,7,Grünflächen,11,2015-02-26 11:06:28,30,157
+L1074.71,71,37-1064,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,öffentl. Grünfläche / Regenrückhaltebecken 2,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,158
+L1074.72,72,76-1065,Grünflächen: Herstellung Parkanlage,öffentl. Grünfläche / Massnahme G3,7,Grünflächen,11,2015-02-26 11:06:28,30,159
+L1074.73,73,61-1066,Kombination verschiedener Maßnahmen: Wiesenflächen mit Gehölzinseln und Tümpeln,private Grünfläche mit textl Festsetzg I.5,6,Kombination verschiedener Massnahmen,10,2015-02-23 10:12:45,30,160
+L1074.74,74,11-1067,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit 5 Baumpflanzungen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,161
+L1074.75,75,82-1068,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfläche mit Kinderspielplatz,8,Erholungsflächen,12,2015-02-26 11:06:28,30,162
+L1074.76,76,11-1069,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit 9 Baumpflanzungen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,163
+L1074.77,77,11-1070,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit 9 Baumpflanzungen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,164
+L1074.78,78,82-1071,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfläche mit Kinderspielplatz,8,Erholungsflächen,12,2015-02-26 11:06:28,30,165
+L1074.79,79,37-1072,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,öffentl. Grünfläche mit Regenrückhaltebecken 1,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,166
+L1074.80,80,14-1073,Gehölzflächen: Gehölzpflanzung,öffentl. Grünfläche/ Massnahme G 4 u. 19 Bäumen,1,Gehölzflächen,5,2015-02-23 10:12:45,30,167
+L1074.81,81,13-1074,Gehölzflächen: Sicherung Sukzession,naturbelass. öffentl. Grünfläche mit textl. Festset,1,Gehölzflächen,5,2015-02-26 11:06:28,30,168
+L1074.82,82,11-1075,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit Wegeführung u. 20 Bäumen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,169
+L1074.83,83,11-1076,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit Wegeführung u. 8 Bäumen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,170
+L1074.84,84,14-1077,Gehölzflächen: Gehölzpflanzung,private Grünfläche / Massnahme G 3,1,Gehölzflächen,5,2015-02-23 10:12:45,30,171
+L1074.85,85,41-1078,spezielle Biotopverbundmaßnahmen: Amphibientunnel,"Amphibientunnel, Wert: 20.000 DM (genaue Lage n. b.)",4,spezielle Biotopverbundmassnahmen,8,2015-02-26 11:06:28,30,172
+L1074.86,86,70-1079,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-23 10:12:45,30,173
+L1074.87,87,70-1080,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,174
+L1074.88,88,70-1081,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-23 10:12:45,30,175
+L1074.89,89,70-1082,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-23 10:12:45,30,176
+L1074.90,90,70-1083,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,177
+L1074.91,91,70-1084,Grünflächen: Grünflächen,private Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,178
+L1074.92,92,70-1085,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,179
+L1074.93,93,70-1086,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,180
+L1074.94,94,33-1087,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,private Grünfläche entlang des Weissiger Dorfbaches,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,181
+L1074.95,95,14-1088,Gehölzflächen: Gehölzpflanzung,private Grünfläche/ Pflanzstreifen Plangebietsgrenze,1,Gehölzflächen,5,2015-02-23 10:12:45,30,182
+L1074.96,96,14-1089,Gehölzflächen: Gehölzpflanzung,private Grünfläche/ Pflanzstreifen Plangebietsgrenze,1,Gehölzflächen,5,2015-02-23 10:12:45,30,183
+L1074.97,97,37-1092,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,naturnahes Regenrueckhaltebecken,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,186
+L1074.98,98,37-1093,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,Vorbehaltsfläche für Regenrückhaltung,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,187
+L1074.99,99,11-1094,Gehölzflächen: Baumpflanzungen,Baumpflanzung entlang der Forststrasse,1,Gehölzflächen,5,2015-02-23 10:12:45,30,188
+L1074.100,100,82-1095,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfleache mit PFG 3,8,Erholungsflächen,12,2015-02-26 11:06:28,30,189
+L1074.1,1,33-1000,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,Rückhalteteich H.-Lange-Strasse,3,Massnahmen an Gewässern,7,2024-07-19 11:27:54,30,94
+L1074.2,2,36-1001,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 2",3,Massnahmen an Gewässern,7,2025-07-10 10:02:00,30,95
+L1074.3,3,36-1002,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 3",3,Massnahmen an Gewässern,7,2012-05-15 11:13:27,30,96
+L1074.4,4,36-1003,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 1",3,Massnahmen an Gewässern,7,2012-05-15 11:13:27,30,97
+L1074.5,5,36-1004,Maßnahmen an Gewässern: Beräumung / Entschlammung Bachlauf,"Bachlauf an der H.-Lange-Strasse, TS 0",3,Massnahmen an Gewässern,7,2012-05-15 11:13:26,30,98
+L1074.6,6,82-1005,Erholungsflächen: Herstellung Spielplatz,priv. Kinderspielplatz (öffentl. Widmung lt. Plan),8,Erholungsflächen,12,2015-02-26 11:06:28,30,99
+L1074.7,7,70-1006,Grünflächen: Grünflächen,private Fläche mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,100
+L1074.8,8,70-1007,Grünflächen: Grünflächen,private Fläche mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,101
+L1074.9,9,70-1008,Grünflächen: Grünflächen,private Flächen mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,102
+L1074.10,10,82-1009,Erholungsflächen: Herstellung Spielplatz,privater Kinderspielplatz,8,Erholungsflächen,12,2015-02-26 11:06:28,30,103
+L1074.11,11,70-1010,Grünflächen: Grünflächen,private Fläche mit Pflanzgebot H.-Lange-Str.,7,Grünflächen,11,2015-02-23 10:12:45,30,104
+L1074.12,12,70-1011,Grünflächen: Grünflächen,private Flächen mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,105
+L1074.13,13,70-1012,Grünflächen: Grünflächen,"private Fläche mit Pflanzgebot, westl. Plangrenze",7,Grünflächen,11,2025-07-10 10:05:30,30,106
+L1074.14,14,70-1013,Grünflächen: Grünflächen,"private Fläche mit Pflanzgebot, Heinrich-Lange-Str.",7,Grünflächen,11,2015-02-26 11:06:28,30,107
+L1074.15,15,70-1014,Grünflächen: Grünflächen,"Fläche mit Pflanzgebot, Heinrich-Lange-Str.",7,Grünflächen,11,2015-02-26 11:06:28,30,108
+L1074.16,16,42-1016,spezielle Biotopverbundmaßnahmen: Wiedervernässung ehemaliger Feuchtgebiete,öffentl Grünfläche/Schutz und Entwicklung Feuchtbiotop,4,spezielle Biotopverbundmassnahmen,8,2015-02-23 10:12:45,30,110
+L1074.17,17,74-1017,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-23 10:12:45,30,111
+L1074.18,18,74-1018,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-23 10:12:45,30,112
+L1074.19,19,74-1019,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-23 10:12:45,30,113
+L1074.20,20,74-1020,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-26 11:06:28,30,114
+L1074.21,21,74-1021,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-26 11:06:28,30,115
+L1074.22,22,74-1022,Grünflächen: extensiv Herstellung,Grünflächen auch zur Ableitung NSW,7,Grünflächen,11,2015-02-26 11:06:28,30,116
+L1074.23,23,10-1023,Gehölzflächen: Erhalt Einzelbäume,Grünfläche mit Regenrückhaltung am Aussenrand des Plangebiets,1,Gehölzflächen,5,2025-07-10 10:13:04,30,117
+L1074.24,24,16-1024,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Anpflanzung Streuobstwiese,1,Gehölzflächen,5,2015-02-23 10:12:45,30,118
+L1074.25,25,23-1025,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukkzession,2,Waldflächen,6,2025-04-08 13:50:54,30,119
+L1074.26,26,23-1025,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukkzession,2,Waldflächen,6,2025-04-08 13:50:54,30,119
+L1074.27,27,23-1026,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukzession,2,Waldflächen,6,2025-04-08 13:45:53,30,120
+L1074.28,28,23-1026,Wald: Erstaufforstung,zur Waldfläche entwickeln/ Sukzession,2,Waldflächen,6,2025-04-08 13:45:53,30,120
+L1074.29,29,14-1027,Gehölzflächen: Gehölzpflanzung,"Gehölzpflanzung: Hecke, Gehölzinseln mit Großgehölzen",1,Gehölzflächen,5,2025-04-09 11:07:31,30,121
+L1074.30,30,14-1027,Gehölzflächen: Gehölzpflanzung,"Gehölzpflanzung: Hecke, Gehölzinseln mit Großgehölzen",1,Gehölzflächen,5,2025-04-09 11:07:31,30,121
+L1074.31,31,14-1027,Gehölzflächen: Gehölzpflanzung,"Gehölzpflanzung: Hecke, Gehölzinseln mit Großgehölzen",1,Gehölzflächen,5,2025-04-09 11:07:31,30,121
+L1074.32,32,14-1028,Gehölzflächen: Gehölzpflanzung,Gehölzpflanzung auf Lärmschutzwall,1,Gehölzflächen,5,2025-04-09 11:03:07,30,122
+L1074.33,33,14-1028,Gehölzflächen: Gehölzpflanzung,Gehölzpflanzung auf Lärmschutzwall,1,Gehölzflächen,5,2025-04-09 11:03:07,30,122
+L1074.34,34,70-1029,Grünflächen: Grünflächen,Private Grünfläche zwischen Baufeldern,7,Grünflächen,11,2025-05-15 08:44:24,30,123
+L1074.35,35,14-1030,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, Revitalisierung ext. Grünland",1,Gehölzflächen,5,2025-04-08 14:14:05,30,124
+L1074.36,36,14-1030,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, Revitalisierung ext. Grünland",1,Gehölzflächen,5,2025-04-08 14:14:05,30,124
+L1074.37,37,14-1031,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, ext. Grünland ",1,Gehölzflächen,5,2025-04-08 14:21:14,30,125
+L1074.38,38,14-1031,Gehölzflächen: Gehölzpflanzung,"Hecke, Einzelbäume, ext. Grünland ",1,Gehölzflächen,5,2025-04-08 14:21:14,30,125
+L1074.39,39,21-1032,Wald: Waldrandgestaltung,Fläche zum Anpflanzen eines gestuften Waldsaumes,2,Waldflächen,6,2015-02-26 11:06:28,30,126
+L1074.40,40,16-1033,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Anpflanzung u. Entwicklung einer Streuobstwiese (insg. 6 Bäume),1,Gehölzflächen,5,2015-02-26 11:06:28,30,127
+L1074.41,41,14-1034,Gehölzflächen: Gehölzpflanzung,Pflanzung von insg. 8 Bäumen (einschl. Stellplatzbegrünung) sowie 18 Sträuchern,1,Gehölzflächen,5,2015-02-26 11:06:28,30,128
+L1074.42,42,16-1035,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Nachpflanzung von 20 Obstbäumen auf best. Obstwiese,1,Gehölzflächen,5,2026-11-11 14:12:01,30,129
+L1074.43,43,70-1036,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,130
+L1074.44,44,70-1037,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,131
+L1074.45,45,70-1038,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,132
+L1074.46,46,70-1039,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,133
+L1074.47,47,37-1040,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,Feuerlöschteich und Regenrückhaltung 2,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,134
+L1074.48,48,37-1041,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,Feuerlöschteich und Regenrückhaltung 1,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,135
+L1074.49,49,70-1042,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-23 10:12:45,30,136
+L1074.50,50,70-1043,Grünflächen: Grünflächen,private Grünfläche mit Pflanzgebot,7,Grünflächen,11,2015-02-26 11:06:28,30,137
+L1074.51,51,12-1044,Gehölzflächen: Erhaltung Gehölzbestand,Erhaltung einer Reihe Pappeln,1,Gehölzflächen,5,2015-02-26 11:06:28,30,138
+L1074.52,52,70-1045,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,139
+L1074.53,53,70-1046,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,140
+L1074.54,54,70-1047,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,141
+L1074.55,55,70-1048,Grünflächen: Grünflächen,öffentliche Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,142
+L1074.56,56,15-1049,Gehölzflächen: Erhaltung Obstbäume/ Streuobstwiese,Erhaltung Streuobstwiese (private Grünfläche),1,Gehölzflächen,5,2015-02-23 10:12:45,30,143
+L1074.57,57,33-1050,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,Bepflanzung Gewässerrandstreifen; öffentl. Grünfläche am Weissiger Dorfbach,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,144
+L1074.58,58,15-1051,Gehölzflächen: Erhaltung Obstbäume/ Streuobstwiese,Erhaltg priv. Streuobstwiese (auch Graben vorhanden),1,Gehölzflächen,5,2015-02-23 10:12:45,30,145
+L1074.59,59,33-1052,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,öffentl. Grünfläche mit Gewaesser,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,146
+L1074.60,60,82-1053,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfläche mit Spielfläche,8,Erholungsflächen,12,2015-02-26 11:06:28,30,147
+L1074.61,61,33-1054,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,öffentl. Grünfläche mit Gewässer,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,148
+L1074.62,62,70-1055,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,149
+L1074.63,63,70-1056,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,150
+L1074.64,64,70-1057,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,151
+L1074.65,65,70-1058,Grünflächen: Grünflächen,priv. Grünfläche mit Pflanzbindung,7,Grünflächen,11,2015-02-26 11:06:28,30,152
+L1074.66,66,16-1059,Gehölzflächen: Obstbaumpflanzung/ Anlage Streuobstwiese,Verlängerung der best. Obstbaumallee,1,Gehölzflächen,5,2015-02-26 11:06:28,30,153
+L1074.67,67,18-1060,Gehölzflächen: Straßenbaumpflanzung,Pflanzung von strassenbegleitenden 19 Bäumen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,154
+L1074.68,68,76-1061,Grünflächen: Herstellung Parkanlage,Gestaltung Brachfläche als Erholungsbereich,7,Grünflächen,11,2015-02-26 11:06:28,30,155
+L1074.69,69,15-1062,Gehölzflächen: Erhaltung Obstbäume/ Streuobstwiese,öffentl. Grünfläche / Massnahme G1,1,Gehölzflächen,5,2015-02-23 10:12:45,30,156
+L1074.70,70,73-1063,Grünflächen: extensiv Erhalt,öffentl. Grünfläche / Massnahme G2,7,Grünflächen,11,2015-02-26 11:06:28,30,157
+L1074.71,71,37-1064,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,öffentl. Grünfläche / Regenrückhaltebecken 2,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,158
+L1074.72,72,76-1065,Grünflächen: Herstellung Parkanlage,öffentl. Grünfläche / Massnahme G3,7,Grünflächen,11,2015-02-26 11:06:28,30,159
+L1074.73,73,61-1066,Kombination verschiedener Maßnahmen: Wiesenflächen mit Gehölzinseln und Tümpeln,private Grünfläche mit textl Festsetzg I.5,6,Kombination verschiedener Massnahmen,10,2015-02-23 10:12:45,30,160
+L1074.74,74,11-1067,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit 5 Baumpflanzungen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,161
+L1074.75,75,82-1068,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfläche mit Kinderspielplatz,8,Erholungsflächen,12,2015-02-26 11:06:28,30,162
+L1074.76,76,11-1069,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit 9 Baumpflanzungen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,163
+L1074.77,77,11-1070,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit 9 Baumpflanzungen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,164
+L1074.78,78,82-1071,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfläche mit Kinderspielplatz,8,Erholungsflächen,12,2015-02-26 11:06:28,30,165
+L1074.79,79,37-1072,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,öffentl. Grünfläche mit Regenrückhaltebecken 1,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,166
+L1074.80,80,14-1073,Gehölzflächen: Gehölzpflanzung,öffentl. Grünfläche/ Massnahme G 4 u. 19 Bäumen,1,Gehölzflächen,5,2015-02-23 10:12:45,30,167
+L1074.81,81,13-1074,Gehölzflächen: Sicherung Sukzession,naturbelass. öffentl. Grünfläche mit textl. Festset,1,Gehölzflächen,5,2015-02-26 11:06:28,30,168
+L1074.82,82,11-1075,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit Wegeführung u. 20 Bäumen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,169
+L1074.83,83,11-1076,Gehölzflächen: Baumpflanzungen,öffentl. Grünfläche mit Wegeführung u. 8 Bäumen,1,Gehölzflächen,5,2015-02-26 11:06:28,30,170
+L1074.84,84,14-1077,Gehölzflächen: Gehölzpflanzung,private Grünfläche / Massnahme G 3,1,Gehölzflächen,5,2015-02-23 10:12:45,30,171
+L1074.85,85,41-1078,spezielle Biotopverbundmaßnahmen: Amphibientunnel,"Amphibientunnel, Wert: 20.000 DM (genaue Lage n. b.)",4,spezielle Biotopverbundmassnahmen,8,2015-02-26 11:06:28,30,172
+L1074.86,86,70-1079,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-23 10:12:45,30,173
+L1074.87,87,70-1080,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,174
+L1074.88,88,70-1081,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-23 10:12:45,30,175
+L1074.89,89,70-1082,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-23 10:12:45,30,176
+L1074.90,90,70-1083,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,177
+L1074.91,91,70-1084,Grünflächen: Grünflächen,private Grünfläche,7,Grünflächen,11,2015-02-26 11:06:28,30,178
+L1074.92,92,70-1085,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,179
+L1074.93,93,70-1086,Grünflächen: Grünflächen,private Grünfläche / Grünzug,7,Grünflächen,11,2015-02-26 11:06:28,30,180
+L1074.94,94,33-1087,Maßnahmen an Gewässern: naturnahe Gewässerrandbepflanzung fließender Gewässer,private Grünfläche entlang des Weissiger Dorfbaches,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,181
+L1074.95,95,14-1088,Gehölzflächen: Gehölzpflanzung,private Grünfläche/ Pflanzstreifen Plangebietsgrenze,1,Gehölzflächen,5,2015-02-23 10:12:45,30,182
+L1074.96,96,14-1089,Gehölzflächen: Gehölzpflanzung,private Grünfläche/ Pflanzstreifen Plangebietsgrenze,1,Gehölzflächen,5,2015-02-23 10:12:45,30,183
+L1074.97,97,37-1092,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,naturnahes Regenrueckhaltebecken,3,Massnahmen an Gewässern,7,2015-02-26 11:06:28,30,186
+L1074.98,98,37-1093,Maßnahmen an Gewässern: naturnah gestaltete Regenwasserbewirtschaftungsanlagen,Vorbehaltsfläche für Regenrückhaltung,3,Massnahmen an Gewässern,7,2015-02-23 10:12:45,30,187
+L1074.99,99,11-1094,Gehölzflächen: Baumpflanzungen,Baumpflanzung entlang der Forststrasse,1,Gehölzflächen,5,2015-02-23 10:12:45,30,188
+L1074.100,100,82-1095,Erholungsflächen: Herstellung Spielplatz,öffentl. Grünfleache mit PFG 3,8,Erholungsflächen,12,2015-02-26 11:06:28,30,189

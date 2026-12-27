@@ -1,0 +1,225 @@
+﻿dataset_id,dataset_name,origin,field_count,annotation_status
+cee75d75-4b4e-4bea-9d24-8b5993b54479,"Baumkataster, Stadt Leipzig",original,21,Automatic
+60c5d1ed-757b-4842-95f4-0b4edf9e18f6,INSPIRE SN Gewässernetz,original,11,Automatic
+48d7b7e1-c0f9-4659-84d7-79513793a2c0,Hochwassermeldpegel,original,29,Automatic
+474:6633,Trinkwasserschutzgebiete,original,22,Automatic
+fea13bec-d397-40d9-b3de-2bd3030fa248,Bundestagswahl 2025: Geodaten der Wahlbezirke,original,2,Automatic
+74b342a9-7db7-45a3-8404-944442a24d51,Geodaten der Ortsteile der Stadt Leipzig,original,2,Automatic
+6fa5c770-a671-4868-bdf9-770d4d8c21e0,"Straßennetz, Stadt Leipzig",original,21,Automatic
+794ae5bf-8a05-4faa-8133-951c26559456,"Kindertageseinrichtungen, Stadt Leipzig",original,28,Automatic
+474:6408,Schulen,original,30,Automatic
+9d4892bd-de07-4a12-ad7c-f42d77288554,Biotoptypenkartierung - Punktelemente,original,24,Automatic
+5eb7048d-0799-40f8-9b5a-d3a85190257e,Energie- und Wasserverbräuche kommunaler Schulen,original,7,Automatic
+3e725326-116b-4723-95fe-37250e89a4cb,INSPIRE SN Bodenbedeckung,original,7,Automatic
+0eaa8a96-3b1a-4267-aaa7-cbea7d34bb98,Luftleit- und Kaltluftabflussbahnen (Flächen),original,7,Automatic
+cab327cb-a273-4477-bf1b-157292e9214c,"Katasterübersichtskarte (KUEK5) - Verkehr, Brücken (unter Straßenbahntrassen)",original,4,Automatic
+98f35f4d-4a80-4044-a6dc-4078ab637d7c,"Katasterübersichtskarte (KUEK5) - Verkehr, Brücken (über Straßenbahntrassen)",original,4,Automatic
+a99e4c44-a22c-417f-870f-806d2b307972,Überschwemmungsgebiete der Gewässer zweiter Ordnung - TSP,original,29,Automatic
+57a56e95-bf91-4bdc-8012-175e3344c4a0,Gründachkartierung - TSP,original,6,Automatic
+232d876c-2128-41b9-bc76-366be7d040ce,INSPIRE SN Adressen,original,12,Automatic
+82df1e4c-81fd-4316-aa43-5b788b7e4961,INSPIRE SN Bodennutzung,original,5,Automatic
+3BA4C5DD-510E-4F79-8CF8-641E0259AD41,Kommunale Kläranlagen (Sachsen),original,29,Automatic
+2744c523-eb59-4047-9dca-75bf316b3b0a,Stadtbäume,original,13,Automatic
+df4be99c-11e4-4a57-b2c5-9e72176bba2d,Solarpotential (2019) - Dachteilflächen,original,16,Automatic
+7789809d-fe44-4daf-8bf8-54b024c5e60a,Solarpotential (2019) - Gebäudeflächen/Fassade (nur geeignete Flächen mit einer mittl. spez. Einstrahlung von mind. 400 kWh/m²a berücksichtigt),original,14,Automatic
+55936043-c92f-4067-8b4c-9086b2912f6e,Potentielle Superblocks in Leipzig,original,5,Automatic
+2e8ddf73-b1ba-4ec2-aa3c-e5d8f9eff2fe,2013 LfULG: Grundwasserflurabstand [m] außerhalb des quart. Elbtal-GWL,original,8,Automatic
+ce62266c-346f-4a68-ae83-790b56c5d217,Archiv der Naturgeschichte,original,8,Automatic
+31019f3f-b1be-44fc-9b17-888f1060b11c,Archiv für Natur- und Kulturgeschichte,original,9,Automatic
+2493276c-532e-4601-b35c-dd7e3156f2f9,Bebauungspläne,original,19,Automatic
+ca44cf0b-aa30-473c-9d15-ff619d5ce1f3,Besonders wertvolle Gehölze,original,19,Automatic
+8f1dcc22-2430-45b4-8011-8675d7352030,Bruttoblöcke,original,8,Automatic
+ef00da43-70ee-479b-9343-7b44bf1df50b,Depositionsgefährdete Flächen mit baulichen Anlagen,original,10,Automatic
+e96802db-3461-4e00-95a6-e8f90dd445c4,Fischregionen nach HUET,original,10,Automatic
+e3adb32e-4cc1-490b-a91b-7987561a1dc3,Fischzönotische Grundausprägung (FZG) der sächsischen Fließgewässer-Oberflächenwasserkörper (OWK),original,17,Automatic
+b7120008-0264-44cf-81b1-1b414d8a9f63,Hungersteine und Untiefen,original,27,Automatic
+129c2584-61e1-4f24-868e-f5eedc81248c,Luftleit- und Kaltluftabflussbahnen (Fließrichtung),original,7,Automatic
+0a03f86d-da2a-4ba6-bfcd-7fb1066483c5,Pegel,original,29,Automatic
+8e6dc4b9-528a-437e-a0dd-204fa38ae55c,Querverbauung aus Strukturkartierung,original,38,Automatic
+6b4898b6-fddb-422c-b4b5-5a6ac50285ff,Statische Stationierung der Fließgewässer 1. Ordnung der Landestalsperrenverwaltung Sachsen (LTV) und Stationierung der Elbe (WSV),original,13,Automatic
+15a52ab8-bb00-4a60-b019-04247880d3c7,Versickerungseigenschaften des Untergrundes,original,9,Automatic
+474:7088,Baeume,original,7,Automatic
+474:7066,Kindertageseinrichtungen,original,18,Automatic
+38EB627B-25EC-4BCF-A6E8-2D2368CDED1A,Aufgabenträger der öffentlichen Abwasserbeseitigung (Sachsen),original,9,Automatic
+039c6685-1b2f-407c-b3a6-c4e63fb3e22a,Bodenübersichtskarte 1:400.000,original,28,Automatic
+4FA30354-50C3-4DA2-91B0-B667FA17183F,Geologische Übersichtskarte 1 : 400 000 (GÜK400),original,21,Automatic
+89640b40-868e-433c-8650-2825a9d04c7c,Gesamtgefährdungspotenzial,original,8,Automatic
+232e24a8-cb02-48b1-8c83-0700534dd910,Katasterübersichtskarte (KUEK5) - Gebäude (generalisiert),original,6,Automatic
+875ff936-075a-46f6-84ab-a5b7454717e4,"Katasterübersichtskarte (KUEK5) - Gebäude (generalisiert), ausgewählte Beschriftungen",original,24,Automatic
+c829eed8-7cdc-4322-8a80-136b8726e144,"Katasterübersichtskarte (KUEK5) - Gebäude (generalisiert), ausgewählte Hausnummern",original,24,Automatic
+3908abe0-f511-4e23-b678-a768358e26e0,Katasterübersichtskarte (KUEK5) - Gemarkungen,original,6,Automatic
+f538b3ea-90c5-480b-8f16-76f302446096,"Katasterübersichtskarte (KUEK5) - Gewässer, fließende",original,5,Automatic
+c76881fb-a4b3-47f7-aa5c-6d7f7e979e22,"Katasterübersichtskarte (KUEK5) - Gewässer, stehende",original,5,Automatic
+427adea1-9417-4c69-831d-428bd8cc4567,"Katasterübersichtskarte (KUEK5) - Gewässer, stehende - Beschriftung",original,24,Automatic
+608d4442-8b15-441f-9766-7594262b5112,"Katasterübersichtskarte (KUEK5) - Verkehr, Brücken",original,7,Automatic
+e8aef314-ff51-42a0-9c48-5e3985c51488,"Katasterübersichtskarte (KUEK5) - Verkehr, Fähren und Anlegestellen",original,7,Automatic
+7ab7e83c-23dd-4b15-a5bc-ce9a2e1bde0a,"Katasterübersichtskarte (KUEK5) - Verkehr, Straßenbahntrassen",original,7,Automatic
+e71e4b33-be55-49c7-b4bf-1bed2ecf9151,"Katasterübersichtskarte (KUEK5) - Verkehr, Verkehrswege (oben)",original,7,Automatic
+1f944fce-3828-4a60-ba47-152e6102a3cc,"Katasterübersichtskarte (KUEK5) - Verkehr, Verkehrswege (unten)",original,7,Automatic
+14bd9db0-104a-42b4-b6c6-84786b8be520,Oberirdische Einzugsgebiete - Teileinzugsgebiete,original,19,Automatic
+d8a0011d-c3cd-4814-a661-a850ba66ee4a,Straßenknotennetz 1:25000 (SKN25) - Kanten,original,18,Automatic
+027fd03f-7e41-4342-b2e2-86c8938c1ed5,Straßenknotennetz 1:25000 (SKN25) - Knoten,original,6,Automatic
+231423da-90eb-496a-9920-a41bb8a95a12,Straßenknotennetz 1:25000 (SKN25) - Straßenzüge,original,16,Automatic
+26415857-86dd-49ae-af24-0ff9cbc062a2,Straßenknotennetz 1:5000 (SKN5) - Kanten,original,17,Automatic
+4cbba8b6-ece4-4e7d-a374-6131eceb1449,Straßenknotennetz 1:5000 (SKN5) - Knoten,original,6,Automatic
+5ffa0fe0-99e6-49b8-bc12-acf78b35043c,Straßenknotennetz 1:5000 (SKN5) - Straßenbahntrassen,original,15,Automatic
+276c8197-8693-44bd-b40c-f6c922733d90,WRRL: Ökologischer Zustand OWK 2022-2027 - Flussgebietsspezifische Schadstoffe,original,7,Automatic
+2f68817f-ce4f-463e-b7cd-367b47cfc2d9,Gebietstypen des natürlichen Wasserhaushaltes,original,8,Automatic
+06ed080e-542f-4a5b-86d2-ac061a4a1423,Ruhige Gebiete MP LM 2024,original,11,Automatic
+dacd2e21-64a5-441c-af7b-d04d19f1625d,Bodennahe Kaltluftgeschwindigkeit gegen Mitternacht [m pro s],original,5,Automatic
+9b7d0ec8-bfd5-46b6-a9f6-af23b68bf0ce,Bodennahe Kaltluftgeschwindigkeit zu Sonnenuntergang [m pro s],original,5,Automatic
+3b55d166-554f-4023-b539-060dcfa0b388,Horte,original,26,Automatic
+9249685b-3d85-4ba5-9db9-14a8d0a49c42,"Infoportal Barrierefreiheit - Bildung: Hochschulen und Universitäten, Erwachsenenbildung, Bibliotheken",original,44,Automatic
+e747277c-f61d-4549-b7df-991df5c740f4,"Infoportal Barrierefreiheit - Bildung: Hochschulen und Universitäten, Erwachsenenbildung, Bibliotheken - Eingänge",original,15,Automatic
+ceb7baab-53ba-4052-9f17-bd6eca61627b,"Infoportal Barrierefreiheit - Bildung: Kinderbetreuung, Schulen, Berufsschulen",original,44,Automatic
+f252a4cd-1f4c-482e-be23-215d972aba2b,"Infoportal Barrierefreiheit - Bildung: Kinderbetreuung, Schulen, Berufsschulen - Eingänge",original,15,Automatic
+74e57316-067e-4ac3-b4b7-dc008c8d99e9,Infoportal Barrierefreiheit - Freizeit & Tourismus & Kultur,original,44,Automatic
+761ed742-6c59-4766-8392-40a12e80eebf,Infoportal Barrierefreiheit - Freizeit & Tourismus & Kultur - Eingänge,original,15,Automatic
+dbab359a-d656-4a4d-8471-debf9872061a,Infoportal Barrierefreiheit - Verkehr,original,44,Automatic
+0ae9f6c0-703e-4358-946a-57be16bd07d5,Infoportal Barrierefreiheit - Verkehr - Eingänge,original,15,Automatic
+9f521fb4-6f38-4cec-90e6-4723383cbe19,INSPIRE SN Gebäude,original,8,Automatic
+e3f312f7-d508-412c-8b85-6dad8f8315ed,INSPIRE SN Geografische Bezeichnungen,original,11,Automatic
+cfb221a2-da7a-48a4-a264-46c279532410,INSPIRE SN Verwaltungseinheiten,original,9,Automatic
+35b20e34-3fc1-4769-99a3-35e3ff9bc7e4,Kategorie Sondernutzung (SONU),original,16,Automatic
+9cd24fef-88e3-44db-89c9-a2c5f1692f78,Maßnahmegruppen Ausgleich,original,11,Automatic
+181cfc66-d846-45e3-bb53-fcf19d5a29b4,Morphologische Habitatqualitaet 2016,original,7,Automatic
+b6e0da1a-ac49-4fa3-8a19-2b5eae309290,Planungshinweise Stadtklima,original,10,Automatic
+aee2721a-52e5-471b-ad0f-a3399bb45962,Spezifischer Kaltluftvolumenstrom gegen Mitternacht [m³ pro m und s],original,5,Automatic
+c3f2cba6-1d24-4f57-8715-ea831702f618,Spezifischer Kaltluftvolumenstrom zu Sonnenaufgang [m³ pro m und s],original,5,Automatic
+2bf12857-fc27-4e24-8d4f-c017f5a04a51,Spezifischer Kaltluftvolumenstrom zu Sonnenuntergang [m³ pro m und s],original,5,Automatic
+02308da0-6525-4356-8d1e-7b3bcb5b6d38,Spezifisches Grünvolumen pro Nettoteilblock 2009,original,9,Automatic
+3eab8893-4981-4202-b3c4-c3e01d0a4789,Städtische Höhenfestpunktübersicht,original,4,Automatic
+13590db3-cc0f-477b-964c-7b1e3ba37b57,WRRL: Ökologischer Zustand OWK 2022-2027 - benthische wirbellose Fauna,original,8,Automatic
+359d70b0-0d3f-47cf-94a8-c9b228ef1a5b,WRRL: Ökologischer Zustand OWK 2022-2027 - Fische,original,19,Automatic
+4b84167a-3c46-41eb-8e2a-ed4e4d63b9d7,WRRL: Ökologischer Zustand OWK 2022-2027 - Gesamt - Fließgewässer,original,19,Automatic
+23c602bf-69f9-42f2-a4e1-7fdcb37ec9a4,WRRL: Ökologischer Zustand OWK 2022-2027 - Gesamt - Standgewässer,original,15,Automatic
+300a9242-55d1-4e6e-9b39-9d8cb7ef3370,WRRL: Ökologischer Zustand OWK 2022-2027 - Makrophyten Phytobenthos,original,19,Automatic
+385c9e4b-765b-4e5e-9f8d-20b2b6e7e38c,WRRL: Ökologischer Zustand OWK 2022-2027 - Phytoplankton,original,19,Automatic
+97d2b0cb-0707-4fec-8bb6-0db6998cfb84,Abflussbahnen,original,9,Automatic
+1115d948-5c04-4081-8d22-898473f84389,an der Elbe,original,14,Automatic
+2957b924-e5e5-48ac-8937-a35f16360c8a,an der Weißeritz und dem Lockwitzbach,original,14,Automatic
+13f8f2e0-1e4b-41f8-b6d8-43eff032e0b9,an Gewässern zweiter Ordnung,original,18,Automatic
+b69f1f9e-47f5-49d8-8d71-71ddd943ae0f,Erosionsabtragsflächen,original,12,Automatic
+ce61a67c-9df3-4aad-beec-35b1308d7eba,Fahrscheinautomaten,original,5,Automatic
+912cff6a-30ad-441f-a0d0-4f71ec0f6b85,Fließgewässer,original,26,Automatic
+1324ce54-46e2-41f2-92c6-cd0865430b39,im Abwassersystem,original,14,Automatic
+0805b6f2-9c74-40a1-9b14-290274473e72,im Grundwasser,original,14,Automatic
+caa94d38-aa7d-4cd1-b4d0-cabef937ec8c,Migrationsbedarf der Fischfauna in Sachsen mit Lachs 2024,original,21,Automatic
+474:6534,Straßennamen gesamt,original,6,Automatic
+845c712d-8055-4fa6-a7b5-3eda342fe0dd,Auslagestellen - Bestellkarten Hausabholung,original,7,Automatic
+833c0958-94c5-4d76-87f7-e02e7faef33c,Bewohnerparkgebiete,original,10,Automatic
+d75fdea7-356a-4a90-9077-4d0029b9685a,Gebiete mit nutzungsbedingt erhöhtem Oberflächenabfluss,original,8,Automatic
+d52fda30-a6e3-416e-b773-82f3618119f2,Grundwassermessnetze,original,17,Automatic
+a9c7b0a7-13b9-470c-8ce5-11d9ae12d23e,Hochwasserrisikogebiete in Sachsen,original,9,Automatic
+697b5ed3-231f-4772-8993-6bec288960c7,Hochwasserrisikokarte - Anzahl der betroffenen Einwohner HQ100,original,7,Automatic
+2f2a588c-bec1-4c09-9642-7009fc59c938,Hochwasserrisikokarte - Anzahl der betroffenen Einwohner HQ20,original,7,Automatic
+109311a4-08df-478e-adc5-4ee1b9622ab5,Hochwasserrisikokarte - Anzahl der betroffenen Einwohner HQ300,original,7,Automatic
+23dc4c65-055c-4e8d-82b0-983aff93a7a9,Hochwasserrisikokarte - Flächennutzung HQ100,original,7,Automatic
+0a3b7615-0fd3-4518-8a75-73c6dcb4badd,Hochwasserrisikokarte - Flächennutzung HQ20,original,7,Automatic
+44d2b522-9170-43a5-8ad4-aeb033534a42,Hochwasserrisikokarte - Flächennutzung HQ300,original,7,Automatic
+3e189603-822a-41b4-9161-88a2ce25dfd1,Kartierungsgebiet,original,7,Automatic
+248d86e7-fca6-4777-a8ce-d11106f62c14,Lkw-Vorrangroutennetz,original,2,Automatic
+d3c737e5-27bc-4e18-ac71-449335e51069,"Neue Baugebiete, neue Verkehrsflächen (Stand 2017)",original,10,Automatic
+c2709926-777a-4ba9-935e-87940e58cb92,PAREA_D - Wasserschutzgebiete Sachsen für Upload WasserBLIcK,original,17,Automatic
+7636e47b-a5c4-4294-bcb9-1bed92591267,"Plan Hochwasservorsorge Dresden - Elbe, Defizitgebiete (Siedlungsbereiche mit verbleibendem Schutzgrad kleiner HQ100) 2010",original,8,Automatic
+a5881c63-5028-43cd-a03c-bafe86dfc900,"Plan Hochwasservorsorge Dresden - Gewässer 2. Ordnung, Defizitgebiete (Siedlungsbereiche mit verbleibendem Schutzgrad kleiner HQ100), 2010",original,8,Automatic
+7d490821-cbe9-4e0f-94db-1c254716aed4,SachsenNetz Rad,original,7,Automatic
+6fee5275-30b2-4295-b08a-2f57c0ef0fb8,Trinkwasserschutzgebiete,original,24,Automatic
+213aa405-32d2-4329-8751-c910a8cdd46b,2013: Temperatur 1m unter Wasserspiegel (Messwerte in Dresden),new,14,Automatic
+b9a62602-c754-46ad-8e00-2b97a7d50c1b,2015: Temperatur 1m unter Wasserspiegel (Messwerte),new,13,Automatic
+5394e675-11b9-4c65-8de5-da01e2ab58f3,Landwirtschaftliche Flächen,new,14,Automatic
+8b6e8b6e-22ab-408a-bc5a-394346e38cca,"Dauerzählstellen Radverkehr - Gesamtanzahl der Fahrräder pro Stunde der letzten 31 Tage, Stadt Leipzig",new,6,Automatic
+2504644d-f23a-4a99-9627-9b88338ee980,mittlere Windgeschwindigkeit,new,7,Automatic
+12e72abc-6147-48a6-8289-d980f8d4503a,mittlere Windrichtungshäufigkeitsverteilung,new,7,Automatic
+30c4a737-219c-4ae0-84cb-bdf56956bb28,2015: Temperatur 1m über Grundwasserleitersohle (Messwerte),new,13,Automatic
+c8bb75f9-cf8d-4da7-bf8a-5590169904e5,"Verkehrsraumeinschränkungen (Polygone), Stadt Leipzig",new,10,Automatic
+458e72c5-bbc3-40af-9135-a76626519626,"Verkehrszeichen, Stadt Leipzig",new,54,Automatic
+8065414c-8513-40af-9b57-37f30e1a33ff,Anlagen des Radverkehrs,new,19,Automatic
+0600a705-6e33-42e6-9d13-315761c09089,Haltestellen Dresden - Barrierefreiheit,new,20,Automatic
+http://statistik.leipzig.de/resource/ds-kd1-1-y,"Flächennutzung (Jahreszahlen, kleinräumig)",new,9,Automatic
+e4443e6a-2ead-489f-b75c-bc2925d6e940,Öffentliche Verkehrswege - gesamt,new,8,Automatic
+926055dd-369d-4d6f-9d78-4e7473650412,Hangwinde,new,6,Automatic
+fecd2987-f507-4211-9781-ae35e2be0816,Maßnahmen des Radverkehrskonzeptes 2017,new,28,Automatic
+4f48f20d-60e7-4910-837e-1ecfb2d54c58,Routenanpassungen zum Radverkehrskonzept 2017,new,16,Automatic
+409981c9-4624-4f0c-a8ea-872735e434d9,Verkehrsflächen,new,14,Automatic
+e27c5fbc-c0ef-4f95-a8dc-e8a1047c3f64,Beschriftung - Verkehrswege,new,5,Automatic
+f07fabb2-c19c-4c5d-bd59-214be537664f,"Bike+Ride-Anlagen, überdacht",new,10,Automatic
+c0628314-b815-481d-bb38-b190ff8eab3b,Oeffentliche Verkehrsanlagen - alle aktuell unbeschränkt,new,15,Automatic
+f73561ce-409f-477b-891b-45476be23ac7,Verkehrswege,new,6,Automatic
+e7e826f7-da36-461a-811a-addffbc9a555,"Verkehrswege, weitere",new,6,Automatic
+2a873251-0cb1-4f64-be64-f86eb1bf63ac,Hauptradrouten - Bestand,new,16,Automatic
+5d3f5e3b-385c-478f-adfe-d4f4c65f3fb7,Hauptradrouten - Zielnetz,new,16,Automatic
+ad564b0e-9158-4269-8eff-be8ef8f5e9ef,Wald nach § 2 SächsWaldG,new,10,Automatic
+474:7018,E Ladepunkte,new,13,Automatic
+474:6682,Gefahrenstellen,new,2,Automatic
+9d83200c-0233-496c-b678-3f10b6b4560f,"Historische Belegung (letzten 30 Tage) Park+Ride Anlagen, Stadt Leipzig",new,13,Automatic
+474:6572,Parkscheinautomaten,new,4,Automatic
+474:6513,Straßennamen aktuell,new,5,Automatic
+4549,"Einwohner - Haushalte (MD2.1e) 1999 - 2013 (OD_Bevölkerung): ab Stadtbezirk, Kinderanzahl",new,7,Automatic
+2106,"Gebäude-Leerstand (MD3) 1999 ff.: ab Stadtteil, Baujahr, Gebäudeart",new,8,Automatic
+4700,"Einwohner - Haushalte (MD2.3.3) 1999 - 2013 (OD_Bevölkerung): ab Stadtteil, Haushalttyp Alleinerziehende",new,6,Automatic
+4664,"Verkehrsnetz (MD1) 1990ff, Dresden",new,16,Automatic
+4559,"Einwohner - Haushalte (MD2.3e) 1999 - 2013 (OD_Bevölkerung): ab Stadtteil, Haushalt-Größe in 5 Klassen",new,7,Automatic
+4591,"Einwohner - Haushalte (MD3.3ie) 1999 - 2013 (OD_Bevölkerung): 1-P-HH, ab Stadtteil, 5 Altersklassen, Geschlecht",new,7,Automatic
+823deb61-f044-40dc-a5b6-5ae82381a105,Mobilitätspunkte - Fläche (Konzept),new,18,Automatic
+759,Gebäude-Abriss (MD1) 1992ff.: ab SB,new,10,Automatic
+6e1c4c0d-c9b0-47dd-9e58-eb4d8bd33369,Mobilitätspunkte - in Betrieb,new,20,Automatic
+http://statistik.leipzig.de/resource/ds-kd6-4-y,"Gebäudebestand (Jahreszahlen, kleinräumig)",new,28,Automatic
+30390059-b7d4-4b1e-baed-59092bcb0b60,"Mobilitätspunkte - Konzept, Planung",new,19,Automatic
+4739,"Einwohner - Haushalte (MD2.4e) 2014 ab Stadtbezirk, Allein erziehende Haushalte, Kinderanzahl",new,7,Automatic
+0b57c2ff-ecba-4c97-a575-4d285211f258,Bibliotheken,new,14,Automatic
+4a27f691-7ae4-4835-8aad-d53724e39e80,Bebauung,new,14,Automatic
+06f124ad-2fb0-49dc-94dd-9bde64620c18,Buslinien,new,13,Automatic
+7b86a33f-65d7-4a15-a805-35db964f1564,Erholungs- und Freizeitflächen,new,14,Automatic
+299b66ef-166d-4c25-b414-957c38e33175,Gebäude als Schallhindernis,new,17,Automatic
+e9d90496-3052-4b84-bf2d-18877cb0fbc8,Grün- und Freiflächen,new,14,Automatic
+e53f2276-87ce-468e-a1a6-c5a09e2b6e7b,Kraftfahrzeuge Lärmindex  L_Night,new,9,Automatic
+d61aa0e7-2866-4698-9e54-252586a5bf1e,Nettoteilblöcke,new,13,Automatic
+1c77bd03-4d03-4165-b491-4d21951cd6fb,Sonstige Flächen,new,14,Automatic
+3fb4d16c-f73d-4b6a-a69c-3506cfc2fe27,Straßenflächen,new,6,Automatic
+456:931,Betriebskosten 2017 der durch den SIB verwalteten Liegenschaften,new,6,Automatic
+78947f20-6d0e-4ca2-a010-ab8b6a80f58c,Wasserflächen,new,14,Automatic
+fa12eeba-f97c-40ac-a466-95787a109fff,Motorradparkplätze,new,7,Automatic
+22964a69-6d0d-42bd-9247-e5c4185617b4,Neue Querungsstellen,new,9,Automatic
+d70b33a9-4912-47dd-ad46-61ba0e48e1da,Parken für Menschen mit Behinderungen,new,40,Automatic
+eb523000-c2f9-43b6-bac1-267dd015b775,Tierhaltungsanlagen im Sachsen,new,23,Automatic
+4541,"Einwohner   (MD10.5e) 2013 Migrationshintergrund (OD_Bevölkerung): Hauptwohner, Stadtraum, 3 Altersklassen",new,6,Automatic
+08ebe017-d260-494d-b692-21630b125ce4,Taxistandorte,new,8,Automatic
+8390fd1c-9777-491d-88fd-6a7b57b57271,Biotope und Lebensraumtypen,new,41,Automatic
+8a8236d4-2a1a-42ae-9916-aa3fefa835b6,Wegweisungsnetz Rad - Planung,new,9,Automatic
+11faeee6-784c-4722-8ebe-9f4eed12b064,Wegweisungsnetz Rad - Zielpunkte,new,5,Automatic
+c3a127ef-4c7b-4911-99c5-a6cbbb7b8880,Verzeichnis gesetzlich geschützter Biotope,new,13,Automatic
+4447,"Bautätigkeit (MD1.1.1) 1992ff.: (OD_Bauen_Wohnen): Baugenehmigungen, ab Stadtteil (Aktualisierung quartalsweise)",new,7,Automatic
+4448,"Bautätigkeit (MD1.2.1) 1992ff.: (OD_Bauen_Wohnen): Baufertigstellungen, ab Stadtteil (Aktualisierung zum Jahresende)",new,7,Automatic
+4469,"Einwohner   (MD_2.1e) 2014 - 31.12. (OD_Bevölkerung):  ab Stadtteil, Hauptwohner, 13 Altersklassen",new,7,Automatic
+4601,"Einwohner   (MD_3.1e) 1999 - 2013 (OD_Bevölkerung): ab Stadtraum, Hauptwohner, Alter (Jahrgänge), (85 u. älter zusammengefasst)",new,5,Automatic
+a331f151-7c97-4f78-a053-ef08e9e28901,Adressen,new,26,Automatic
+9d03916b-7d2c-487d-99e5-84f4908b4f43,Hochwasserschutzanlagen in der Zuständigkeit der Landestalsperrenverwaltung Sachsen (LTV),new,15,Automatic
+3d93f888-3f2e-4bfd-a016-c771f95bfa14,Städtische Toiletten,new,7,Automatic
+85d90cf2-2c42-475e-a8c3-9b6155a8fb06,Wohnungsleerstand,new,6,Automatic
+http://statistik.leipzig.de/resource/ds-kd6-3-y,"Baufertigstellungen (Jahreszahlen, kleinräumig)",new,28,Automatic
+http://statistik.leipzig.de/resource/ds-kd6-1-y,"Baugenehmigungen (Jahreszahlen, kleinräumig)",new,28,Automatic
+4a3ab693-ec5b-4b9e-93a8-2a7eec2759f8,Kommunale Gewerbegebiete - Einzelflächen,new,10,Automatic
+4493,"Einwohner   (MD_3.2e) 2016 - 31.12. (OD_Bevölkerung): ab Stadtteil, Hauptwohner, Geschlecht, Familienstand",new,6,Automatic
+c8706f5b-6afb-4b8c-9d1f-0681980fa790,Städtische Einrichtungen und Unternehmen,new,11,Automatic
+4511,"Einwohner   (MD_3.4e) 2014 - 30.06. (OD_Bevölkerung): ab Stadtteil, Hauptwohner, Geschlecht, Deutsche / Ausländer",new,7,Automatic
+http://statistik.leipzig.de/resource/ds-kd7-3-y,"Arbeitslose (Jahreszahlen, kleinräumig)",new,28,Automatic
+4527,"Einwohner   (MD_3.5e) 2004 ff. - Quartale (OD_Bevölkerung): ab Stadtteil, Hauptwohner, 13 Altersklassen, Geschlecht",new,6,Automatic
+46c0f4e1-54dc-41fc-a0bf-b21c0d5047b8,Bestand ukrainischer Einwohnerinnen und Einwohner in Leipzig am 31.12.2022 nach Alter,new,8,Automatic
+9ccc0914-5c6a-499d-8144-1c851ceb312c,Arbeitslosigkeit,new,7,Automatic
+d29bb8ad-47c5-4e78-8d89-6a6e55a516b4,"Hochwasser 2013 - Gewässer 2. Ordnung, tatsächlich überschwemmte Flächen",new,12,Automatic
+3d06c175-7017-4eb4-be3a-553efdcba623,Beschäftigung am Wohnort,new,6,Automatic
+a4f4f881-4c14-451c-9b22-3d3730b18a73,Natürliche Bodenfruchtbarkeit,new,10,Automatic
+4ae3ee79-56ea-4d67-bf3c-dd4c6d8fddc1,Relative Entwicklung der Einwohnerzahl nach Ortsteilen,new,5,Automatic
+c94651ad-3b90-47a4-9ecb-ba34c12a2348,Potentielle natürliche Vegetation (pnV) in Sachsen 1:300 000,new,17,Automatic
+97ff6b6d-47c5-4b82-a737-649deef00a14,Übertrittsstellen und Akkumulationen,new,8,Automatic
+4809,Arbeitslose 2012 - 2017 (MD1) 4. Quartal,new,18,Automatic
+4641,Arbeitslose 2018ff. (MD1): Quartalszahlen,new,18,Automatic
+5005,Steuerstatistik Dresden Jahre (BD0),new,14,Automatic
+4838,Steuerstatistik Dresden Quartale (MD1),new,14,Automatic
+4662,Steuerstatistik pro Einwohner Dresden Jahre (MD1),new,13,Automatic
+4784,"Unternehmen - IHK 2009 ff.: ab Stadtbezirk, Betriebe",new,3,Automatic
+4972,"Unternehmen - Register StaLa (MD5) OpenData 2006 - 2017: Beschäftigte, Beschäftigtenklassen, Betriebe",new,7,Automatic
+4970,"Unternehmen - Register StaLa (MD5) OpenData 2018: Beschäftigte, Beschäftigtenklassen, Niederlassungen",new,7,Automatic
+4968,"Unternehmen - Register StaLa (MD5) OpenData 2019 - 2020.: ab Stadtteil, WZ 2008 (2-Steller), Beschäftigtengrößenklassen, Niederlassungen",new,7,Automatic
+4673,Einwohner Geborene (MD1.2.1) 2013 (OD_Bevölkerung) ab Stadtteil,new,5,Automatic

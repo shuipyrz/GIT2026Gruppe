@@ -1,0 +1,62 @@
+﻿gml_id,id,anteil,prozent,stadtteil,stadtteilname
+L386.2570,2570,65.4377880184332,65.44,01,Innere Altstadt
+L386.2571,2571,60.8566193311956,60.86,02,Pirnaische Vorstadt
+L386.2572,2572,60.2376442224901,60.24,03,Seevorstadt-Ost/Großer Garten mit Strehlen-Nordwest
+L386.2573,2573,66.1073825503356,66.11,04,Wilsdruffer Vorstadt/Seevorstadt-West
+L386.2574,2574,60.5175930647629,60.52,05,Friedrichstadt
+L386.2575,2575,60.4317476732161,60.43,06,Johannstadt-Nord
+L386.2576,2576,65.3022578295703,65.3,07,Johannstadt-Süd
+L386.2577,2577,67.7009265244559,67.7,11,Äußere Neustadt (Antonstadt)
+L386.2578,2578,66.0439944134078,66.04,12,Radeberger Vorstadt
+L386.2579,2579,65.307987570828,65.31,13,Innere Neustadt mit Antonstadt-Süd
+L386.2580,2580,68.37890625,68.38,14,Leipziger Vorstadt
+L386.2581,2581,44.3417277653809,44.34,15,Albertstadt
+L386.2582,2582,70.6843013225992,70.68,21,Pieschen-Süd mit Leipziger Vorstadt-West (Neudorf)
+L386.2583,2583,72.5468818142172,72.55,22,"Mickten mit Trachau-Süd, Übigau und Kaditz-Süd"
+L386.2584,2584,77.2587412587412,77.26,23,Kaditz
+L386.2585,2585,74.6495726495726,74.65,24,Trachau
+L386.2586,2586,75.1321480057665,75.13,25,Pieschen-Nord/Trachenberge mit Leipziger Vorstadt-Nordwest
+L386.2587,2587,74.2681426814268,74.27,31,Klotzsche
+L386.2588,2588,72.2522010792389,72.25,32,Hellerau/Wilschdorf mit Rähnitz
+L386.2589,2589,74.1191144371687,74.12,35,"Weixdorf mit Friedersdorf, Gomlitz, Lausa und Marsdorf"
+L386.2590,2590,51.5321536469573,51.53,36,Langebrück/Schönborn mit Heidehof
+L386.2591,2591,63.9194139194139,63.92,41,Loschwitz/Wachwitz mit Neu-Rochwitz
+L386.2592,2592,67.0933246921581,67.09,42,Bühlau/Weißer Hirsch mit Rochwitz und Loschwitz-Nordost
+L386.2593,2593,65.9907300115875,65.99,43,"Hosterwitz/Pillnitz mit Niederpoyritz, Oberpoyritz und Söbrigen"
+L386.2594,2594,74.5811855670103,74.58,45,Weißig
+L386.2595,2595,68.2723483094025,68.27,46,"Gönnsdorf/Pappritz mit Cunnersdorf, Eichbusch, Helfenberg und Rockau"
+L386.2596,2596,73.4581497797357,73.46,47,"Schönfeld/Schullwitz mit Borsberg,Eschdorf,Krieschendorf,Malschendorf,Reitzendorf,Rossendorf,Zaschendorf"
+L386.2597,2597,69.2359588463484,69.24,51,Blasewitz mit Neugruna
+L386.2598,2598,70.8422446277625,70.84,52,Striesen-Ost
+L386.2599,2599,71.3718220338983,71.37,53,Striesen-Süd mit Johannstadt-Südost
+L386.2600,2600,73.5953671759488,73.6,54,Striesen-West
+L386.2601,2601,73.1168039036292,73.12,55,Tolkewitz/Seidnitz-Nord
+L386.2602,2602,75.6704486848891,75.67,56,Seidnitz/Dobritz
+L386.2603,2603,73.6371145374449,73.64,57,Gruna mit Strehlen-Nordost
+L386.2604,2604,69.7288945076556,69.73,61,Leuben mit Dobritz-Süd und Niedersedlitz-Nord
+L386.2605,2605,73.9746457867263,73.97,62,Laubegast mit Alt-Tolkewitz
+L386.2606,2606,72.2843976300198,72.28,63,Kleinzschachwitz mit Meußlitz und Zschieren
+L386.2607,2607,76.8545994065282,76.85,64,Großzschachwitz mit Sporbitz
+L386.2608,2608,61.9047619047619,61.9,71,Prohlis-Nord
+L386.2609,2609,56.0107039934129,56.01,72,Prohlis-Süd
+L386.2610,2610,73.1486715658564,73.15,73,Niedersedlitz
+L386.2611,2611,71.2142522269104,71.21,74,"Lockwitz mit Kauscha, Luga und Nickern"
+L386.2612,2612,70.3627476202727,70.36,75,Leubnitz-Neuostra mit Torna und Mockritz-Ost
+L386.2613,2613,62.004662004662,62.0,76,Strehlen mit Reick-Nordwest
+L386.2614,2614,64.8206419131529,64.82,77,Reick
+L386.2615,2615,55.9636856934154,55.96,81,Südvorstadt-West
+L386.2616,2616,47.1851073412401,47.19,82,Südvorstadt-Ost
+L386.2617,2617,65.1965484180249,65.2,83,Räcknitz/Zschertnitz mit Strehlen-Südwest
+L386.2618,2618,71.0221285563751,71.02,84,Kleinpestitz/Mockritz mit Kaitz und Gostritz
+L386.2619,2619,73.3154442456768,73.32,85,Coschütz/Gittersee
+L386.2620,2620,69.9515570934256,69.95,86,Plauen
+L386.2621,2621,76.3665230210932,76.37,90,"Cossebaude/Mobschatz/Oberwartha mit Alt-Leuteritz,Brabschütz,Gohlis,Merbitz,Neu-Leuteritz,Niederwartha,Podemus,Rennersdorf"
+L386.2622,2622,76.8166992824527,76.82,91,Cotta mit Friedrichstadt-Südwest
+L386.2623,2623,69.5956134338588,69.6,92,Löbtau-Nord
+L386.2624,2624,71.6954529432499,71.7,93,Löbtau-Süd
+L386.2625,2625,73.6621196222456,73.66,94,"Naußlitz mit Wölfnitz, Roßthal, Dölzschen und Niedergorbitz/Altfranken"
+L386.2626,2626,55.9754281459419,55.98,95,Gorbitz-Süd
+L386.2627,2627,64.6869514335869,64.69,96,Gorbitz-Ost
+L386.2628,2628,57.5385419388555,57.54,97,Gorbitz-Nord/Neu-Omsewitz
+L386.2629,2629,73.6185111889176,73.62,98,"Briesnitz mit Stetzsch, Kemnitz, Leutewitz und Alt-Omsewitz"
+L386.2630,2630,76.3793103448276,76.38,99,"Gompitz mit Ockerwitz,Pennrich,Roitzsch,Steinbach,Unkersdorf,Zöllmen"

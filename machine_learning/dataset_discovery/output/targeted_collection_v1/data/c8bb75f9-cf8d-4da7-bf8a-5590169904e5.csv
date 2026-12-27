@@ -1,0 +1,501 @@
+﻿objectid,adresse,stadtbzrk,beginn,ende,neu,sparte,sperrart,meldung,fme_tstamp
+351809,Neustädter Straße ,Ost,2016-06-06,2027-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351810,Geithainer Straße - DB-Brücke ,Ost,2017-01-26,2028-12-31,0,Absicherung Straßenschäden,,keine Meldung,2026-12-25
+351811,Ostwaldstraße 2,Ost,2017-07-04,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351812,An der Elster Brücke über die Weiße Elster ,Nordwest,2020-08-05,2028-12-31,0,Sonstiges,geringe Einschränkung,keine Meldung,2026-12-25
+351813,Limburgerstraße 48/ Wachsmuthstraße ,Südwest,2021-01-20,2026-12-31,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351814,Georg-Schumann-Str. zw. Slevogtstr. u. Erika-von-Brockdorff-Str. ,Nordwest,2021-02-09,2027-12-31,0,Absicherung Straßenschäden,geringe Einschränkung,keine Meldung,2026-12-25
+351815,Gräfestraße 29,Nord,2021-05-04,2027-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351816,Chemnitzer Straße 50,Südost,2022-02-21,2027-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351817,Semmelweisstraße ,Mitte,2022-04-04,2026-12-31,0,Haltverbotszone,,keine Meldung,2026-12-25
+351818,Kohlgartenstraße 63/63a,Ost,2022-07-06,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351819,Jahnallee (Zeppelinbrücke) ,Mitte,2024-07-03,2027-06-30,0,Brückenbau,Vollsperrung,"Vollsperrung. Umleitung für die B87 über Am Sportforum, Hans-Driesch-Straße, Rückmarsdorfer Straße und für die Ost-West-Verbindung über Marschnerstraße, Karl-Tauchnitz-Straße, Wundtstraße, Schleußiger Weg, Rödelstraße, Antonienstraße, Zschochersche Straßee bzw. im weiteren Verlauf Brünner Straße.",2026-12-25
+351820,Wurzner Straße / Torgauer Straße ,Ost,2023-01-21,2027-12-31,0,Absicherung Straßenschäden,,keine Meldung,2026-12-25
+351821,Lützner Straße/Henriettenstraße ,Alt-West,2023-01-01,2027-12-31,0,Hinweisbeschilderung,,keine Meldung,2026-12-25
+351822,Georg-Schwarz-Straße ,Alt-West,2023-01-01,2026-12-31,0,Hinweisbeschilderung,geringe Einschränkung,keine Meldung,2026-12-25
+351823,Radefelder Allee ,Nordwest,2023-03-09,2027-12-31,0,Sonstiges,,keine Meldung,2026-12-25
+351824,Romain-Rolland-Weg 5,Südost,2023-07-17,2027-07-10,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351825,Hans-Grade-Straße / Porschestraße ,Nordwest,2023-08-21,2027-07-31,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351826,Hugo-Junkers-Straße ,Nordwest,2023-08-21,2027-07-31,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351827,Heinrich-Oelerich-Straße ,Nordwest,2023-08-21,2027-07-31,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351828,Jablonowskistraße BV Leibniz-Institut für Länderkunde ,Mitte,2023-09-25,2027-03-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351829,Hersvelder Straße - BAB-Brücke ,Ost,2023-11-06,2027-12-31,0,Brückenbau,Einschränkungen,"Sperrung der Fahrtrichtung Kleinpösna mit Umleitung über die Hersvelder Straße, Hirschfelder Straße,  Brandiser Straße, Zaucheweg, An der Hebemärchte, Zum Alten Seebad. Aus Richtung Kleinpösna kommend sind die Autobahnauffahrten in Richtung Dresden und Haalle gewährleistet. Aus Richtung Hirschfeld kommend ist nur die Autobahnauffahrt in Richtung Halle gewährleistet.",2026-12-25
+351830,Tauchaer Straße 188,Nordost,2023-09-23,2027-01-04,0,Sondernutzung,,keine Meldung,2026-12-25
+351831,Edlichstraße 15-17,Ost,2023-09-25,2027-01-15,0,Sondernutzung,,keine Meldung,2026-12-25
+351832,Breslauer Straße zw. Papiermühlstraße und Weißestraße ,Südost,2023-09-25,2027-12-31,0,Absicherung Straßenschäden,Einschränkungen,keine Meldung,2026-12-25
+351833,"Kupfergasse 2  BV ""Dresdner Hof"" ",Mitte,2024-05-21,2027-03-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351834,Jablonowskistraße zu BV Leibniz-Institut für Länderkunde ,Mitte,2023-10-23,2027-03-31,0,Sondernutzung,Vollsperrung,keine Meldung,2026-12-25
+351835,Willy-Brandt-Platz ,Mitte,2022-11-20,2027-01-17,0,Sonstiges,,keine Meldung,2026-12-25
+351836,Naumburger Straße 23,Südwest,2023-12-11,2027-01-05,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+351837,Chemnitzer Straße in Höhe Nr. 66,Südost,2024-01-22,2027-04-30,0,Sondernutzung,Sperrung Radverkehr,Kurzzeitige Radwegsperrung mit Fahrbahneinengung.,2026-12-25
+351838,Grünewaldstraße Global Hub,Mitte,2024-02-26,2027-06-30,0,Sondernutzung,,keine Meldung,2026-12-25
+351839,Frommannstraße 16-18/Augustenstraße ,Südost,2024-01-01,2027-03-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351840,Eisenbahnstraße zw. Rosa-Luxemburg-Straße und Annenstraße ,Ost,2014-09-03,2027-12-31,0,Absicherung Straßenschäden,,keine Meldung,2026-12-25
+351841,Hermann-Liebmann-Straße ,Ost,2019-02-20,2027-12-31,0,Absicherung Straßenschäden,,keine Meldung,2026-12-25
+351842,Kohlgartenstraße/Dresdner Straße ,Ost,2022-03-21,2027-12-31,0,Absicherung Straßenschäden,,keine Meldung,2026-12-25
+351843,Breite Straße - Täubchenweg - Zweinaundorfer Straße ,Südost,2018-02-20,2027-12-31,0,Absicherung Straßenschäden,,keine Meldung,2026-12-25
+351844,Paul-Beiersdorf-Straße 1,Nord,2024-06-24,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351845,Kapellenstraße 17,Ost,2024-04-22,2027-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351846,Klingerweg 2,Südwest,2024-04-08,2027-03-31,0,Sonstiges,Einschränkungen,keine Meldung,2026-12-25
+351847,Sattlerweg (Flst 792) ,Nordwest,2024-05-13,2027-05-31,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351848,"Eisenbahnstraße 19, Bussestraße ",Ost,2024-06-03,2027-03-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351849,Käthe-Kollwitz-Straße/Klingerweg ,Südwest,2024-06-10,2027-12-31,0,Absicherung Straßenschäden,geringe Einschränkung,keine Meldung,2026-12-25
+351850,"Dresdner Straße, Gabelsberger Straße, Senefelder Straße ",Südost,2024-07-01,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351851,Perlickstraße ,Mitte,2024-07-27,2027-06-30,0,Sondernutzung,,keine Meldung,2026-12-25
+351852,"Neumarkt, BV: Kupfergasse 2, ""Dresdner Hof"" ",Mitte,2024-07-23,2027-03-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351853,Judith-Auer-Straße ,Südost,2024-07-29,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351854,Paul-Beiersdorf-Straße 1,Nord,2024-07-29,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351855,Menckestraße 49,Nord,2025-02-21,2027-03-30,0,Sondernutzung,,keine Meldung,2026-12-25
+351856,Hinrichsenstraße 14,Mitte,2024-09-23,2027-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351857,Kochstraße 85 + Eichendorffstraße 5,Süd,2024-09-20,2026-12-31,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+351858,Löhrstraße 9,Mitte,2024-10-14,2027-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351859,Universitätsstraße ,Mitte,2025-04-14,2027-03-31,0,Sonstiges,,keine Meldung,2026-12-25
+351860,Paul-List-Straße ,Mitte,2024-10-21,2027-01-08,0,Sonstiges,,keine Meldung,2026-12-25
+351861,Wolfgang-Heinze-Straße 29,Süd,2024-10-28,2026-12-31,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+351862,Karl-Jungbluth-Straße / Höhe Hildburgstraße ,Süd,2024-11-04,2027-12-31,0,Sonstiges,,keine Meldung,2026-12-25
+351863,Theresienstraße 11,Nord,2024-11-11,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351864,Ludwigstraße 52,Ost,2024-08-12,2027-06-30,0,Sondernutzung,,keine Meldung,2026-12-25
+351865,Pfaffendorfer Straße ,Mitte,2024-11-18,2027-12-31,0,Absicherung Straßenschäden,,keine Meldung,2026-12-25
+351866,Platostraße ,Mitte,2024-10-31,2028-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351867,Puschstraße ,Mitte,2024-10-01,2027-06-30,0,Sondernutzung,,keine Meldung,2026-12-25
+351868,Perlickstraße ,Mitte,2024-10-01,2027-06-30,0,Sondernutzung,,keine Meldung,2026-12-25
+351869,Steinstraße 41 a,Süd,2024-12-20,2027-01-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351870,Menckestraße ,Nord,2025-01-13,2027-06-30,0,Sondernutzung,,keine Meldung,2026-12-25
+351871,Philipp-Rosenthal-Straße ,Mitte,2025-01-14,2027-04-30,0,Sonstiges,,keine Meldung,2026-12-25
+351872,Riedelstraße ,Südost,2025-10-01,2027-04-30,0,Straßenbau,,Fahrbahneinengung auf der Riebeckstraße. Vollsperrung der Riedelstraße.,2026-12-25
+351873,Kärrnerstraße Flst.124/8,Südost,2025-02-10,2027-01-26,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351874,Philipp-Rosenthal-Straße ,Mitte,2025-02-18,2027-06-30,0,Sonstiges,,keine Meldung,2026-12-25
+351875,Willy-Brandt-Platz zu BV Harmelinquartier ,Mitte,2025-03-06,2027-01-15,0,Sondernutzung,,keine Meldung,2026-12-25
+351876,Richard-Wagner-Straße zu BV Harmelinquatier ,Mitte,2025-03-05,2027-01-15,0,Sondernutzung,,keine Meldung,2026-12-25
+351877,Eisenbahnstraße 78,Ost,2025-06-15,2027-12-16,0,Sondernutzung,,keine Meldung,2026-12-25
+351878,Arthur-Hoffmann-Straße 168,Süd,2025-03-26,2027-03-31,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351879,Eisenbahnstraße 176-179,Ost,2025-03-24,2027-01-22,0,Straßenbau,,keine Meldung,2026-12-25
+351880,Bahnstraße 22 - 22 a,Nordwest,2025-04-11,2026-12-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351881,"Heidegraben,An der Feuerwehr, Zur Alten Brauerei ",Nordwest,2025-04-30,2026-12-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351882,Edlichstraße 1-3,Ost,2025-05-12,2027-03-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351883,Wurzner Straße 79,Ost,2025-05-12,2027-03-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351884,Pestalozzistraße 74 und Schönauer Landstraße ,Alt-West,2025-05-05,2027-12-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351885,Uranusstraße 80,West,2025-05-05,2027-01-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351886,Gundorfer Kirchweg 4,Alt-West,2025-05-12,2027-04-30,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351887,Zur Alten Brauerei ggü. 2d,Nordwest,2025-04-30,2026-12-31,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351888,Querstraße 10,Mitte,2025-06-13,2027-05-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351889,Paul-Gruner-Straße 29,Mitte,2025-06-02,2027-01-29,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351890,Graßdorfer Straße 4,Ost,2025-05-12,2027-03-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351891,Kippenbergstraße 39,Südost,2025-05-26,2027-03-01,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351892,Holbeinstraße 24,Südwest,2025-05-26,2027-03-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351893,Edlichstraße ggü. 1-5,Ost,2025-05-26,2027-03-31,0,Haltverbotszone,,keine Meldung,2026-12-25
+351894,Herderpark (zu Wolfgang-Heinze-Straße 29),Nord,2025-05-26,2026-12-31,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+351895,Ossietzkystraße 68,Nordost,2025-06-10,2027-07-30,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351896,Viaduktweg ,Nord,2025-06-10,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351897,Kurt-Schumacher-Straße 41,Mitte,2025-06-04,2027-06-30,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351898,Torgauer Straße 310,Ost,2025-06-28,2027-06-30,0,Sondernutzung,,keine Meldung,2026-12-25
+351899,Marienweg/ Am Sportforum ,Mitte,2025-06-26,2027-05-28,0,Haltverbotszone,Einschränkungen,keine Meldung,2026-12-25
+351900,Josephinenstraße 26,Südost,2025-06-30,2027-03-25,0,Haltverbotszone,,keine Meldung,2026-12-25
+351901,Brühl 48 - 50 zu BV Harmelinquartier ,Mitte,2025-07-01,2027-04-30,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351902,Senefelderstraße 1a,Ost,2025-06-30,2027-01-22,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351903,Brandvorwerkstraße 23,Süd,2025-07-05,2027-08-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351904,Georg-Schwarz-Straße (zu Uhlandstraße 28) ,Alt-West,2025-07-07,2027-06-30,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351905,"Georg-Herwegh-Straße, Parkplatz 9502 ",Nord,2025-07-14,2027-07-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351906,Josephinenstraße 26,Südost,2025-07-07,2027-03-25,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351907,Nathanaelstraße 15,Alt-West,2025-07-14,2027-01-31,0,"Sondernutzung, Kranstellung",geringe Einschränkung,keine Meldung,2026-12-25
+351908,Fabrikstraße ,Alt-West,2026-07-06,2027-04-30,0,Straßenbau,Vollsperrung,Vollsperrung Fabrikstraße zwischen Hausnummer 17a und Heinrich-Heine-Straße. Umfahrung örtlich,2026-12-25
+351909,Merseburger Straße 77,Alt-West,2025-07-14,2027-03-31,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351910,William-Zipperer-Straße 2/ Roßmarktstraße ,Alt-West,2025-08-13,2027-06-30,0,Straßenbau,Vollsperrung,Auf der William-Zipperer-Straße Sperrung des westlichen Gehweges. Temporäre Querungshilfe in Höhe Roßmarktstraße. Von der Roßmarktstraße kann auf die William-Zipperer-Straße nur Rechts Richtung Hebelstraße abgebogen werden.,2026-12-25
+351911,Antonienstraße 57,Südwest,2025-09-01,2027-07-31,0,Straßenbau,geringe Einschränkung,keine Meldung,2026-12-25
+351912,Goethestraße 2,Mitte,2025-07-17,2027-01-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351913,Edlichstraße 1-3,Ost,2025-08-04,2027-03-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351914,Engelsdorfer Straße 90-92,Ost,2025-08-13,2026-12-31,0,Sondernutzung,Sperrung Fußgängerverkehr,keine Meldung,2026-12-25
+351915,Natonekstraße 12,Nord,2025-08-11,2027-01-06,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+351916,Stötteritzer Straße 39-37 und 39,Südost,2025-08-11,2028-06-28,0,Sondernutzung,,keine Meldung,2026-12-25
+351917,Sommerfelder Straße 122,Ost,2025-08-05,2027-07-30,0,Sondernutzung,Sperrung Fußgängerverkehr,keine Meldung,2026-12-25
+351918,Katharinenstraße 10 MdbK,Mitte,2025-08-11,2026-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351919,Engelsdorfer Straße 108-110,Ost,2026-11-25,2026-12-31,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,Gehwegsperrung mit Ersatzgehbahn und Fahrbahneinschränkungen in Richtung Engelsdorf. Der Verkehr kann in beiden Richtungen an der Einschränkung vorbeifahren.,2026-12-25
+351920,Brühl 33-35,Mitte,2025-08-18,2027-03-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351921,Orchideenweg 26,Südost,2025-08-25,2026-12-31,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351922,Leipziger Straße 116 - 118,Alt-West,2025-08-25,2027-08-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351923,Freundschaftsring 1a,Ost,2025-08-31,2026-12-30,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351924,Delitzscher Straße 141,Nord,2025-09-01,2027-12-31,0,Hinweisbeschilderung,,keine Meldung,2026-12-25
+351925,Alte Messe ,Mitte,2025-09-01,2027-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351926,"Georg-Schumann-Straße, Lützowstraße ",Nord,2025-09-01,2027-10-30,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+351927,"Rolf-Axen-Straße 33 u. ggü., Wigandstraße 39, 44 u. 45, ",Südwest,2025-09-01,2027-09-30,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+351928,Zolaweg 10,Südost,2025-09-15,2026-12-31,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351929,"Zum Wäldchen 4, Hainveilchenweg, Am Vorwerk ",Ost,2025-09-22,2027-11-30,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351930,Orchideenweg 26 & Mühlbergsiedlung 19,Südost,2025-09-05,2026-12-31,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351931,Wilhelm-Leuschner-Platz ,Nordwest,2025-09-15,2027-06-30,0,Komplexer Leitungsbau,,keine Meldung,2026-12-25
+351932,Cranachstraße 21 zu Raimundstraße 14 ,Alt-West,2025-09-22,2027-01-06,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351933,Georg-Schumann-Straße 50,Nord,2025-09-22,2027-10-30,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351934,Ostheimstraße 5a/5b,Ost,2025-09-29,2027-03-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351935,Leipziger Straße/ Georg-Schwarz-Straße ,Alt-West,2025-10-01,2031-11-30,0,Brückenbau,,keine Meldung,2026-12-25
+351936,Karl-Liebknecht-Straße + Richard-Lehmann-Straße+Eichendorffstr. ,Süd,2025-09-22,2026-12-31,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+351937,Ludwig-Hupfeld-Straße ,Alt-West,2025-10-01,2027-12-31,0,Strom,geringe Einschränkung,keine Meldung,2026-12-25
+351938,Roßmarktstraße 41-36/ William-Zipperer-Straße 2 ,Alt-West,2025-10-06,2027-06-30,0,"Sondernutzung, Baustelleneinr.",Vollsperrung,Vollsperrung der Roßmarktstraße.,2026-12-25
+351939,Henricistraße 40,Alt-West,2025-10-06,2026-12-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351940,Oberdorfstraße 22 -24,Südost,2025-10-01,2027-03-31,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,Sperrung der Fahrtrichtung Sommerfelder Straße.,2026-12-25
+351941,Philipp-Reis-Straße 83a-b,Alt-West,2025-10-01,2030-12-31,0,Brückenbau,geringe Einschränkung,keine Meldung,2026-12-25
+351942,Geibelstraße 8,Nord,2025-09-29,2027-03-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351943,Lessingstraße 30,Mitte,2025-10-06,2027-06-30,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351944,Romain-Rolland-Weg 27,Südost,2025-10-08,2027-07-31,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351945,Klarastraße 33-37 und ggü. ,Südwest,2025-10-17,2026-12-31,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+351946,Kohlgartenstraße 65,Ost,2025-09-29,2027-01-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351947,William-Zipperer-Straße 1 und 2-4 / Roßmarktstraße ,Alt-West,2025-10-20,2027-06-30,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351948,"Zum Wackelturm, Waldstraße ",Mitte,2025-10-20,2027-05-14,0,Abwasser,Einschränkungen,keine Meldung,2026-12-25
+351949,Magdeburger Straße 17,Nord,2025-11-01,2027-03-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351950,Steinstraße 42,Süd,2025-10-28,2027-06-30,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351951,Naumburger Straße 36-38,Südwest,2025-10-27,2027-04-30,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351952,Kirschbergstraße 61,Nord,2025-10-27,2027-12-31,0,Sondernutzung,halbseitige Sperrung,keine Meldung,2026-12-25
+351953,Platostraße ,Mitte,2025-10-08,2028-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351954,Ludwig-Erhard-Straße 7,Ost,2025-11-17,2027-03-31,0,Straßenbau,,keine Meldung,2026-12-25
+351955,Anemonenweg 27,Ost,2025-10-30,2026-12-31,0,"Sondernutzung, Baustelleneinr.",Vollsperrung,keine Meldung,2026-12-25
+351956,Czermaks Garten 2 - 4,Mitte,2025-11-03,2027-05-03,0,Sondernutzung,,keine Meldung,2026-12-25
+351957,Marpergerstraße 27a-29 und 22-24,Südwest,2025-11-11,2027-01-29,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351958,Feldstraße zw. Franzosenallee und Feldstraße ,Südost,2026-01-02,2027-06-30,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351959,Goerdelerring (Parkplatz 0401) 5,Mitte,2026-02-02,2027-01-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351960,"Riesaer Straße 110-112, BV: Riesaer Straße 110",Ost,2025-12-01,2026-12-31,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+351961,"Liebigstraße (22/24) zu BV Neubau UKL Haus 7, 2. BA ",Mitte,2025-11-24,2027-12-31,0,"Sondernutzung, Baustelleneinr.",Vollsperrung,Vollsperrung für den Auto- und Radverkehr. Umleitung örtlich.,2026-12-25
+351962,Schönefelder Straße 6,Nord,2025-12-01,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351963,Weißenfelser Straße 69,Südwest,2025-12-08,2027-01-08,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+351964,"Lange Straße, Höhe Flurstück 1725; 1726, Lange Straße 19-21",Mitte,2025-12-15,2027-03-31,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+351965,Wurzner Straße 155,Ost,2026-01-05,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351966,Wurzner Straße ,Ost,2026-01-05,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351967,Wurzner Straße ,Ost,2026-01-05,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351968,Macherner Straße ,Ost,2026-01-05,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351969,Löhrstraße 9,Mitte,2025-12-19,2027-12-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+351970,Krugstraße 2-3 / Prager Straße 97 ,Südost,2026-01-05,2026-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351971,Demmeringstraße zu Merseburger Straße 91 ,Alt-West,2026-01-12,2027-03-30,0,"Sondernutzung, Baustelleneinr.",halbseitige Sperrung,Einbahnstraße Demmeringstraße. Keine Einfahrt aus Richtung Merseburger Straße möglich.,2026-12-25
+351972,"Richard-Wagner-Straße, zu BV Harmelinquartier ",Mitte,2026-01-07,2027-04-30,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351973,Löhrstraße 7 zu BV Löhrstraße 9,Mitte,2026-01-14,2027-09-30,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+351974,Travniker Straße ,Nordwest,2026-03-02,2027-06-30,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351975,"Eisenbahnstraße 148, Schützenhausstraße ",Ost,2026-02-02,2027-01-06,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351976,"Dohnanyistraße 6, Hans-Poeche-Straße ",Mitte,2026-04-01,2026-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351977,Johannisplatz/Prager Straße zu BV Johannisplatz 15,Mitte,2026-01-19,2026-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351978,Theobald-Beer-Straße 4,Nord,2026-01-26,2027-01-31,0,Sondernutzung,,keine Meldung,2026-12-25
+351979,Paul-Flechsig-Straße zw. Gorbitzer Str. und Margaretha-Rothe-Str ,Südost,2026-02-02,2027-06-30,0,Haltverbotszone,geringe Einschränkung,keine Meldung,2026-12-25
+351980,Pölitzstraße 16,Nord,2026-01-26,2027-02-26,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+351981,Windscheidstraße 25,Süd,2026-01-28,2027-02-26,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+351982,Puschstraße ,Mitte,2026-01-29,2026-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351983,Judith-Auer-Straße an Zufahrt Krugstraße ,Südost,2026-02-02,2026-12-31,0,Haltverbotszone,,keine Meldung,2026-12-25
+351984,Tschaikowskistraße 1,Mitte,2026-02-09,2027-02-28,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+351985,Höltystraße 30,Südost,2026-02-14,2027-02-13,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351986,Gontardweg ,Nordost,2026-03-16,2027-03-31,0,Trinkwasser,,keine Meldung,2026-12-25
+351987,Geithainer Straße zw. Paunsdorfer Straße und Nr. 95,Ost,2027-01-04,2027-01-15,0,Telekommunikation,Einschränkungen,keine Meldung,2026-12-25
+351988,Gustav-Esche-Straße/ Am Ritterschlösschen ,Alt-West,2026-02-09,2027-12-30,0,Brückenbau,halbseitige Sperrung,Halbseitige Sperrung der Gustav-Esche-Straße. Der Verkehr wird mittels einer Ampel geregelt.,2026-12-25
+351989,Quedlinburger Straße 37,Nord,2026-02-09,2026-12-31,0,Haltverbotszone,,keine Meldung,2026-12-25
+351990,Olbrichtstraße 9,Nord,2026-02-16,2027-04-02,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351991,Kochstraße 59 - 63,Süd,2026-02-21,2027-07-30,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+351992,"Herbstweg sowie Hartmannweg, Adamsweg, Conheimstr. & Heubnerweg ",Nord,2026-02-16,2027-11-30,0,Sonstiges,geringe Einschränkung,keine Meldung,2026-12-25
+351993,"Rolf-Axen-Straße, Am grünen Gleis ",Südost,2026-02-16,2027-09-30,0,Haltverbotszone,Einschränkungen,keine Meldung,2026-12-25
+351994,Bernhard-Göring-Straße 134,Süd,2026-02-23,2026-12-31,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+351995,"Pater-Gordian-Straße, Höhe Hausnummer 15",Nordwest,2026-03-02,2027-07-30,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+351996,Riesaer Straße 110,Ost,2026-02-24,2026-12-31,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+351997,Täubchenweg 78 - 82,Südost,2026-03-02,2027-07-31,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+351998,Erich-Köhn-Straße 51 a,Alt-West,2026-03-02,2028-02-28,0,"Sondernutzung, Baustelleneinr.",Vollsperrung,keine Meldung,2026-12-25
+351999,Otto-Schmiedt-Straße 6 a,Alt-West,2026-03-02,2027-06-30,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352000,William-Zipperer-Straße zu Erich-Köhn-Straße 51 a ,Alt-West,2026-03-02,2027-09-30,0,"Sondernutzung, Baustelleneinr.",Sperrung Fußgängerverkehr,keine Meldung,2026-12-25
+352001,Lützner Straße 171,Alt-West,2026-03-02,2027-03-09,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352002,Linkelstraße ,Nordwest,2026-03-02,2027-07-30,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+352003,Simildenstraße 34,Süd,2026-02-17,2027-05-17,0,Absicherung Straßenschäden,Einschränkungen,keine Meldung,2026-12-25
+352004,Preußenseite ,Mitte,2026-03-02,2029-03-30,0,Sonstiges,,keine Meldung,2026-12-25
+352005,Inselstraße 3 - 5,Mitte,2026-03-03,2027-03-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352006,Inselstraße 3 - 5,Mitte,2026-04-01,2027-03-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352007,Czermaks Garten 2 - 4,Mitte,2026-03-13,2027-05-03,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352008,Zschochersche Straße 66-68 und 73,Südwest,2026-03-04,2027-04-30,0,Abwasser,geringe Einschränkung,keine Meldung,2026-12-25
+352009,"Georg-Schwarz-Straße, Leipziger Straße, Philipp-Reis-Straße, ",Mitte,2026-03-24,2029-12-31,0,Brückenbau,Einschränkungen,Fahrbahneinengungen bzw. Fahrspurreduzierungen.,2026-12-25
+352010,Schönbachstraße 74,Südost,2026-03-09,2027-05-31,0,Sonstiges,Einschränkungen,keine Meldung,2026-12-25
+352011,Wunderlichstraße ,Südost,2026-03-16,2027-09-30,0,"Sondernutzung, Baustelleneinr.",Vollsperrung,Gehweg- und Fahrbahnvollsperrung. Geführte Fußgängerumleitung über das Schulgelände.,2026-12-25
+352012,Bernhardstraße 28,Ost,2026-03-23,2026-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352013,Sternenstraße 17,Ost,2026-03-23,2027-03-01,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+352014,Nordstraße 46/ Ernst-Pinkert-Straße ,Mitte,2026-04-07,2027-06-30,0,Straßenbau,Einschränkungen,keine Meldung,2026-12-25
+352015,Zweifelstraße ,Südost,2026-03-16,2027-09-30,0,Haltverbotszone,Einschränkungen,"Haltverbote beidseitig in der Zeit von Montag bis Freitag, 7 Uhr bis 17 Uhr zur Gewährleistung der Baustellenandienung.",2026-12-25
+352016,Neustädter Straße 22,Ost,2026-03-23,2027-01-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352017,Engertstraße 6 a,Alt-West,2026-03-23,2026-12-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352018,Cradefelder Straße 2,Nordost,2026-03-23,2026-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352019,Geyerstraße gegenüber Hausnummer 5-9,Südost,2026-03-23,2027-03-01,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352020,Schweizerbogen/Franzosenallee/Herbst-/Hartmann-/Adamsweg ,Südost,2026-04-01,2027-11-30,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+352021,Geyerstraße In der Zufahrt vor Breite Straße ,Südost,2026-03-23,2027-03-01,0,Haltverbotszone,,keine Meldung,2026-12-25
+352022,Arthur-Hoffmann-Straße 58,Mitte,2026-04-23,2027-04-20,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352023,Mierendorffstraße 51,Ost,2026-04-07,2027-04-30,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352024,Felsenkellerstraße 2-4,Alt-West,2026-04-07,2027-02-28,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352025,Arthur-Hoffmann-Straße 3/Hohe Straße/Kohlenstraße ,Mitte,2026-03-30,2027-06-30,0,Sondernutzung,,keine Meldung,2026-12-25
+352026,Friedrich-Ebert-Straße 18 - 22,Mitte,2026-05-11,2028-12-15,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352027,Judith-Auer-Straße ,Südost,2026-03-30,2028-06-23,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352028,Riebeckstraße ,Südost,2026-03-30,2028-06-23,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352029,Rosa-Luxemburg-Straße 54,Ost,2026-04-20,2027-03-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352030,Heinrich-Heine-Straße in Höhe Gutshofstraße ,Alt-West,2026-04-07,2029-12-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352031,Ludwig-Erhard-Straße 7,Ost,2026-03-25,2027-03-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352032,"Dinterstraße 30, Lützowstraße ",Nord,2026-04-07,2027-01-27,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352033,Judith-Auer-Straße/Zillerstraße (beidseitig) 6,Südost,2026-03-30,2028-06-23,0,Haltverbotszone,,keine Meldung,2026-12-25
+352034,"Hans-Poeche-Straße 20-22, an Dohnanyistraße 7",Mitte,2026-04-01,2026-12-31,0,Haltverbotszone,,keine Meldung,2026-12-25
+352035,Dohnanyistraße ggü. 1,Mitte,2026-04-01,2026-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352036,Wiprechtstraße i. H 23,Alt-West,2026-04-07,2027-12-31,0,Haltverbotszone,geringe Einschränkung,keine Meldung,2026-12-25
+352037,Oeserstraße 36,Südwest,2026-03-25,2026-12-26,0,Absicherung Straßenschäden,geringe Einschränkung,keine Meldung,2026-12-25
+352038,Georg-Schumann-Straße 134-136,Nord,2026-04-07,2027-02-28,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352039,Mozartstraße 2 a,Mitte,2026-04-14,2027-06-30,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352040,August-Bebel-Straße 84/Richard-Lehmann-Straße ,Nord,2026-04-01,2027-04-30,0,Sondernutzung,,keine Meldung,2026-12-25
+352041,Georg-Schumann-Straße 29,Nord,2026-04-02,2027-03-31,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352042,Lützner Straße 55,Alt-West,2026-04-13,2026-12-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352043,Großmiltitzer Straße 4,West,2026-04-16,2028-06-30,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352044,Torgauer Straße 54,Ost,2026-04-13,2027-10-31,0,Straßenbau,geringe Einschränkung,keine Meldung,2026-12-25
+352045,Arthur-Hoffmann-Straße 3,Mitte,2026-04-15,2027-06-30,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352046,Querstraße zu BV Johannisplatz 1 ,Mitte,2026-06-01,2027-02-28,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352047,"Kulkwitzer Straße 4-14, 3-7, Luckaer Straße 14-16 sowie ggü. und ",Südwest,2026-04-27,2027-05-28,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352048,"Kulkwitzer Straße 4-14, 3-7, Luckaer Straße 14-16 sowie ggü. und ",Südwest,2026-05-11,2027-05-28,0,"Sondernutzung, Baustelleneinr.",Vollsperrung,keine Meldung,2026-12-25
+352049,"Hussitenstraße, BV Arnoldplatz 21",Ost,2026-05-28,2027-06-01,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+352050,Wöllnerstraße zw. Nr. 9 und zu Brauereistraße 8 ,Südwest,2026-04-20,2027-11-30,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352051,Landsberger Straße und Keplerstraße ,Nordwest,2026-04-20,2028-08-31,0,Sondernutzung,,keine Meldung,2026-12-25
+352052,"Südtangente, Bahnhofstraße und Birkenring ",Nord,2026-04-20,2028-08-31,0,Sondernutzung,,keine Meldung,2026-12-25
+352053,Kippenbergstraße ,Südost,2026-04-20,2027-07-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352054,Meusdorfer Straße 72,Süd,2026-04-20,2027-04-30,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352055,Hermann-Löns-Straße 5,Ost,2026-05-18,2026-12-31,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+352056,Stockartstraße 9,Süd,2026-04-27,2026-12-31,0,Sondernutzung,Vollsperrung,keine Meldung,2026-12-25
+352057,Cocciusstraße/ Bistumsweg ,Südwest,2026-05-04,2027-03-12,0,Abwasser,Vollsperrung,keine Meldung,2026-12-25
+352058,Gorbitzer Straße zw. Chemnitzer Straße und Paul-Flechsig-Straße ,Südost,2026-05-04,2027-12-31,0,Haltverbotszone,geringe Einschränkung,keine Meldung,2026-12-25
+352059,Wolfshainer Straße 2,Südost,2026-04-27,2027-02-28,0,Haltverbotszone,,keine Meldung,2026-12-25
+352060,Parkplatz 1402 ,Nordost,2026-04-27,2027-03-31,0,Straßenbau,,keine Meldung,2026-12-25
+352061,Hirzelstraße 20,Südwest,2026-08-31,2026-12-31,0,"Sondernutzung, Baustelleneinr.",Sperrung Fußgängerverkehr,keine Meldung,2026-12-25
+352062,"Inselstraße 1, Dresdner Straße 9 a zu BV Inselstraße 3 - 5 ",Mitte,2026-05-04,2027-03-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352063,Naumburger Straße 36,Südwest,2026-05-04,2027-04-30,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352064,Plovdiver Straße 52,West,2026-05-04,2027-06-30,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352065,Defoestraße zw. Fucikstraße und Sesenheimer Straße ,Nordwest,2026-09-28,2027-11-08,0,Trinkwasser,Vollsperrung,keine Meldung,2026-12-25
+352066,Holbeinstraße 24,Südwest,2026-05-04,2027-03-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352067,Zschochersche Straße 4,Alt-West,2026-05-04,2027-06-30,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352068,Gartenwinkel 29 a,Nordwest,2026-05-01,2027-05-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352069,Neue Hallesche Straße ,Nordwest,2026-05-04,2027-07-30,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+352070,Glockenstraße ,Mitte,2026-11-09,2027-06-04,0,Straßenbau,,"Vollsperrung, Umleitung örtlich",2026-12-25
+352071,Brauereistraße i. H. dieskaustraße 177/179 ,Südwest,2026-05-11,2027-11-30,0,Haltverbotszone,geringe Einschränkung,keine Meldung,2026-12-25
+352072,Straßbergerstraße 13,Südost,2026-05-11,2027-03-31,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+352073,"Pörstener Straße 4, 9, 14 + Luckaer Str. 24 ",Südwest,2026-05-11,2027-05-28,0,Haltverbotszone,geringe Einschränkung,keine Meldung,2026-12-25
+352074,Kulkwitzer Straße 7,Südwest,2026-05-12,2027-05-28,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352075,Schönefelder Straße 10-12,Nord,2026-05-26,2027-07-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352076,Lützner Straße 125,Alt-West,2026-05-18,2027-01-31,0,"Sondernutzung, Baustelleneinr.",Sperrung Fußgängerverkehr,keine Meldung,2026-12-25
+352077,Conheimstraße Höhe Herbstweg ,Südost,2026-05-18,2027-08-31,0,Sondernutzung,Vollsperrung,keine Meldung,2026-12-25
+352078,Lützner Straße 68,Alt-West,2026-04-16,2027-01-10,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352079,Rabenerstraße 6,Alt-West,2026-05-28,2026-12-28,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352080,"Parkplatz 9502, Georg-Herwegh-Straße ",Nord,2026-06-01,2027-03-31,0,Straßenbau,,keine Meldung,2026-12-25
+352081,"Mierendorffstraße 34-40, BV Mierendorffstraße 38",Ost,2026-05-26,2027-08-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352082,Lumumbastraße ,Nord,2026-06-01,2027-02-26,0,Abwasser,Vollsperrung,Vollsperrung mit Freihaltung der querenden Straßen,2026-12-25
+352083,Riemannstraße 42,Mitte,2026-04-21,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+352084,"Nordstraße 46, Ernst-Pinkert-Straße ",Mitte,2026-05-26,2026-12-31,0,"Sondernutzung, Baustelleneinr.",Sperrung Fußgängerverkehr,keine Meldung,2026-12-25
+352085,Kohlgartenstraße 67,Ost,2026-06-08,2026-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352086,Hardenbergstraße 30,Süd,2026-06-01,2027-05-10,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352087,Grassistraße 12,Mitte,2026-06-02,2027-02-28,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352088,Ernst-Pinkert-Straße zu BV Nordstraße 46,Mitte,2026-06-02,2027-01-06,0,Sondernutzung,Vollsperrung,keine Meldung,2026-12-25
+352089,Burgauenstraße zu BV. Georg-Schwarz-Brücke ,Alt-West,2026-06-08,2030-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352090,Arndtstraße 17 - 17a,Süd,2026-06-09,2027-06-30,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352091,Birkenring ,Nord,2026-06-04,2027-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+352092,Dieskaustraße 27 - 31,Südwest,2026-06-10,2027-03-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352093,"Neustädter Straße 24, BV: Neustädter Straße 22",Ost,2026-06-08,2027-01-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352094,Am Ritterschlößchen zum BV: Georg-Schwarz-Brücke ,Alt-West,2026-06-08,2027-12-20,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352095,Papiermühlstraße (beidseitig) 28-32,Südost,2026-03-09,2027-07-03,0,Gleisbau,Vollsperrung,keine Meldung,2026-12-25
+352096,Paul-Gruner-Straße zu BV Karl-Liebknecht-Straße 21 c - d,Mitte,2026-07-06,2026-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352097,Claußbruchstraße 11,Nordwest,2026-06-24,2027-02-28,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352098,Eichendorffstraße (zu Karl-Liebknecht-Straße 132),Süd,2026-06-22,2027-06-30,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352099,Pater-Gordian-Straße gegenüber Hsnr. 36-38 und 40 ,Nordwest,2026-06-16,2027-07-30,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352100,"Pater-Gordian-Straße 2, Damaschkestraße und Travniker Straße ",Nordwest,2026-06-16,2027-07-30,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352101,Schulze-Boysen-Straße 2,Südost,2026-05-17,2027-04-28,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352102,"Lutherstraße 5, Jonasstraße ",Ost,2026-07-20,2027-06-30,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352103,Schönbachstraße 60,Südost,2026-06-23,2027-03-31,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352104,Czermaks Garten und Querstraße 29,Mitte,2026-06-22,2028-03-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352105,Czermaks Garten Höhe 1 a zu BV Haus Nr. 3 ,Mitte,2026-06-22,2028-03-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352106,Preußenseite 2 d,Mitte,2026-06-22,2027-05-28,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352107,Richard-Lehmann-Straße 47,Süd,2026-06-23,2027-03-15,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352108,"Nikolaikirchhof, Nikolaistraße, Ritterstraße BV Nikolaikirche ",Mitte,2026-06-22,2027-01-11,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352109,Travniker Straße zw. Linkelstraße und Pittlerstraße ,Nordwest,2026-07-06,2027-07-31,0,Gleisbau,geringe Einschränkung,keine Meldung,2026-12-25
+352110,Dieskaustraße 177 - 179,Südwest,2026-06-29,2027-10-01,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352111,Ringstraße 1 - 45,West,2026-07-03,2027-03-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352112,Grabaustraße 26,Alt-West,2026-06-29,2026-12-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352113,Gustav-Adolf-Straße 15,Mitte,2026-06-29,2027-02-28,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352114,Klarastraße ,Südwest,2026-07-20,2027-01-30,0,Fernwärme,Vollsperrung,Klarastraße zwischen Limbuger Straße und Siemensstraße. Ab 19.10. zwischen Antonienstraße und einschließlich Knoten Siemensstraße.,2026-12-25
+352115,Macherner Straße 10 - 12 und Püchauer Straße 1 - 3,Ost,2026-07-02,2027-01-25,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352116,Käthe-Kollwitz-Straße 68,Mitte,2026-07-06,2027-03-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352117,Kantatenweg 15,Südwest,2026-08-25,2026-12-31,0,Straßenbau,geringe Einschränkung,keine Meldung,2026-12-25
+352118,Schönefelder Straße 6,Nord,2026-06-30,2027-07-31,0,Haltverbotszone,,keine Meldung,2026-12-25
+352119,Klarastraße 35,Südwest,2026-07-03,2026-12-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352120,Messe-Allee ,Nord,2026-08-03,2027-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+352121,Südtangente ,Nord,2026-07-01,2028-03-30,0,Sondernutzung,,keine Meldung,2026-12-25
+352122,Magazingasse 7 zu BV Kupfergasse 2 BV Dresdner Hof ,Mitte,2026-07-06,2026-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352123,Neumarkt BV Kupfergasse 2 Dredner Hof ,Mitte,2026-07-06,2026-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352124,Am Mühlgraben 5-11/ 8-10,Südwest,2026-07-06,2027-03-31,0,Haltverbotszone,geringe Einschränkung,keine Meldung,2026-12-25
+352125,Tiefe Straße 3,Ost,2026-07-21,2027-07-20,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352126,Thierbacher Straße 1 / Meusdorfer Straße ,Süd,2026-07-06,2027-12-31,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352127,Ellernweg / Prießnitzstraße ,Alt-West,2026-07-27,2027-02-26,0,Abwasser,Vollsperrung,Vollsperrung Verbindungsweg zwischen Hans-Driesch-Straße und Prießnitzstraße.,2026-12-25
+352128,An der Lehde 7,Alt-West,2026-06-28,2026-12-28,0,Absicherung Straßenschäden,geringe Einschränkung,keine Meldung,2026-12-25
+352129,Virchowstraße 23,Nord,2026-08-15,2027-02-15,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352130,Brockhausstraße 5,Südwest,2026-06-26,2026-12-26,0,Absicherung Straßenschäden,geringe Einschränkung,keine Meldung,2026-12-25
+352131,Liebigstraße 18 a,Mitte,2026-07-08,2027-11-30,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352132,An der Querbreite ,Nord,2026-07-20,2027-04-30,0,Sondernutzung,,keine Meldung,2026-12-25
+352133,Reichsstraße 12/14,Mitte,2026-07-01,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+352134,"Sandgrubenweg, Krätzbergstraße, Cradefelder Str. ",Nordost,2026-07-27,2027-01-31,0,Trinkwasser,Vollsperrung,keine Meldung,2026-12-25
+352135,Löhrstraße 18,Mitte,2026-08-17,2027-01-22,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352136,Rudolph-Herrmann-Straße 6,Südost,2026-07-20,2027-05-31,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352137,"Bernhardstraße 26-28, BV Bernhardstraße 28",Ost,2026-07-15,2026-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352138,Industriestraße 20,Südwest,2026-07-20,2027-02-28,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352139,"Moschelesstraße 7, Sebastian-Bach-Straße ",Mitte,2026-07-27,2027-01-15,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+352140,Holzhäuser Straße ggü. 26 - 28,Südost,2026-07-20,2027-04-16,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352141,Wächterstraße zu BV Simsonplatz 1 ,Mitte,2026-07-27,2027-02-26,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352142,Olbrichtstraße 4a,Nord,2026-07-20,2026-12-31,0,Trinkwasser,,keine Meldung,2026-12-25
+352143,Franckestraße 10,Ost,2026-06-09,2026-12-31,0,Sondernutzung,,keine Meldung,2026-12-25
+352144,Probstheidaer Straße zw. Dölitzer Straße und Prinz-Eugen-Straße ,Süd,2026-11-12,2026-12-31,0,Strom,Vollsperrung,keine Meldung,2026-12-25
+352145,BMW-Allee ,Nordost,2026-10-01,2027-05-28,0,Sondernutzung,,keine Meldung,2026-12-25
+352146,Straßbergerstraße 13,Südost,2026-07-20,2027-03-31,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+352147,Eichelbaumstraße 15,Südwest,2026-07-27,2027-04-15,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352148,Kurt-Masur-Platz zu BV Augustusplatz 9 ,Mitte,2026-07-27,2027-01-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352149,Rolf-Axen-Straße zu Antonienstraße 57 ,Südwest,2026-07-27,2027-07-27,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352150,Prager Straße Ecke Bockstraße 1,Südost,2026-07-17,2026-12-31,0,Sonstiges,,keine Meldung,2026-12-25
+352151,Nikolai-Rumjanzew-Straße 29 a,Südwest,2026-09-14,2027-03-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352152,Naumburger Straße 51 - 53,Südwest,2026-08-04,2027-02-26,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352153,"Davidstraße 9, Sebastian-Bach-Straße ",Mitte,2026-08-17,2027-01-29,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+352154,Scharnhorststraße 39,Süd,2026-08-03,2027-08-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352155,Kirschbergstraße 29 a,Nordwest,2026-07-28,2026-12-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352156,Essener Straße ,Nordost,2026-08-11,2027-02-04,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352157,Leuckartstraße 12 Ecke Crednerstraße ,Südost,2026-08-24,2027-03-31,0,Haltverbotszone,geringe Einschränkung,keine Meldung,2026-12-25
+352158,"Daumierstraße 11-13, BV Daumierstraße 11",Nord,2026-08-18,2027-01-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352159,Mariannenstraße 67,Ost,2026-08-15,2027-07-01,0,Sondernutzung,,keine Meldung,2026-12-25
+352160,Hans-Beimler-Straße 4,Nordwest,2026-08-12,2027-12-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352161,Ellernweg ,Alt-West,2026-08-12,2027-02-26,0,Abwasser,geringe Einschränkung,keine Meldung,2026-12-25
+352162,Schönefelder Straße 6,Nord,2026-08-24,2027-07-31,0,Straßenbau,,keine Meldung,2026-12-25
+352163,Delitzscher Landstraße ,Nord,2026-09-05,2027-03-31,0,Sondernutzung,,keine Meldung,2026-12-25
+352164,Marchlewskiweg 10,Südost,2026-08-12,2027-08-12,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+352165,Alte Dübener Landstraße ,Nord,2026-08-17,2027-04-30,0,Sondernutzung,,keine Meldung,2026-12-25
+352166,"Mierendorffstraße 36-38, BV Mierendorffstraße 38",Ost,2026-08-17,2027-08-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352167,Ringstraße 60,West,2026-08-17,2027-11-30,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352168,Ringstraße 60,West,2026-08-31,2028-03-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352169,Zschochersche Allee 5 c,West,2026-08-17,2027-06-30,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352170,Fockestraße 73,Süd,2026-08-24,2027-05-31,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352171,Gießerstraße 51,Südwest,2026-08-18,2027-05-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352172,Oststraße 173 - 175,Südost,2026-08-31,2027-03-31,0,Abwasser,Vollsperrung,keine Meldung,2026-12-25
+352173,Taubestraße ,Nordost,2026-11-10,2027-03-19,0,Begrünung,,keine Meldung,2026-12-25
+352174,Erich-Zeigner-Allee 64 d,Südwest,2026-08-24,2027-02-26,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352175,Fechnerstraße ,Nord,2026-09-01,2027-02-26,0,Trinkwasser,Vollsperrung,keine Meldung,2026-12-25
+352176,Magdeborner Straße 19,Süd,2026-08-28,2027-08-28,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+352177,"Kantatenweg 3b, 4a",Südwest,2026-08-25,2027-01-31,0,Haltverbotszone,geringe Einschränkung,keine Meldung,2026-12-25
+352178,Oeserstraße 9,Südwest,2026-08-31,2027-01-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352179,Kreuzstraße 14,Mitte,2026-11-30,2027-01-15,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352180,Riebeckstraße ggü. 51 und an 54,Südost,2026-09-14,2028-03-31,0,Hinweisbeschilderung,,keine Meldung,2026-12-25
+352181,Pater-Gordian-Straße 54-60,Nordwest,2026-08-24,2027-07-30,0,DB AG Gleisbau,geringe Einschränkung,keine Meldung,2026-12-25
+352182,"Eisenbahnstraße 16-18 und 19-21, BV Eisenbahnstraße 16-18",Ost,2026-09-21,2027-06-14,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352183,Dohnanyistraße 6,Mitte,2026-09-01,2026-12-31,0,"Sondernutzung, Kranstellung",,keine Meldung,2026-12-25
+352184,Pahlenweg 8,Südost,2026-08-31,2027-08-17,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+352185,Lenaustraße 13,Nord,2026-09-01,2026-12-31,0,Haltverbotszone,,keine Meldung,2026-12-25
+352186,Luppenstraße 4,Alt-West,2026-09-01,2027-01-29,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352187,Graffstraße 7,Alt-West,2026-09-01,2027-01-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352188,Henriettenstraße 17,Alt-West,2026-09-01,2027-01-15,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352189,Strelitzer Straße 2-36 ,Nord,2026-09-28,2027-01-29,0,Straßenbau,,keine Meldung,2026-12-25
+352190,Altes Dorf 7,Nordost,2026-09-01,2027-03-31,0,Sondernutzung,,keine Meldung,2026-12-25
+352191,Prager Straße ,Südost,2026-09-06,2027-01-08,0,Abwasser,Vollsperrung,örtlich geführte Umleitung,2026-12-25
+352192,An der Märchenwiese 33 a,Süd,2026-09-10,2027-01-08,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+352193,Gersterstraße 18 - 22,Süd,2026-09-14,2027-03-12,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352194,Schkeitbarer Weg 1,Südwest,2026-10-21,2027-01-22,0,Trinkwasser,geringe Einschränkung,keine Meldung,2026-12-25
+352195,Essener Straße ,Nordost,2026-09-14,2027-02-04,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352196,Löhrstraße 20,Mitte,2026-09-08,2027-01-22,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352197,Hans-Weigel-Straße 3,Ost,2026-10-12,2027-03-30,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+352198,Windscheidstraße 29 - 41 + Scheffelstraße 18 - 26,Süd,2026-10-05,2027-01-15,0,Strom,Einschränkungen,keine Meldung,2026-12-25
+352199,"Julius-Krause-Straße 14, Zweenfurther Straße ",Ost,2026-09-24,2027-05-01,0,Straßenbau,,keine Meldung,2026-12-25
+352200,"Kreuzstraße 47, Klasingstraße ",Ost,2026-10-05,2027-03-12,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352201,Holbeinstraße 33a,Südwest,2026-11-03,2027-01-20,0,Umzug,geringe Einschränkung,keine Meldung,2026-12-25
+352202,Kopernikusstraße 12,Nordost,2026-10-01,2026-12-31,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+352203,Wilhelm-Leuschner-Platz/ Roßplatz ,Mitte,2026-09-15,2028-05-11,0,"Sondernutzung, Baustelleneinr.",,"Fahrspurreduzierung in Richtung Augustusplatz, zwischen Wilhelm-Leuschner-Platz und Roßplatz erfolgt eine Änderung der Fahrspuraufteilung -Links LKW - Rechts nur PKW",2026-12-25
+352204,Riebeckstraße 54,Südost,2026-09-14,2028-06-23,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352205,Eichelbaumstraße 7,Südwest,2026-09-14,2027-01-29,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352206,Fichtestraße 41,Süd,2026-09-15,2027-06-30,0,Sondernutzung,,keine Meldung,2026-12-25
+352207,Wolfgang-Heinze-Straße 38,Süd,2026-08-11,2028-08-11,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352208,"Haferkornstraße, BV Petzscher Straße 20",Nord,2026-09-29,2027-01-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352209,Anzengruberstraße ,Südost,2026-10-12,2027-01-29,0,Abwasser,Vollsperrung,keine Meldung,2026-12-25
+352210,Könneritzstraße ,Südwest,2026-09-17,2027-04-23,0,Abwasser,,"Vollsperrung Könneritzstraße Zufahrt zur Ernst-Mey-Straße, Umleitung örtlich",2026-12-25
+352211,Dachauer Straße 8,Nord,2026-10-26,2026-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352212,Zuckelhäuser Straße 5,Südost,2026-09-21,2027-11-30,0,"Sondernutzung, Baustelleneinr.",Sperrung Fußgängerverkehr,keine Meldung,2026-12-25
+352213,Reichpietschstraße 13,Südost,2026-09-18,2027-01-07,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352214,Lützner Straße 68,Alt-West,2026-09-21,2027-01-10,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352215,Sebastian-Bach-Straße 32,Mitte,2026-09-21,2027-01-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352216,Plovdiver Straße 52,West,2026-09-28,2027-06-30,0,Sondernutzung,Vollsperrung,keine Meldung,2026-12-25
+352217,Logauweg 12,Südost,2026-10-05,2027-02-14,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+352218,"Wilhelm-Leuschner-Platz, Markthallenstraße ",Mitte,2026-09-21,2027-04-11,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352219,Delitzscher Straße 133,Nord,2026-09-28,2027-02-07,0,Strom,,keine Meldung,2026-12-25
+352220,Straße am See ,West,2026-10-19,2027-03-31,0,Strom,geringe Einschränkung,keine Meldung,2026-12-25
+352221,Schmidt-Rühl-Straße 1,Nordost,2026-09-25,2027-01-15,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352222,Sabinenstraße/ Arnoldplatz ,Ost,2026-11-09,2027-01-15,0,Strom,Einschränkungen,keine Meldung,2026-12-25
+352223,Frommannstraße 12,Südost,2026-10-05,2027-01-29,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352224,Crottendorfer Straße 9,Alt-West,2026-10-09,2027-10-21,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352225,Kippenbergstraße 14 bis Täubchenweg ,Südost,2026-09-22,2027-02-26,0,Haltverbotszone,,keine Meldung,2026-12-25
+352226,Uranusstraße 67,West,2026-10-05,2027-01-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352227,Walter-Heinze-Straße 27 - 31,Südwest,2026-10-05,2026-12-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352228,Nonnenstraße 11,Südwest,2026-10-05,2027-02-15,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352229,Nathusiusstraße 15-15a,Nord,2026-10-12,2027-02-05,0,Sondernutzung,,keine Meldung,2026-12-25
+352230,Magdalenenstraße/Schiebestraße/Salzmannstraße ,Nord,2026-10-19,2027-04-02,0,Trinkwasser,,keine Meldung,2026-12-25
+352231,Kreuzstraße 31,Ost,2026-09-23,2027-06-11,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352232,Kohlenstraße ,Süd,2026-09-28,2027-01-15,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352233,Paul-Heyse-Straße 10,Nordost,2026-10-12,2027-02-10,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352234,Karl-Heine-Straße/ Zschochersche Straße ,Südwest,2026-10-19,2027-01-31,0,Straßenbau,,keine Meldung,2026-12-25
+352235,Paul-List-Straße gegenüber Haus Nr. 11 ,Mitte,2026-10-26,2028-10-15,0,Sondernutzung,,keine Meldung,2026-12-25
+352236,Paul-List-Straße  zwischen Haus 19 - 23,Mitte,2026-10-05,2028-10-15,0,Sondernutzung,,keine Meldung,2026-12-25
+352237,Prager Straße zw. Anzengruberstraße und Monarchenhügel ,Südost,2026-12-07,2027-01-22,0,Straßenbau,Einschränkungen,keine Meldung,2026-12-25
+352238,Kochstraße ,,2026-10-12,2027-01-04,0,Komplexer Leitungsbau,,keine Meldung,2026-12-25
+352239,Erdmannstraße 17,Südwest,2026-10-12,2027-02-28,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352240,Karl-Heine-Straße 53,Alt-West,2026-10-05,2027-04-01,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352241,Meusdorfer Straße 46 - 48,Süd,2026-10-12,2027-01-29,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352242,Raschwitzer Straße 10,Süd,2026-10-06,2027-04-30,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352243,Schmidt-Rühl-Straße 23/Löbauer Str.47 ,Nordost,2026-10-06,2026-12-31,0,Abwasser,,keine Meldung,2026-12-25
+352244,Kantstraße 12,Süd,2026-10-14,2027-03-28,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352245,Apelsteinweg 1u,Ost,2026-10-22,2027-10-22,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+352246,Julius-Krause-Straße 14,Ost,2026-10-19,2027-05-01,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352247,Franz-Flemming-Straße 16,Alt-West,2026-10-19,2027-02-28,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+352248,Kantatenweg 15,Südwest,2026-10-19,2027-01-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352249,Wilhelm-Plesse-Straße 27-29,Nord,2026-10-20,2026-12-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352250,Shakespearestraße 62 - 64,Mitte,2026-10-21,2026-12-31,0,Umzug,,keine Meldung,2026-12-25
+352251,Delitzscher Straße ,Nord,2026-10-19,2027-02-28,0,Straßenbau,,keine Meldung,2026-12-25
+352252,Am Elsterwehr 3,Mitte,2026-10-15,2027-02-05,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352253,William-Zipperer-Straße ,Alt-West,2026-10-14,2027-12-18,0,Sondernutzung,geringe Einschränkung,keine Meldung,2026-12-25
+352254,Edmond-Kaiser-Straße 3-9,Nordwest,2026-10-19,2027-04-30,0,Haltverbotszone,geringe Einschränkung,keine Meldung,2026-12-25
+352255,Lobstädter Straße + Dürrstr. zw. Leisniger Str. und Zehmischstr ,Süd,2026-10-12,2027-02-18,0,Fernwärme,Vollsperrung,"Vollsperrung Dürrstraße, Umleitung über Bornaische Straße, Liechtensteinstraße",2026-12-25
+352256,Paul-List-Straße 21,Mitte,2026-10-12,2028-10-15,0,Sondernutzung,,keine Meldung,2026-12-25
+352257,Goldschmidtstraße 21,Mitte,2026-11-16,2027-01-15,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352258,Lange Reihe (für Ferdinand-Jost-Straße 56),Südost,2026-10-09,2026-12-31,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+352259,Kurt-Schumacher-Straße ,Mitte,2026-10-13,2027-01-15,0,Sondernutzung,,keine Meldung,2026-12-25
+352260,Naumburger Straße 51 - 53,Südwest,2026-10-20,2027-02-26,0,"Sondernutzung, Kranstellung",geringe Einschränkung,keine Meldung,2026-12-25
+352261,Schulze-Boysen-Straße 2,Südost,2026-10-19,2027-01-08,0,Sondernutzung,,keine Meldung,2026-12-25
+352262,Naunhofer Straße 121,Südost,2026-10-16,2027-01-29,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352263,Schenkendorfstraße15 bis Südplatz 56/ Kochstr.1 ,Süd,2026-11-09,2027-01-29,0,Strom,,keine Meldung,2026-12-25
+352264,Denkmalsblick / Lerchenrain 8 a,Süd,2026-11-16,2027-02-12,0,Strom,Vollsperrung,keine Meldung,2026-12-25
+352265,Untere Eichstädtstraße 1 c,Südost,2026-10-26,2027-01-11,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352266,Probstheidaer Straße 26,Süd,2026-10-20,2027-01-12,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352267,Rüdigerstraße ,Ost,2026-10-19,2027-02-26,0,Fernwärme,Vollsperrung,keine Meldung,2026-12-25
+352268,Kopernikusstraße 12,Nordost,2026-10-16,2026-12-31,0,"Sondernutzung, Kranstellung",Einschränkungen,keine Meldung,2026-12-25
+352269,Paul-Küstner-Straße 13,Alt-West,2026-10-26,2027-02-19,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352270,Stephanstraße 3,Mitte,2026-10-26,2027-01-08,0,Sonstiges,,keine Meldung,2026-12-25
+352271,Marschnerstraße 11-19,Mitte,2026-11-17,2026-12-31,0,Telekommunikation,Sperrung Fußgängerverkehr,keine Meldung,2026-12-25
+352272,Mühlenstraße 19 a,Nordwest,2026-10-08,2027-02-28,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352273,Markgrafenstraße 2,Mitte,2026-10-23,2027-03-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352274,Zeisigweg/Äußerer Zeisigweg ,Nordwest,2026-10-19,2027-02-28,0,Trinkwasser,Vollsperrung,Umfahrung örtlich,2026-12-25
+352275,Friedrich-Naumann-Straße/Äußere Friedrich-Naumann-Straße ,Nordwest,2026-10-18,2027-08-20,0,Haltverbotszone,geringe Einschränkung,keine Meldung,2026-12-25
+352276,Cunnersdorfer Straße/Emmausstraße ,Ost,2026-10-22,2027-02-26,0,Fernwärme,,keine Meldung,2026-12-25
+352277,Erika-von-Brockdorff-Straße ggü. 11-13,Nordwest,2026-10-26,2027-01-15,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352278,Karl-Heine-Straße 63,Alt-West,2026-10-26,2026-12-31,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352279,Arnoldstraße 7,Südost,2026-10-20,2027-02-28,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352280,Möckernscher WegAmselFinkenBremerSperlingAuschwitzerDrosselSylte ,Nordwest,2026-11-16,2027-06-30,0,Abwasser,,keine Meldung,2026-12-25
+352281,Hermann-Keller-Straße / Podelwitzer Straße ,Nord,2026-11-09,2027-01-31,0,Abwasser,,keine Meldung,2026-12-25
+352282,Lüderstraße 6,Nord,2026-11-02,2027-01-15,0,"Sondernutzung, Baustelleneinr.",Einschränkungen,keine Meldung,2026-12-25
+352283,Arnoldstraße 32,Südost,2027-01-05,2027-01-05,1,Umzug,Einschränkungen,keine Meldung,2026-12-25
+352284,Südtangente ,Nord,2026-11-02,2028-03-30,0,Sondernutzung,,keine Meldung,2026-12-25
+352285,"Michael-Kazmierczak-Straße 12, Daumierstraße ",Nord,2026-11-03,2027-03-31,0,Sondernutzung,,keine Meldung,2026-12-25
+352286,Thaerstraße 52-56,Nord,2026-11-09,2027-03-28,0,Sondernutzung,,keine Meldung,2026-12-25
+352287,Emilienstraße 11,Mitte,2026-11-02,2027-02-28,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352288,Otto-Schill-Straße 2,Mitte,2026-11-02,2027-01-08,0,Umzug,,keine Meldung,2026-12-25
+352289,Podelwitzer Straße ,Nord,2026-11-14,2027-01-29,0,Sondernutzung,,keine Meldung,2026-12-25
+352290,Am Wasserschloß 2,Alt-West,2026-11-06,2027-01-11,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352291,Calvisiusstraße 34,Alt-West,2026-11-05,2027-01-29,0,"Sondernutzung, Baustelleneinr.",geringe Einschränkung,keine Meldung,2026-12-25
+352292,Sternwartenstraße 14,Mitte,2026-10-15,2027-02-15,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352293,Fehmarner Straße 20 für Nr. 23 ,Nord,2027-01-14,2027-01-14,1,Umzug,,keine Meldung,2026-12-25
+352294,Feldstraße zw. Preußenstraße und Franzosenallee ,Südost,2026-11-02,2027-02-26,0,Straßenbau,Sperrung Fußgängerverkehr,keine Meldung,2026-12-25
+352295,Zuckelhäuser Straße 5,Südost,2026-11-27,2027-12-31,0,Sondernutzung,Einschränkungen,Fahrbahneinschränkung und Einbahnstraßenführung Zuckelhäuser Straße ab Sommerfelder Straße in Richtung Mölkau. Umleitung stadteinwärts über Oberdorfstraße. Sperrung der Ausfahrt Sommerfelder Straße auf die Zuckelhäuser Straße stadteinwärts.,2026-12-25
+352296,Pögnerstraße 4,Nordost,2026-11-02,2027-01-15,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352297,Lazarusstraße 10,Nordost,2026-11-02,2027-02-26,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352298,Kohlenstraße 15 - 31,Nord,2026-10-14,2027-08-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352299,Dufourstraße 19/17,Mitte,2026-11-24,2026-12-26,0,Haltverbotszone,,keine Meldung,2026-12-25
+352300,Credéstraße zu Lützner Straße 194 ,Alt-West,2026-11-02,2027-01-31,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25
+352301,"Ludwig-Beck-Straße,Stauffenbergstraße, Breitenfelder Straße ",Nord,2026-11-09,2027-08-13,0,Abwasser,,keine Meldung,2026-12-25
+352302,Landsberger Straße 40,Nord,2026-11-16,2027-06-30,0,Straßenbau,,keine Meldung,2026-12-25
+352303,Holzhäuser Straße 97,Südost,2026-11-02,2027-03-31,0,Sondernutzung,Einschränkungen,keine Meldung,2026-12-25
+352304,Täubchenweg 78,Südost,2026-11-02,2027-01-29,0,Abwasser,,keine Meldung,2026-12-25
+352305,Würzburger Straße/Aschaffenburger Straße ,West,2026-11-09,2027-01-22,0,Straßenbau,Vollsperrung,keine Meldung,2026-12-25
+352306,Naumburger Straße 26 b,Südwest,2026-11-09,2027-01-29,0,Umzug,geringe Einschränkung,keine Meldung,2026-12-25
+352307,Schönauer Ring 73-75,West,2027-01-15,2027-01-17,1,Umzug,geringe Einschränkung,keine Meldung,2026-12-25
+352308,Thaerstraße 52-56,Nord,2026-11-09,2027-03-28,0,"Sondernutzung, Baustelleneinr.",,keine Meldung,2026-12-25

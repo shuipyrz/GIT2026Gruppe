@@ -1,0 +1,137 @@
+{
+  "version": "2.0",
+  "description": "Hierarchical semantic taxonomy for geospatial attribute fields",
+  "l1_categories": [
+    {"code":"L01","name":"Spatial & Geometric Information","name_zh":"空间与几何信息","subcategories":[
+      {"code":"L01.01","name":"Coordinates & Position","name_zh":"坐标与位置"},
+      {"code":"L01.02","name":"Elevation & Altitude","name_zh":"高程与海拔"},
+      {"code":"L01.03","name":"Spatial Extent & Dimensions","name_zh":"空间范围与尺寸"},
+      {"code":"L01.04","name":"Geometry & Shape","name_zh":"几何形状"},
+      {"code":"L01.05","name":"Spatial Relationships","name_zh":"空间关系"},
+      {"code":"L01.06","name":"Address & Location","name_zh":"地址与地点"}
+    ]},
+    {"code":"L02","name":"Feature Classification","name_zh":"地理对象分类","subcategories":[
+      {"code":"L02.01","name":"Object Type","name_zh":"对象类型"},
+      {"code":"L02.02","name":"Natural Feature Class","name_zh":"自然地理对象类别"},
+      {"code":"L02.03","name":"Infrastructure Class","name_zh":"基础设施类别"},
+      {"code":"L02.04","name":"Building Class","name_zh":"建筑类别"},
+      {"code":"L02.05","name":"Land Feature Class","name_zh":"土地与地表对象类别"},
+      {"code":"L02.06","name":"Thematic Classification","name_zh":"专题分类"}
+    ]},
+    {"code":"L03","name":"Land Use & Land Cover","name_zh":"土地利用与土地覆盖","subcategories":[
+      {"code":"L03.01","name":"Land Cover","name_zh":"土地覆盖"},
+      {"code":"L03.02","name":"Land Use","name_zh":"土地利用"},
+      {"code":"L03.03","name":"Vegetation Cover","name_zh":"植被覆盖"},
+      {"code":"L03.04","name":"Crop & Agricultural Land","name_zh":"农作物与农业用地"},
+      {"code":"L03.05","name":"Forest & Woodland","name_zh":"森林与林地"},
+      {"code":"L03.06","name":"Urban & Rural Land","name_zh":"城市与农村土地"}
+    ]},
+    {"code":"L04","name":"Built Environment","name_zh":"人工建成环境","subcategories":[
+      {"code":"L04.01","name":"Building Dimensions","name_zh":"建筑尺寸"},
+      {"code":"L04.02","name":"Building Structure","name_zh":"建筑结构"},
+      {"code":"L04.03","name":"Building Construction","name_zh":"建筑建造信息"},
+      {"code":"L04.04","name":"Building Condition","name_zh":"建筑状况"},
+      {"code":"L04.05","name":"Urban Structure","name_zh":"城市空间结构"},
+      {"code":"L04.06","name":"Construction Materials","name_zh":"建筑材料"}
+    ]},
+    {"code":"L05","name":"Transportation & Mobility","name_zh":"交通与出行","subcategories":[
+      {"code":"L05.01","name":"Road Network","name_zh":"道路网络"},
+      {"code":"L05.02","name":"Public Transportation","name_zh":"公共交通"},
+      {"code":"L05.03","name":"Traffic Characteristics","name_zh":"交通特征"},
+      {"code":"L05.04","name":"Mobility & Movement","name_zh":"出行与移动"},
+      {"code":"L05.05","name":"Parking Facilities","name_zh":"停车设施"},
+      {"code":"L05.06","name":"Transport Infrastructure","name_zh":"交通基础设施"}
+    ]},
+    {"code":"L06","name":"Population & Demographics","name_zh":"人口与人口统计","subcategories":[
+      {"code":"L06.01","name":"Population Size","name_zh":"人口规模"},
+      {"code":"L06.02","name":"Population Density","name_zh":"人口密度"},
+      {"code":"L06.03","name":"Age Structure","name_zh":"年龄结构"},
+      {"code":"L06.04","name":"Gender Distribution","name_zh":"性别分布"},
+      {"code":"L06.05","name":"Migration & Population Change","name_zh":"人口迁移与变化"},
+      {"code":"L06.06","name":"Household Characteristics","name_zh":"家庭特征"}
+    ]},
+    {"code":"L07","name":"Economy & Society","name_zh":"经济与社会","subcategories":[
+      {"code":"L07.01","name":"Employment & Occupation","name_zh":"就业与职业"},
+      {"code":"L07.02","name":"Income & Wealth","name_zh":"收入与财富"},
+      {"code":"L07.03","name":"Economic Activity","name_zh":"经济活动"},
+      {"code":"L07.04","name":"Business & Commerce","name_zh":"商业活动"},
+      {"code":"L07.05","name":"Social Characteristics","name_zh":"社会特征"},
+      {"code":"L07.06","name":"Economic Indicators","name_zh":"经济指标"}
+    ]},
+    {"code":"L08","name":"Public Services & Infrastructure","name_zh":"公共服务与基础设施","subcategories":[
+      {"code":"L08.01","name":"Healthcare Facilities","name_zh":"医疗设施"},
+      {"code":"L08.02","name":"Education Facilities","name_zh":"教育设施"},
+      {"code":"L08.03","name":"Public Administration Services","name_zh":"公共行政服务"},
+      {"code":"L08.04","name":"Utilities & Energy","name_zh":"公共设施与能源"},
+      {"code":"L08.05","name":"Water & Waste Infrastructure","name_zh":"水务与废弃物处理设施"},
+      {"code":"L08.06","name":"Recreational & Cultural Facilities","name_zh":"休闲与文化设施"}
+    ]},
+    {"code":"L09","name":"Administrative & Organizational Information","name_zh":"行政与组织信息","subcategories":[
+      {"code":"L09.01","name":"Administrative Units","name_zh":"行政区划单元"},
+      {"code":"L09.02","name":"Administrative Hierarchy","name_zh":"行政层级"},
+      {"code":"L09.03","name":"Ownership & Responsibility","name_zh":"所有权与责任主体"},
+      {"code":"L09.04","name":"Organizational Information","name_zh":"组织信息"},
+      {"code":"L09.05","name":"Management & Regulation","name_zh":"管理与监管"}
+    ]},
+    {"code":"L10","name":"Terrain & Geology","name_zh":"地形与地质","subcategories":[
+      {"code":"L10.01","name":"Terrain Characteristics","name_zh":"地形特征"},
+      {"code":"L10.02","name":"Geological Characteristics","name_zh":"地质特征"},
+      {"code":"L10.03","name":"Soil Properties","name_zh":"土壤属性"},
+      {"code":"L10.04","name":"Geomorphology","name_zh":"地貌"},
+      {"code":"L10.05","name":"Subsurface Characteristics","name_zh":"地下特征"},
+      {"code":"L10.06","name":"Elevation Models & Derivatives","name_zh":"高程模型及其派生指标"}
+    ]},
+    {"code":"L11","name":"Hydrology & Water Resources","name_zh":"水文与水资源","subcategories":[
+      {"code":"L11.01","name":"Water Bodies","name_zh":"水体"},
+      {"code":"L11.02","name":"Water Level & Depth","name_zh":"水位与水深"},
+      {"code":"L11.03","name":"Water Flow & Discharge","name_zh":"水流与流量"},
+      {"code":"L11.04","name":"Water Quality","name_zh":"水质"},
+      {"code":"L11.05","name":"Groundwater","name_zh":"地下水"},
+      {"code":"L11.06","name":"Hydrological Events","name_zh":"水文事件"}
+    ]},
+    {"code":"L12","name":"Climate & Meteorology","name_zh":"气候与气象","subcategories":[
+      {"code":"L12.01","name":"Temperature","name_zh":"温度"},
+      {"code":"L12.02","name":"Precipitation","name_zh":"降水"},
+      {"code":"L12.03","name":"Atmospheric Conditions","name_zh":"大气状况"},
+      {"code":"L12.04","name":"Wind Characteristics","name_zh":"风的特征"},
+      {"code":"L12.05","name":"Radiation & Solar Energy","name_zh":"辐射与太阳能"},
+      {"code":"L12.06","name":"Climate Indicators","name_zh":"气候指标"}
+    ]},
+    {"code":"L13","name":"Environment & Ecology","name_zh":"环境与生态","subcategories":[
+      {"code":"L13.01","name":"Ecosystems & Habitats","name_zh":"生态系统与栖息地"},
+      {"code":"L13.02","name":"Species & Biodiversity","name_zh":"物种与生物多样性"},
+      {"code":"L13.03","name":"Vegetation Characteristics","name_zh":"植被特征"},
+      {"code":"L13.04","name":"Environmental Quality","name_zh":"环境质量"},
+      {"code":"L13.05","name":"Pollution & Contamination","name_zh":"污染"},
+      {"code":"L13.06","name":"Ecological Processes","name_zh":"生态过程"},
+      {"code":"L13.07","name":"Protected Areas","name_zh":"自然保护区"}
+    ]},
+    {"code":"L14","name":"Remote Sensing & Derived Products","name_zh":"遥感与派生产品","subcategories":[
+      {"code":"L14.01","name":"Spectral Bands","name_zh":"光谱波段"},
+      {"code":"L14.02","name":"Spectral Indices","name_zh":"光谱指数"},
+      {"code":"L14.03","name":"Remote Sensing Classification","name_zh":"遥感分类结果"},
+      {"code":"L14.04","name":"Image & Acquisition Information","name_zh":"影像与数据获取信息"},
+      {"code":"L14.05","name":"Surface Parameters","name_zh":"地表参数"},
+      {"code":"L14.06","name":"Remote Sensing Quality","name_zh":"遥感数据质量"},
+      {"code":"L14.07","name":"Derived Remote Sensing Variables","name_zh":"遥感派生变量"}
+    ]},
+    {"code":"L15","name":"Identity & Descriptive Information","name_zh":"对象标识与描述信息","subcategories":[
+      {"code":"L15.01","name":"Object Identifiers","name_zh":"对象标识符"},
+      {"code":"L15.02","name":"Names & Labels","name_zh":"名称与标签"},
+      {"code":"L15.03","name":"Descriptions & Textual Information","name_zh":"描述与文本信息"},
+      {"code":"L15.04","name":"References & External Identifiers","name_zh":"外部引用与标识符"}
+    ]},
+    {"code":"L16","name":"Data Metadata & Quality","name_zh":"数据元信息与质量","subcategories":[
+      {"code":"L16.01","name":"Data Source & Provenance","name_zh":"数据来源与出处"},
+      {"code":"L16.02","name":"Data Version & License","name_zh":"数据版本与许可"},
+      {"code":"L16.03","name":"Data Quality & Accuracy","name_zh":"数据质量与精度"},
+      {"code":"L16.04","name":"Measurement & Uncertainty","name_zh":"测量与不确定性"}
+    ]},
+    {"code":"L17","name":"Temporal Information","name_zh":"时间信息","subcategories":[
+      {"code":"L17.01","name":"Date & Timestamp","name_zh":"日期与时间戳"},
+      {"code":"L17.02","name":"Time Period & Duration","name_zh":"时间范围与持续时间"},
+      {"code":"L17.03","name":"Temporal Reference & Validity","name_zh":"时间参考与有效期"},
+      {"code":"L17.04","name":"Temporal Change & Trend","name_zh":"时间变化与趋势"}
+    ]}
+  ]
+}

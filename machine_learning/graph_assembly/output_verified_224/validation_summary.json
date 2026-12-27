@@ -1,0 +1,11 @@
+{
+  "graphs": 224,
+  "nodes": 2946,
+  "supervised": 2254,
+  "unsupervised": 692,
+  "edges": 53688,
+  "num_classes": 16,
+  "matches_verified_distribution": true,
+  "saved_arrays_validated": true,
+  "split_assignment": "unassigned"
+}

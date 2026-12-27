@@ -1,0 +1,501 @@
+﻿gml_id,blocknr,obj_id,kattime_brutto,kattime,sst_liste,sst_lv_2_liste,sst_lv_3_liste,deskn1_liste,desk2,desk3,deskn1,flaeche,aend
+L1264.926762,945500,7930a,895511,926762,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,3511.41059536,2025-04-02 00:00:00
+L1264.926782,852620,3237a,895368,926782,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,697.00916199,2026-02-20 00:00:00
+L1264.914612,851310,8413a,897287,914612,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,8167.43980288,2018-12-10 00:00:00
+L1264.916811,852650,4435a,895454,916811,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,6802.48098015,2018-12-10 00:00:00
+L1264.926752,945605,5096a,893656,926752,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,9303.27435629,2025-04-02 00:00:00
+L1264.917012,852040,6031a,896056,917012,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,567.95984206,2018-12-10 00:00:00
+L1264.917017,852020,4559a,895402,917017,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,1377.23775122,2018-12-10 00:00:00
+L1264.916944,945645,17455a,895607,916944,P   Verkehrsflächen,P1   Autobahnen incl. ihrer Auf- und Abfahrten,P11   Autobahnen incl. ihrer Auf- und Abfahrten,VSG-Grad 81 - 100 %,P1,P11,5,61.96307376,2022-05-20 00:00:00
+L1264.913009,052150,8047a,900956,913009,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,1493.06287471,2018-12-10 00:00:00
+L1264.913010,052150,8047b,900956,913010,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,476.59199553,2018-12-10 00:00:00
+L1264.913013,052220,15291a,889940,913013,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,963.18719755,2018-12-10 00:00:00
+L1264.912310,052290,5205a,890020,912310,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,2201.43385908,2025-03-28 00:00:00
+L1264.927437,052290,5205b,890020,927437,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,364.29615262,2025-03-28 00:00:00
+L1264.927432,052270,15292a,890074,927432,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,1403.22467733,2026-02-19 00:00:00
+L1264.926363,052170,2757a,888454,926363,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,156.62688452,2022-05-20 00:00:00
+L1264.926357,052230,15290b,889720,926357,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,187.30336564,2022-05-20 00:00:00
+L1264.926358,052230,15290a,889720,926358,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,656.29310899,2022-05-20 00:00:00
+L1264.927431,052270,15292b,890074,927431,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,101.04598011,2026-02-19 00:00:00
+L1264.926359,042010,7266a,888487,926359,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,539.86858526,2025-03-28 00:00:00
+L1264.912329,214040,7671a,888964,912329,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,593.3465785,2022-05-20 00:00:00
+L1264.912952,225660,6527a,892478,912952,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,6205.13996233,2018-12-10 00:00:00
+L1264.930801,214090,17703a,896416,930801,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,981.96821326,2025-05-14 00:00:00
+L1264.912721,055245,18443a,888663,912721,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,33194.93385357,2018-12-10 00:00:00
+L1264.912726,055260,11544a,884144,912726,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,9600.53600164,2018-12-10 00:00:00
+L1264.926382,052090,279b,890261,926382,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 61 - 80 %,P3,P31,4,827.81389456,2025-05-13 00:00:00
+L1264.906215,041170,6997a,897961,906215,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,5214.81600623,2018-12-10 00:00:00
+L1264.906267,041180,11255a,890413,906267,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,905.56599751,2018-12-10 00:00:00
+L1264.932312,041220,395a,897854,932312,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,706.57996148,2018-12-10 00:00:00
+L1264.912729,053120,17880a,888925,912729,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,6101.45087633,2018-12-10 00:00:00
+L1264.926369,053140,17881a,893425,926369,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,915.22119862,2025-03-28 00:00:00
+L1264.926387,053150,20370a,898032,926387,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,3076.9584946,2026-02-18 00:00:00
+L1264.926376,055080,21317a,898100,926376,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,8142.40008988,2025-05-19 00:00:00
+L1264.926346,055140,7048a,883904,926346,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,14311.03215031,2026-02-19 00:00:00
+L1264.912766,055100,15974a,889441,912766,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,8898.11357433,2018-12-10 00:00:00
+L1264.912723,055190,5919a,888822,912723,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,742.20111253,2018-12-10 00:00:00
+L1264.906667,041340,359a,888410,906667,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,997.34391853,2018-12-10 00:00:00
+L1264.932317,041310,9174a,898517,932317,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1412.61089246,2018-12-10 00:00:00
+L1264.913007,052090,279a,890260,913007,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,4390.93976248,2025-05-13 00:00:00
+L1264.926362,041320,180a,889822,926362,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1458.45336023,2025-03-28 00:00:00
+L1264.913012,041330,10600a,888355,913012,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,5885.7387738,2018-12-10 00:00:00
+L1264.926381,041200,7935a,898142,926381,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,10435.09685542,2025-03-28 00:00:00
+L1264.926384,041210,899a,898086,926384,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,13446.89728968,2018-12-10 00:00:00
+L1264.926816,973120,17436a,889509,926816,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,1447.70283385,2025-03-24 00:00:00
+L1264.916351,975070,16026a,893013,916351,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1441.79663138,2018-12-10 00:00:00
+L1264.916444,958190,20654a,888029,916444,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,14916.87351639,2022-11-17 00:00:00
+L1264.926824,974070,16389a,889512,926824,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,390.4363538,2025-03-24 00:00:00
+L1264.926835,975090,16028a,889465,926835,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1609.81823313,2025-03-24 00:00:00
+L1264.916554,963060,9179a,888032,916554,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,3666.413064,2018-12-10 00:00:00
+L1264.915997,967070,20426a,900839,915997,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,3798.85539171,2022-07-07 00:00:00
+L1264.915985,967030,17437a,888290,915985,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 41 - 60 %,P5,P51,3,1630.68840445,2022-05-20 00:00:00
+L1264.916025,964050,9621a,889331,916025,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,4761.88041241,2018-12-10 00:00:00
+L1264.916550,963030,2806a,898468,916550,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,2346.47419901,2026-02-20 00:00:00
+L1264.916551,963030,2806c,898468,916551,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,17.6102655,2026-02-20 00:00:00
+L1264.916552,963030,2806b,898468,916552,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,28.71579264,2026-02-20 00:00:00
+L1264.916548,964020,17438a,889346,916548,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,506.96680796,2018-12-10 00:00:00
+L1264.916591,951100,15069a,891298,916591,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,416.329047,2018-12-10 00:00:00
+L1264.915838,962010,8324a,892088,915838,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 41 - 60 %,P5,P51,3,6391.13203047,2024-03-25 00:00:00
+L1264.916544,963070,3824a,893110,916544,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 21 - 40 %,P2,P21,2,5841.13361154,2018-12-10 00:00:00
+L1264.916553,962020,9164a,892087,916553,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,8351.32688771,2018-12-10 00:00:00
+L1264.916157,971200,8589a,893109,916157,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,9925.7083626,2018-12-10 00:00:00
+L1264.916294,985670,4133a,890090,916294,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 21 - 40 %,P2,P21,2,7670.97995614,2026-02-20 00:00:00
+L1264.916394,974080,759a,888698,916394,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,528.21836388,2018-12-10 00:00:00
+L1264.916353,975040,3510a,893204,916353,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,3014.00875312,2018-12-10 00:00:00
+L1264.916340,974050,15073a,893589,916340,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 61 - 80 %,P3,P31,4,248.44049045,2018-12-10 00:00:00
+L1264.916346,974040,67a,892964,916346,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,3492.75456509,2018-12-10 00:00:00
+L1264.916349,973080,16029a,893120,916349,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,5552.72310507,2018-12-10 00:00:00
+L1264.926823,971100,17433a,889521,926823,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,1548.35799016,2025-05-16 00:00:00
+L1264.926817,974090,15074a,897750,926817,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,1124.22425341,2025-03-24 00:00:00
+L1264.916438,972020,20434a,887406,916438,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,11617.21953504,2022-11-17 00:00:00
+L1264.917146,904080,8885a,890324,917146,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,1876.6452526,2018-12-10 00:00:00
+L1264.917566,904020,9544a,888201,917566,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,1158.29875176,2018-12-10 00:00:00
+L1264.917561,904275,16019a,887721,917561,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,214.329232,2018-12-10 00:00:00
+L1264.917565,904060,16016a,892014,917565,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,2259.25598969,2018-12-10 00:00:00
+L1264.917698,904280,5094a,888539,917698,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,1906.99525337,2018-12-10 00:00:00
+L1264.917747,904390,4149a,894729,917747,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 21 - 40 %,P2,P21,2,5714.40752641,2018-12-10 00:00:00
+L1264.917492,907110,16266c,883882,917492,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 41 - 60 %,P3,P31,3,154.135781,2022-05-20 00:00:00
+L1264.917493,907110,16266b,883882,917493,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 41 - 60 %,P3,P31,3,243.86178099,2022-05-20 00:00:00
+L1264.917494,907110,16266d,883882,917494,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 41 - 60 %,P3,P31,3,40.6014735,2022-05-20 00:00:00
+L1264.922051,901100,10950a,892136,922051,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,2237.35790237,2024-03-26 00:00:00
+L1264.917623,904460,5742a,887489,917623,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,7364.83968582,2022-11-24 00:00:00
+L1264.917136,994280,16160a,897410,917136,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,403.29560094,2022-05-20 00:00:00
+L1264.917105,994270,16159a,899308,917105,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,678.33093855,2022-05-20 00:00:00
+L1264.916762,994260,767a,899063,916762,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 41 - 60 %,P5,P51,3,1065.40148843,2022-05-20 00:00:00
+L1264.912966,246130,1680a,892884,912966,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,3507.19923774,2018-12-10 00:00:00
+L1264.915577,901380,2040a,892789,915577,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,20452.75330725,2018-12-10 00:00:00
+L1264.915457,902120,18265a,894733,915457,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 10 - 20 %,G1,G11,1,1762.28165471,2018-12-10 00:00:00
+L1264.922053,901170,19906a,887557,922053,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,6739.89000272,2026-02-20 00:00:00
+L1264.922061,901220,10744a,896428,922061,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,9413.56854889,2024-03-26 00:00:00
+L1264.914851,248030,10781a,890192,914851,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,5354.45712887,2026-02-19 00:00:00
+L1264.926458,225300,10302a,892891,926458,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,467.32714202,2022-05-20 00:00:00
+L1264.927361,225310,10590a,892207,927361,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,383.05339647,2022-05-20 00:00:00
+L1264.914526,231130,17838a,892317,914526,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,15201.91870043,2018-12-10 00:00:00
+L1264.914933,248350,4665a,892617,914933,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 41 - 60 %,G1,G11,3,5591.36073372,2018-12-10 00:00:00
+L1264.915104,231320,3661a,894740,915104,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,5101.08044078,2026-02-19 00:00:00
+L1264.915045,231340,11116a,892196,915045,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,4192.40511409,2018-12-10 00:00:00
+L1264.915103,224110,20064a,896482,915103,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,7832.90426909,2022-05-20 00:00:00
+L1264.915156,224070,1145a,892427,915156,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,3714.20637013,2018-12-10 00:00:00
+L1264.915196,224060,724a,892674,915196,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,2753.91659245,2018-12-10 00:00:00
+L1264.915051,232140,9780a,892190,915051,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,4788.53417964,2018-12-10 00:00:00
+L1264.927359,225420,20896a,892894,927359,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,950.89719499,2025-05-14 00:00:00
+L1264.926762,945500,7930a,895511,926762,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,3511.41059536,2025-04-02 00:00:00
+L1264.926782,852620,3237a,895368,926782,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,697.00916199,2026-02-20 00:00:00
+L1264.914612,851310,8413a,897287,914612,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,8167.43980288,2018-12-10 00:00:00
+L1264.916811,852650,4435a,895454,916811,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,6802.48098015,2018-12-10 00:00:00
+L1264.926752,945605,5096a,893656,926752,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,9303.27435629,2025-04-02 00:00:00
+L1264.917012,852040,6031a,896056,917012,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,567.95984206,2018-12-10 00:00:00
+L1264.917017,852020,4559a,895402,917017,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,1377.23775122,2018-12-10 00:00:00
+L1264.916944,945645,17455a,895607,916944,P   Verkehrsflächen,P1   Autobahnen incl. ihrer Auf- und Abfahrten,P11   Autobahnen incl. ihrer Auf- und Abfahrten,VSG-Grad 81 - 100 %,P1,P11,5,61.96307376,2022-05-20 00:00:00
+L1264.913009,052150,8047a,900956,913009,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,1493.06287471,2018-12-10 00:00:00
+L1264.913010,052150,8047b,900956,913010,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,476.59199553,2018-12-10 00:00:00
+L1264.913013,052220,15291a,889940,913013,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,963.18719755,2018-12-10 00:00:00
+L1264.912310,052290,5205a,890020,912310,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,2201.43385908,2025-03-28 00:00:00
+L1264.927437,052290,5205b,890020,927437,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,364.29615262,2025-03-28 00:00:00
+L1264.927432,052270,15292a,890074,927432,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,1403.22467733,2026-02-19 00:00:00
+L1264.926363,052170,2757a,888454,926363,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,156.62688452,2022-05-20 00:00:00
+L1264.926357,052230,15290b,889720,926357,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,187.30336564,2022-05-20 00:00:00
+L1264.926358,052230,15290a,889720,926358,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,656.29310899,2022-05-20 00:00:00
+L1264.927431,052270,15292b,890074,927431,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,101.04598011,2026-02-19 00:00:00
+L1264.926359,042010,7266a,888487,926359,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,539.86858526,2025-03-28 00:00:00
+L1264.912329,214040,7671a,888964,912329,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,593.3465785,2022-05-20 00:00:00
+L1264.912952,225660,6527a,892478,912952,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,6205.13996233,2018-12-10 00:00:00
+L1264.930801,214090,17703a,896416,930801,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,981.96821326,2025-05-14 00:00:00
+L1264.912721,055245,18443a,888663,912721,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,33194.93385357,2018-12-10 00:00:00
+L1264.912726,055260,11544a,884144,912726,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,9600.53600164,2018-12-10 00:00:00
+L1264.926382,052090,279b,890261,926382,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 61 - 80 %,P3,P31,4,827.81389456,2025-05-13 00:00:00
+L1264.906215,041170,6997a,897961,906215,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,5214.81600623,2018-12-10 00:00:00
+L1264.906267,041180,11255a,890413,906267,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,905.56599751,2018-12-10 00:00:00
+L1264.932312,041220,395a,897854,932312,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,706.57996148,2018-12-10 00:00:00
+L1264.912729,053120,17880a,888925,912729,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,6101.45087633,2018-12-10 00:00:00
+L1264.926369,053140,17881a,893425,926369,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,915.22119862,2025-03-28 00:00:00
+L1264.926387,053150,20370a,898032,926387,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,3076.9584946,2026-02-18 00:00:00
+L1264.926376,055080,21317a,898100,926376,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,8142.40008988,2025-05-19 00:00:00
+L1264.926346,055140,7048a,883904,926346,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,14311.03215031,2026-02-19 00:00:00
+L1264.912766,055100,15974a,889441,912766,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,8898.11357433,2018-12-10 00:00:00
+L1264.912723,055190,5919a,888822,912723,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,742.20111253,2018-12-10 00:00:00
+L1264.906667,041340,359a,888410,906667,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,997.34391853,2018-12-10 00:00:00
+L1264.932317,041310,9174a,898517,932317,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1412.61089246,2018-12-10 00:00:00
+L1264.913007,052090,279a,890260,913007,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,4390.93976248,2025-05-13 00:00:00
+L1264.926362,041320,180a,889822,926362,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1458.45336023,2025-03-28 00:00:00
+L1264.913012,041330,10600a,888355,913012,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,5885.7387738,2018-12-10 00:00:00
+L1264.926381,041200,7935a,898142,926381,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,10435.09685542,2025-03-28 00:00:00
+L1264.926384,041210,899a,898086,926384,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,13446.89728968,2018-12-10 00:00:00
+L1264.926816,973120,17436a,889509,926816,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,1447.70283385,2025-03-24 00:00:00
+L1264.916351,975070,16026a,893013,916351,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1441.79663138,2018-12-10 00:00:00
+L1264.916444,958190,20654a,888029,916444,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,14916.87351639,2022-11-17 00:00:00
+L1264.926824,974070,16389a,889512,926824,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,390.4363538,2025-03-24 00:00:00
+L1264.926835,975090,16028a,889465,926835,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1609.81823313,2025-03-24 00:00:00
+L1264.916554,963060,9179a,888032,916554,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,3666.413064,2018-12-10 00:00:00
+L1264.915997,967070,20426a,900839,915997,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,3798.85539171,2022-07-07 00:00:00
+L1264.915985,967030,17437a,888290,915985,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 41 - 60 %,P5,P51,3,1630.68840445,2022-05-20 00:00:00
+L1264.916025,964050,9621a,889331,916025,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,4761.88041241,2018-12-10 00:00:00
+L1264.916550,963030,2806a,898468,916550,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,2346.47419901,2026-02-20 00:00:00
+L1264.916551,963030,2806c,898468,916551,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,17.6102655,2026-02-20 00:00:00
+L1264.916552,963030,2806b,898468,916552,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,28.71579264,2026-02-20 00:00:00
+L1264.916548,964020,17438a,889346,916548,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,506.96680796,2018-12-10 00:00:00
+L1264.916591,951100,15069a,891298,916591,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,416.329047,2018-12-10 00:00:00
+L1264.915838,962010,8324a,892088,915838,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 41 - 60 %,P5,P51,3,6391.13203047,2024-03-25 00:00:00
+L1264.916544,963070,3824a,893110,916544,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 21 - 40 %,P2,P21,2,5841.13361154,2018-12-10 00:00:00
+L1264.916553,962020,9164a,892087,916553,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,8351.32688771,2018-12-10 00:00:00
+L1264.916157,971200,8589a,893109,916157,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,9925.7083626,2018-12-10 00:00:00
+L1264.916294,985670,4133a,890090,916294,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 21 - 40 %,P2,P21,2,7670.97995614,2026-02-20 00:00:00
+L1264.916394,974080,759a,888698,916394,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,528.21836388,2018-12-10 00:00:00
+L1264.916353,975040,3510a,893204,916353,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,3014.00875312,2018-12-10 00:00:00
+L1264.916340,974050,15073a,893589,916340,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 61 - 80 %,P3,P31,4,248.44049045,2018-12-10 00:00:00
+L1264.916346,974040,67a,892964,916346,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,3492.75456509,2018-12-10 00:00:00
+L1264.916349,973080,16029a,893120,916349,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,5552.72310507,2018-12-10 00:00:00
+L1264.926823,971100,17433a,889521,926823,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,1548.35799016,2025-05-16 00:00:00
+L1264.926817,974090,15074a,897750,926817,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,1124.22425341,2025-03-24 00:00:00
+L1264.916438,972020,20434a,887406,916438,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,11617.21953504,2022-11-17 00:00:00
+L1264.917146,904080,8885a,890324,917146,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,1876.6452526,2018-12-10 00:00:00
+L1264.917566,904020,9544a,888201,917566,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,1158.29875176,2018-12-10 00:00:00
+L1264.917561,904275,16019a,887721,917561,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,214.329232,2018-12-10 00:00:00
+L1264.917565,904060,16016a,892014,917565,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,2259.25598969,2018-12-10 00:00:00
+L1264.917698,904280,5094a,888539,917698,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,1906.99525337,2018-12-10 00:00:00
+L1264.917747,904390,4149a,894729,917747,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 21 - 40 %,P2,P21,2,5714.40752641,2018-12-10 00:00:00
+L1264.917492,907110,16266c,883882,917492,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 41 - 60 %,P3,P31,3,154.135781,2022-05-20 00:00:00
+L1264.917493,907110,16266b,883882,917493,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 41 - 60 %,P3,P31,3,243.86178099,2022-05-20 00:00:00
+L1264.917494,907110,16266d,883882,917494,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 41 - 60 %,P3,P31,3,40.6014735,2022-05-20 00:00:00
+L1264.922051,901100,10950a,892136,922051,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,2237.35790237,2024-03-26 00:00:00
+L1264.917623,904460,5742a,887489,917623,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,7364.83968582,2022-11-24 00:00:00
+L1264.917136,994280,16160a,897410,917136,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,403.29560094,2022-05-20 00:00:00
+L1264.917105,994270,16159a,899308,917105,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,678.33093855,2022-05-20 00:00:00
+L1264.916762,994260,767a,899063,916762,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 41 - 60 %,P5,P51,3,1065.40148843,2022-05-20 00:00:00
+L1264.912966,246130,1680a,892884,912966,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,3507.19923774,2018-12-10 00:00:00
+L1264.915577,901380,2040a,892789,915577,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,20452.75330725,2018-12-10 00:00:00
+L1264.915457,902120,18265a,894733,915457,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 10 - 20 %,G1,G11,1,1762.28165471,2018-12-10 00:00:00
+L1264.922053,901170,19906a,887557,922053,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,6739.89000272,2026-02-20 00:00:00
+L1264.922061,901220,10744a,896428,922061,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,9413.56854889,2024-03-26 00:00:00
+L1264.914851,248030,10781a,890192,914851,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,5354.45712887,2026-02-19 00:00:00
+L1264.926458,225300,10302a,892891,926458,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,467.32714202,2022-05-20 00:00:00
+L1264.927361,225310,10590a,892207,927361,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,383.05339647,2022-05-20 00:00:00
+L1264.914526,231130,17838a,892317,914526,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,15201.91870043,2018-12-10 00:00:00
+L1264.914933,248350,4665a,892617,914933,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 41 - 60 %,G1,G11,3,5591.36073372,2018-12-10 00:00:00
+L1264.915104,231320,3661a,894740,915104,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,5101.08044078,2026-02-19 00:00:00
+L1264.915045,231340,11116a,892196,915045,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,4192.40511409,2018-12-10 00:00:00
+L1264.915103,224110,20064a,896482,915103,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,7832.90426909,2022-05-20 00:00:00
+L1264.915156,224070,1145a,892427,915156,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,3714.20637013,2018-12-10 00:00:00
+L1264.915196,224060,724a,892674,915196,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,2753.91659245,2018-12-10 00:00:00
+L1264.915051,232140,9780a,892190,915051,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,4788.53417964,2018-12-10 00:00:00
+L1264.927359,225420,20896a,892894,927359,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,950.89719499,2025-05-14 00:00:00
+L1264.926762,945500,7930a,895511,926762,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,3511.41059536,2025-04-02 00:00:00
+L1264.926782,852620,3237a,895368,926782,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,697.00916199,2026-02-20 00:00:00
+L1264.914612,851310,8413a,897287,914612,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,8167.43980288,2018-12-10 00:00:00
+L1264.916811,852650,4435a,895454,916811,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,6802.48098015,2018-12-10 00:00:00
+L1264.926752,945605,5096a,893656,926752,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,9303.27435629,2025-04-02 00:00:00
+L1264.917012,852040,6031a,896056,917012,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,567.95984206,2018-12-10 00:00:00
+L1264.917017,852020,4559a,895402,917017,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,1377.23775122,2018-12-10 00:00:00
+L1264.916944,945645,17455a,895607,916944,P   Verkehrsflächen,P1   Autobahnen incl. ihrer Auf- und Abfahrten,P11   Autobahnen incl. ihrer Auf- und Abfahrten,VSG-Grad 81 - 100 %,P1,P11,5,61.96307376,2022-05-20 00:00:00
+L1264.913009,052150,8047a,900956,913009,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,1493.06287471,2018-12-10 00:00:00
+L1264.913010,052150,8047b,900956,913010,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,476.59199553,2018-12-10 00:00:00
+L1264.913013,052220,15291a,889940,913013,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,963.18719755,2018-12-10 00:00:00
+L1264.912310,052290,5205a,890020,912310,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,2201.43385908,2025-03-28 00:00:00
+L1264.927437,052290,5205b,890020,927437,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,364.29615262,2025-03-28 00:00:00
+L1264.927432,052270,15292a,890074,927432,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,1403.22467733,2026-02-19 00:00:00
+L1264.926363,052170,2757a,888454,926363,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,156.62688452,2022-05-20 00:00:00
+L1264.926357,052230,15290b,889720,926357,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,187.30336564,2022-05-20 00:00:00
+L1264.926358,052230,15290a,889720,926358,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,656.29310899,2022-05-20 00:00:00
+L1264.927431,052270,15292b,890074,927431,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,101.04598011,2026-02-19 00:00:00
+L1264.926359,042010,7266a,888487,926359,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,539.86858526,2025-03-28 00:00:00
+L1264.912329,214040,7671a,888964,912329,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,593.3465785,2022-05-20 00:00:00
+L1264.912952,225660,6527a,892478,912952,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,6205.13996233,2018-12-10 00:00:00
+L1264.930801,214090,17703a,896416,930801,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,981.96821326,2025-05-14 00:00:00
+L1264.912721,055245,18443a,888663,912721,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,33194.93385357,2018-12-10 00:00:00
+L1264.912726,055260,11544a,884144,912726,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,9600.53600164,2018-12-10 00:00:00
+L1264.926382,052090,279b,890261,926382,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 61 - 80 %,P3,P31,4,827.81389456,2025-05-13 00:00:00
+L1264.906215,041170,6997a,897961,906215,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,5214.81600623,2018-12-10 00:00:00
+L1264.906267,041180,11255a,890413,906267,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,905.56599751,2018-12-10 00:00:00
+L1264.932312,041220,395a,897854,932312,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,706.57996148,2018-12-10 00:00:00
+L1264.912729,053120,17880a,888925,912729,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,6101.45087633,2018-12-10 00:00:00
+L1264.926369,053140,17881a,893425,926369,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,915.22119862,2025-03-28 00:00:00
+L1264.926387,053150,20370a,898032,926387,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,3076.9584946,2026-02-18 00:00:00
+L1264.926376,055080,21317a,898100,926376,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,8142.40008988,2025-05-19 00:00:00
+L1264.926346,055140,7048a,883904,926346,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,14311.03215031,2026-02-19 00:00:00
+L1264.912766,055100,15974a,889441,912766,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,8898.11357433,2018-12-10 00:00:00
+L1264.912723,055190,5919a,888822,912723,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,742.20111253,2018-12-10 00:00:00
+L1264.906667,041340,359a,888410,906667,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,997.34391853,2018-12-10 00:00:00
+L1264.932317,041310,9174a,898517,932317,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1412.61089246,2018-12-10 00:00:00
+L1264.913007,052090,279a,890260,913007,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,4390.93976248,2025-05-13 00:00:00
+L1264.926362,041320,180a,889822,926362,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1458.45336023,2025-03-28 00:00:00
+L1264.913012,041330,10600a,888355,913012,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,5885.7387738,2018-12-10 00:00:00
+L1264.926381,041200,7935a,898142,926381,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,10435.09685542,2025-03-28 00:00:00
+L1264.926384,041210,899a,898086,926384,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,13446.89728968,2018-12-10 00:00:00
+L1264.926816,973120,17436a,889509,926816,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,1447.70283385,2025-03-24 00:00:00
+L1264.916351,975070,16026a,893013,916351,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1441.79663138,2018-12-10 00:00:00
+L1264.916444,958190,20654a,888029,916444,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,14916.87351639,2022-11-17 00:00:00
+L1264.926824,974070,16389a,889512,926824,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,390.4363538,2025-03-24 00:00:00
+L1264.926835,975090,16028a,889465,926835,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1609.81823313,2025-03-24 00:00:00
+L1264.916554,963060,9179a,888032,916554,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,3666.413064,2018-12-10 00:00:00
+L1264.915997,967070,20426a,900839,915997,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,3798.85539171,2022-07-07 00:00:00
+L1264.915985,967030,17437a,888290,915985,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 41 - 60 %,P5,P51,3,1630.68840445,2022-05-20 00:00:00
+L1264.916025,964050,9621a,889331,916025,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,4761.88041241,2018-12-10 00:00:00
+L1264.916550,963030,2806a,898468,916550,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,2346.47419901,2026-02-20 00:00:00
+L1264.916551,963030,2806c,898468,916551,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,17.6102655,2026-02-20 00:00:00
+L1264.916552,963030,2806b,898468,916552,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,28.71579264,2026-02-20 00:00:00
+L1264.916548,964020,17438a,889346,916548,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,506.96680796,2018-12-10 00:00:00
+L1264.916591,951100,15069a,891298,916591,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,416.329047,2018-12-10 00:00:00
+L1264.915838,962010,8324a,892088,915838,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 41 - 60 %,P5,P51,3,6391.13203047,2024-03-25 00:00:00
+L1264.916544,963070,3824a,893110,916544,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 21 - 40 %,P2,P21,2,5841.13361154,2018-12-10 00:00:00
+L1264.916553,962020,9164a,892087,916553,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,8351.32688771,2018-12-10 00:00:00
+L1264.916157,971200,8589a,893109,916157,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,9925.7083626,2018-12-10 00:00:00
+L1264.916294,985670,4133a,890090,916294,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 21 - 40 %,P2,P21,2,7670.97995614,2026-02-20 00:00:00
+L1264.916394,974080,759a,888698,916394,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,528.21836388,2018-12-10 00:00:00
+L1264.916353,975040,3510a,893204,916353,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,3014.00875312,2018-12-10 00:00:00
+L1264.916340,974050,15073a,893589,916340,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 61 - 80 %,P3,P31,4,248.44049045,2018-12-10 00:00:00
+L1264.916346,974040,67a,892964,916346,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,3492.75456509,2018-12-10 00:00:00
+L1264.916349,973080,16029a,893120,916349,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,5552.72310507,2018-12-10 00:00:00
+L1264.926823,971100,17433a,889521,926823,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,1548.35799016,2025-05-16 00:00:00
+L1264.926817,974090,15074a,897750,926817,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,1124.22425341,2025-03-24 00:00:00
+L1264.916438,972020,20434a,887406,916438,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,11617.21953504,2022-11-17 00:00:00
+L1264.917146,904080,8885a,890324,917146,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,1876.6452526,2018-12-10 00:00:00
+L1264.917566,904020,9544a,888201,917566,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,1158.29875176,2018-12-10 00:00:00
+L1264.917561,904275,16019a,887721,917561,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,214.329232,2018-12-10 00:00:00
+L1264.917565,904060,16016a,892014,917565,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,2259.25598969,2018-12-10 00:00:00
+L1264.917698,904280,5094a,888539,917698,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,1906.99525337,2018-12-10 00:00:00
+L1264.917747,904390,4149a,894729,917747,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 21 - 40 %,P2,P21,2,5714.40752641,2018-12-10 00:00:00
+L1264.917492,907110,16266c,883882,917492,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 41 - 60 %,P3,P31,3,154.135781,2022-05-20 00:00:00
+L1264.917493,907110,16266b,883882,917493,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 41 - 60 %,P3,P31,3,243.86178099,2022-05-20 00:00:00
+L1264.917494,907110,16266d,883882,917494,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 41 - 60 %,P3,P31,3,40.6014735,2022-05-20 00:00:00
+L1264.922051,901100,10950a,892136,922051,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,2237.35790237,2024-03-26 00:00:00
+L1264.917623,904460,5742a,887489,917623,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,7364.83968582,2022-11-24 00:00:00
+L1264.917136,994280,16160a,897410,917136,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,403.29560094,2022-05-20 00:00:00
+L1264.917105,994270,16159a,899308,917105,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,678.33093855,2022-05-20 00:00:00
+L1264.916762,994260,767a,899063,916762,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 41 - 60 %,P5,P51,3,1065.40148843,2022-05-20 00:00:00
+L1264.912966,246130,1680a,892884,912966,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,3507.19923774,2018-12-10 00:00:00
+L1264.915577,901380,2040a,892789,915577,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,20452.75330725,2018-12-10 00:00:00
+L1264.915457,902120,18265a,894733,915457,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 10 - 20 %,G1,G11,1,1762.28165471,2018-12-10 00:00:00
+L1264.922053,901170,19906a,887557,922053,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,6739.89000272,2026-02-20 00:00:00
+L1264.922061,901220,10744a,896428,922061,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,9413.56854889,2024-03-26 00:00:00
+L1264.914851,248030,10781a,890192,914851,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,5354.45712887,2026-02-19 00:00:00
+L1264.926458,225300,10302a,892891,926458,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,467.32714202,2022-05-20 00:00:00
+L1264.927361,225310,10590a,892207,927361,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,383.05339647,2022-05-20 00:00:00
+L1264.914526,231130,17838a,892317,914526,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,15201.91870043,2018-12-10 00:00:00
+L1264.914933,248350,4665a,892617,914933,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 41 - 60 %,G1,G11,3,5591.36073372,2018-12-10 00:00:00
+L1264.915104,231320,3661a,894740,915104,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,5101.08044078,2026-02-19 00:00:00
+L1264.915045,231340,11116a,892196,915045,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,4192.40511409,2018-12-10 00:00:00
+L1264.915103,224110,20064a,896482,915103,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,7832.90426909,2022-05-20 00:00:00
+L1264.915156,224070,1145a,892427,915156,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,3714.20637013,2018-12-10 00:00:00
+L1264.915196,224060,724a,892674,915196,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,2753.91659245,2018-12-10 00:00:00
+L1264.915051,232140,9780a,892190,915051,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,4788.53417964,2018-12-10 00:00:00
+L1264.927359,225420,20896a,892894,927359,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,950.89719499,2025-05-14 00:00:00
+L1264.926762,945500,7930a,895511,926762,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,3511.41059536,2025-04-02 00:00:00
+L1264.926782,852620,3237a,895368,926782,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,697.00916199,2026-02-20 00:00:00
+L1264.914612,851310,8413a,897287,914612,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,8167.43980288,2018-12-10 00:00:00
+L1264.916811,852650,4435a,895454,916811,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,6802.48098015,2018-12-10 00:00:00
+L1264.926752,945605,5096a,893656,926752,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,9303.27435629,2025-04-02 00:00:00
+L1264.917012,852040,6031a,896056,917012,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,567.95984206,2018-12-10 00:00:00
+L1264.917017,852020,4559a,895402,917017,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,1377.23775122,2018-12-10 00:00:00
+L1264.916944,945645,17455a,895607,916944,P   Verkehrsflächen,P1   Autobahnen incl. ihrer Auf- und Abfahrten,P11   Autobahnen incl. ihrer Auf- und Abfahrten,VSG-Grad 81 - 100 %,P1,P11,5,61.96307376,2022-05-20 00:00:00
+L1264.913009,052150,8047a,900956,913009,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,1493.06287471,2018-12-10 00:00:00
+L1264.913010,052150,8047b,900956,913010,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,476.59199553,2018-12-10 00:00:00
+L1264.913013,052220,15291a,889940,913013,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,963.18719755,2018-12-10 00:00:00
+L1264.912310,052290,5205a,890020,912310,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,2201.43385908,2025-03-28 00:00:00
+L1264.927437,052290,5205b,890020,927437,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,364.29615262,2025-03-28 00:00:00
+L1264.927432,052270,15292a,890074,927432,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,1403.22467733,2026-02-19 00:00:00
+L1264.926363,052170,2757a,888454,926363,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,156.62688452,2022-05-20 00:00:00
+L1264.926357,052230,15290b,889720,926357,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,187.30336564,2022-05-20 00:00:00
+L1264.926358,052230,15290a,889720,926358,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,656.29310899,2022-05-20 00:00:00
+L1264.927431,052270,15292b,890074,927431,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,101.04598011,2026-02-19 00:00:00
+L1264.926359,042010,7266a,888487,926359,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,539.86858526,2025-03-28 00:00:00
+L1264.912329,214040,7671a,888964,912329,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,593.3465785,2022-05-20 00:00:00
+L1264.912952,225660,6527a,892478,912952,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,6205.13996233,2018-12-10 00:00:00
+L1264.930801,214090,17703a,896416,930801,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,981.96821326,2025-05-14 00:00:00
+L1264.912721,055245,18443a,888663,912721,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,33194.93385357,2018-12-10 00:00:00
+L1264.912726,055260,11544a,884144,912726,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,9600.53600164,2018-12-10 00:00:00
+L1264.926382,052090,279b,890261,926382,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 61 - 80 %,P3,P31,4,827.81389456,2025-05-13 00:00:00
+L1264.906215,041170,6997a,897961,906215,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,5214.81600623,2018-12-10 00:00:00
+L1264.906267,041180,11255a,890413,906267,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,905.56599751,2018-12-10 00:00:00
+L1264.932312,041220,395a,897854,932312,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,706.57996148,2018-12-10 00:00:00
+L1264.912729,053120,17880a,888925,912729,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,6101.45087633,2018-12-10 00:00:00
+L1264.926369,053140,17881a,893425,926369,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,915.22119862,2025-03-28 00:00:00
+L1264.926387,053150,20370a,898032,926387,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,3076.9584946,2026-02-18 00:00:00
+L1264.926376,055080,21317a,898100,926376,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,8142.40008988,2025-05-19 00:00:00
+L1264.926346,055140,7048a,883904,926346,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,14311.03215031,2026-02-19 00:00:00
+L1264.912766,055100,15974a,889441,912766,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,8898.11357433,2018-12-10 00:00:00
+L1264.912723,055190,5919a,888822,912723,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,742.20111253,2018-12-10 00:00:00
+L1264.906667,041340,359a,888410,906667,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,997.34391853,2018-12-10 00:00:00
+L1264.932317,041310,9174a,898517,932317,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1412.61089246,2018-12-10 00:00:00
+L1264.913007,052090,279a,890260,913007,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,4390.93976248,2025-05-13 00:00:00
+L1264.926362,041320,180a,889822,926362,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1458.45336023,2025-03-28 00:00:00
+L1264.913012,041330,10600a,888355,913012,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,5885.7387738,2018-12-10 00:00:00
+L1264.926381,041200,7935a,898142,926381,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,10435.09685542,2025-03-28 00:00:00
+L1264.926384,041210,899a,898086,926384,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,13446.89728968,2018-12-10 00:00:00
+L1264.926816,973120,17436a,889509,926816,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,1447.70283385,2025-03-24 00:00:00
+L1264.916351,975070,16026a,893013,916351,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1441.79663138,2018-12-10 00:00:00
+L1264.916444,958190,20654a,888029,916444,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,14916.87351639,2022-11-17 00:00:00
+L1264.926824,974070,16389a,889512,926824,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,390.4363538,2025-03-24 00:00:00
+L1264.926835,975090,16028a,889465,926835,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1609.81823313,2025-03-24 00:00:00
+L1264.916554,963060,9179a,888032,916554,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,3666.413064,2018-12-10 00:00:00
+L1264.915997,967070,20426a,900839,915997,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,3798.85539171,2022-07-07 00:00:00
+L1264.915985,967030,17437a,888290,915985,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 41 - 60 %,P5,P51,3,1630.68840445,2022-05-20 00:00:00
+L1264.916025,964050,9621a,889331,916025,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,4761.88041241,2018-12-10 00:00:00
+L1264.916550,963030,2806a,898468,916550,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,2346.47419901,2026-02-20 00:00:00
+L1264.916551,963030,2806c,898468,916551,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,17.6102655,2026-02-20 00:00:00
+L1264.916552,963030,2806b,898468,916552,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,28.71579264,2026-02-20 00:00:00
+L1264.916548,964020,17438a,889346,916548,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,506.96680796,2018-12-10 00:00:00
+L1264.916591,951100,15069a,891298,916591,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,416.329047,2018-12-10 00:00:00
+L1264.915838,962010,8324a,892088,915838,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 41 - 60 %,P5,P51,3,6391.13203047,2024-03-25 00:00:00
+L1264.916544,963070,3824a,893110,916544,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 21 - 40 %,P2,P21,2,5841.13361154,2018-12-10 00:00:00
+L1264.916553,962020,9164a,892087,916553,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,8351.32688771,2018-12-10 00:00:00
+L1264.916157,971200,8589a,893109,916157,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,9925.7083626,2018-12-10 00:00:00
+L1264.916294,985670,4133a,890090,916294,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 21 - 40 %,P2,P21,2,7670.97995614,2026-02-20 00:00:00
+L1264.916394,974080,759a,888698,916394,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,528.21836388,2018-12-10 00:00:00
+L1264.916353,975040,3510a,893204,916353,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,3014.00875312,2018-12-10 00:00:00
+L1264.916340,974050,15073a,893589,916340,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 61 - 80 %,P3,P31,4,248.44049045,2018-12-10 00:00:00
+L1264.916346,974040,67a,892964,916346,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,3492.75456509,2018-12-10 00:00:00
+L1264.916349,973080,16029a,893120,916349,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,5552.72310507,2018-12-10 00:00:00
+L1264.926823,971100,17433a,889521,926823,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,1548.35799016,2025-05-16 00:00:00
+L1264.926817,974090,15074a,897750,926817,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,1124.22425341,2025-03-24 00:00:00
+L1264.916438,972020,20434a,887406,916438,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,11617.21953504,2022-11-17 00:00:00
+L1264.917146,904080,8885a,890324,917146,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,1876.6452526,2018-12-10 00:00:00
+L1264.917566,904020,9544a,888201,917566,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,1158.29875176,2018-12-10 00:00:00
+L1264.917561,904275,16019a,887721,917561,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,214.329232,2018-12-10 00:00:00
+L1264.917565,904060,16016a,892014,917565,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,2259.25598969,2018-12-10 00:00:00
+L1264.917698,904280,5094a,888539,917698,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,1906.99525337,2018-12-10 00:00:00
+L1264.917747,904390,4149a,894729,917747,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 21 - 40 %,P2,P21,2,5714.40752641,2018-12-10 00:00:00
+L1264.917492,907110,16266c,883882,917492,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 41 - 60 %,P3,P31,3,154.135781,2022-05-20 00:00:00
+L1264.917493,907110,16266b,883882,917493,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 41 - 60 %,P3,P31,3,243.86178099,2022-05-20 00:00:00
+L1264.917494,907110,16266d,883882,917494,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 41 - 60 %,P3,P31,3,40.6014735,2022-05-20 00:00:00
+L1264.922051,901100,10950a,892136,922051,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,2237.35790237,2024-03-26 00:00:00
+L1264.917623,904460,5742a,887489,917623,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,7364.83968582,2022-11-24 00:00:00
+L1264.917136,994280,16160a,897410,917136,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,403.29560094,2022-05-20 00:00:00
+L1264.917105,994270,16159a,899308,917105,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,678.33093855,2022-05-20 00:00:00
+L1264.916762,994260,767a,899063,916762,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 41 - 60 %,P5,P51,3,1065.40148843,2022-05-20 00:00:00
+L1264.912966,246130,1680a,892884,912966,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,3507.19923774,2018-12-10 00:00:00
+L1264.915577,901380,2040a,892789,915577,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,20452.75330725,2018-12-10 00:00:00
+L1264.915457,902120,18265a,894733,915457,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 10 - 20 %,G1,G11,1,1762.28165471,2018-12-10 00:00:00
+L1264.922053,901170,19906a,887557,922053,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,6739.89000272,2026-02-20 00:00:00
+L1264.922061,901220,10744a,896428,922061,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,9413.56854889,2024-03-26 00:00:00
+L1264.914851,248030,10781a,890192,914851,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,5354.45712887,2026-02-19 00:00:00
+L1264.926458,225300,10302a,892891,926458,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,467.32714202,2022-05-20 00:00:00
+L1264.927361,225310,10590a,892207,927361,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,383.05339647,2022-05-20 00:00:00
+L1264.914526,231130,17838a,892317,914526,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,15201.91870043,2018-12-10 00:00:00
+L1264.914933,248350,4665a,892617,914933,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 41 - 60 %,G1,G11,3,5591.36073372,2018-12-10 00:00:00
+L1264.915104,231320,3661a,894740,915104,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,5101.08044078,2026-02-19 00:00:00
+L1264.915045,231340,11116a,892196,915045,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,4192.40511409,2018-12-10 00:00:00
+L1264.915103,224110,20064a,896482,915103,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,7832.90426909,2022-05-20 00:00:00
+L1264.915156,224070,1145a,892427,915156,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,3714.20637013,2018-12-10 00:00:00
+L1264.915196,224060,724a,892674,915196,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,2753.91659245,2018-12-10 00:00:00
+L1264.915051,232140,9780a,892190,915051,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,4788.53417964,2018-12-10 00:00:00
+L1264.927359,225420,20896a,892894,927359,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,950.89719499,2025-05-14 00:00:00
+L1264.926762,945500,7930a,895511,926762,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,3511.41059536,2025-04-02 00:00:00
+L1264.926782,852620,3237a,895368,926782,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,697.00916199,2026-02-20 00:00:00
+L1264.914612,851310,8413a,897287,914612,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,8167.43980288,2018-12-10 00:00:00
+L1264.916811,852650,4435a,895454,916811,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,6802.48098015,2018-12-10 00:00:00
+L1264.926752,945605,5096a,893656,926752,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,9303.27435629,2025-04-02 00:00:00
+L1264.917012,852040,6031a,896056,917012,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,567.95984206,2018-12-10 00:00:00
+L1264.917017,852020,4559a,895402,917017,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,1377.23775122,2018-12-10 00:00:00
+L1264.916944,945645,17455a,895607,916944,P   Verkehrsflächen,P1   Autobahnen incl. ihrer Auf- und Abfahrten,P11   Autobahnen incl. ihrer Auf- und Abfahrten,VSG-Grad 81 - 100 %,P1,P11,5,61.96307376,2022-05-20 00:00:00
+L1264.913009,052150,8047a,900956,913009,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,1493.06287471,2018-12-10 00:00:00
+L1264.913010,052150,8047b,900956,913010,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,476.59199553,2018-12-10 00:00:00
+L1264.913013,052220,15291a,889940,913013,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,963.18719755,2018-12-10 00:00:00
+L1264.912310,052290,5205a,890020,912310,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,2201.43385908,2025-03-28 00:00:00
+L1264.927437,052290,5205b,890020,927437,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,364.29615262,2025-03-28 00:00:00
+L1264.927432,052270,15292a,890074,927432,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,1403.22467733,2026-02-19 00:00:00
+L1264.926363,052170,2757a,888454,926363,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,156.62688452,2022-05-20 00:00:00
+L1264.926357,052230,15290b,889720,926357,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,187.30336564,2022-05-20 00:00:00
+L1264.926358,052230,15290a,889720,926358,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,656.29310899,2022-05-20 00:00:00
+L1264.927431,052270,15292b,890074,927431,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,101.04598011,2026-02-19 00:00:00
+L1264.926359,042010,7266a,888487,926359,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,539.86858526,2025-03-28 00:00:00
+L1264.912329,214040,7671a,888964,912329,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,593.3465785,2022-05-20 00:00:00
+L1264.912952,225660,6527a,892478,912952,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,6205.13996233,2018-12-10 00:00:00
+L1264.930801,214090,17703a,896416,930801,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,981.96821326,2025-05-14 00:00:00
+L1264.912721,055245,18443a,888663,912721,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,33194.93385357,2018-12-10 00:00:00
+L1264.912726,055260,11544a,884144,912726,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,9600.53600164,2018-12-10 00:00:00
+L1264.926382,052090,279b,890261,926382,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 61 - 80 %,P3,P31,4,827.81389456,2025-05-13 00:00:00
+L1264.906215,041170,6997a,897961,906215,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,5214.81600623,2018-12-10 00:00:00
+L1264.906267,041180,11255a,890413,906267,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,905.56599751,2018-12-10 00:00:00
+L1264.932312,041220,395a,897854,932312,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,706.57996148,2018-12-10 00:00:00
+L1264.912729,053120,17880a,888925,912729,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,6101.45087633,2018-12-10 00:00:00
+L1264.926369,053140,17881a,893425,926369,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,915.22119862,2025-03-28 00:00:00
+L1264.926387,053150,20370a,898032,926387,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,3076.9584946,2026-02-18 00:00:00
+L1264.926376,055080,21317a,898100,926376,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,8142.40008988,2025-05-19 00:00:00
+L1264.926346,055140,7048a,883904,926346,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,14311.03215031,2026-02-19 00:00:00
+L1264.912766,055100,15974a,889441,912766,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,8898.11357433,2018-12-10 00:00:00
+L1264.912723,055190,5919a,888822,912723,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,742.20111253,2018-12-10 00:00:00
+L1264.906667,041340,359a,888410,906667,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,997.34391853,2018-12-10 00:00:00
+L1264.932317,041310,9174a,898517,932317,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1412.61089246,2018-12-10 00:00:00
+L1264.913007,052090,279a,890260,913007,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,4390.93976248,2025-05-13 00:00:00
+L1264.926362,041320,180a,889822,926362,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1458.45336023,2025-03-28 00:00:00
+L1264.913012,041330,10600a,888355,913012,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,5885.7387738,2018-12-10 00:00:00
+L1264.926381,041200,7935a,898142,926381,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,10435.09685542,2025-03-28 00:00:00
+L1264.926384,041210,899a,898086,926384,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,13446.89728968,2018-12-10 00:00:00
+L1264.926816,973120,17436a,889509,926816,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,1447.70283385,2025-03-24 00:00:00
+L1264.916351,975070,16026a,893013,916351,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1441.79663138,2018-12-10 00:00:00
+L1264.916444,958190,20654a,888029,916444,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,14916.87351639,2022-11-17 00:00:00
+L1264.926824,974070,16389a,889512,926824,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,390.4363538,2025-03-24 00:00:00
+L1264.926835,975090,16028a,889465,926835,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,1609.81823313,2025-03-24 00:00:00
+L1264.916554,963060,9179a,888032,916554,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,3666.413064,2018-12-10 00:00:00
+L1264.915997,967070,20426a,900839,915997,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,3798.85539171,2022-07-07 00:00:00
+L1264.915985,967030,17437a,888290,915985,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 41 - 60 %,P5,P51,3,1630.68840445,2022-05-20 00:00:00
+L1264.916025,964050,9621a,889331,916025,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,4761.88041241,2018-12-10 00:00:00
+L1264.916550,963030,2806a,898468,916550,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,2346.47419901,2026-02-20 00:00:00
+L1264.916551,963030,2806c,898468,916551,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,17.6102655,2026-02-20 00:00:00
+L1264.916552,963030,2806b,898468,916552,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,28.71579264,2026-02-20 00:00:00
+L1264.916548,964020,17438a,889346,916548,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,506.96680796,2018-12-10 00:00:00
+L1264.916591,951100,15069a,891298,916591,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,416.329047,2018-12-10 00:00:00
+L1264.915838,962010,8324a,892088,915838,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 41 - 60 %,P5,P51,3,6391.13203047,2024-03-25 00:00:00
+L1264.916544,963070,3824a,893110,916544,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 21 - 40 %,P2,P21,2,5841.13361154,2018-12-10 00:00:00
+L1264.916553,962020,9164a,892087,916553,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,8351.32688771,2018-12-10 00:00:00
+L1264.916157,971200,8589a,893109,916157,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,9925.7083626,2018-12-10 00:00:00
+L1264.916294,985670,4133a,890090,916294,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 21 - 40 %,P2,P21,2,7670.97995614,2026-02-20 00:00:00
+L1264.916394,974080,759a,888698,916394,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,528.21836388,2018-12-10 00:00:00
+L1264.916353,975040,3510a,893204,916353,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,3014.00875312,2018-12-10 00:00:00
+L1264.916340,974050,15073a,893589,916340,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 61 - 80 %,P3,P31,4,248.44049045,2018-12-10 00:00:00
+L1264.916346,974040,67a,892964,916346,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,3492.75456509,2018-12-10 00:00:00
+L1264.916349,973080,16029a,893120,916349,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,5552.72310507,2018-12-10 00:00:00
+L1264.926823,971100,17433a,889521,926823,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,1548.35799016,2025-05-16 00:00:00
+L1264.926817,974090,15074a,897750,926817,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,1124.22425341,2025-03-24 00:00:00
+L1264.916438,972020,20434a,887406,916438,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,11617.21953504,2022-11-17 00:00:00
+L1264.917146,904080,8885a,890324,917146,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,1876.6452526,2018-12-10 00:00:00
+L1264.917566,904020,9544a,888201,917566,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 81 - 100 %,G1,G11,5,1158.29875176,2018-12-10 00:00:00
+L1264.917561,904275,16019a,887721,917561,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,214.329232,2018-12-10 00:00:00
+L1264.917565,904060,16016a,892014,917565,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,2259.25598969,2018-12-10 00:00:00
+L1264.917698,904280,5094a,888539,917698,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,1906.99525337,2018-12-10 00:00:00
+L1264.917747,904390,4149a,894729,917747,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 21 - 40 %,P2,P21,2,5714.40752641,2018-12-10 00:00:00
+L1264.917492,907110,16266c,883882,917492,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 41 - 60 %,P3,P31,3,154.135781,2022-05-20 00:00:00
+L1264.917493,907110,16266b,883882,917493,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 41 - 60 %,P3,P31,3,243.86178099,2022-05-20 00:00:00
+L1264.917494,907110,16266d,883882,917494,P   Verkehrsflächen,P3   Plätze,P31   Plätze,VSG-Grad 41 - 60 %,P3,P31,3,40.6014735,2022-05-20 00:00:00
+L1264.922051,901100,10950a,892136,922051,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,2237.35790237,2024-03-26 00:00:00
+L1264.917623,904460,5742a,887489,917623,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,7364.83968582,2022-11-24 00:00:00
+L1264.917136,994280,16160a,897410,917136,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,403.29560094,2022-05-20 00:00:00
+L1264.917105,994270,16159a,899308,917105,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,678.33093855,2022-05-20 00:00:00
+L1264.916762,994260,767a,899063,916762,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 41 - 60 %,P5,P51,3,1065.40148843,2022-05-20 00:00:00
+L1264.912966,246130,1680a,892884,912966,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,3507.19923774,2018-12-10 00:00:00
+L1264.915577,901380,2040a,892789,915577,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,20452.75330725,2018-12-10 00:00:00
+L1264.915457,902120,18265a,894733,915457,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 10 - 20 %,G1,G11,1,1762.28165471,2018-12-10 00:00:00
+L1264.922053,901170,19906a,887557,922053,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,6739.89000272,2026-02-20 00:00:00
+L1264.922061,901220,10744a,896428,922061,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 61 - 80 %,G1,G11,4,9413.56854889,2024-03-26 00:00:00
+L1264.914851,248030,10781a,890192,914851,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,5354.45712887,2026-02-19 00:00:00
+L1264.926458,225300,10302a,892891,926458,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,467.32714202,2022-05-20 00:00:00
+L1264.927361,225310,10590a,892207,927361,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 81 - 100 %,P5,P51,5,383.05339647,2022-05-20 00:00:00
+L1264.914526,231130,17838a,892317,914526,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,15201.91870043,2018-12-10 00:00:00
+L1264.914933,248350,4665a,892617,914933,G   Bahngelände: entspricht Bahngelände incl. Bahnhöfen,G1   Bahngelände,G11   Bahngelände,VSG-Grad 41 - 60 %,G1,G11,3,5591.36073372,2018-12-10 00:00:00
+L1264.915104,231320,3661a,894740,915104,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,5101.08044078,2026-02-19 00:00:00
+L1264.915045,231340,11116a,892196,915045,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,4192.40511409,2018-12-10 00:00:00
+L1264.915103,224110,20064a,896482,915103,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 41 - 60 %,P2,P21,3,7832.90426909,2022-05-20 00:00:00
+L1264.915156,224070,1145a,892427,915156,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,3714.20637013,2018-12-10 00:00:00
+L1264.915196,224060,724a,892674,915196,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 81 - 100 %,P2,P21,5,2753.91659245,2018-12-10 00:00:00
+L1264.915051,232140,9780a,892190,915051,P   Verkehrsflächen,P2   Parkplätze und großflächige Garagenanlagen,P21   Parkplätze und großflächige Garagenanlagen,VSG-Grad 61 - 80 %,P2,P21,4,4788.53417964,2018-12-10 00:00:00
+L1264.927359,225420,20896a,892894,927359,P   Verkehrsflächen,P5   sonstige Verkehrsflächen,P51   sonstige Verkehrsflächen,VSG-Grad 61 - 80 %,P5,P51,4,950.89719499,2025-05-14 00:00:00

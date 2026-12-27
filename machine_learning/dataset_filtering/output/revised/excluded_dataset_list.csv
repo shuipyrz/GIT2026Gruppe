@@ -1,0 +1,41 @@
+﻿dataset_id,dataset_name,row_count,total_column_count,valid_column_count,empty_column_count,high_missing_column_count,high_missing_column_ratio,decision,reasons
+eebf6dcb-6806-4c3f-8f25-d2763cae3da6,Geodaten der Stadtbezirke der Stadt Leipzig,10,3,3,0,0,0.000000,排除,行数少于20（10）
+0a7a8df4-df16-4940-8dc5-cf0b16790c6a,Daten zur Sächsischen Photovoltaik-Freiflächenverordnung (PVFVO),1,6,6,0,0,0.000000,排除,行数少于20（1）
+e8a3b316-f697-440b-90c0-33cd2e04be7f,Bundestagswahl 2025: Geodaten der Briefwahlbezirke,194,1,1,0,0,0.000000,排除,有效字段少于2（1）
+06d979ad-48df-4ed4-a9cb-ce1f0bc8d0a0,Europawahl und Stadtratswahl 2024: Geodaten der Wahlbezirke,414,1,1,0,0,0.000000,排除,有效字段少于2（1）
+ef736c22-c87f-4f8a-8392-7ffe4e657705,Landtagswahl 2024: Geodaten der Wahlbezirke,414,1,1,0,0,0.000000,排除,有效字段少于2（1）
+474:6611,Ueberschwemmungsgebiete,5,7,7,0,0,0.000000,排除,行数少于20（5）
+474:6585,Ueberschwemmungsgefaehrdete Gebiete,4,9,9,0,0,0.000000,排除,行数少于20（4）
+73:425ab36efa05c497494a0f22517024a3,Haltestellen des ERZmobils,39,1,1,0,0,0.000000,排除,有效字段少于2（1）
+578acf3f-d831-4eeb-9163-23e35ca038c6,"Begrenzung des ÜG Elbe vom 01.10.2018, geändert 21.01.2019",7,9,9,0,0,0.000000,排除,行数少于20（7）
+0518ef5e-3559-457e-9cb9-fb0005e47a89,DVB-Servicepunkte,3,10,10,0,0,0.000000,排除,行数少于20（3）
+56076be1-898f-4605-a9eb-1ca5222f7d21,"Feuerwerke, aktuelle Mittel- und Großfeuerwerke",4,11,11,0,0,0.000000,排除,行数少于20（4）
+178d7216-5c44-4d87-a1c7-3f1cfe63adb6,"Fläche des ÜG Elbe vom 01.10.2018, geändert 21.01.2019",7,26,24,2,2,0.076923,排除,行数少于20（7）
+fe7bbe0b-196e-418a-ab57-6b3700186e59,"Katasterübersichtskarte (KUEK5) - Gewässer, Elbe",1,5,5,0,0,0.000000,排除,行数少于20（1）
+80011f85-77c6-4340-9689-b9416e8c29b4,Landwirtschaftliche Vergleichsgebiete Sachsen,12,10,10,0,0,0.000000,排除,行数少于20（12）
+dbb34d8e-d6d5-42f8-b520-ae299dc7e09b,Landwirtschaftliche Wirtschaftsgebiete Sachsen,3,6,6,0,0,0.000000,排除,行数少于20（3）
+d3fe8e87-3c55-44d3-bc78-c0778aa13f9d,Nacht-Schutzzone,1,4,4,0,0,0.000000,排除,行数少于20（1）
+3243a614-82bc-4683-b6ea-c7caebcdbe42,Oberirdische Einzugsgebiete - Haupteinzugsgebiete,15,12,12,0,0,0.000000,排除,行数少于20（15）
+8e715fd2-d4a9-4342-a2b5-cb04cf7a3cab,INSPIRE SN Verkehrsnetze,1,6,4,2,2,0.333333,排除,行数少于20（1）
+b11bc8e2-034b-40ea-b1d6-eb3c1ec441ff,Landschaftsschutzgebiete der Stadt Leipzig,10,6,6,0,0,0.000000,排除,行数少于20（10）
+a210508d-3cb1-4287-906b-bf1c9035bf24,Alarmstufe 1 - Meldedienst,1,7,7,0,0,0.000000,排除,行数少于20（1）
+1e27445f-f39d-4103-bb05-0b22a9a0fd3a,Alarmstufe 2 - Kontrolldienst,12,7,7,0,0,0.000000,排除,行数少于20（12）
+abff2d45-4cd7-4ba9-b476-191b231dcc2f,Alarmstufe 3 - Wachdienst,7,7,7,0,0,0.000000,排除,行数少于20（7）
+61a27bc2-d6d4-4d29-ab60-cff5164b79c4,Alarmstufe 4 - Hochwasserabwehr,5,7,7,0,0,0.000000,排除,行数少于20（5）
+93e26b26-428b-4286-bee5-d8edc9cd80a9,Außenlärmpegel - Nacht,13,8,8,0,0,0.000000,排除,行数少于20（13）
+8fadbbcf-ab00-47c1-807a-71f7f019bb3a,Außenlärmpegel - Tag,13,8,8,0,0,0.000000,排除,行数少于20（13）
+26921c0a-9a4a-4c8d-bb10-68d5b3d0b9e6,Elbe - Altelbarm Gestaltungsplan 2019 - ermittelter Abflussbereich Elbe im Altelbarm (Stand 2018),1,10,10,0,0,0.000000,排除,行数少于20（1）
+97806dcf-aeb0-4507-8a9a-a8ea8bcf73ac,Innenstadt 26er Ring,1,4,4,0,0,0.000000,排除,行数少于20（1）
+6eeff609-ca4c-468a-8331-d9bafccb362f,Nachts 6 Ereignisse mit mindestens 53 dB(A) innen (Langzeitprognose),1,4,4,0,0,0.000000,排除,行数少于20（1）
+bcb1c6ff-e964-45a6-a97e-b483cdd0a519,Reitwege,6,13,10,3,3,0.230769,排除,行数少于20（6）
+20ad06ac-1a16-4c31-ac14-60f6adf6eb7b,Siedlungsbeschränkungsbereich 2020,1,6,6,0,0,0.000000,排除,行数少于20（1）
+f7a09303-642a-4ab4-b890-ee22bcdd3d09,Tag-Schutzzone 1,1,4,4,0,0,0.000000,排除,行数少于20（1）
+7850dce4-2273-47d8-886b-6cc2b85c8442,Tag-Schutzzone 2,1,4,4,0,0,0.000000,排除,行数少于20（1）
+c95b9b80-7d5d-482e-aba2-f4d79db60a4e,Wassersportstätten,16,13,12,1,1,0.076923,排除,行数少于20（16）
+474:6555,Parkplätze Reisebus,17,6,6,0,0,0.000000,排除,行数少于20（17）
+474:6507,Parkplätze Wohnmobil,13,6,6,0,1,0.166667,排除,行数少于20（13）
+474:6671,Schulwege,2078,1,1,0,0,0.000000,排除,有效字段少于2（1）
+11ed0eec-154e-4b21-8f90-ad6af1fba28a,Hochwasserentstehungsgebiete,11,10,10,0,0,0.000000,排除,行数少于20（11）
+48ab95a0-9d09-4b0b-b6c5-fbcfaaceddc0,Landschaftsschutzgebiete,16,20,20,0,1,0.050000,排除,行数少于20（16）
+adbd89d3-e7b5-4ec9-960e-41504d7d6821,"Plan Hochwasservorsorge Dresden - Lockwitzbach und Niedersedlitzer Flutgraben, Defizitgebiete (Siedlungsbereiche mit verbleibendem Schutzgrad kleiner HQ100) 2022",1,16,14,2,2,0.125000,排除,行数少于20（1）
+9af0056a-86b8-4ea0-b4fd-7e7b4ab4d3b1,Überschwemmungsgefährdetes Gebiet der Vereinigten Weißeritz,2,26,25,1,1,0.038462,排除,行数少于20（2）

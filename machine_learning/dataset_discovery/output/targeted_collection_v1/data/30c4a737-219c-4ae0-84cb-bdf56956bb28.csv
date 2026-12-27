@@ -1,0 +1,511 @@
+﻿gml_id,standnr,mstnr,standbesch,t2,parameter_t2,einheit,ausw_t,pdatum,kattime1,katnam1,rechts,hoch
+L967.35231,631,2,"ARAL Fischhausstr.,  Pegel  Alb 1/94; Alb1-2",10.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-26 00:00:00,35231,67,415072.023,5658314.624
+L967.35159,633,2,"Waldpark, am Vogesenweg gegenüber dem Wasserwerk",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35159,67,415686.487,5656532.469
+L967.39427,7058,1,"Lattermann, Zum Sschmiedeberg 25, Pennrich 63",9.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-09 00:00:00,39427,68,403844.106,5655440.778
+L967.39442,7073,1,"Gartenbau Schumann, Cossebauder Str. 1, Brabschütz",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39442,68,403574.803,5658546.814
+L967.39443,7074,1,"Gartenbau Heiko Mehnert, Oberlandstr. 4, Brabschütz 36 a",12.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39443,68,403604.8,5658414.8
+L967.39444,7075,1,"Menzel, Rennersdorfer Hauptstraße, Rennersdorf 47/21",10.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39444,68,402255.001,5658296.658
+L967.35227,638,3,"Stauffenbergallee (DD-Meßstelle), P. Alb 3/94",11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-27 00:00:00,35227,67,413594.955,5658637.253
+L967.34158,692,1,"Heidemühle, Radeberger Str. 100, Dresdner Heide 298/2",8.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-03 00:00:00,34158,68,419065.272,5660900.433
+L967.35081,902,1,"EB Kindertageseinrichtungen - Kinderhaus Fuchsbau, Reineckeweg 6, Wilschdorf 495/a - stillgelegt",10.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,35081,68,410614.0,5664074.0
+L967.35277,60,3,"Kötzschenbroder Str., GW 2 (ELKO), Dreifachmeßstelle",11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35277,67,408956.82,5659528.309
+L967.35085,62,1,"Sternstraße, GW 5 (ELKO)",11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35085,67,409099.397,5659343.6
+L967.34330,347,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.1, Theaterplatz 2, Altstadt I  866",16.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34330,68,411343.142,5656598.947
+L967.34332,349,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.3, Theaterplatz 2, Altstadt I  866",14.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34332,68,411261.373,5656688.413
+L967.34234,350,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.4, Theaterplatz 2, Altstadt I  866",15.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34234,68,411381.127,5656676.016
+L967.34281,351,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.5 Theaterplatz 2, Altstadt I  866",15.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34281,68,411407.617,5656632.232
+L967.34380,360,1,"WEG, Carl-Immermann-Str. 16, Cotta 173/1",10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-09 00:00:00,34380,68,407991.921,5656694.723
+L967.34169,440,1,"ehem. Kelterei Lockwitzgrund GmbH - Br.2, Lockwitzgrund 40, Lockwitz 209/10",10.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,34169,68,415606.522,5648730.411
+L967.35205,505,1,"P. WW Tännicht neben Br.8, Pegel 18",10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,35205,67,422843.655,5650304.699
+L967.35199,515,1,"P. Stadthalle, Prießnitzgrund",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-22 00:00:00,35199,67,413382.547,5659228.196
+L967.35251,527,1,P. WW Hosterwitz 10/78,10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,35251,67,419235.93,5653055.204
+L967.34962,541,2,"Fischhausstr. (Waldgebiet),  Pegel  HyD 1/86",9.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,34962,67,415642.637,5658710.369
+L967.35028,550,1,P. H-Kippe Hammerweg (Hy D/11/91),10.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35028,67,412304.983,5660958.495
+L967.35132,559,2,"Westseite Stephaniestr., 20 m von Striesener Str. entfernt",13.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35132,67,413458.677,5655908.65
+L967.35076,567,1,"P. HyD 16/85, Heidefriedhof",10.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35076,67,409155.244,5661878.146
+L967.35134,570,2,"Ostseite der A.-Graff-Str., 20 m nördl. der Reinickstraße",13.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35134,67,414013.615,5655608.0
+L967.35135,576,3,am Körnerweg bei km 53 der Elbe,11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-27 00:00:00,35135,67,413883.732,5657793.083
+L967.35071,582,1,P. Dep. Radeburger Str. (HyD 2/91),13.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35071,67,411566.283,5660968.491
+L967.35072,583,1,"P2, Bautzner Straße 72, ehemalige Minol-Tankstelle",11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35072,67,413383.728,5657675.562
+L967.35256,587,1,"Bautzner Straße,  Verkehrsinsel am Waldschlößchen",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,35256,67,414357.638,5658005.669
+L967.35096,593,3,"Weg Toeplerstr./Niedersedlitzer Flutgraben, Ostrand Park",11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,35096,67,417413.693,5653679.228
+L967.35098,596,2,Sportplatz Bärensteiner Str. Südende d. Platzes am Ausgangst,12.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35098,67,415812.756,5654166.463
+L967.35258,600,3,"Gabelung von Marienberger und Altenberger Straße (7a,b/94)",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-27 00:00:00,35258,67,416529.341,5653643.815
+L967.35055,602,1,P. DpD 3/84 Baustoffdeponie; ident. mit 6458,10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35055,67,411688.223,5660610.639
+L967.35107,603,3,"P. Nordfriedhof, Hy D 3/86",10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-27 00:00:00,35107,67,414301.187,5659482.078
+L967.35156,624,2,"Waldpark, in der Mitte des Westrandes",11.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35156,67,415089.10000000003,5656784.834
+L967.34081,6901,1,"Zschonergrund-Bad, Zschonergrundstr. 61, Kemnitz 46",10.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,34081,68,405780.572,5658081.722
+L967.327521,6915,1,"Deponie Lockwitz (Lehmgrube), B2/92",11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,327521,67,415957.631,5648442.871
+L967.32881,733,1,"Kling Consult, Oskar-Röder Str. 3 (StUFA-Mst.; Ersatz f. Mst. 420)",11.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,32881,67,415436.653,5652783.755
+L967.32812,331,2,"Hamburger Str. 19, techn. Rathaus; B29",12.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-19 00:00:00,32812,67,409024.736,5657192.503
+L967.36226,905,1,"Wiener Platz Dresden (B6/97), westl. Hotel Newa, Höhe Eingang Restaurant",13.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36226,67,411293.34,5655284.795
+L967.36227,906,1,Wiener Platz Dresden (B7/95),12.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36227,67,411408.684,5655203.648
+L967.33987,260,1,"Lutz Kleinert, Boderitzer Str. 29, Mockritz 76/a",10.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,33987,68,412470.811,5652209.024
+L967.34814,580,2,"Jägerpark (Sportplatz), Pegel  HyD 2/86",11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,34814,68,414556.22000000003,5658555.48
+L967.39201,6641,1,"PENTACON, Junghansstraße 1-3, P10 bzw. G1",11.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,39201,67,415783.532,5655060.861
+L967.39277,6717,1,"P111, Bramschstraße, Dresden-Tunnel",11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,39277,67,408360.204,5656011.567
+L967.39307,6747,1,"Gaswerk Dresden, Gasanstaltstraße 10, GWM99/3",13.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,39307,67,414909.686,5653298.654
+L967.39335,6775,1,"Siemens Technopark, Scharfenberger Straße, P12",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,39335,67,408207.309,5658974.612
+L967.39352,6792,1,"ehem. Feriendorf Langebrück, Dörnichtweg 4, Langebrück 708",10.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-05 00:00:00,39352,68,420424.25,5664706.4
+L967.327411,6804,1,"Hy 1/81 WW RADEBEUL O, Neubrunnstraße 8, hinter Gebäude",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,327411,67,407190.044,5661836.172
+L967.327413,6806,1,"KH Friedrichstadt, Haus H, Südwestecke, P21",14.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-19 00:00:00,327413,67,410229.895,5657048.535
+L967.327472,6865,1,"Steuer-GWM, HWEA, Frauenkirche, P1/05",15.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,327472,67,411774.157,5656381.879
+L967.327517,6911,1,"Deutsches Hygiene-Museum Dresden, GWMSt.1",14.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,327517,67,412076.903,5655538.026
+L967.327518,6912,1,"Deutsches Hygiene-Museum Dresden, GWMSt.2",17.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,327518,67,412407.719,5655499.854
+L967.751103,6805,2,"AWD Parkplatz, GWM 3/01",11.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-18 00:00:00,751103,67,405382.719,5662476.284
+L967.491058,6809,2,Br1/98 o,12.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,491058,67,408196.633,5660959.536
+L967.333928,6819,3,"Spitzhausstraße (Flst.: 391), Abstrom Purotex, Hy D 1/03",12.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,333928,67,407387.581,5661017.945
+L967.333930,6822,3,"ehem. Dico-Werk, An der Niedermühle 4, P5/03 (Dreifachpegel)",11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,333930,67,416502.778,5649616.465
+L967.331784,6889,2,"Seewiesenweg, Rondell, GWM2 (Dreifachmessst.)",12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-18 00:00:00,331784,67,407649.15,5660670.8
+L967.35657,7009,3,"Gartenanl. Nordhöhe, Weg F, BMNr 5.1/94",10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-20 00:00:00,35657,67,412934.737,5660667.618
+L967.39386,7017,1,BK 1/31 GM  (Autobahn),9.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,39386,67,402323.435,5656009.579
+L967.39397,7028,1,BK 1/15GM (Autobahn),10.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,39397,67,402819.201,5655733.915
+L967.39448,7079,1,"Arndt Knisse, Podemus Hauptstraße 2, Podemus 21 e",10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39448,68,403866.067,5657190.8
+L967.39450,7081,1,"LHD, Podemus Dorfplatz, Podemus 13",9.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39450,68,403707.913,5657490.999
+L967.39455,7086,1,"ehem. Gemeindebrunnen Leuteritz, Cossebaude 1130",10.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39455,68,403605.331,5659322.105
+L967.39481,7112,1,"Gärtnerei Bernhardt, Gartenstraße 82, Niedergohlis 303/4",12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39481,68,404693.574,5660675.694
+L967.39537,7168,1,"LTV-GWM 17, Gohlis, Neubau Wirtschaftshalle, LTV-Areal",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39537,68,404586.58,5661164.46
+L967.39540,7171,1,HWS Deich LTV GWM 03,11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39540,67,406626.569,5659136.103
+L967.39541,7172,1,HWS Deich LTV GWM 04,11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39541,67,406349.343,5659744.096
+L967.39543,7174,1,HWS Deich LTV GWM 06,12.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39543,67,406045.266,5659952.352
+L967.39544,7175,1,HWS Deich LTV GWM 07,10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39544,67,405920.126,5660326.015
+L967.39545,7176,1,HWS Deich LTV GWM 08,11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39545,67,405656.981,5660614.081
+L967.39546,7177,1,HWS Deich LTV GWM 09,11.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39546,67,405377.526,5660625.313
+L967.39547,7178,1,HWS Deich LTV GWM 10,10.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39547,67,405045.738,5660999.148
+L967.39548,7179,1,HWS Deich LTV GWM 11,11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39548,67,404864.459,5661272.622
+L967.39550,7181,1,HWS Deich LTV GWM 13,10.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39550,67,404215.66000000003,5661024.305
+L967.39552,7183,1,HWS Deich LTV GWM 15,11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39552,67,403768.089,5660552.165
+L967.169117,7299,1,Monitoring KST Zschieren P2/14,9.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169117,67,420986.387,5649118.193
+L967.336702,6922,2,"P1/03 (Doppelpegel), August-Bebel-Straße 19, ehem. Heizöllager",11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,336702,67,412598.524,5654304.399
+L967.336703,6925,2,"WW Tolkewitz, Elbwiesen Heber I, GWMS 1/2003 (1-03)",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-29 00:00:00,336703,67,417487.34,5654573.527
+L967.327549,6943,1,"HWEA Hotel Bellevue, Große Meißner Straße 15, P1/03 (Steuer-GWM)",16.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-27 00:00:00,327549,67,411530.122,5657106.484
+L967.42268,7023,1,BK 1/9 GM (Autobahn),10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,42268,67,402490.56,5656990.916
+L967.169045,7227,1,Deponie Seeligstr. ; P 1/95;  Zugang nur nach vorh. Abstimmung ( Eigentümer Kraske Tel. 488 5960),11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-08 00:00:00,169045,67,417585.887,5664658.891
+L967.169076,7258,1,An den Bahnhäusern ; GWM 48480252,8.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-05 00:00:00,169076,67,418135.663,5664783.832
+L967.169077,7259,1,Forstamt ; GWM 48491135,9.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-05 00:00:00,169077,67,419030.304,5664438.97
+L967.169096,7278,1,"HWSM Vereinigte Weißeritz 
+GWM 1/13",14.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169096,67,409346.058,5655538.721
+L967.169098,7280,1,"HWSM Vereinigte Weißeritz 
+GWM 3/13",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169098,67,409285.625,5655815.391
+L967.169116,7298,1,Monitoring KST Zschieren P1/14,11.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169116,67,420670.513,5649383.088
+L967.1781132,7275,2,"P3/13, Behringstraße 23",13.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,1781132,67,410002.962,5656520.215
+L967.335498,8020,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM20",9.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335498,67,413067.806,5664390.576
+L967.335500,8022,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM22",9.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335500,67,413543.628,5664918.955
+L967.335504,8026,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM26",9.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335504,67,414463.861,5665953.712
+L967.335507,8029,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM29",9.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335507,67,415099.91000000003,5666529.973
+L967.335551,8073,1,"Pirnaer Landstraße, Kiestagebau Sporbitz (Kiesgrube), P3/97",8.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,335551,67,419855.266,5649694.287
+L967.335563,8085,1,"Theaterplatz 2, GWEA Semperoper, Messstelle 2/04",15.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,335563,67,411350.2,5656761.84
+L967.36229,908,1,"Wiener Platz Dresden (B12/96), nördlich Hbf. Gehweg, 20 m westl. Kino (zerstört)",14.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36229,67,411058.988,5655163.639
+L967.36230,909,1,"Wiener Platz Dresden (B13/96), nördl. Hbf. Gehweg, westl. Drittel (Messsonde DREWAG)",15.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36230,67,411125.451,5655129.443
+L967.36237,916,1,Wiener Platz Dresden (B54/97),13.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,36237,67,410773.444,5655656.219
+L967.36240,919,1,Wiener Platz Dresden (B77/97),12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36240,67,411688.107,5654902.153
+L967.36241,920,1,Wiener Platz Dresden (B81/97),12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,36241,67,410531.486,5655867.297
+L967.34502,6561,1,"ehem. Notwasserbrunnen  (HyD 502/90), Coventrystraße, Gorbitz 864 - stillgelegt",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,34502,68,407289.351,5656174.289
+L967.35231,631,2,"ARAL Fischhausstr.,  Pegel  Alb 1/94; Alb1-2",10.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-26 00:00:00,35231,67,415072.023,5658314.624
+L967.35159,633,2,"Waldpark, am Vogesenweg gegenüber dem Wasserwerk",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35159,67,415686.487,5656532.469
+L967.39427,7058,1,"Lattermann, Zum Sschmiedeberg 25, Pennrich 63",9.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-09 00:00:00,39427,68,403844.106,5655440.778
+L967.39442,7073,1,"Gartenbau Schumann, Cossebauder Str. 1, Brabschütz",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39442,68,403574.803,5658546.814
+L967.39443,7074,1,"Gartenbau Heiko Mehnert, Oberlandstr. 4, Brabschütz 36 a",12.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39443,68,403604.8,5658414.8
+L967.39444,7075,1,"Menzel, Rennersdorfer Hauptstraße, Rennersdorf 47/21",10.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39444,68,402255.001,5658296.658
+L967.35227,638,3,"Stauffenbergallee (DD-Meßstelle), P. Alb 3/94",11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-27 00:00:00,35227,67,413594.955,5658637.253
+L967.34158,692,1,"Heidemühle, Radeberger Str. 100, Dresdner Heide 298/2",8.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-03 00:00:00,34158,68,419065.272,5660900.433
+L967.35081,902,1,"EB Kindertageseinrichtungen - Kinderhaus Fuchsbau, Reineckeweg 6, Wilschdorf 495/a - stillgelegt",10.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,35081,68,410614.0,5664074.0
+L967.35277,60,3,"Kötzschenbroder Str., GW 2 (ELKO), Dreifachmeßstelle",11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35277,67,408956.82,5659528.309
+L967.35085,62,1,"Sternstraße, GW 5 (ELKO)",11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35085,67,409099.397,5659343.6
+L967.34330,347,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.1, Theaterplatz 2, Altstadt I  866",16.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34330,68,411343.142,5656598.947
+L967.34332,349,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.3, Theaterplatz 2, Altstadt I  866",14.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34332,68,411261.373,5656688.413
+L967.34234,350,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.4, Theaterplatz 2, Altstadt I  866",15.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34234,68,411381.127,5656676.016
+L967.34281,351,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.5 Theaterplatz 2, Altstadt I  866",15.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34281,68,411407.617,5656632.232
+L967.34380,360,1,"WEG, Carl-Immermann-Str. 16, Cotta 173/1",10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-09 00:00:00,34380,68,407991.921,5656694.723
+L967.34169,440,1,"ehem. Kelterei Lockwitzgrund GmbH - Br.2, Lockwitzgrund 40, Lockwitz 209/10",10.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,34169,68,415606.522,5648730.411
+L967.35205,505,1,"P. WW Tännicht neben Br.8, Pegel 18",10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,35205,67,422843.655,5650304.699
+L967.35199,515,1,"P. Stadthalle, Prießnitzgrund",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-22 00:00:00,35199,67,413382.547,5659228.196
+L967.35251,527,1,P. WW Hosterwitz 10/78,10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,35251,67,419235.93,5653055.204
+L967.34962,541,2,"Fischhausstr. (Waldgebiet),  Pegel  HyD 1/86",9.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,34962,67,415642.637,5658710.369
+L967.35028,550,1,P. H-Kippe Hammerweg (Hy D/11/91),10.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35028,67,412304.983,5660958.495
+L967.35132,559,2,"Westseite Stephaniestr., 20 m von Striesener Str. entfernt",13.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35132,67,413458.677,5655908.65
+L967.35076,567,1,"P. HyD 16/85, Heidefriedhof",10.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35076,67,409155.244,5661878.146
+L967.35134,570,2,"Ostseite der A.-Graff-Str., 20 m nördl. der Reinickstraße",13.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35134,67,414013.615,5655608.0
+L967.35135,576,3,am Körnerweg bei km 53 der Elbe,11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-27 00:00:00,35135,67,413883.732,5657793.083
+L967.35071,582,1,P. Dep. Radeburger Str. (HyD 2/91),13.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35071,67,411566.283,5660968.491
+L967.35072,583,1,"P2, Bautzner Straße 72, ehemalige Minol-Tankstelle",11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35072,67,413383.728,5657675.562
+L967.35256,587,1,"Bautzner Straße,  Verkehrsinsel am Waldschlößchen",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,35256,67,414357.638,5658005.669
+L967.35096,593,3,"Weg Toeplerstr./Niedersedlitzer Flutgraben, Ostrand Park",11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,35096,67,417413.693,5653679.228
+L967.35098,596,2,Sportplatz Bärensteiner Str. Südende d. Platzes am Ausgangst,12.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35098,67,415812.756,5654166.463
+L967.35258,600,3,"Gabelung von Marienberger und Altenberger Straße (7a,b/94)",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-27 00:00:00,35258,67,416529.341,5653643.815
+L967.35055,602,1,P. DpD 3/84 Baustoffdeponie; ident. mit 6458,10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35055,67,411688.223,5660610.639
+L967.35107,603,3,"P. Nordfriedhof, Hy D 3/86",10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-27 00:00:00,35107,67,414301.187,5659482.078
+L967.35156,624,2,"Waldpark, in der Mitte des Westrandes",11.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35156,67,415089.10000000003,5656784.834
+L967.34081,6901,1,"Zschonergrund-Bad, Zschonergrundstr. 61, Kemnitz 46",10.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,34081,68,405780.572,5658081.722
+L967.327521,6915,1,"Deponie Lockwitz (Lehmgrube), B2/92",11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,327521,67,415957.631,5648442.871
+L967.32881,733,1,"Kling Consult, Oskar-Röder Str. 3 (StUFA-Mst.; Ersatz f. Mst. 420)",11.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,32881,67,415436.653,5652783.755
+L967.32812,331,2,"Hamburger Str. 19, techn. Rathaus; B29",12.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-19 00:00:00,32812,67,409024.736,5657192.503
+L967.36226,905,1,"Wiener Platz Dresden (B6/97), westl. Hotel Newa, Höhe Eingang Restaurant",13.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36226,67,411293.34,5655284.795
+L967.36227,906,1,Wiener Platz Dresden (B7/95),12.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36227,67,411408.684,5655203.648
+L967.33987,260,1,"Lutz Kleinert, Boderitzer Str. 29, Mockritz 76/a",10.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,33987,68,412470.811,5652209.024
+L967.34814,580,2,"Jägerpark (Sportplatz), Pegel  HyD 2/86",11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,34814,68,414556.22000000003,5658555.48
+L967.39201,6641,1,"PENTACON, Junghansstraße 1-3, P10 bzw. G1",11.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,39201,67,415783.532,5655060.861
+L967.39277,6717,1,"P111, Bramschstraße, Dresden-Tunnel",11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,39277,67,408360.204,5656011.567
+L967.39307,6747,1,"Gaswerk Dresden, Gasanstaltstraße 10, GWM99/3",13.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,39307,67,414909.686,5653298.654
+L967.39335,6775,1,"Siemens Technopark, Scharfenberger Straße, P12",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,39335,67,408207.309,5658974.612
+L967.39352,6792,1,"ehem. Feriendorf Langebrück, Dörnichtweg 4, Langebrück 708",10.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-05 00:00:00,39352,68,420424.25,5664706.4
+L967.327411,6804,1,"Hy 1/81 WW RADEBEUL O, Neubrunnstraße 8, hinter Gebäude",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,327411,67,407190.044,5661836.172
+L967.327413,6806,1,"KH Friedrichstadt, Haus H, Südwestecke, P21",14.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-19 00:00:00,327413,67,410229.895,5657048.535
+L967.327472,6865,1,"Steuer-GWM, HWEA, Frauenkirche, P1/05",15.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,327472,67,411774.157,5656381.879
+L967.327517,6911,1,"Deutsches Hygiene-Museum Dresden, GWMSt.1",14.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,327517,67,412076.903,5655538.026
+L967.327518,6912,1,"Deutsches Hygiene-Museum Dresden, GWMSt.2",17.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,327518,67,412407.719,5655499.854
+L967.751103,6805,2,"AWD Parkplatz, GWM 3/01",11.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-18 00:00:00,751103,67,405382.719,5662476.284
+L967.491058,6809,2,Br1/98 o,12.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,491058,67,408196.633,5660959.536
+L967.333928,6819,3,"Spitzhausstraße (Flst.: 391), Abstrom Purotex, Hy D 1/03",12.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,333928,67,407387.581,5661017.945
+L967.333930,6822,3,"ehem. Dico-Werk, An der Niedermühle 4, P5/03 (Dreifachpegel)",11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,333930,67,416502.778,5649616.465
+L967.331784,6889,2,"Seewiesenweg, Rondell, GWM2 (Dreifachmessst.)",12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-18 00:00:00,331784,67,407649.15,5660670.8
+L967.35657,7009,3,"Gartenanl. Nordhöhe, Weg F, BMNr 5.1/94",10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-20 00:00:00,35657,67,412934.737,5660667.618
+L967.39386,7017,1,BK 1/31 GM  (Autobahn),9.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,39386,67,402323.435,5656009.579
+L967.39397,7028,1,BK 1/15GM (Autobahn),10.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,39397,67,402819.201,5655733.915
+L967.39448,7079,1,"Arndt Knisse, Podemus Hauptstraße 2, Podemus 21 e",10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39448,68,403866.067,5657190.8
+L967.39450,7081,1,"LHD, Podemus Dorfplatz, Podemus 13",9.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39450,68,403707.913,5657490.999
+L967.39455,7086,1,"ehem. Gemeindebrunnen Leuteritz, Cossebaude 1130",10.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39455,68,403605.331,5659322.105
+L967.39481,7112,1,"Gärtnerei Bernhardt, Gartenstraße 82, Niedergohlis 303/4",12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39481,68,404693.574,5660675.694
+L967.39537,7168,1,"LTV-GWM 17, Gohlis, Neubau Wirtschaftshalle, LTV-Areal",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39537,68,404586.58,5661164.46
+L967.39540,7171,1,HWS Deich LTV GWM 03,11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39540,67,406626.569,5659136.103
+L967.39541,7172,1,HWS Deich LTV GWM 04,11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39541,67,406349.343,5659744.096
+L967.39543,7174,1,HWS Deich LTV GWM 06,12.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39543,67,406045.266,5659952.352
+L967.39544,7175,1,HWS Deich LTV GWM 07,10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39544,67,405920.126,5660326.015
+L967.39545,7176,1,HWS Deich LTV GWM 08,11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39545,67,405656.981,5660614.081
+L967.39546,7177,1,HWS Deich LTV GWM 09,11.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39546,67,405377.526,5660625.313
+L967.39547,7178,1,HWS Deich LTV GWM 10,10.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39547,67,405045.738,5660999.148
+L967.39548,7179,1,HWS Deich LTV GWM 11,11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39548,67,404864.459,5661272.622
+L967.39550,7181,1,HWS Deich LTV GWM 13,10.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39550,67,404215.66000000003,5661024.305
+L967.39552,7183,1,HWS Deich LTV GWM 15,11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39552,67,403768.089,5660552.165
+L967.169117,7299,1,Monitoring KST Zschieren P2/14,9.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169117,67,420986.387,5649118.193
+L967.336702,6922,2,"P1/03 (Doppelpegel), August-Bebel-Straße 19, ehem. Heizöllager",11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,336702,67,412598.524,5654304.399
+L967.336703,6925,2,"WW Tolkewitz, Elbwiesen Heber I, GWMS 1/2003 (1-03)",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-29 00:00:00,336703,67,417487.34,5654573.527
+L967.327549,6943,1,"HWEA Hotel Bellevue, Große Meißner Straße 15, P1/03 (Steuer-GWM)",16.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-27 00:00:00,327549,67,411530.122,5657106.484
+L967.42268,7023,1,BK 1/9 GM (Autobahn),10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,42268,67,402490.56,5656990.916
+L967.169045,7227,1,Deponie Seeligstr. ; P 1/95;  Zugang nur nach vorh. Abstimmung ( Eigentümer Kraske Tel. 488 5960),11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-08 00:00:00,169045,67,417585.887,5664658.891
+L967.169076,7258,1,An den Bahnhäusern ; GWM 48480252,8.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-05 00:00:00,169076,67,418135.663,5664783.832
+L967.169077,7259,1,Forstamt ; GWM 48491135,9.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-05 00:00:00,169077,67,419030.304,5664438.97
+L967.169096,7278,1,"HWSM Vereinigte Weißeritz 
+GWM 1/13",14.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169096,67,409346.058,5655538.721
+L967.169098,7280,1,"HWSM Vereinigte Weißeritz 
+GWM 3/13",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169098,67,409285.625,5655815.391
+L967.169116,7298,1,Monitoring KST Zschieren P1/14,11.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169116,67,420670.513,5649383.088
+L967.1781132,7275,2,"P3/13, Behringstraße 23",13.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,1781132,67,410002.962,5656520.215
+L967.335498,8020,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM20",9.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335498,67,413067.806,5664390.576
+L967.335500,8022,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM22",9.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335500,67,413543.628,5664918.955
+L967.335504,8026,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM26",9.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335504,67,414463.861,5665953.712
+L967.335507,8029,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM29",9.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335507,67,415099.91000000003,5666529.973
+L967.335551,8073,1,"Pirnaer Landstraße, Kiestagebau Sporbitz (Kiesgrube), P3/97",8.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,335551,67,419855.266,5649694.287
+L967.335563,8085,1,"Theaterplatz 2, GWEA Semperoper, Messstelle 2/04",15.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,335563,67,411350.2,5656761.84
+L967.36229,908,1,"Wiener Platz Dresden (B12/96), nördlich Hbf. Gehweg, 20 m westl. Kino (zerstört)",14.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36229,67,411058.988,5655163.639
+L967.36230,909,1,"Wiener Platz Dresden (B13/96), nördl. Hbf. Gehweg, westl. Drittel (Messsonde DREWAG)",15.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36230,67,411125.451,5655129.443
+L967.36237,916,1,Wiener Platz Dresden (B54/97),13.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,36237,67,410773.444,5655656.219
+L967.36240,919,1,Wiener Platz Dresden (B77/97),12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36240,67,411688.107,5654902.153
+L967.36241,920,1,Wiener Platz Dresden (B81/97),12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,36241,67,410531.486,5655867.297
+L967.34502,6561,1,"ehem. Notwasserbrunnen  (HyD 502/90), Coventrystraße, Gorbitz 864 - stillgelegt",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,34502,68,407289.351,5656174.289
+L967.35231,631,2,"ARAL Fischhausstr.,  Pegel  Alb 1/94; Alb1-2",10.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-26 00:00:00,35231,67,415072.023,5658314.624
+L967.35159,633,2,"Waldpark, am Vogesenweg gegenüber dem Wasserwerk",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35159,67,415686.487,5656532.469
+L967.39427,7058,1,"Lattermann, Zum Sschmiedeberg 25, Pennrich 63",9.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-09 00:00:00,39427,68,403844.106,5655440.778
+L967.39442,7073,1,"Gartenbau Schumann, Cossebauder Str. 1, Brabschütz",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39442,68,403574.803,5658546.814
+L967.39443,7074,1,"Gartenbau Heiko Mehnert, Oberlandstr. 4, Brabschütz 36 a",12.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39443,68,403604.8,5658414.8
+L967.39444,7075,1,"Menzel, Rennersdorfer Hauptstraße, Rennersdorf 47/21",10.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39444,68,402255.001,5658296.658
+L967.35227,638,3,"Stauffenbergallee (DD-Meßstelle), P. Alb 3/94",11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-27 00:00:00,35227,67,413594.955,5658637.253
+L967.34158,692,1,"Heidemühle, Radeberger Str. 100, Dresdner Heide 298/2",8.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-03 00:00:00,34158,68,419065.272,5660900.433
+L967.35081,902,1,"EB Kindertageseinrichtungen - Kinderhaus Fuchsbau, Reineckeweg 6, Wilschdorf 495/a - stillgelegt",10.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,35081,68,410614.0,5664074.0
+L967.35277,60,3,"Kötzschenbroder Str., GW 2 (ELKO), Dreifachmeßstelle",11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35277,67,408956.82,5659528.309
+L967.35085,62,1,"Sternstraße, GW 5 (ELKO)",11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35085,67,409099.397,5659343.6
+L967.34330,347,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.1, Theaterplatz 2, Altstadt I  866",16.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34330,68,411343.142,5656598.947
+L967.34332,349,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.3, Theaterplatz 2, Altstadt I  866",14.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34332,68,411261.373,5656688.413
+L967.34234,350,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.4, Theaterplatz 2, Altstadt I  866",15.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34234,68,411381.127,5656676.016
+L967.34281,351,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.5 Theaterplatz 2, Altstadt I  866",15.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34281,68,411407.617,5656632.232
+L967.34380,360,1,"WEG, Carl-Immermann-Str. 16, Cotta 173/1",10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-09 00:00:00,34380,68,407991.921,5656694.723
+L967.34169,440,1,"ehem. Kelterei Lockwitzgrund GmbH - Br.2, Lockwitzgrund 40, Lockwitz 209/10",10.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,34169,68,415606.522,5648730.411
+L967.35205,505,1,"P. WW Tännicht neben Br.8, Pegel 18",10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,35205,67,422843.655,5650304.699
+L967.35199,515,1,"P. Stadthalle, Prießnitzgrund",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-22 00:00:00,35199,67,413382.547,5659228.196
+L967.35251,527,1,P. WW Hosterwitz 10/78,10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,35251,67,419235.93,5653055.204
+L967.34962,541,2,"Fischhausstr. (Waldgebiet),  Pegel  HyD 1/86",9.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,34962,67,415642.637,5658710.369
+L967.35028,550,1,P. H-Kippe Hammerweg (Hy D/11/91),10.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35028,67,412304.983,5660958.495
+L967.35132,559,2,"Westseite Stephaniestr., 20 m von Striesener Str. entfernt",13.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35132,67,413458.677,5655908.65
+L967.35076,567,1,"P. HyD 16/85, Heidefriedhof",10.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35076,67,409155.244,5661878.146
+L967.35134,570,2,"Ostseite der A.-Graff-Str., 20 m nördl. der Reinickstraße",13.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35134,67,414013.615,5655608.0
+L967.35135,576,3,am Körnerweg bei km 53 der Elbe,11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-27 00:00:00,35135,67,413883.732,5657793.083
+L967.35071,582,1,P. Dep. Radeburger Str. (HyD 2/91),13.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35071,67,411566.283,5660968.491
+L967.35072,583,1,"P2, Bautzner Straße 72, ehemalige Minol-Tankstelle",11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35072,67,413383.728,5657675.562
+L967.35256,587,1,"Bautzner Straße,  Verkehrsinsel am Waldschlößchen",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,35256,67,414357.638,5658005.669
+L967.35096,593,3,"Weg Toeplerstr./Niedersedlitzer Flutgraben, Ostrand Park",11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,35096,67,417413.693,5653679.228
+L967.35098,596,2,Sportplatz Bärensteiner Str. Südende d. Platzes am Ausgangst,12.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35098,67,415812.756,5654166.463
+L967.35258,600,3,"Gabelung von Marienberger und Altenberger Straße (7a,b/94)",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-27 00:00:00,35258,67,416529.341,5653643.815
+L967.35055,602,1,P. DpD 3/84 Baustoffdeponie; ident. mit 6458,10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35055,67,411688.223,5660610.639
+L967.35107,603,3,"P. Nordfriedhof, Hy D 3/86",10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-27 00:00:00,35107,67,414301.187,5659482.078
+L967.35156,624,2,"Waldpark, in der Mitte des Westrandes",11.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35156,67,415089.10000000003,5656784.834
+L967.34081,6901,1,"Zschonergrund-Bad, Zschonergrundstr. 61, Kemnitz 46",10.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,34081,68,405780.572,5658081.722
+L967.327521,6915,1,"Deponie Lockwitz (Lehmgrube), B2/92",11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,327521,67,415957.631,5648442.871
+L967.32881,733,1,"Kling Consult, Oskar-Röder Str. 3 (StUFA-Mst.; Ersatz f. Mst. 420)",11.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,32881,67,415436.653,5652783.755
+L967.32812,331,2,"Hamburger Str. 19, techn. Rathaus; B29",12.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-19 00:00:00,32812,67,409024.736,5657192.503
+L967.36226,905,1,"Wiener Platz Dresden (B6/97), westl. Hotel Newa, Höhe Eingang Restaurant",13.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36226,67,411293.34,5655284.795
+L967.36227,906,1,Wiener Platz Dresden (B7/95),12.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36227,67,411408.684,5655203.648
+L967.33987,260,1,"Lutz Kleinert, Boderitzer Str. 29, Mockritz 76/a",10.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,33987,68,412470.811,5652209.024
+L967.34814,580,2,"Jägerpark (Sportplatz), Pegel  HyD 2/86",11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,34814,68,414556.22000000003,5658555.48
+L967.39201,6641,1,"PENTACON, Junghansstraße 1-3, P10 bzw. G1",11.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,39201,67,415783.532,5655060.861
+L967.39277,6717,1,"P111, Bramschstraße, Dresden-Tunnel",11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,39277,67,408360.204,5656011.567
+L967.39307,6747,1,"Gaswerk Dresden, Gasanstaltstraße 10, GWM99/3",13.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,39307,67,414909.686,5653298.654
+L967.39335,6775,1,"Siemens Technopark, Scharfenberger Straße, P12",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,39335,67,408207.309,5658974.612
+L967.39352,6792,1,"ehem. Feriendorf Langebrück, Dörnichtweg 4, Langebrück 708",10.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-05 00:00:00,39352,68,420424.25,5664706.4
+L967.327411,6804,1,"Hy 1/81 WW RADEBEUL O, Neubrunnstraße 8, hinter Gebäude",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,327411,67,407190.044,5661836.172
+L967.327413,6806,1,"KH Friedrichstadt, Haus H, Südwestecke, P21",14.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-19 00:00:00,327413,67,410229.895,5657048.535
+L967.327472,6865,1,"Steuer-GWM, HWEA, Frauenkirche, P1/05",15.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,327472,67,411774.157,5656381.879
+L967.327517,6911,1,"Deutsches Hygiene-Museum Dresden, GWMSt.1",14.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,327517,67,412076.903,5655538.026
+L967.327518,6912,1,"Deutsches Hygiene-Museum Dresden, GWMSt.2",17.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,327518,67,412407.719,5655499.854
+L967.751103,6805,2,"AWD Parkplatz, GWM 3/01",11.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-18 00:00:00,751103,67,405382.719,5662476.284
+L967.491058,6809,2,Br1/98 o,12.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,491058,67,408196.633,5660959.536
+L967.333928,6819,3,"Spitzhausstraße (Flst.: 391), Abstrom Purotex, Hy D 1/03",12.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,333928,67,407387.581,5661017.945
+L967.333930,6822,3,"ehem. Dico-Werk, An der Niedermühle 4, P5/03 (Dreifachpegel)",11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,333930,67,416502.778,5649616.465
+L967.331784,6889,2,"Seewiesenweg, Rondell, GWM2 (Dreifachmessst.)",12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-18 00:00:00,331784,67,407649.15,5660670.8
+L967.35657,7009,3,"Gartenanl. Nordhöhe, Weg F, BMNr 5.1/94",10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-20 00:00:00,35657,67,412934.737,5660667.618
+L967.39386,7017,1,BK 1/31 GM  (Autobahn),9.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,39386,67,402323.435,5656009.579
+L967.39397,7028,1,BK 1/15GM (Autobahn),10.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,39397,67,402819.201,5655733.915
+L967.39448,7079,1,"Arndt Knisse, Podemus Hauptstraße 2, Podemus 21 e",10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39448,68,403866.067,5657190.8
+L967.39450,7081,1,"LHD, Podemus Dorfplatz, Podemus 13",9.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39450,68,403707.913,5657490.999
+L967.39455,7086,1,"ehem. Gemeindebrunnen Leuteritz, Cossebaude 1130",10.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39455,68,403605.331,5659322.105
+L967.39481,7112,1,"Gärtnerei Bernhardt, Gartenstraße 82, Niedergohlis 303/4",12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39481,68,404693.574,5660675.694
+L967.39537,7168,1,"LTV-GWM 17, Gohlis, Neubau Wirtschaftshalle, LTV-Areal",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39537,68,404586.58,5661164.46
+L967.39540,7171,1,HWS Deich LTV GWM 03,11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39540,67,406626.569,5659136.103
+L967.39541,7172,1,HWS Deich LTV GWM 04,11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39541,67,406349.343,5659744.096
+L967.39543,7174,1,HWS Deich LTV GWM 06,12.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39543,67,406045.266,5659952.352
+L967.39544,7175,1,HWS Deich LTV GWM 07,10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39544,67,405920.126,5660326.015
+L967.39545,7176,1,HWS Deich LTV GWM 08,11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39545,67,405656.981,5660614.081
+L967.39546,7177,1,HWS Deich LTV GWM 09,11.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39546,67,405377.526,5660625.313
+L967.39547,7178,1,HWS Deich LTV GWM 10,10.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39547,67,405045.738,5660999.148
+L967.39548,7179,1,HWS Deich LTV GWM 11,11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39548,67,404864.459,5661272.622
+L967.39550,7181,1,HWS Deich LTV GWM 13,10.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39550,67,404215.66000000003,5661024.305
+L967.39552,7183,1,HWS Deich LTV GWM 15,11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39552,67,403768.089,5660552.165
+L967.169117,7299,1,Monitoring KST Zschieren P2/14,9.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169117,67,420986.387,5649118.193
+L967.336702,6922,2,"P1/03 (Doppelpegel), August-Bebel-Straße 19, ehem. Heizöllager",11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,336702,67,412598.524,5654304.399
+L967.336703,6925,2,"WW Tolkewitz, Elbwiesen Heber I, GWMS 1/2003 (1-03)",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-29 00:00:00,336703,67,417487.34,5654573.527
+L967.327549,6943,1,"HWEA Hotel Bellevue, Große Meißner Straße 15, P1/03 (Steuer-GWM)",16.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-27 00:00:00,327549,67,411530.122,5657106.484
+L967.42268,7023,1,BK 1/9 GM (Autobahn),10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,42268,67,402490.56,5656990.916
+L967.169045,7227,1,Deponie Seeligstr. ; P 1/95;  Zugang nur nach vorh. Abstimmung ( Eigentümer Kraske Tel. 488 5960),11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-08 00:00:00,169045,67,417585.887,5664658.891
+L967.169076,7258,1,An den Bahnhäusern ; GWM 48480252,8.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-05 00:00:00,169076,67,418135.663,5664783.832
+L967.169077,7259,1,Forstamt ; GWM 48491135,9.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-05 00:00:00,169077,67,419030.304,5664438.97
+L967.169096,7278,1,"HWSM Vereinigte Weißeritz 
+GWM 1/13",14.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169096,67,409346.058,5655538.721
+L967.169098,7280,1,"HWSM Vereinigte Weißeritz 
+GWM 3/13",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169098,67,409285.625,5655815.391
+L967.169116,7298,1,Monitoring KST Zschieren P1/14,11.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169116,67,420670.513,5649383.088
+L967.1781132,7275,2,"P3/13, Behringstraße 23",13.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,1781132,67,410002.962,5656520.215
+L967.335498,8020,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM20",9.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335498,67,413067.806,5664390.576
+L967.335500,8022,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM22",9.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335500,67,413543.628,5664918.955
+L967.335504,8026,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM26",9.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335504,67,414463.861,5665953.712
+L967.335507,8029,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM29",9.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335507,67,415099.91000000003,5666529.973
+L967.335551,8073,1,"Pirnaer Landstraße, Kiestagebau Sporbitz (Kiesgrube), P3/97",8.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,335551,67,419855.266,5649694.287
+L967.335563,8085,1,"Theaterplatz 2, GWEA Semperoper, Messstelle 2/04",15.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,335563,67,411350.2,5656761.84
+L967.36229,908,1,"Wiener Platz Dresden (B12/96), nördlich Hbf. Gehweg, 20 m westl. Kino (zerstört)",14.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36229,67,411058.988,5655163.639
+L967.36230,909,1,"Wiener Platz Dresden (B13/96), nördl. Hbf. Gehweg, westl. Drittel (Messsonde DREWAG)",15.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36230,67,411125.451,5655129.443
+L967.36237,916,1,Wiener Platz Dresden (B54/97),13.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,36237,67,410773.444,5655656.219
+L967.36240,919,1,Wiener Platz Dresden (B77/97),12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36240,67,411688.107,5654902.153
+L967.36241,920,1,Wiener Platz Dresden (B81/97),12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,36241,67,410531.486,5655867.297
+L967.34502,6561,1,"ehem. Notwasserbrunnen  (HyD 502/90), Coventrystraße, Gorbitz 864 - stillgelegt",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,34502,68,407289.351,5656174.289
+L967.35231,631,2,"ARAL Fischhausstr.,  Pegel  Alb 1/94; Alb1-2",10.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-26 00:00:00,35231,67,415072.023,5658314.624
+L967.35159,633,2,"Waldpark, am Vogesenweg gegenüber dem Wasserwerk",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35159,67,415686.487,5656532.469
+L967.39427,7058,1,"Lattermann, Zum Sschmiedeberg 25, Pennrich 63",9.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-09 00:00:00,39427,68,403844.106,5655440.778
+L967.39442,7073,1,"Gartenbau Schumann, Cossebauder Str. 1, Brabschütz",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39442,68,403574.803,5658546.814
+L967.39443,7074,1,"Gartenbau Heiko Mehnert, Oberlandstr. 4, Brabschütz 36 a",12.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39443,68,403604.8,5658414.8
+L967.39444,7075,1,"Menzel, Rennersdorfer Hauptstraße, Rennersdorf 47/21",10.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39444,68,402255.001,5658296.658
+L967.35227,638,3,"Stauffenbergallee (DD-Meßstelle), P. Alb 3/94",11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-27 00:00:00,35227,67,413594.955,5658637.253
+L967.34158,692,1,"Heidemühle, Radeberger Str. 100, Dresdner Heide 298/2",8.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-03 00:00:00,34158,68,419065.272,5660900.433
+L967.35081,902,1,"EB Kindertageseinrichtungen - Kinderhaus Fuchsbau, Reineckeweg 6, Wilschdorf 495/a - stillgelegt",10.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,35081,68,410614.0,5664074.0
+L967.35277,60,3,"Kötzschenbroder Str., GW 2 (ELKO), Dreifachmeßstelle",11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35277,67,408956.82,5659528.309
+L967.35085,62,1,"Sternstraße, GW 5 (ELKO)",11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35085,67,409099.397,5659343.6
+L967.34330,347,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.1, Theaterplatz 2, Altstadt I  866",16.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34330,68,411343.142,5656598.947
+L967.34332,349,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.3, Theaterplatz 2, Altstadt I  866",14.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34332,68,411261.373,5656688.413
+L967.34234,350,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.4, Theaterplatz 2, Altstadt I  866",15.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34234,68,411381.127,5656676.016
+L967.34281,351,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.5 Theaterplatz 2, Altstadt I  866",15.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34281,68,411407.617,5656632.232
+L967.34380,360,1,"WEG, Carl-Immermann-Str. 16, Cotta 173/1",10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-09 00:00:00,34380,68,407991.921,5656694.723
+L967.34169,440,1,"ehem. Kelterei Lockwitzgrund GmbH - Br.2, Lockwitzgrund 40, Lockwitz 209/10",10.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,34169,68,415606.522,5648730.411
+L967.35205,505,1,"P. WW Tännicht neben Br.8, Pegel 18",10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,35205,67,422843.655,5650304.699
+L967.35199,515,1,"P. Stadthalle, Prießnitzgrund",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-22 00:00:00,35199,67,413382.547,5659228.196
+L967.35251,527,1,P. WW Hosterwitz 10/78,10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,35251,67,419235.93,5653055.204
+L967.34962,541,2,"Fischhausstr. (Waldgebiet),  Pegel  HyD 1/86",9.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,34962,67,415642.637,5658710.369
+L967.35028,550,1,P. H-Kippe Hammerweg (Hy D/11/91),10.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35028,67,412304.983,5660958.495
+L967.35132,559,2,"Westseite Stephaniestr., 20 m von Striesener Str. entfernt",13.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35132,67,413458.677,5655908.65
+L967.35076,567,1,"P. HyD 16/85, Heidefriedhof",10.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35076,67,409155.244,5661878.146
+L967.35134,570,2,"Ostseite der A.-Graff-Str., 20 m nördl. der Reinickstraße",13.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35134,67,414013.615,5655608.0
+L967.35135,576,3,am Körnerweg bei km 53 der Elbe,11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-27 00:00:00,35135,67,413883.732,5657793.083
+L967.35071,582,1,P. Dep. Radeburger Str. (HyD 2/91),13.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35071,67,411566.283,5660968.491
+L967.35072,583,1,"P2, Bautzner Straße 72, ehemalige Minol-Tankstelle",11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35072,67,413383.728,5657675.562
+L967.35256,587,1,"Bautzner Straße,  Verkehrsinsel am Waldschlößchen",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,35256,67,414357.638,5658005.669
+L967.35096,593,3,"Weg Toeplerstr./Niedersedlitzer Flutgraben, Ostrand Park",11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,35096,67,417413.693,5653679.228
+L967.35098,596,2,Sportplatz Bärensteiner Str. Südende d. Platzes am Ausgangst,12.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35098,67,415812.756,5654166.463
+L967.35258,600,3,"Gabelung von Marienberger und Altenberger Straße (7a,b/94)",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-27 00:00:00,35258,67,416529.341,5653643.815
+L967.35055,602,1,P. DpD 3/84 Baustoffdeponie; ident. mit 6458,10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35055,67,411688.223,5660610.639
+L967.35107,603,3,"P. Nordfriedhof, Hy D 3/86",10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-27 00:00:00,35107,67,414301.187,5659482.078
+L967.35156,624,2,"Waldpark, in der Mitte des Westrandes",11.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35156,67,415089.10000000003,5656784.834
+L967.34081,6901,1,"Zschonergrund-Bad, Zschonergrundstr. 61, Kemnitz 46",10.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,34081,68,405780.572,5658081.722
+L967.327521,6915,1,"Deponie Lockwitz (Lehmgrube), B2/92",11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,327521,67,415957.631,5648442.871
+L967.32881,733,1,"Kling Consult, Oskar-Röder Str. 3 (StUFA-Mst.; Ersatz f. Mst. 420)",11.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,32881,67,415436.653,5652783.755
+L967.32812,331,2,"Hamburger Str. 19, techn. Rathaus; B29",12.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-19 00:00:00,32812,67,409024.736,5657192.503
+L967.36226,905,1,"Wiener Platz Dresden (B6/97), westl. Hotel Newa, Höhe Eingang Restaurant",13.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36226,67,411293.34,5655284.795
+L967.36227,906,1,Wiener Platz Dresden (B7/95),12.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36227,67,411408.684,5655203.648
+L967.33987,260,1,"Lutz Kleinert, Boderitzer Str. 29, Mockritz 76/a",10.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,33987,68,412470.811,5652209.024
+L967.34814,580,2,"Jägerpark (Sportplatz), Pegel  HyD 2/86",11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,34814,68,414556.22000000003,5658555.48
+L967.39201,6641,1,"PENTACON, Junghansstraße 1-3, P10 bzw. G1",11.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,39201,67,415783.532,5655060.861
+L967.39277,6717,1,"P111, Bramschstraße, Dresden-Tunnel",11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,39277,67,408360.204,5656011.567
+L967.39307,6747,1,"Gaswerk Dresden, Gasanstaltstraße 10, GWM99/3",13.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,39307,67,414909.686,5653298.654
+L967.39335,6775,1,"Siemens Technopark, Scharfenberger Straße, P12",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,39335,67,408207.309,5658974.612
+L967.39352,6792,1,"ehem. Feriendorf Langebrück, Dörnichtweg 4, Langebrück 708",10.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-05 00:00:00,39352,68,420424.25,5664706.4
+L967.327411,6804,1,"Hy 1/81 WW RADEBEUL O, Neubrunnstraße 8, hinter Gebäude",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,327411,67,407190.044,5661836.172
+L967.327413,6806,1,"KH Friedrichstadt, Haus H, Südwestecke, P21",14.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-19 00:00:00,327413,67,410229.895,5657048.535
+L967.327472,6865,1,"Steuer-GWM, HWEA, Frauenkirche, P1/05",15.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,327472,67,411774.157,5656381.879
+L967.327517,6911,1,"Deutsches Hygiene-Museum Dresden, GWMSt.1",14.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,327517,67,412076.903,5655538.026
+L967.327518,6912,1,"Deutsches Hygiene-Museum Dresden, GWMSt.2",17.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,327518,67,412407.719,5655499.854
+L967.751103,6805,2,"AWD Parkplatz, GWM 3/01",11.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-18 00:00:00,751103,67,405382.719,5662476.284
+L967.491058,6809,2,Br1/98 o,12.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,491058,67,408196.633,5660959.536
+L967.333928,6819,3,"Spitzhausstraße (Flst.: 391), Abstrom Purotex, Hy D 1/03",12.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,333928,67,407387.581,5661017.945
+L967.333930,6822,3,"ehem. Dico-Werk, An der Niedermühle 4, P5/03 (Dreifachpegel)",11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,333930,67,416502.778,5649616.465
+L967.331784,6889,2,"Seewiesenweg, Rondell, GWM2 (Dreifachmessst.)",12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-18 00:00:00,331784,67,407649.15,5660670.8
+L967.35657,7009,3,"Gartenanl. Nordhöhe, Weg F, BMNr 5.1/94",10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-20 00:00:00,35657,67,412934.737,5660667.618
+L967.39386,7017,1,BK 1/31 GM  (Autobahn),9.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,39386,67,402323.435,5656009.579
+L967.39397,7028,1,BK 1/15GM (Autobahn),10.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,39397,67,402819.201,5655733.915
+L967.39448,7079,1,"Arndt Knisse, Podemus Hauptstraße 2, Podemus 21 e",10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39448,68,403866.067,5657190.8
+L967.39450,7081,1,"LHD, Podemus Dorfplatz, Podemus 13",9.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39450,68,403707.913,5657490.999
+L967.39455,7086,1,"ehem. Gemeindebrunnen Leuteritz, Cossebaude 1130",10.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39455,68,403605.331,5659322.105
+L967.39481,7112,1,"Gärtnerei Bernhardt, Gartenstraße 82, Niedergohlis 303/4",12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39481,68,404693.574,5660675.694
+L967.39537,7168,1,"LTV-GWM 17, Gohlis, Neubau Wirtschaftshalle, LTV-Areal",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39537,68,404586.58,5661164.46
+L967.39540,7171,1,HWS Deich LTV GWM 03,11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39540,67,406626.569,5659136.103
+L967.39541,7172,1,HWS Deich LTV GWM 04,11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39541,67,406349.343,5659744.096
+L967.39543,7174,1,HWS Deich LTV GWM 06,12.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39543,67,406045.266,5659952.352
+L967.39544,7175,1,HWS Deich LTV GWM 07,10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39544,67,405920.126,5660326.015
+L967.39545,7176,1,HWS Deich LTV GWM 08,11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39545,67,405656.981,5660614.081
+L967.39546,7177,1,HWS Deich LTV GWM 09,11.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39546,67,405377.526,5660625.313
+L967.39547,7178,1,HWS Deich LTV GWM 10,10.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39547,67,405045.738,5660999.148
+L967.39548,7179,1,HWS Deich LTV GWM 11,11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39548,67,404864.459,5661272.622
+L967.39550,7181,1,HWS Deich LTV GWM 13,10.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39550,67,404215.66000000003,5661024.305
+L967.39552,7183,1,HWS Deich LTV GWM 15,11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39552,67,403768.089,5660552.165
+L967.169117,7299,1,Monitoring KST Zschieren P2/14,9.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169117,67,420986.387,5649118.193
+L967.336702,6922,2,"P1/03 (Doppelpegel), August-Bebel-Straße 19, ehem. Heizöllager",11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,336702,67,412598.524,5654304.399
+L967.336703,6925,2,"WW Tolkewitz, Elbwiesen Heber I, GWMS 1/2003 (1-03)",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-29 00:00:00,336703,67,417487.34,5654573.527
+L967.327549,6943,1,"HWEA Hotel Bellevue, Große Meißner Straße 15, P1/03 (Steuer-GWM)",16.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-27 00:00:00,327549,67,411530.122,5657106.484
+L967.42268,7023,1,BK 1/9 GM (Autobahn),10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,42268,67,402490.56,5656990.916
+L967.169045,7227,1,Deponie Seeligstr. ; P 1/95;  Zugang nur nach vorh. Abstimmung ( Eigentümer Kraske Tel. 488 5960),11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-08 00:00:00,169045,67,417585.887,5664658.891
+L967.169076,7258,1,An den Bahnhäusern ; GWM 48480252,8.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-05 00:00:00,169076,67,418135.663,5664783.832
+L967.169077,7259,1,Forstamt ; GWM 48491135,9.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-05 00:00:00,169077,67,419030.304,5664438.97
+L967.169096,7278,1,"HWSM Vereinigte Weißeritz 
+GWM 1/13",14.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169096,67,409346.058,5655538.721
+L967.169098,7280,1,"HWSM Vereinigte Weißeritz 
+GWM 3/13",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169098,67,409285.625,5655815.391
+L967.169116,7298,1,Monitoring KST Zschieren P1/14,11.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169116,67,420670.513,5649383.088
+L967.1781132,7275,2,"P3/13, Behringstraße 23",13.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,1781132,67,410002.962,5656520.215
+L967.335498,8020,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM20",9.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335498,67,413067.806,5664390.576
+L967.335500,8022,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM22",9.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335500,67,413543.628,5664918.955
+L967.335504,8026,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM26",9.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335504,67,414463.861,5665953.712
+L967.335507,8029,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM29",9.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335507,67,415099.91000000003,5666529.973
+L967.335551,8073,1,"Pirnaer Landstraße, Kiestagebau Sporbitz (Kiesgrube), P3/97",8.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,335551,67,419855.266,5649694.287
+L967.335563,8085,1,"Theaterplatz 2, GWEA Semperoper, Messstelle 2/04",15.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,335563,67,411350.2,5656761.84
+L967.36229,908,1,"Wiener Platz Dresden (B12/96), nördlich Hbf. Gehweg, 20 m westl. Kino (zerstört)",14.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36229,67,411058.988,5655163.639
+L967.36230,909,1,"Wiener Platz Dresden (B13/96), nördl. Hbf. Gehweg, westl. Drittel (Messsonde DREWAG)",15.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36230,67,411125.451,5655129.443
+L967.36237,916,1,Wiener Platz Dresden (B54/97),13.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,36237,67,410773.444,5655656.219
+L967.36240,919,1,Wiener Platz Dresden (B77/97),12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36240,67,411688.107,5654902.153
+L967.36241,920,1,Wiener Platz Dresden (B81/97),12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,36241,67,410531.486,5655867.297
+L967.34502,6561,1,"ehem. Notwasserbrunnen  (HyD 502/90), Coventrystraße, Gorbitz 864 - stillgelegt",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,34502,68,407289.351,5656174.289
+L967.35231,631,2,"ARAL Fischhausstr.,  Pegel  Alb 1/94; Alb1-2",10.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-26 00:00:00,35231,67,415072.023,5658314.624
+L967.35159,633,2,"Waldpark, am Vogesenweg gegenüber dem Wasserwerk",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35159,67,415686.487,5656532.469
+L967.39427,7058,1,"Lattermann, Zum Sschmiedeberg 25, Pennrich 63",9.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-09 00:00:00,39427,68,403844.106,5655440.778
+L967.39442,7073,1,"Gartenbau Schumann, Cossebauder Str. 1, Brabschütz",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39442,68,403574.803,5658546.814
+L967.39443,7074,1,"Gartenbau Heiko Mehnert, Oberlandstr. 4, Brabschütz 36 a",12.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39443,68,403604.8,5658414.8
+L967.39444,7075,1,"Menzel, Rennersdorfer Hauptstraße, Rennersdorf 47/21",10.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39444,68,402255.001,5658296.658
+L967.35227,638,3,"Stauffenbergallee (DD-Meßstelle), P. Alb 3/94",11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-27 00:00:00,35227,67,413594.955,5658637.253
+L967.34158,692,1,"Heidemühle, Radeberger Str. 100, Dresdner Heide 298/2",8.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-03 00:00:00,34158,68,419065.272,5660900.433
+L967.35081,902,1,"EB Kindertageseinrichtungen - Kinderhaus Fuchsbau, Reineckeweg 6, Wilschdorf 495/a - stillgelegt",10.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,35081,68,410614.0,5664074.0
+L967.35277,60,3,"Kötzschenbroder Str., GW 2 (ELKO), Dreifachmeßstelle",11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35277,67,408956.82,5659528.309
+L967.35085,62,1,"Sternstraße, GW 5 (ELKO)",11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35085,67,409099.397,5659343.6
+L967.34330,347,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.1, Theaterplatz 2, Altstadt I  866",16.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34330,68,411343.142,5656598.947
+L967.34332,349,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.3, Theaterplatz 2, Altstadt I  866",14.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34332,68,411261.373,5656688.413
+L967.34234,350,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.4, Theaterplatz 2, Altstadt I  866",15.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34234,68,411381.127,5656676.016
+L967.34281,351,1,"Zentraler Kälteverbund Schloss / Semperoper / Sempergalerie, Br.5 Theaterplatz 2, Altstadt I  866",15.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,34281,68,411407.617,5656632.232
+L967.34380,360,1,"WEG, Carl-Immermann-Str. 16, Cotta 173/1",10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-09 00:00:00,34380,68,407991.921,5656694.723
+L967.34169,440,1,"ehem. Kelterei Lockwitzgrund GmbH - Br.2, Lockwitzgrund 40, Lockwitz 209/10",10.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,34169,68,415606.522,5648730.411
+L967.35205,505,1,"P. WW Tännicht neben Br.8, Pegel 18",10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,35205,67,422843.655,5650304.699
+L967.35199,515,1,"P. Stadthalle, Prießnitzgrund",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-22 00:00:00,35199,67,413382.547,5659228.196
+L967.35251,527,1,P. WW Hosterwitz 10/78,10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,35251,67,419235.93,5653055.204
+L967.34962,541,2,"Fischhausstr. (Waldgebiet),  Pegel  HyD 1/86",9.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,34962,67,415642.637,5658710.369
+L967.35028,550,1,P. H-Kippe Hammerweg (Hy D/11/91),10.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35028,67,412304.983,5660958.495
+L967.35132,559,2,"Westseite Stephaniestr., 20 m von Striesener Str. entfernt",13.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35132,67,413458.677,5655908.65
+L967.35076,567,1,"P. HyD 16/85, Heidefriedhof",10.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35076,67,409155.244,5661878.146
+L967.35134,570,2,"Ostseite der A.-Graff-Str., 20 m nördl. der Reinickstraße",13.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35134,67,414013.615,5655608.0
+L967.35135,576,3,am Körnerweg bei km 53 der Elbe,11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-27 00:00:00,35135,67,413883.732,5657793.083
+L967.35071,582,1,P. Dep. Radeburger Str. (HyD 2/91),13.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35071,67,411566.283,5660968.491
+L967.35072,583,1,"P2, Bautzner Straße 72, ehemalige Minol-Tankstelle",11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35072,67,413383.728,5657675.562
+L967.35256,587,1,"Bautzner Straße,  Verkehrsinsel am Waldschlößchen",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,35256,67,414357.638,5658005.669
+L967.35096,593,3,"Weg Toeplerstr./Niedersedlitzer Flutgraben, Ostrand Park",11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,35096,67,417413.693,5653679.228
+L967.35098,596,2,Sportplatz Bärensteiner Str. Südende d. Platzes am Ausgangst,12.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,35098,67,415812.756,5654166.463
+L967.35258,600,3,"Gabelung von Marienberger und Altenberger Straße (7a,b/94)",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-27 00:00:00,35258,67,416529.341,5653643.815
+L967.35055,602,1,P. DpD 3/84 Baustoffdeponie; ident. mit 6458,10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,35055,67,411688.223,5660610.639
+L967.35107,603,3,"P. Nordfriedhof, Hy D 3/86",10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-27 00:00:00,35107,67,414301.187,5659482.078
+L967.35156,624,2,"Waldpark, in der Mitte des Westrandes",11.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-21 00:00:00,35156,67,415089.10000000003,5656784.834
+L967.34081,6901,1,"Zschonergrund-Bad, Zschonergrundstr. 61, Kemnitz 46",10.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,34081,68,405780.572,5658081.722
+L967.327521,6915,1,"Deponie Lockwitz (Lehmgrube), B2/92",11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,327521,67,415957.631,5648442.871
+L967.32881,733,1,"Kling Consult, Oskar-Röder Str. 3 (StUFA-Mst.; Ersatz f. Mst. 420)",11.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,32881,67,415436.653,5652783.755
+L967.32812,331,2,"Hamburger Str. 19, techn. Rathaus; B29",12.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-19 00:00:00,32812,67,409024.736,5657192.503
+L967.36226,905,1,"Wiener Platz Dresden (B6/97), westl. Hotel Newa, Höhe Eingang Restaurant",13.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36226,67,411293.34,5655284.795
+L967.36227,906,1,Wiener Platz Dresden (B7/95),12.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36227,67,411408.684,5655203.648
+L967.33987,260,1,"Lutz Kleinert, Boderitzer Str. 29, Mockritz 76/a",10.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,33987,68,412470.811,5652209.024
+L967.34814,580,2,"Jägerpark (Sportplatz), Pegel  HyD 2/86",11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,34814,68,414556.22000000003,5658555.48
+L967.39201,6641,1,"PENTACON, Junghansstraße 1-3, P10 bzw. G1",11.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,39201,67,415783.532,5655060.861
+L967.39277,6717,1,"P111, Bramschstraße, Dresden-Tunnel",11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,39277,67,408360.204,5656011.567
+L967.39307,6747,1,"Gaswerk Dresden, Gasanstaltstraße 10, GWM99/3",13.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,39307,67,414909.686,5653298.654
+L967.39335,6775,1,"Siemens Technopark, Scharfenberger Straße, P12",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,39335,67,408207.309,5658974.612
+L967.39352,6792,1,"ehem. Feriendorf Langebrück, Dörnichtweg 4, Langebrück 708",10.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-05 00:00:00,39352,68,420424.25,5664706.4
+L967.327411,6804,1,"Hy 1/81 WW RADEBEUL O, Neubrunnstraße 8, hinter Gebäude",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,327411,67,407190.044,5661836.172
+L967.327413,6806,1,"KH Friedrichstadt, Haus H, Südwestecke, P21",14.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-19 00:00:00,327413,67,410229.895,5657048.535
+L967.327472,6865,1,"Steuer-GWM, HWEA, Frauenkirche, P1/05",15.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-22 00:00:00,327472,67,411774.157,5656381.879
+L967.327517,6911,1,"Deutsches Hygiene-Museum Dresden, GWMSt.1",14.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,327517,67,412076.903,5655538.026
+L967.327518,6912,1,"Deutsches Hygiene-Museum Dresden, GWMSt.2",17.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,327518,67,412407.719,5655499.854
+L967.751103,6805,2,"AWD Parkplatz, GWM 3/01",11.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-18 00:00:00,751103,67,405382.719,5662476.284
+L967.491058,6809,2,Br1/98 o,12.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,491058,67,408196.633,5660959.536
+L967.333928,6819,3,"Spitzhausstraße (Flst.: 391), Abstrom Purotex, Hy D 1/03",12.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,333928,67,407387.581,5661017.945
+L967.333930,6822,3,"ehem. Dico-Werk, An der Niedermühle 4, P5/03 (Dreifachpegel)",11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,333930,67,416502.778,5649616.465
+L967.331784,6889,2,"Seewiesenweg, Rondell, GWM2 (Dreifachmessst.)",12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-18 00:00:00,331784,67,407649.15,5660670.8
+L967.35657,7009,3,"Gartenanl. Nordhöhe, Weg F, BMNr 5.1/94",10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-20 00:00:00,35657,67,412934.737,5660667.618
+L967.39386,7017,1,BK 1/31 GM  (Autobahn),9.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,39386,67,402323.435,5656009.579
+L967.39397,7028,1,BK 1/15GM (Autobahn),10.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,39397,67,402819.201,5655733.915
+L967.39448,7079,1,"Arndt Knisse, Podemus Hauptstraße 2, Podemus 21 e",10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39448,68,403866.067,5657190.8
+L967.39450,7081,1,"LHD, Podemus Dorfplatz, Podemus 13",9.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39450,68,403707.913,5657490.999
+L967.39455,7086,1,"ehem. Gemeindebrunnen Leuteritz, Cossebaude 1130",10.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,39455,68,403605.331,5659322.105
+L967.39481,7112,1,"Gärtnerei Bernhardt, Gartenstraße 82, Niedergohlis 303/4",12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39481,68,404693.574,5660675.694
+L967.39537,7168,1,"LTV-GWM 17, Gohlis, Neubau Wirtschaftshalle, LTV-Areal",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39537,68,404586.58,5661164.46
+L967.39540,7171,1,HWS Deich LTV GWM 03,11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39540,67,406626.569,5659136.103
+L967.39541,7172,1,HWS Deich LTV GWM 04,11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39541,67,406349.343,5659744.096
+L967.39543,7174,1,HWS Deich LTV GWM 06,12.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39543,67,406045.266,5659952.352
+L967.39544,7175,1,HWS Deich LTV GWM 07,10.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39544,67,405920.126,5660326.015
+L967.39545,7176,1,HWS Deich LTV GWM 08,11.3,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39545,67,405656.981,5660614.081
+L967.39546,7177,1,HWS Deich LTV GWM 09,11.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39546,67,405377.526,5660625.313
+L967.39547,7178,1,HWS Deich LTV GWM 10,10.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39547,67,405045.738,5660999.148
+L967.39548,7179,1,HWS Deich LTV GWM 11,11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39548,67,404864.459,5661272.622
+L967.39550,7181,1,HWS Deich LTV GWM 13,10.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39550,67,404215.66000000003,5661024.305
+L967.39552,7183,1,HWS Deich LTV GWM 15,11.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,39552,67,403768.089,5660552.165
+L967.169117,7299,1,Monitoring KST Zschieren P2/14,9.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169117,67,420986.387,5649118.193
+L967.336702,6922,2,"P1/03 (Doppelpegel), August-Bebel-Straße 19, ehem. Heizöllager",11.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,336702,67,412598.524,5654304.399
+L967.336703,6925,2,"WW Tolkewitz, Elbwiesen Heber I, GWMS 1/2003 (1-03)",12.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,2,2015-05-29 00:00:00,336703,67,417487.34,5654573.527
+L967.327549,6943,1,"HWEA Hotel Bellevue, Große Meißner Straße 15, P1/03 (Steuer-GWM)",16.8,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-27 00:00:00,327549,67,411530.122,5657106.484
+L967.42268,7023,1,BK 1/9 GM (Autobahn),10.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,42268,67,402490.56,5656990.916
+L967.169045,7227,1,Deponie Seeligstr. ; P 1/95;  Zugang nur nach vorh. Abstimmung ( Eigentümer Kraske Tel. 488 5960),11.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-08 00:00:00,169045,67,417585.887,5664658.891
+L967.169076,7258,1,An den Bahnhäusern ; GWM 48480252,8.9,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-05 00:00:00,169076,67,418135.663,5664783.832
+L967.169077,7259,1,Forstamt ; GWM 48491135,9.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-05 00:00:00,169077,67,419030.304,5664438.97
+L967.169096,7278,1,"HWSM Vereinigte Weißeritz 
+GWM 1/13",14.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169096,67,409346.058,5655538.721
+L967.169098,7280,1,"HWSM Vereinigte Weißeritz 
+GWM 3/13",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169098,67,409285.625,5655815.391
+L967.169116,7298,1,Monitoring KST Zschieren P1/14,11.1,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,169116,67,420670.513,5649383.088
+L967.1781132,7275,2,"P3/13, Behringstraße 23",13.0,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-26 00:00:00,1781132,67,410002.962,5656520.215
+L967.335498,8020,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM20",9.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335498,67,413067.806,5664390.576
+L967.335500,8022,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM22",9.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335500,67,413543.628,5664918.955
+L967.335504,8026,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM26",9.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335504,67,414463.861,5665953.712
+L967.335507,8029,1,"Flughafen Dresden, Sanierung/Ausbau SLB, GWM29",9.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-04 00:00:00,335507,67,415099.91000000003,5666529.973
+L967.335551,8073,1,"Pirnaer Landstraße, Kiestagebau Sporbitz (Kiesgrube), P3/97",8.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-18 00:00:00,335551,67,419855.266,5649694.287
+L967.335563,8085,1,"Theaterplatz 2, GWEA Semperoper, Messstelle 2/04",15.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-29 00:00:00,335563,67,411350.2,5656761.84
+L967.36229,908,1,"Wiener Platz Dresden (B12/96), nördlich Hbf. Gehweg, 20 m westl. Kino (zerstört)",14.6,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36229,67,411058.988,5655163.639
+L967.36230,909,1,"Wiener Platz Dresden (B13/96), nördl. Hbf. Gehweg, westl. Drittel (Messsonde DREWAG)",15.200000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36230,67,411125.451,5655129.443
+L967.36237,916,1,Wiener Platz Dresden (B54/97),13.5,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,36237,67,410773.444,5655656.219
+L967.36240,919,1,Wiener Platz Dresden (B77/97),12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-21 00:00:00,36240,67,411688.107,5654902.153
+L967.36241,920,1,Wiener Platz Dresden (B81/97),12.700000000000001,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-05-20 00:00:00,36241,67,410531.486,5655867.297
+L967.34502,6561,1,"ehem. Notwasserbrunnen  (HyD 502/90), Coventrystraße, Gorbitz 864 - stillgelegt",11.4,Wassertemperatur(T2) 1m über Messstellensohle,°C,12,2015-06-02 00:00:00,34502,68,407289.351,5656174.289

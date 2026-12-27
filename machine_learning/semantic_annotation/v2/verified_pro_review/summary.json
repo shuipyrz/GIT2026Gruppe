@@ -1,0 +1,128 @@
+{
+  "fields": 2946,
+  "datasets": 224,
+  "review_fields": 1395,
+  "successful_second_classifications": 1395,
+  "outcomes": {
+    "retained_suggested": 1161,
+    "l1_agree": 1093,
+    "l1_disagree": 301,
+    "original_unlabeled": 390,
+    "review_unlabeled": 1
+  },
+  "supervised_fields": 2254,
+  "api_attempts": 384,
+  "request_statuses": {
+    "success": 248,
+    "balance_rejected": 136
+  },
+  "input_tokens": 791377,
+  "output_tokens": 103470,
+  "review_cost_usd": 1.191727416,
+  "prior_cost_usd": 1.724515152,
+  "cumulative_cost_usd": 2.916242568,
+  "distribution": [
+    {
+      "l1_code": "L01",
+      "l1_name": "Spatial & Geometric Information",
+      "fields": 185,
+      "datasets": 82
+    },
+    {
+      "l1_code": "L02",
+      "l1_name": "Feature Classification",
+      "fields": 99,
+      "datasets": 67
+    },
+    {
+      "l1_code": "L03",
+      "l1_name": "Land Use & Land Cover",
+      "fields": 50,
+      "datasets": 15
+    },
+    {
+      "l1_code": "L04",
+      "l1_name": "Built Environment",
+      "fields": 68,
+      "datasets": 18
+    },
+    {
+      "l1_code": "L05",
+      "l1_name": "Transportation & Mobility",
+      "fields": 108,
+      "datasets": 25
+    },
+    {
+      "l1_code": "L06",
+      "l1_name": "Population & Demographics",
+      "fields": 62,
+      "datasets": 24
+    },
+    {
+      "l1_code": "L07",
+      "l1_name": "Economy & Society",
+      "fields": 80,
+      "datasets": 16
+    },
+    {
+      "l1_code": "L08",
+      "l1_name": "Public Services & Infrastructure",
+      "fields": 20,
+      "datasets": 7
+    },
+    {
+      "l1_code": "L09",
+      "l1_name": "Administrative & Organizational Information",
+      "fields": 135,
+      "datasets": 63
+    },
+    {
+      "l1_code": "L10",
+      "l1_name": "Terrain & Geology",
+      "fields": 35,
+      "datasets": 6
+    },
+    {
+      "l1_code": "L11",
+      "l1_name": "Hydrology & Water Resources",
+      "fields": 46,
+      "datasets": 15
+    },
+    {
+      "l1_code": "L12",
+      "l1_name": "Climate & Meteorology",
+      "fields": 14,
+      "datasets": 8
+    },
+    {
+      "l1_code": "L13",
+      "l1_name": "Environment & Ecology",
+      "fields": 76,
+      "datasets": 19
+    },
+    {
+      "l1_code": "L14",
+      "l1_name": "Remote Sensing & Derived Products",
+      "fields": 0,
+      "datasets": 0
+    },
+    {
+      "l1_code": "L15",
+      "l1_name": "Identity & Descriptive Information",
+      "fields": 940,
+      "datasets": 191
+    },
+    {
+      "l1_code": "L16",
+      "l1_name": "Data Metadata & Quality",
+      "fields": 48,
+      "datasets": 40
+    },
+    {
+      "l1_code": "L17",
+      "l1_name": "Temporal Information",
+      "fields": 288,
+      "datasets": 167
+    }
+  ]
+}

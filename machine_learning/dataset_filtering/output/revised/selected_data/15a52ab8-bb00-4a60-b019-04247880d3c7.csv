@@ -1,0 +1,501 @@
+﻿gml_id,versickerung,erlaeuterung,merkm,objectid,katnam,grafik,typ,flaeche
+L1248.92,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,92,40,2005-11-07 00:00:00,MAEBIDE,87503.06901563
+L1248.93,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,93,40,2005-11-07 00:00:00,MAEBIDE,230275.70488867
+L1248.94,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,94,40,2005-11-07 00:00:00,MAEBIDE,64933.12633449
+L1248.67,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,67,40,2005-11-07 00:00:00,MAEBIDE,5491.84953487
+L1248.82,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,82,40,2005-11-07 00:00:00,MAEBIDE,663275.44597077
+L1248.85,Versickerung überprüfen,anstehendes Festgestein,57,85,40,2005-11-07 00:00:00,MAEBIDE,86038.55089435
+L1248.87,Versickerung überprüfen,anstehendes Festgestein,57,87,40,2005-11-07 00:00:00,MAEBIDE,4025026.27950657
+L1248.75,Versickerung überprüfen,anstehendes Festgestein,57,75,40,2005-11-07 00:00:00,MAEBIDE,9042.01609765
+L1248.77,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,77,40,2005-11-07 00:00:00,MAEBIDE,14953.68078363
+L1248.100,Versickerung überprüfen,anstehendes Festgestein,57,100,40,2005-11-07 00:00:00,MAEBIDE,37013.49003171
+L1248.101,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,101,40,2005-11-07 00:00:00,MAEBIDE,1003022.82442022
+L1248.47,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,47,40,2005-11-07 00:00:00,MAEBIDE,166314.36008188
+L1248.56,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,56,40,2005-11-07 00:00:00,MAEBIDE,17255.67172063
+L1248.57,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,57,40,2005-11-07 00:00:00,MAEBIDE,12337.75907241
+L1248.58,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,58,40,2005-11-07 00:00:00,MAEBIDE,47068.70467939
+L1248.62,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,62,40,2005-11-07 00:00:00,MAEBIDE,28650.60607298
+L1248.102,Versickerung überprüfen,anstehendes Festgestein,57,102,40,2005-11-07 00:00:00,MAEBIDE,24250.04473765
+L1248.108,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,108,40,2005-11-07 00:00:00,MAEBIDE,42608.24000401
+L1248.161,Versickerung überprüfen,anstehendes Festgestein,57,161,40,2005-11-07 00:00:00,MAEBIDE,978.71925604
+L1248.130,Versickerung überprüfen,anstehendes Festgestein,57,130,40,2005-11-07 00:00:00,MAEBIDE,2746.73326759
+L1248.131,Versickerung überprüfen,anstehendes Festgestein,57,131,40,2005-11-07 00:00:00,MAEBIDE,9388.32801848
+L1248.65,Versickerung überprüfen,anstehendes Festgestein,57,65,40,2005-11-07 00:00:00,MAEBIDE,15047.18611801
+L1248.66,Versickerung überprüfen,anstehendes Festgestein,57,66,40,2005-11-07 00:00:00,MAEBIDE,60588.53087723
+L1248.136,Versickerung überprüfen,anstehendes Festgestein,57,136,40,2005-11-07 00:00:00,MAEBIDE,398058.6258548
+L1248.51,Versickerung überprüfen,anstehendes Festgestein,57,51,40,2005-11-07 00:00:00,MAEBIDE,7946.55270997
+L1248.124,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,124,40,2005-11-07 00:00:00,MAEBIDE,41972.38083785
+L1248.132,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,132,40,2005-11-07 00:00:00,MAEBIDE,91234.00270304
+L1248.133,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,133,40,2005-11-07 00:00:00,MAEBIDE,6366.05420044
+L1248.134,Versickerung überprüfen,anstehendes Festgestein,57,134,40,2005-11-07 00:00:00,MAEBIDE,7321.46354403
+L1248.140,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,140,40,2005-11-07 00:00:00,MAEBIDE,20345954.1543017
+L1248.64,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,64,40,2005-11-07 00:00:00,MAEBIDE,3517.67856591
+L1248.156,Versickerung überprüfen,anstehendes Festgestein,57,156,40,2005-11-07 00:00:00,MAEBIDE,190271.70708108
+L1248.152,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,152,40,2005-11-07 00:00:00,MAEBIDE,1877006.21294981
+L1248.155,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,155,40,2005-11-07 00:00:00,MAEBIDE,327485.49853573
+L1248.109,Versickerung überprüfen,anstehendes Festgestein,57,109,40,2005-11-07 00:00:00,MAEBIDE,963626.79774704
+L1248.111,Versickerung überprüfen,anstehendes Festgestein,57,111,40,2005-11-07 00:00:00,MAEBIDE,7694.31324503
+L1248.112,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,112,40,2005-11-07 00:00:00,MAEBIDE,639091.54498641
+L1248.190,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,190,40,2005-11-07 00:00:00,MAEBIDE,16255.23620416
+L1248.212,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,212,40,2005-11-07 00:00:00,MAEBIDE,636221.72824463
+L1248.213,Versickerung überprüfen,anstehendes Festgestein,57,213,40,2005-11-07 00:00:00,MAEBIDE,984.69461468
+L1248.194,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,194,40,2005-11-07 00:00:00,MAEBIDE,80828.22477698
+L1248.174,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,174,40,2005-11-07 00:00:00,MAEBIDE,414405.64929845
+L1248.175,Versickerung überprüfen,anstehendes Festgestein,57,175,40,2005-11-07 00:00:00,MAEBIDE,39353.76613915
+L1248.176,Versickerung überprüfen,anstehendes Festgestein,57,176,40,2005-11-07 00:00:00,MAEBIDE,71030.76664669
+L1248.180,Versickerung überprüfen,anstehendes Festgestein,57,180,40,2005-11-07 00:00:00,MAEBIDE,3345368.88181579
+L1248.183,Versickerung überprüfen,anstehendes Festgestein,57,183,40,2005-11-07 00:00:00,MAEBIDE,143009.52945335
+L1248.185,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,185,40,2005-11-07 00:00:00,MAEBIDE,7126.78894337
+L1248.219,Versickerung überprüfen,anstehendes Festgestein,57,219,40,2005-11-07 00:00:00,MAEBIDE,57921.14352717
+L1248.201,Versickerung überprüfen,anstehendes Festgestein,57,201,40,2005-11-07 00:00:00,MAEBIDE,9937.38768319
+L1248.277,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,277,40,2005-11-07 00:00:00,MAEBIDE,209673.97554835
+L1248.248,Versickerung überprüfen,anstehendes Festgestein,57,248,40,2005-11-07 00:00:00,MAEBIDE,10881.33172524
+L1248.251,Versickerung überprüfen,anstehendes Festgestein,57,251,40,2005-11-07 00:00:00,MAEBIDE,30529.90113197
+L1248.246,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,246,40,2005-11-07 00:00:00,MAEBIDE,109093.93131389
+L1248.270,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,270,40,2005-11-07 00:00:00,MAEBIDE,8391.41259101
+L1248.256,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,256,40,2005-11-07 00:00:00,MAEBIDE,78106.96866046
+L1248.257,Versickerung überprüfen,anstehendes Festgestein,57,257,40,2005-11-07 00:00:00,MAEBIDE,964391.82910542
+L1248.265,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,265,40,2005-11-07 00:00:00,MAEBIDE,248671.21223258
+L1248.220,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,220,40,2005-11-07 00:00:00,MAEBIDE,19005.55893661
+L1248.237,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,237,40,2005-11-07 00:00:00,MAEBIDE,112509.45586755
+L1248.308,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,308,40,2005-11-07 00:00:00,MAEBIDE,16284.81022284
+L1248.311,Versickerung überprüfen,anstehendes Festgestein,57,311,40,2005-11-07 00:00:00,MAEBIDE,1650668.10709159
+L1248.317,Versickerung überprüfen,anstehendes Festgestein,57,317,40,2005-11-07 00:00:00,MAEBIDE,481426.56782542
+L1248.306,Versickerung überprüfen,anstehendes Festgestein,57,306,40,2005-11-07 00:00:00,MAEBIDE,4771.04936891
+L1248.357,Versickerung überprüfen,anstehendes Festgestein,57,357,40,2005-11-07 00:00:00,MAEBIDE,2176410.7286565
+L1248.313,Versickerung überprüfen,anstehendes Festgestein,57,313,40,2005-11-07 00:00:00,MAEBIDE,19511.38854935
+L1248.316,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,316,40,2005-11-07 00:00:00,MAEBIDE,21674.29911387
+L1248.290,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,290,40,2005-11-07 00:00:00,MAEBIDE,43769.41310373
+L1248.121,Versickerung überprüfen,anstehendes Festgestein,57,121,40,2005-11-07 00:00:00,MAEBIDE,1323.04776932
+L1248.187,Versickerung überprüfen,anstehendes Festgestein,57,187,40,2005-11-07 00:00:00,MAEBIDE,5543.83220639
+L1248.166,Versickerung überprüfen,anstehendes Festgestein,57,166,40,2005-11-07 00:00:00,MAEBIDE,184023.21441158
+L1248.167,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,167,40,2005-11-07 00:00:00,MAEBIDE,1.85042317
+L1248.186,Versickerung überprüfen,anstehendes Festgestein,57,186,40,2005-11-07 00:00:00,MAEBIDE,67358.5240222
+L1248.240,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,240,40,2005-11-07 00:00:00,MAEBIDE,56651.47530083
+L1248.322,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,322,40,2005-11-07 00:00:00,MAEBIDE,666060.54843107
+L1248.323,Versickerung überprüfen,anstehendes Festgestein,57,323,40,2005-11-07 00:00:00,MAEBIDE,1128830.80468642
+L1248.324,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,324,40,2005-11-07 00:00:00,MAEBIDE,191600.29867429
+L1248.285,Versickerung überprüfen,anstehendes Festgestein,57,285,40,2005-11-07 00:00:00,MAEBIDE,619543.24657243
+L1248.286,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,286,40,2005-11-07 00:00:00,MAEBIDE,423561.27584139
+L1248.291,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,291,40,2005-11-07 00:00:00,MAEBIDE,141733.83670628
+L1248.292,Versickerung überprüfen,anstehendes Festgestein,57,292,40,2005-11-07 00:00:00,MAEBIDE,993.23564662
+L1248.294,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,294,40,2005-11-07 00:00:00,MAEBIDE,58164.97201887
+L1248.297,Versickerung überprüfen,anstehendes Festgestein,57,297,40,2005-11-07 00:00:00,MAEBIDE,65768.1332464
+L1248.230,Versickerung überprüfen,anstehendes Festgestein,57,230,40,2005-11-07 00:00:00,MAEBIDE,4041.14444655
+L1248.337,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,337,40,2005-11-07 00:00:00,MAEBIDE,24662.14390034
+L1248.339,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,339,40,2005-11-07 00:00:00,MAEBIDE,60414.0730038
+L1248.382,Versickerung überprüfen,anstehendes Festgestein,57,382,40,2005-11-07 00:00:00,MAEBIDE,138190.8148739
+L1248.383,Versickerung überprüfen,anstehendes Festgestein,57,383,40,2005-11-07 00:00:00,MAEBIDE,12479.70664659
+L1248.386,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,386,40,2005-11-07 00:00:00,MAEBIDE,19947.25035841
+L1248.367,Versickerung überprüfen,anstehendes Festgestein,57,367,40,2005-11-07 00:00:00,MAEBIDE,115132.15240539
+L1248.374,Versickerung überprüfen,anstehendes Festgestein,57,374,40,2005-11-07 00:00:00,MAEBIDE,4519.48368076
+L1248.379,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,379,40,2005-11-07 00:00:00,MAEBIDE,18154.72183588
+L1248.380,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,380,40,2005-11-07 00:00:00,MAEBIDE,19183.09558569
+L1248.381,Versickerung überprüfen,anstehendes Festgestein,57,381,40,2005-11-07 00:00:00,MAEBIDE,66414.32478623
+L1248.361,Versickerung überprüfen,anstehendes Festgestein,57,361,40,2005-11-07 00:00:00,MAEBIDE,4738.64508379
+L1248.432,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,432,40,2005-11-07 00:00:00,MAEBIDE,146474.36933198
+L1248.450,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,450,40,2005-11-07 00:00:00,MAEBIDE,37676.82134457
+L1248.451,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,451,40,2005-11-07 00:00:00,MAEBIDE,1083690.988714
+L1248.346,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,346,40,2005-11-07 00:00:00,MAEBIDE,52951.55995783
+L1248.347,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,347,40,2005-11-07 00:00:00,MAEBIDE,41220.39595571
+L1248.418,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,418,40,2005-11-07 00:00:00,MAEBIDE,54615.77275187
+L1248.92,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,92,40,2005-11-07 00:00:00,MAEBIDE,87503.06901563
+L1248.93,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,93,40,2005-11-07 00:00:00,MAEBIDE,230275.70488867
+L1248.94,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,94,40,2005-11-07 00:00:00,MAEBIDE,64933.12633449
+L1248.67,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,67,40,2005-11-07 00:00:00,MAEBIDE,5491.84953487
+L1248.82,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,82,40,2005-11-07 00:00:00,MAEBIDE,663275.44597077
+L1248.85,Versickerung überprüfen,anstehendes Festgestein,57,85,40,2005-11-07 00:00:00,MAEBIDE,86038.55089435
+L1248.87,Versickerung überprüfen,anstehendes Festgestein,57,87,40,2005-11-07 00:00:00,MAEBIDE,4025026.27950657
+L1248.75,Versickerung überprüfen,anstehendes Festgestein,57,75,40,2005-11-07 00:00:00,MAEBIDE,9042.01609765
+L1248.77,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,77,40,2005-11-07 00:00:00,MAEBIDE,14953.68078363
+L1248.100,Versickerung überprüfen,anstehendes Festgestein,57,100,40,2005-11-07 00:00:00,MAEBIDE,37013.49003171
+L1248.101,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,101,40,2005-11-07 00:00:00,MAEBIDE,1003022.82442022
+L1248.47,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,47,40,2005-11-07 00:00:00,MAEBIDE,166314.36008188
+L1248.56,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,56,40,2005-11-07 00:00:00,MAEBIDE,17255.67172063
+L1248.57,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,57,40,2005-11-07 00:00:00,MAEBIDE,12337.75907241
+L1248.58,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,58,40,2005-11-07 00:00:00,MAEBIDE,47068.70467939
+L1248.62,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,62,40,2005-11-07 00:00:00,MAEBIDE,28650.60607298
+L1248.102,Versickerung überprüfen,anstehendes Festgestein,57,102,40,2005-11-07 00:00:00,MAEBIDE,24250.04473765
+L1248.108,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,108,40,2005-11-07 00:00:00,MAEBIDE,42608.24000401
+L1248.161,Versickerung überprüfen,anstehendes Festgestein,57,161,40,2005-11-07 00:00:00,MAEBIDE,978.71925604
+L1248.130,Versickerung überprüfen,anstehendes Festgestein,57,130,40,2005-11-07 00:00:00,MAEBIDE,2746.73326759
+L1248.131,Versickerung überprüfen,anstehendes Festgestein,57,131,40,2005-11-07 00:00:00,MAEBIDE,9388.32801848
+L1248.65,Versickerung überprüfen,anstehendes Festgestein,57,65,40,2005-11-07 00:00:00,MAEBIDE,15047.18611801
+L1248.66,Versickerung überprüfen,anstehendes Festgestein,57,66,40,2005-11-07 00:00:00,MAEBIDE,60588.53087723
+L1248.136,Versickerung überprüfen,anstehendes Festgestein,57,136,40,2005-11-07 00:00:00,MAEBIDE,398058.6258548
+L1248.51,Versickerung überprüfen,anstehendes Festgestein,57,51,40,2005-11-07 00:00:00,MAEBIDE,7946.55270997
+L1248.124,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,124,40,2005-11-07 00:00:00,MAEBIDE,41972.38083785
+L1248.132,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,132,40,2005-11-07 00:00:00,MAEBIDE,91234.00270304
+L1248.133,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,133,40,2005-11-07 00:00:00,MAEBIDE,6366.05420044
+L1248.134,Versickerung überprüfen,anstehendes Festgestein,57,134,40,2005-11-07 00:00:00,MAEBIDE,7321.46354403
+L1248.140,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,140,40,2005-11-07 00:00:00,MAEBIDE,20345954.1543017
+L1248.64,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,64,40,2005-11-07 00:00:00,MAEBIDE,3517.67856591
+L1248.156,Versickerung überprüfen,anstehendes Festgestein,57,156,40,2005-11-07 00:00:00,MAEBIDE,190271.70708108
+L1248.152,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,152,40,2005-11-07 00:00:00,MAEBIDE,1877006.21294981
+L1248.155,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,155,40,2005-11-07 00:00:00,MAEBIDE,327485.49853573
+L1248.109,Versickerung überprüfen,anstehendes Festgestein,57,109,40,2005-11-07 00:00:00,MAEBIDE,963626.79774704
+L1248.111,Versickerung überprüfen,anstehendes Festgestein,57,111,40,2005-11-07 00:00:00,MAEBIDE,7694.31324503
+L1248.112,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,112,40,2005-11-07 00:00:00,MAEBIDE,639091.54498641
+L1248.190,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,190,40,2005-11-07 00:00:00,MAEBIDE,16255.23620416
+L1248.212,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,212,40,2005-11-07 00:00:00,MAEBIDE,636221.72824463
+L1248.213,Versickerung überprüfen,anstehendes Festgestein,57,213,40,2005-11-07 00:00:00,MAEBIDE,984.69461468
+L1248.194,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,194,40,2005-11-07 00:00:00,MAEBIDE,80828.22477698
+L1248.174,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,174,40,2005-11-07 00:00:00,MAEBIDE,414405.64929845
+L1248.175,Versickerung überprüfen,anstehendes Festgestein,57,175,40,2005-11-07 00:00:00,MAEBIDE,39353.76613915
+L1248.176,Versickerung überprüfen,anstehendes Festgestein,57,176,40,2005-11-07 00:00:00,MAEBIDE,71030.76664669
+L1248.180,Versickerung überprüfen,anstehendes Festgestein,57,180,40,2005-11-07 00:00:00,MAEBIDE,3345368.88181579
+L1248.183,Versickerung überprüfen,anstehendes Festgestein,57,183,40,2005-11-07 00:00:00,MAEBIDE,143009.52945335
+L1248.185,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,185,40,2005-11-07 00:00:00,MAEBIDE,7126.78894337
+L1248.219,Versickerung überprüfen,anstehendes Festgestein,57,219,40,2005-11-07 00:00:00,MAEBIDE,57921.14352717
+L1248.201,Versickerung überprüfen,anstehendes Festgestein,57,201,40,2005-11-07 00:00:00,MAEBIDE,9937.38768319
+L1248.277,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,277,40,2005-11-07 00:00:00,MAEBIDE,209673.97554835
+L1248.248,Versickerung überprüfen,anstehendes Festgestein,57,248,40,2005-11-07 00:00:00,MAEBIDE,10881.33172524
+L1248.251,Versickerung überprüfen,anstehendes Festgestein,57,251,40,2005-11-07 00:00:00,MAEBIDE,30529.90113197
+L1248.246,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,246,40,2005-11-07 00:00:00,MAEBIDE,109093.93131389
+L1248.270,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,270,40,2005-11-07 00:00:00,MAEBIDE,8391.41259101
+L1248.256,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,256,40,2005-11-07 00:00:00,MAEBIDE,78106.96866046
+L1248.257,Versickerung überprüfen,anstehendes Festgestein,57,257,40,2005-11-07 00:00:00,MAEBIDE,964391.82910542
+L1248.265,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,265,40,2005-11-07 00:00:00,MAEBIDE,248671.21223258
+L1248.220,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,220,40,2005-11-07 00:00:00,MAEBIDE,19005.55893661
+L1248.237,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,237,40,2005-11-07 00:00:00,MAEBIDE,112509.45586755
+L1248.308,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,308,40,2005-11-07 00:00:00,MAEBIDE,16284.81022284
+L1248.311,Versickerung überprüfen,anstehendes Festgestein,57,311,40,2005-11-07 00:00:00,MAEBIDE,1650668.10709159
+L1248.317,Versickerung überprüfen,anstehendes Festgestein,57,317,40,2005-11-07 00:00:00,MAEBIDE,481426.56782542
+L1248.306,Versickerung überprüfen,anstehendes Festgestein,57,306,40,2005-11-07 00:00:00,MAEBIDE,4771.04936891
+L1248.357,Versickerung überprüfen,anstehendes Festgestein,57,357,40,2005-11-07 00:00:00,MAEBIDE,2176410.7286565
+L1248.313,Versickerung überprüfen,anstehendes Festgestein,57,313,40,2005-11-07 00:00:00,MAEBIDE,19511.38854935
+L1248.316,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,316,40,2005-11-07 00:00:00,MAEBIDE,21674.29911387
+L1248.290,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,290,40,2005-11-07 00:00:00,MAEBIDE,43769.41310373
+L1248.121,Versickerung überprüfen,anstehendes Festgestein,57,121,40,2005-11-07 00:00:00,MAEBIDE,1323.04776932
+L1248.187,Versickerung überprüfen,anstehendes Festgestein,57,187,40,2005-11-07 00:00:00,MAEBIDE,5543.83220639
+L1248.166,Versickerung überprüfen,anstehendes Festgestein,57,166,40,2005-11-07 00:00:00,MAEBIDE,184023.21441158
+L1248.167,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,167,40,2005-11-07 00:00:00,MAEBIDE,1.85042317
+L1248.186,Versickerung überprüfen,anstehendes Festgestein,57,186,40,2005-11-07 00:00:00,MAEBIDE,67358.5240222
+L1248.240,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,240,40,2005-11-07 00:00:00,MAEBIDE,56651.47530083
+L1248.322,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,322,40,2005-11-07 00:00:00,MAEBIDE,666060.54843107
+L1248.323,Versickerung überprüfen,anstehendes Festgestein,57,323,40,2005-11-07 00:00:00,MAEBIDE,1128830.80468642
+L1248.324,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,324,40,2005-11-07 00:00:00,MAEBIDE,191600.29867429
+L1248.285,Versickerung überprüfen,anstehendes Festgestein,57,285,40,2005-11-07 00:00:00,MAEBIDE,619543.24657243
+L1248.286,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,286,40,2005-11-07 00:00:00,MAEBIDE,423561.27584139
+L1248.291,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,291,40,2005-11-07 00:00:00,MAEBIDE,141733.83670628
+L1248.292,Versickerung überprüfen,anstehendes Festgestein,57,292,40,2005-11-07 00:00:00,MAEBIDE,993.23564662
+L1248.294,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,294,40,2005-11-07 00:00:00,MAEBIDE,58164.97201887
+L1248.297,Versickerung überprüfen,anstehendes Festgestein,57,297,40,2005-11-07 00:00:00,MAEBIDE,65768.1332464
+L1248.230,Versickerung überprüfen,anstehendes Festgestein,57,230,40,2005-11-07 00:00:00,MAEBIDE,4041.14444655
+L1248.337,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,337,40,2005-11-07 00:00:00,MAEBIDE,24662.14390034
+L1248.339,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,339,40,2005-11-07 00:00:00,MAEBIDE,60414.0730038
+L1248.382,Versickerung überprüfen,anstehendes Festgestein,57,382,40,2005-11-07 00:00:00,MAEBIDE,138190.8148739
+L1248.383,Versickerung überprüfen,anstehendes Festgestein,57,383,40,2005-11-07 00:00:00,MAEBIDE,12479.70664659
+L1248.386,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,386,40,2005-11-07 00:00:00,MAEBIDE,19947.25035841
+L1248.367,Versickerung überprüfen,anstehendes Festgestein,57,367,40,2005-11-07 00:00:00,MAEBIDE,115132.15240539
+L1248.374,Versickerung überprüfen,anstehendes Festgestein,57,374,40,2005-11-07 00:00:00,MAEBIDE,4519.48368076
+L1248.379,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,379,40,2005-11-07 00:00:00,MAEBIDE,18154.72183588
+L1248.380,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,380,40,2005-11-07 00:00:00,MAEBIDE,19183.09558569
+L1248.381,Versickerung überprüfen,anstehendes Festgestein,57,381,40,2005-11-07 00:00:00,MAEBIDE,66414.32478623
+L1248.361,Versickerung überprüfen,anstehendes Festgestein,57,361,40,2005-11-07 00:00:00,MAEBIDE,4738.64508379
+L1248.432,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,432,40,2005-11-07 00:00:00,MAEBIDE,146474.36933198
+L1248.450,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,450,40,2005-11-07 00:00:00,MAEBIDE,37676.82134457
+L1248.451,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,451,40,2005-11-07 00:00:00,MAEBIDE,1083690.988714
+L1248.346,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,346,40,2005-11-07 00:00:00,MAEBIDE,52951.55995783
+L1248.347,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,347,40,2005-11-07 00:00:00,MAEBIDE,41220.39595571
+L1248.418,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,418,40,2005-11-07 00:00:00,MAEBIDE,54615.77275187
+L1248.92,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,92,40,2005-11-07 00:00:00,MAEBIDE,87503.06901563
+L1248.93,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,93,40,2005-11-07 00:00:00,MAEBIDE,230275.70488867
+L1248.94,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,94,40,2005-11-07 00:00:00,MAEBIDE,64933.12633449
+L1248.67,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,67,40,2005-11-07 00:00:00,MAEBIDE,5491.84953487
+L1248.82,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,82,40,2005-11-07 00:00:00,MAEBIDE,663275.44597077
+L1248.85,Versickerung überprüfen,anstehendes Festgestein,57,85,40,2005-11-07 00:00:00,MAEBIDE,86038.55089435
+L1248.87,Versickerung überprüfen,anstehendes Festgestein,57,87,40,2005-11-07 00:00:00,MAEBIDE,4025026.27950657
+L1248.75,Versickerung überprüfen,anstehendes Festgestein,57,75,40,2005-11-07 00:00:00,MAEBIDE,9042.01609765
+L1248.77,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,77,40,2005-11-07 00:00:00,MAEBIDE,14953.68078363
+L1248.100,Versickerung überprüfen,anstehendes Festgestein,57,100,40,2005-11-07 00:00:00,MAEBIDE,37013.49003171
+L1248.101,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,101,40,2005-11-07 00:00:00,MAEBIDE,1003022.82442022
+L1248.47,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,47,40,2005-11-07 00:00:00,MAEBIDE,166314.36008188
+L1248.56,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,56,40,2005-11-07 00:00:00,MAEBIDE,17255.67172063
+L1248.57,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,57,40,2005-11-07 00:00:00,MAEBIDE,12337.75907241
+L1248.58,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,58,40,2005-11-07 00:00:00,MAEBIDE,47068.70467939
+L1248.62,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,62,40,2005-11-07 00:00:00,MAEBIDE,28650.60607298
+L1248.102,Versickerung überprüfen,anstehendes Festgestein,57,102,40,2005-11-07 00:00:00,MAEBIDE,24250.04473765
+L1248.108,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,108,40,2005-11-07 00:00:00,MAEBIDE,42608.24000401
+L1248.161,Versickerung überprüfen,anstehendes Festgestein,57,161,40,2005-11-07 00:00:00,MAEBIDE,978.71925604
+L1248.130,Versickerung überprüfen,anstehendes Festgestein,57,130,40,2005-11-07 00:00:00,MAEBIDE,2746.73326759
+L1248.131,Versickerung überprüfen,anstehendes Festgestein,57,131,40,2005-11-07 00:00:00,MAEBIDE,9388.32801848
+L1248.65,Versickerung überprüfen,anstehendes Festgestein,57,65,40,2005-11-07 00:00:00,MAEBIDE,15047.18611801
+L1248.66,Versickerung überprüfen,anstehendes Festgestein,57,66,40,2005-11-07 00:00:00,MAEBIDE,60588.53087723
+L1248.136,Versickerung überprüfen,anstehendes Festgestein,57,136,40,2005-11-07 00:00:00,MAEBIDE,398058.6258548
+L1248.51,Versickerung überprüfen,anstehendes Festgestein,57,51,40,2005-11-07 00:00:00,MAEBIDE,7946.55270997
+L1248.124,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,124,40,2005-11-07 00:00:00,MAEBIDE,41972.38083785
+L1248.132,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,132,40,2005-11-07 00:00:00,MAEBIDE,91234.00270304
+L1248.133,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,133,40,2005-11-07 00:00:00,MAEBIDE,6366.05420044
+L1248.134,Versickerung überprüfen,anstehendes Festgestein,57,134,40,2005-11-07 00:00:00,MAEBIDE,7321.46354403
+L1248.140,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,140,40,2005-11-07 00:00:00,MAEBIDE,20345954.1543017
+L1248.64,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,64,40,2005-11-07 00:00:00,MAEBIDE,3517.67856591
+L1248.156,Versickerung überprüfen,anstehendes Festgestein,57,156,40,2005-11-07 00:00:00,MAEBIDE,190271.70708108
+L1248.152,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,152,40,2005-11-07 00:00:00,MAEBIDE,1877006.21294981
+L1248.155,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,155,40,2005-11-07 00:00:00,MAEBIDE,327485.49853573
+L1248.109,Versickerung überprüfen,anstehendes Festgestein,57,109,40,2005-11-07 00:00:00,MAEBIDE,963626.79774704
+L1248.111,Versickerung überprüfen,anstehendes Festgestein,57,111,40,2005-11-07 00:00:00,MAEBIDE,7694.31324503
+L1248.112,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,112,40,2005-11-07 00:00:00,MAEBIDE,639091.54498641
+L1248.190,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,190,40,2005-11-07 00:00:00,MAEBIDE,16255.23620416
+L1248.212,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,212,40,2005-11-07 00:00:00,MAEBIDE,636221.72824463
+L1248.213,Versickerung überprüfen,anstehendes Festgestein,57,213,40,2005-11-07 00:00:00,MAEBIDE,984.69461468
+L1248.194,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,194,40,2005-11-07 00:00:00,MAEBIDE,80828.22477698
+L1248.174,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,174,40,2005-11-07 00:00:00,MAEBIDE,414405.64929845
+L1248.175,Versickerung überprüfen,anstehendes Festgestein,57,175,40,2005-11-07 00:00:00,MAEBIDE,39353.76613915
+L1248.176,Versickerung überprüfen,anstehendes Festgestein,57,176,40,2005-11-07 00:00:00,MAEBIDE,71030.76664669
+L1248.180,Versickerung überprüfen,anstehendes Festgestein,57,180,40,2005-11-07 00:00:00,MAEBIDE,3345368.88181579
+L1248.183,Versickerung überprüfen,anstehendes Festgestein,57,183,40,2005-11-07 00:00:00,MAEBIDE,143009.52945335
+L1248.185,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,185,40,2005-11-07 00:00:00,MAEBIDE,7126.78894337
+L1248.219,Versickerung überprüfen,anstehendes Festgestein,57,219,40,2005-11-07 00:00:00,MAEBIDE,57921.14352717
+L1248.201,Versickerung überprüfen,anstehendes Festgestein,57,201,40,2005-11-07 00:00:00,MAEBIDE,9937.38768319
+L1248.277,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,277,40,2005-11-07 00:00:00,MAEBIDE,209673.97554835
+L1248.248,Versickerung überprüfen,anstehendes Festgestein,57,248,40,2005-11-07 00:00:00,MAEBIDE,10881.33172524
+L1248.251,Versickerung überprüfen,anstehendes Festgestein,57,251,40,2005-11-07 00:00:00,MAEBIDE,30529.90113197
+L1248.246,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,246,40,2005-11-07 00:00:00,MAEBIDE,109093.93131389
+L1248.270,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,270,40,2005-11-07 00:00:00,MAEBIDE,8391.41259101
+L1248.256,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,256,40,2005-11-07 00:00:00,MAEBIDE,78106.96866046
+L1248.257,Versickerung überprüfen,anstehendes Festgestein,57,257,40,2005-11-07 00:00:00,MAEBIDE,964391.82910542
+L1248.265,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,265,40,2005-11-07 00:00:00,MAEBIDE,248671.21223258
+L1248.220,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,220,40,2005-11-07 00:00:00,MAEBIDE,19005.55893661
+L1248.237,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,237,40,2005-11-07 00:00:00,MAEBIDE,112509.45586755
+L1248.308,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,308,40,2005-11-07 00:00:00,MAEBIDE,16284.81022284
+L1248.311,Versickerung überprüfen,anstehendes Festgestein,57,311,40,2005-11-07 00:00:00,MAEBIDE,1650668.10709159
+L1248.317,Versickerung überprüfen,anstehendes Festgestein,57,317,40,2005-11-07 00:00:00,MAEBIDE,481426.56782542
+L1248.306,Versickerung überprüfen,anstehendes Festgestein,57,306,40,2005-11-07 00:00:00,MAEBIDE,4771.04936891
+L1248.357,Versickerung überprüfen,anstehendes Festgestein,57,357,40,2005-11-07 00:00:00,MAEBIDE,2176410.7286565
+L1248.313,Versickerung überprüfen,anstehendes Festgestein,57,313,40,2005-11-07 00:00:00,MAEBIDE,19511.38854935
+L1248.316,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,316,40,2005-11-07 00:00:00,MAEBIDE,21674.29911387
+L1248.290,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,290,40,2005-11-07 00:00:00,MAEBIDE,43769.41310373
+L1248.121,Versickerung überprüfen,anstehendes Festgestein,57,121,40,2005-11-07 00:00:00,MAEBIDE,1323.04776932
+L1248.187,Versickerung überprüfen,anstehendes Festgestein,57,187,40,2005-11-07 00:00:00,MAEBIDE,5543.83220639
+L1248.166,Versickerung überprüfen,anstehendes Festgestein,57,166,40,2005-11-07 00:00:00,MAEBIDE,184023.21441158
+L1248.167,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,167,40,2005-11-07 00:00:00,MAEBIDE,1.85042317
+L1248.186,Versickerung überprüfen,anstehendes Festgestein,57,186,40,2005-11-07 00:00:00,MAEBIDE,67358.5240222
+L1248.240,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,240,40,2005-11-07 00:00:00,MAEBIDE,56651.47530083
+L1248.322,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,322,40,2005-11-07 00:00:00,MAEBIDE,666060.54843107
+L1248.323,Versickerung überprüfen,anstehendes Festgestein,57,323,40,2005-11-07 00:00:00,MAEBIDE,1128830.80468642
+L1248.324,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,324,40,2005-11-07 00:00:00,MAEBIDE,191600.29867429
+L1248.285,Versickerung überprüfen,anstehendes Festgestein,57,285,40,2005-11-07 00:00:00,MAEBIDE,619543.24657243
+L1248.286,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,286,40,2005-11-07 00:00:00,MAEBIDE,423561.27584139
+L1248.291,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,291,40,2005-11-07 00:00:00,MAEBIDE,141733.83670628
+L1248.292,Versickerung überprüfen,anstehendes Festgestein,57,292,40,2005-11-07 00:00:00,MAEBIDE,993.23564662
+L1248.294,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,294,40,2005-11-07 00:00:00,MAEBIDE,58164.97201887
+L1248.297,Versickerung überprüfen,anstehendes Festgestein,57,297,40,2005-11-07 00:00:00,MAEBIDE,65768.1332464
+L1248.230,Versickerung überprüfen,anstehendes Festgestein,57,230,40,2005-11-07 00:00:00,MAEBIDE,4041.14444655
+L1248.337,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,337,40,2005-11-07 00:00:00,MAEBIDE,24662.14390034
+L1248.339,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,339,40,2005-11-07 00:00:00,MAEBIDE,60414.0730038
+L1248.382,Versickerung überprüfen,anstehendes Festgestein,57,382,40,2005-11-07 00:00:00,MAEBIDE,138190.8148739
+L1248.383,Versickerung überprüfen,anstehendes Festgestein,57,383,40,2005-11-07 00:00:00,MAEBIDE,12479.70664659
+L1248.386,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,386,40,2005-11-07 00:00:00,MAEBIDE,19947.25035841
+L1248.367,Versickerung überprüfen,anstehendes Festgestein,57,367,40,2005-11-07 00:00:00,MAEBIDE,115132.15240539
+L1248.374,Versickerung überprüfen,anstehendes Festgestein,57,374,40,2005-11-07 00:00:00,MAEBIDE,4519.48368076
+L1248.379,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,379,40,2005-11-07 00:00:00,MAEBIDE,18154.72183588
+L1248.380,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,380,40,2005-11-07 00:00:00,MAEBIDE,19183.09558569
+L1248.381,Versickerung überprüfen,anstehendes Festgestein,57,381,40,2005-11-07 00:00:00,MAEBIDE,66414.32478623
+L1248.361,Versickerung überprüfen,anstehendes Festgestein,57,361,40,2005-11-07 00:00:00,MAEBIDE,4738.64508379
+L1248.432,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,432,40,2005-11-07 00:00:00,MAEBIDE,146474.36933198
+L1248.450,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,450,40,2005-11-07 00:00:00,MAEBIDE,37676.82134457
+L1248.451,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,451,40,2005-11-07 00:00:00,MAEBIDE,1083690.988714
+L1248.346,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,346,40,2005-11-07 00:00:00,MAEBIDE,52951.55995783
+L1248.347,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,347,40,2005-11-07 00:00:00,MAEBIDE,41220.39595571
+L1248.418,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,418,40,2005-11-07 00:00:00,MAEBIDE,54615.77275187
+L1248.92,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,92,40,2005-11-07 00:00:00,MAEBIDE,87503.06901563
+L1248.93,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,93,40,2005-11-07 00:00:00,MAEBIDE,230275.70488867
+L1248.94,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,94,40,2005-11-07 00:00:00,MAEBIDE,64933.12633449
+L1248.67,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,67,40,2005-11-07 00:00:00,MAEBIDE,5491.84953487
+L1248.82,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,82,40,2005-11-07 00:00:00,MAEBIDE,663275.44597077
+L1248.85,Versickerung überprüfen,anstehendes Festgestein,57,85,40,2005-11-07 00:00:00,MAEBIDE,86038.55089435
+L1248.87,Versickerung überprüfen,anstehendes Festgestein,57,87,40,2005-11-07 00:00:00,MAEBIDE,4025026.27950657
+L1248.75,Versickerung überprüfen,anstehendes Festgestein,57,75,40,2005-11-07 00:00:00,MAEBIDE,9042.01609765
+L1248.77,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,77,40,2005-11-07 00:00:00,MAEBIDE,14953.68078363
+L1248.100,Versickerung überprüfen,anstehendes Festgestein,57,100,40,2005-11-07 00:00:00,MAEBIDE,37013.49003171
+L1248.101,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,101,40,2005-11-07 00:00:00,MAEBIDE,1003022.82442022
+L1248.47,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,47,40,2005-11-07 00:00:00,MAEBIDE,166314.36008188
+L1248.56,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,56,40,2005-11-07 00:00:00,MAEBIDE,17255.67172063
+L1248.57,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,57,40,2005-11-07 00:00:00,MAEBIDE,12337.75907241
+L1248.58,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,58,40,2005-11-07 00:00:00,MAEBIDE,47068.70467939
+L1248.62,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,62,40,2005-11-07 00:00:00,MAEBIDE,28650.60607298
+L1248.102,Versickerung überprüfen,anstehendes Festgestein,57,102,40,2005-11-07 00:00:00,MAEBIDE,24250.04473765
+L1248.108,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,108,40,2005-11-07 00:00:00,MAEBIDE,42608.24000401
+L1248.161,Versickerung überprüfen,anstehendes Festgestein,57,161,40,2005-11-07 00:00:00,MAEBIDE,978.71925604
+L1248.130,Versickerung überprüfen,anstehendes Festgestein,57,130,40,2005-11-07 00:00:00,MAEBIDE,2746.73326759
+L1248.131,Versickerung überprüfen,anstehendes Festgestein,57,131,40,2005-11-07 00:00:00,MAEBIDE,9388.32801848
+L1248.65,Versickerung überprüfen,anstehendes Festgestein,57,65,40,2005-11-07 00:00:00,MAEBIDE,15047.18611801
+L1248.66,Versickerung überprüfen,anstehendes Festgestein,57,66,40,2005-11-07 00:00:00,MAEBIDE,60588.53087723
+L1248.136,Versickerung überprüfen,anstehendes Festgestein,57,136,40,2005-11-07 00:00:00,MAEBIDE,398058.6258548
+L1248.51,Versickerung überprüfen,anstehendes Festgestein,57,51,40,2005-11-07 00:00:00,MAEBIDE,7946.55270997
+L1248.124,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,124,40,2005-11-07 00:00:00,MAEBIDE,41972.38083785
+L1248.132,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,132,40,2005-11-07 00:00:00,MAEBIDE,91234.00270304
+L1248.133,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,133,40,2005-11-07 00:00:00,MAEBIDE,6366.05420044
+L1248.134,Versickerung überprüfen,anstehendes Festgestein,57,134,40,2005-11-07 00:00:00,MAEBIDE,7321.46354403
+L1248.140,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,140,40,2005-11-07 00:00:00,MAEBIDE,20345954.1543017
+L1248.64,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,64,40,2005-11-07 00:00:00,MAEBIDE,3517.67856591
+L1248.156,Versickerung überprüfen,anstehendes Festgestein,57,156,40,2005-11-07 00:00:00,MAEBIDE,190271.70708108
+L1248.152,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,152,40,2005-11-07 00:00:00,MAEBIDE,1877006.21294981
+L1248.155,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,155,40,2005-11-07 00:00:00,MAEBIDE,327485.49853573
+L1248.109,Versickerung überprüfen,anstehendes Festgestein,57,109,40,2005-11-07 00:00:00,MAEBIDE,963626.79774704
+L1248.111,Versickerung überprüfen,anstehendes Festgestein,57,111,40,2005-11-07 00:00:00,MAEBIDE,7694.31324503
+L1248.112,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,112,40,2005-11-07 00:00:00,MAEBIDE,639091.54498641
+L1248.190,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,190,40,2005-11-07 00:00:00,MAEBIDE,16255.23620416
+L1248.212,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,212,40,2005-11-07 00:00:00,MAEBIDE,636221.72824463
+L1248.213,Versickerung überprüfen,anstehendes Festgestein,57,213,40,2005-11-07 00:00:00,MAEBIDE,984.69461468
+L1248.194,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,194,40,2005-11-07 00:00:00,MAEBIDE,80828.22477698
+L1248.174,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,174,40,2005-11-07 00:00:00,MAEBIDE,414405.64929845
+L1248.175,Versickerung überprüfen,anstehendes Festgestein,57,175,40,2005-11-07 00:00:00,MAEBIDE,39353.76613915
+L1248.176,Versickerung überprüfen,anstehendes Festgestein,57,176,40,2005-11-07 00:00:00,MAEBIDE,71030.76664669
+L1248.180,Versickerung überprüfen,anstehendes Festgestein,57,180,40,2005-11-07 00:00:00,MAEBIDE,3345368.88181579
+L1248.183,Versickerung überprüfen,anstehendes Festgestein,57,183,40,2005-11-07 00:00:00,MAEBIDE,143009.52945335
+L1248.185,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,185,40,2005-11-07 00:00:00,MAEBIDE,7126.78894337
+L1248.219,Versickerung überprüfen,anstehendes Festgestein,57,219,40,2005-11-07 00:00:00,MAEBIDE,57921.14352717
+L1248.201,Versickerung überprüfen,anstehendes Festgestein,57,201,40,2005-11-07 00:00:00,MAEBIDE,9937.38768319
+L1248.277,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,277,40,2005-11-07 00:00:00,MAEBIDE,209673.97554835
+L1248.248,Versickerung überprüfen,anstehendes Festgestein,57,248,40,2005-11-07 00:00:00,MAEBIDE,10881.33172524
+L1248.251,Versickerung überprüfen,anstehendes Festgestein,57,251,40,2005-11-07 00:00:00,MAEBIDE,30529.90113197
+L1248.246,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,246,40,2005-11-07 00:00:00,MAEBIDE,109093.93131389
+L1248.270,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,270,40,2005-11-07 00:00:00,MAEBIDE,8391.41259101
+L1248.256,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,256,40,2005-11-07 00:00:00,MAEBIDE,78106.96866046
+L1248.257,Versickerung überprüfen,anstehendes Festgestein,57,257,40,2005-11-07 00:00:00,MAEBIDE,964391.82910542
+L1248.265,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,265,40,2005-11-07 00:00:00,MAEBIDE,248671.21223258
+L1248.220,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,220,40,2005-11-07 00:00:00,MAEBIDE,19005.55893661
+L1248.237,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,237,40,2005-11-07 00:00:00,MAEBIDE,112509.45586755
+L1248.308,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,308,40,2005-11-07 00:00:00,MAEBIDE,16284.81022284
+L1248.311,Versickerung überprüfen,anstehendes Festgestein,57,311,40,2005-11-07 00:00:00,MAEBIDE,1650668.10709159
+L1248.317,Versickerung überprüfen,anstehendes Festgestein,57,317,40,2005-11-07 00:00:00,MAEBIDE,481426.56782542
+L1248.306,Versickerung überprüfen,anstehendes Festgestein,57,306,40,2005-11-07 00:00:00,MAEBIDE,4771.04936891
+L1248.357,Versickerung überprüfen,anstehendes Festgestein,57,357,40,2005-11-07 00:00:00,MAEBIDE,2176410.7286565
+L1248.313,Versickerung überprüfen,anstehendes Festgestein,57,313,40,2005-11-07 00:00:00,MAEBIDE,19511.38854935
+L1248.316,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,316,40,2005-11-07 00:00:00,MAEBIDE,21674.29911387
+L1248.290,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,290,40,2005-11-07 00:00:00,MAEBIDE,43769.41310373
+L1248.121,Versickerung überprüfen,anstehendes Festgestein,57,121,40,2005-11-07 00:00:00,MAEBIDE,1323.04776932
+L1248.187,Versickerung überprüfen,anstehendes Festgestein,57,187,40,2005-11-07 00:00:00,MAEBIDE,5543.83220639
+L1248.166,Versickerung überprüfen,anstehendes Festgestein,57,166,40,2005-11-07 00:00:00,MAEBIDE,184023.21441158
+L1248.167,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,167,40,2005-11-07 00:00:00,MAEBIDE,1.85042317
+L1248.186,Versickerung überprüfen,anstehendes Festgestein,57,186,40,2005-11-07 00:00:00,MAEBIDE,67358.5240222
+L1248.240,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,240,40,2005-11-07 00:00:00,MAEBIDE,56651.47530083
+L1248.322,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,322,40,2005-11-07 00:00:00,MAEBIDE,666060.54843107
+L1248.323,Versickerung überprüfen,anstehendes Festgestein,57,323,40,2005-11-07 00:00:00,MAEBIDE,1128830.80468642
+L1248.324,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,324,40,2005-11-07 00:00:00,MAEBIDE,191600.29867429
+L1248.285,Versickerung überprüfen,anstehendes Festgestein,57,285,40,2005-11-07 00:00:00,MAEBIDE,619543.24657243
+L1248.286,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,286,40,2005-11-07 00:00:00,MAEBIDE,423561.27584139
+L1248.291,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,291,40,2005-11-07 00:00:00,MAEBIDE,141733.83670628
+L1248.292,Versickerung überprüfen,anstehendes Festgestein,57,292,40,2005-11-07 00:00:00,MAEBIDE,993.23564662
+L1248.294,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,294,40,2005-11-07 00:00:00,MAEBIDE,58164.97201887
+L1248.297,Versickerung überprüfen,anstehendes Festgestein,57,297,40,2005-11-07 00:00:00,MAEBIDE,65768.1332464
+L1248.230,Versickerung überprüfen,anstehendes Festgestein,57,230,40,2005-11-07 00:00:00,MAEBIDE,4041.14444655
+L1248.337,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,337,40,2005-11-07 00:00:00,MAEBIDE,24662.14390034
+L1248.339,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,339,40,2005-11-07 00:00:00,MAEBIDE,60414.0730038
+L1248.382,Versickerung überprüfen,anstehendes Festgestein,57,382,40,2005-11-07 00:00:00,MAEBIDE,138190.8148739
+L1248.383,Versickerung überprüfen,anstehendes Festgestein,57,383,40,2005-11-07 00:00:00,MAEBIDE,12479.70664659
+L1248.386,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,386,40,2005-11-07 00:00:00,MAEBIDE,19947.25035841
+L1248.367,Versickerung überprüfen,anstehendes Festgestein,57,367,40,2005-11-07 00:00:00,MAEBIDE,115132.15240539
+L1248.374,Versickerung überprüfen,anstehendes Festgestein,57,374,40,2005-11-07 00:00:00,MAEBIDE,4519.48368076
+L1248.379,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,379,40,2005-11-07 00:00:00,MAEBIDE,18154.72183588
+L1248.380,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,380,40,2005-11-07 00:00:00,MAEBIDE,19183.09558569
+L1248.381,Versickerung überprüfen,anstehendes Festgestein,57,381,40,2005-11-07 00:00:00,MAEBIDE,66414.32478623
+L1248.361,Versickerung überprüfen,anstehendes Festgestein,57,361,40,2005-11-07 00:00:00,MAEBIDE,4738.64508379
+L1248.432,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,432,40,2005-11-07 00:00:00,MAEBIDE,146474.36933198
+L1248.450,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,450,40,2005-11-07 00:00:00,MAEBIDE,37676.82134457
+L1248.451,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,451,40,2005-11-07 00:00:00,MAEBIDE,1083690.988714
+L1248.346,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,346,40,2005-11-07 00:00:00,MAEBIDE,52951.55995783
+L1248.347,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,347,40,2005-11-07 00:00:00,MAEBIDE,41220.39595571
+L1248.418,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,418,40,2005-11-07 00:00:00,MAEBIDE,54615.77275187
+L1248.92,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,92,40,2005-11-07 00:00:00,MAEBIDE,87503.06901563
+L1248.93,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,93,40,2005-11-07 00:00:00,MAEBIDE,230275.70488867
+L1248.94,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,94,40,2005-11-07 00:00:00,MAEBIDE,64933.12633449
+L1248.67,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,67,40,2005-11-07 00:00:00,MAEBIDE,5491.84953487
+L1248.82,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,82,40,2005-11-07 00:00:00,MAEBIDE,663275.44597077
+L1248.85,Versickerung überprüfen,anstehendes Festgestein,57,85,40,2005-11-07 00:00:00,MAEBIDE,86038.55089435
+L1248.87,Versickerung überprüfen,anstehendes Festgestein,57,87,40,2005-11-07 00:00:00,MAEBIDE,4025026.27950657
+L1248.75,Versickerung überprüfen,anstehendes Festgestein,57,75,40,2005-11-07 00:00:00,MAEBIDE,9042.01609765
+L1248.77,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,77,40,2005-11-07 00:00:00,MAEBIDE,14953.68078363
+L1248.100,Versickerung überprüfen,anstehendes Festgestein,57,100,40,2005-11-07 00:00:00,MAEBIDE,37013.49003171
+L1248.101,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,101,40,2005-11-07 00:00:00,MAEBIDE,1003022.82442022
+L1248.47,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,47,40,2005-11-07 00:00:00,MAEBIDE,166314.36008188
+L1248.56,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,56,40,2005-11-07 00:00:00,MAEBIDE,17255.67172063
+L1248.57,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,57,40,2005-11-07 00:00:00,MAEBIDE,12337.75907241
+L1248.58,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,58,40,2005-11-07 00:00:00,MAEBIDE,47068.70467939
+L1248.62,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,62,40,2005-11-07 00:00:00,MAEBIDE,28650.60607298
+L1248.102,Versickerung überprüfen,anstehendes Festgestein,57,102,40,2005-11-07 00:00:00,MAEBIDE,24250.04473765
+L1248.108,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,108,40,2005-11-07 00:00:00,MAEBIDE,42608.24000401
+L1248.161,Versickerung überprüfen,anstehendes Festgestein,57,161,40,2005-11-07 00:00:00,MAEBIDE,978.71925604
+L1248.130,Versickerung überprüfen,anstehendes Festgestein,57,130,40,2005-11-07 00:00:00,MAEBIDE,2746.73326759
+L1248.131,Versickerung überprüfen,anstehendes Festgestein,57,131,40,2005-11-07 00:00:00,MAEBIDE,9388.32801848
+L1248.65,Versickerung überprüfen,anstehendes Festgestein,57,65,40,2005-11-07 00:00:00,MAEBIDE,15047.18611801
+L1248.66,Versickerung überprüfen,anstehendes Festgestein,57,66,40,2005-11-07 00:00:00,MAEBIDE,60588.53087723
+L1248.136,Versickerung überprüfen,anstehendes Festgestein,57,136,40,2005-11-07 00:00:00,MAEBIDE,398058.6258548
+L1248.51,Versickerung überprüfen,anstehendes Festgestein,57,51,40,2005-11-07 00:00:00,MAEBIDE,7946.55270997
+L1248.124,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,124,40,2005-11-07 00:00:00,MAEBIDE,41972.38083785
+L1248.132,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,132,40,2005-11-07 00:00:00,MAEBIDE,91234.00270304
+L1248.133,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,133,40,2005-11-07 00:00:00,MAEBIDE,6366.05420044
+L1248.134,Versickerung überprüfen,anstehendes Festgestein,57,134,40,2005-11-07 00:00:00,MAEBIDE,7321.46354403
+L1248.140,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,140,40,2005-11-07 00:00:00,MAEBIDE,20345954.1543017
+L1248.64,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,64,40,2005-11-07 00:00:00,MAEBIDE,3517.67856591
+L1248.156,Versickerung überprüfen,anstehendes Festgestein,57,156,40,2005-11-07 00:00:00,MAEBIDE,190271.70708108
+L1248.152,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,152,40,2005-11-07 00:00:00,MAEBIDE,1877006.21294981
+L1248.155,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,155,40,2005-11-07 00:00:00,MAEBIDE,327485.49853573
+L1248.109,Versickerung überprüfen,anstehendes Festgestein,57,109,40,2005-11-07 00:00:00,MAEBIDE,963626.79774704
+L1248.111,Versickerung überprüfen,anstehendes Festgestein,57,111,40,2005-11-07 00:00:00,MAEBIDE,7694.31324503
+L1248.112,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,112,40,2005-11-07 00:00:00,MAEBIDE,639091.54498641
+L1248.190,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,190,40,2005-11-07 00:00:00,MAEBIDE,16255.23620416
+L1248.212,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,212,40,2005-11-07 00:00:00,MAEBIDE,636221.72824463
+L1248.213,Versickerung überprüfen,anstehendes Festgestein,57,213,40,2005-11-07 00:00:00,MAEBIDE,984.69461468
+L1248.194,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,194,40,2005-11-07 00:00:00,MAEBIDE,80828.22477698
+L1248.174,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,174,40,2005-11-07 00:00:00,MAEBIDE,414405.64929845
+L1248.175,Versickerung überprüfen,anstehendes Festgestein,57,175,40,2005-11-07 00:00:00,MAEBIDE,39353.76613915
+L1248.176,Versickerung überprüfen,anstehendes Festgestein,57,176,40,2005-11-07 00:00:00,MAEBIDE,71030.76664669
+L1248.180,Versickerung überprüfen,anstehendes Festgestein,57,180,40,2005-11-07 00:00:00,MAEBIDE,3345368.88181579
+L1248.183,Versickerung überprüfen,anstehendes Festgestein,57,183,40,2005-11-07 00:00:00,MAEBIDE,143009.52945335
+L1248.185,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,185,40,2005-11-07 00:00:00,MAEBIDE,7126.78894337
+L1248.219,Versickerung überprüfen,anstehendes Festgestein,57,219,40,2005-11-07 00:00:00,MAEBIDE,57921.14352717
+L1248.201,Versickerung überprüfen,anstehendes Festgestein,57,201,40,2005-11-07 00:00:00,MAEBIDE,9937.38768319
+L1248.277,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,277,40,2005-11-07 00:00:00,MAEBIDE,209673.97554835
+L1248.248,Versickerung überprüfen,anstehendes Festgestein,57,248,40,2005-11-07 00:00:00,MAEBIDE,10881.33172524
+L1248.251,Versickerung überprüfen,anstehendes Festgestein,57,251,40,2005-11-07 00:00:00,MAEBIDE,30529.90113197
+L1248.246,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,246,40,2005-11-07 00:00:00,MAEBIDE,109093.93131389
+L1248.270,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,270,40,2005-11-07 00:00:00,MAEBIDE,8391.41259101
+L1248.256,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,256,40,2005-11-07 00:00:00,MAEBIDE,78106.96866046
+L1248.257,Versickerung überprüfen,anstehendes Festgestein,57,257,40,2005-11-07 00:00:00,MAEBIDE,964391.82910542
+L1248.265,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,265,40,2005-11-07 00:00:00,MAEBIDE,248671.21223258
+L1248.220,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,220,40,2005-11-07 00:00:00,MAEBIDE,19005.55893661
+L1248.237,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,237,40,2005-11-07 00:00:00,MAEBIDE,112509.45586755
+L1248.308,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,308,40,2005-11-07 00:00:00,MAEBIDE,16284.81022284
+L1248.311,Versickerung überprüfen,anstehendes Festgestein,57,311,40,2005-11-07 00:00:00,MAEBIDE,1650668.10709159
+L1248.317,Versickerung überprüfen,anstehendes Festgestein,57,317,40,2005-11-07 00:00:00,MAEBIDE,481426.56782542
+L1248.306,Versickerung überprüfen,anstehendes Festgestein,57,306,40,2005-11-07 00:00:00,MAEBIDE,4771.04936891
+L1248.357,Versickerung überprüfen,anstehendes Festgestein,57,357,40,2005-11-07 00:00:00,MAEBIDE,2176410.7286565
+L1248.313,Versickerung überprüfen,anstehendes Festgestein,57,313,40,2005-11-07 00:00:00,MAEBIDE,19511.38854935
+L1248.316,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,316,40,2005-11-07 00:00:00,MAEBIDE,21674.29911387
+L1248.290,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,290,40,2005-11-07 00:00:00,MAEBIDE,43769.41310373
+L1248.121,Versickerung überprüfen,anstehendes Festgestein,57,121,40,2005-11-07 00:00:00,MAEBIDE,1323.04776932
+L1248.187,Versickerung überprüfen,anstehendes Festgestein,57,187,40,2005-11-07 00:00:00,MAEBIDE,5543.83220639
+L1248.166,Versickerung überprüfen,anstehendes Festgestein,57,166,40,2005-11-07 00:00:00,MAEBIDE,184023.21441158
+L1248.167,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,167,40,2005-11-07 00:00:00,MAEBIDE,1.85042317
+L1248.186,Versickerung überprüfen,anstehendes Festgestein,57,186,40,2005-11-07 00:00:00,MAEBIDE,67358.5240222
+L1248.240,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,240,40,2005-11-07 00:00:00,MAEBIDE,56651.47530083
+L1248.322,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,322,40,2005-11-07 00:00:00,MAEBIDE,666060.54843107
+L1248.323,Versickerung überprüfen,anstehendes Festgestein,57,323,40,2005-11-07 00:00:00,MAEBIDE,1128830.80468642
+L1248.324,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,324,40,2005-11-07 00:00:00,MAEBIDE,191600.29867429
+L1248.285,Versickerung überprüfen,anstehendes Festgestein,57,285,40,2005-11-07 00:00:00,MAEBIDE,619543.24657243
+L1248.286,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,286,40,2005-11-07 00:00:00,MAEBIDE,423561.27584139
+L1248.291,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,291,40,2005-11-07 00:00:00,MAEBIDE,141733.83670628
+L1248.292,Versickerung überprüfen,anstehendes Festgestein,57,292,40,2005-11-07 00:00:00,MAEBIDE,993.23564662
+L1248.294,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,294,40,2005-11-07 00:00:00,MAEBIDE,58164.97201887
+L1248.297,Versickerung überprüfen,anstehendes Festgestein,57,297,40,2005-11-07 00:00:00,MAEBIDE,65768.1332464
+L1248.230,Versickerung überprüfen,anstehendes Festgestein,57,230,40,2005-11-07 00:00:00,MAEBIDE,4041.14444655
+L1248.337,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,337,40,2005-11-07 00:00:00,MAEBIDE,24662.14390034
+L1248.339,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,339,40,2005-11-07 00:00:00,MAEBIDE,60414.0730038
+L1248.382,Versickerung überprüfen,anstehendes Festgestein,57,382,40,2005-11-07 00:00:00,MAEBIDE,138190.8148739
+L1248.383,Versickerung überprüfen,anstehendes Festgestein,57,383,40,2005-11-07 00:00:00,MAEBIDE,12479.70664659
+L1248.386,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,386,40,2005-11-07 00:00:00,MAEBIDE,19947.25035841
+L1248.367,Versickerung überprüfen,anstehendes Festgestein,57,367,40,2005-11-07 00:00:00,MAEBIDE,115132.15240539
+L1248.374,Versickerung überprüfen,anstehendes Festgestein,57,374,40,2005-11-07 00:00:00,MAEBIDE,4519.48368076
+L1248.379,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,379,40,2005-11-07 00:00:00,MAEBIDE,18154.72183588
+L1248.380,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,380,40,2005-11-07 00:00:00,MAEBIDE,19183.09558569
+L1248.381,Versickerung überprüfen,anstehendes Festgestein,57,381,40,2005-11-07 00:00:00,MAEBIDE,66414.32478623
+L1248.361,Versickerung überprüfen,anstehendes Festgestein,57,361,40,2005-11-07 00:00:00,MAEBIDE,4738.64508379
+L1248.432,Versickerung günstig,quartärer GWL ohne oder mit bindiger Deckschicht bis 1 m,1,432,40,2005-11-07 00:00:00,MAEBIDE,146474.36933198
+L1248.450,Versickerung ungünstig,quartärer GWL mit 4 m bindiger Deckschicht,4,450,40,2005-11-07 00:00:00,MAEBIDE,37676.82134457
+L1248.451,Versickerung weniger günstig,quartärer GWL mit 2-3 m bindiger Deckschicht,3,451,40,2005-11-07 00:00:00,MAEBIDE,1083690.988714
+L1248.346,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,346,40,2005-11-07 00:00:00,MAEBIDE,52951.55995783
+L1248.347,Versickerung weniger günstig,quartärer GWL mit 1-2 m bindiger Deckschicht,2,347,40,2005-11-07 00:00:00,MAEBIDE,41220.39595571
+L1248.418,Versickerung sehr ungünstig,bindige Bedeckung auf Festgestein,6,418,40,2005-11-07 00:00:00,MAEBIDE,54615.77275187

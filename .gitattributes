@@ -1,0 +1,7 @@
+# Preserve byte-level hashes used by the GeoDienst data and graph pipeline.
+machine_learning/dataset_filtering/output/revised/selected_data/** -text
+machine_learning/dataset_discovery/output/targeted_collection_v1/** -text
+machine_learning/semantic_annotation/v2/** -text
+machine_learning/graph_assembly/output_verified_224/** -text
+machine_learning/graph_split_analysis/verified_224/** -text
+machine_learning/models/*.py -text

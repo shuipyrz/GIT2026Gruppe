@@ -1,0 +1,10 @@
+{
+  "fingerprint": "d0bc0b1158164d64b3b4bebfec092edab66b9cca55a0edadcd182ef4e9cc4f9c",
+  "version": "bulk-enhanced-1",
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "thinking": "disabled",
+  "batch_size": 6,
+  "budget_usd": 5.0,
+  "prior_peak_usd": 0.166697604
+}

@@ -1,0 +1,99 @@
+﻿dataset_id,dataset_name,target_primary,target_topics
+213aa405-32d2-4329-8751-c910a8cdd46b,2013: Temperatur 1m unter Wasserspiegel (Messwerte in Dresden),L12,L12
+b9a62602-c754-46ad-8e00-2b97a7d50c1b,2015: Temperatur 1m unter Wasserspiegel (Messwerte),L12,L12
+5394e675-11b9-4c65-8de5-da01e2ab58f3,Landwirtschaftliche Flächen,L03,L03
+8b6e8b6e-22ab-408a-bc5a-394346e38cca,"Dauerzählstellen Radverkehr - Gesamtanzahl der Fahrräder pro Stunde der letzten 31 Tage, Stadt Leipzig",L05,L05
+2504644d-f23a-4a99-9627-9b88338ee980,mittlere Windgeschwindigkeit,L12,L12
+12e72abc-6147-48a6-8289-d980f8d4503a,mittlere Windrichtungshäufigkeitsverteilung,L12,L12
+30c4a737-219c-4ae0-84cb-bdf56956bb28,2015: Temperatur 1m über Grundwasserleitersohle (Messwerte),L12,L12
+c8bb75f9-cf8d-4da7-bf8a-5590169904e5,"Verkehrsraumeinschränkungen (Polygone), Stadt Leipzig",L05,L05
+458e72c5-bbc3-40af-9135-a76626519626,"Verkehrszeichen, Stadt Leipzig",L05,L05
+8065414c-8513-40af-9b57-37f30e1a33ff,Anlagen des Radverkehrs,L05,L05
+0600a705-6e33-42e6-9d13-315761c09089,Haltestellen Dresden - Barrierefreiheit,L05,L05
+http://statistik.leipzig.de/resource/ds-kd1-1-y,"Flächennutzung (Jahreszahlen, kleinräumig)",L03,L03|L04|L05
+e4443e6a-2ead-489f-b75c-bc2925d6e940,Öffentliche Verkehrswege - gesamt,L05,L05
+926055dd-369d-4d6f-9d78-4e7473650412,Hangwinde,L12,L12
+fecd2987-f507-4211-9781-ae35e2be0816,Maßnahmen des Radverkehrskonzeptes 2017,L05,L05
+4f48f20d-60e7-4910-837e-1ecfb2d54c58,Routenanpassungen zum Radverkehrskonzept 2017,L05,L05
+409981c9-4624-4f0c-a8ea-872735e434d9,Verkehrsflächen,L05,L03|L05
+e27c5fbc-c0ef-4f95-a8dc-e8a1047c3f64,Beschriftung - Verkehrswege,L05,L05
+f07fabb2-c19c-4c5d-bd59-214be537664f,"Bike+Ride-Anlagen, überdacht",L05,L05
+c0628314-b815-481d-bb38-b190ff8eab3b,Oeffentliche Verkehrsanlagen - alle aktuell unbeschränkt,L05,L05
+f73561ce-409f-477b-891b-45476be23ac7,Verkehrswege,L05,L05
+e7e826f7-da36-461a-811a-addffbc9a555,"Verkehrswege, weitere",L05,L05
+2a873251-0cb1-4f64-be64-f86eb1bf63ac,Hauptradrouten - Bestand,L05,L05
+5d3f5e3b-385c-478f-adfe-d4f4c65f3fb7,Hauptradrouten - Zielnetz,L05,L05
+ad564b0e-9158-4269-8eff-be8ef8f5e9ef,Wald nach § 2 SächsWaldG,L03,L03
+474:7018,E Ladepunkte,L05,L05
+474:6682,Gefahrenstellen,L05,L05
+9d83200c-0233-496c-b678-3f10b6b4560f,"Historische Belegung (letzten 30 Tage) Park+Ride Anlagen, Stadt Leipzig",L05,L05
+474:6572,Parkscheinautomaten,L05,L05
+474:6513,Straßennamen aktuell,L05,L05
+4549,"Einwohner - Haushalte (MD2.1e) 1999 - 2013 (OD_Bevölkerung): ab Stadtbezirk, Kinderanzahl",L06,L06
+2106,"Gebäude-Leerstand (MD3) 1999 ff.: ab Stadtteil, Baujahr, Gebäudeart",L04,L04
+4700,"Einwohner - Haushalte (MD2.3.3) 1999 - 2013 (OD_Bevölkerung): ab Stadtteil, Haushalttyp Alleinerziehende",L06,L06
+4664,"Verkehrsnetz (MD1) 1990ff, Dresden",L05,L05
+4559,"Einwohner - Haushalte (MD2.3e) 1999 - 2013 (OD_Bevölkerung): ab Stadtteil, Haushalt-Größe in 5 Klassen",L06,L06
+4591,"Einwohner - Haushalte (MD3.3ie) 1999 - 2013 (OD_Bevölkerung): 1-P-HH, ab Stadtteil, 5 Altersklassen, Geschlecht",L06,L06
+823deb61-f044-40dc-a5b6-5ae82381a105,Mobilitätspunkte - Fläche (Konzept),L05,L05
+759,Gebäude-Abriss (MD1) 1992ff.: ab SB,L04,L04
+6e1c4c0d-c9b0-47dd-9e58-eb4d8bd33369,Mobilitätspunkte - in Betrieb,L05,L05
+http://statistik.leipzig.de/resource/ds-kd6-4-y,"Gebäudebestand (Jahreszahlen, kleinräumig)",L04,L04
+30390059-b7d4-4b1e-baed-59092bcb0b60,"Mobilitätspunkte - Konzept, Planung",L05,L05
+4739,"Einwohner - Haushalte (MD2.4e) 2014 ab Stadtbezirk, Allein erziehende Haushalte, Kinderanzahl",L06,L06
+0b57c2ff-ecba-4c97-a575-4d285211f258,Bibliotheken,L05,L05
+4a27f691-7ae4-4835-8aad-d53724e39e80,Bebauung,L03,L03
+06f124ad-2fb0-49dc-94dd-9bde64620c18,Buslinien,L05,L05
+7b86a33f-65d7-4a15-a805-35db964f1564,Erholungs- und Freizeitflächen,L03,L03
+299b66ef-166d-4c25-b414-957c38e33175,Gebäude als Schallhindernis,L04,L04
+e9d90496-3052-4b84-bf2d-18877cb0fbc8,Grün- und Freiflächen,L03,L03
+e53f2276-87ce-468e-a1a6-c5a09e2b6e7b,Kraftfahrzeuge Lärmindex  L_Night,L05,L05
+d61aa0e7-2866-4698-9e54-252586a5bf1e,Nettoteilblöcke,L03,L03
+1c77bd03-4d03-4165-b491-4d21951cd6fb,Sonstige Flächen,L03,L03
+3fb4d16c-f73d-4b6a-a69c-3506cfc2fe27,Straßenflächen,L03,L03
+456:931,Betriebskosten 2017 der durch den SIB verwalteten Liegenschaften,L04,L04
+78947f20-6d0e-4ca2-a010-ab8b6a80f58c,Wasserflächen,L03,L03
+fa12eeba-f97c-40ac-a466-95787a109fff,Motorradparkplätze,L05,L05
+22964a69-6d0d-42bd-9247-e5c4185617b4,Neue Querungsstellen,L05,L05
+d70b33a9-4912-47dd-ad46-61ba0e48e1da,Parken für Menschen mit Behinderungen,L05,L05
+eb523000-c2f9-43b6-bac1-267dd015b775,Tierhaltungsanlagen im Sachsen,L03,L03
+4541,"Einwohner   (MD10.5e) 2013 Migrationshintergrund (OD_Bevölkerung): Hauptwohner, Stadtraum, 3 Altersklassen",L06,L06
+08ebe017-d260-494d-b692-21630b125ce4,Taxistandorte,L05,L05
+8390fd1c-9777-491d-88fd-6a7b57b57271,Biotope und Lebensraumtypen,L03,L03
+8a8236d4-2a1a-42ae-9916-aa3fefa835b6,Wegweisungsnetz Rad - Planung,L05,L05
+11faeee6-784c-4722-8ebe-9f4eed12b064,Wegweisungsnetz Rad - Zielpunkte,L05,L05
+c3a127ef-4c7b-4911-99c5-a6cbbb7b8880,Verzeichnis gesetzlich geschützter Biotope,L03,L03
+4447,"Bautätigkeit (MD1.1.1) 1992ff.: (OD_Bauen_Wohnen): Baugenehmigungen, ab Stadtteil (Aktualisierung quartalsweise)",L04,L04
+4448,"Bautätigkeit (MD1.2.1) 1992ff.: (OD_Bauen_Wohnen): Baufertigstellungen, ab Stadtteil (Aktualisierung zum Jahresende)",L04,L04
+4469,"Einwohner   (MD_2.1e) 2014 - 31.12. (OD_Bevölkerung):  ab Stadtteil, Hauptwohner, 13 Altersklassen",L06,L06
+4601,"Einwohner   (MD_3.1e) 1999 - 2013 (OD_Bevölkerung): ab Stadtraum, Hauptwohner, Alter (Jahrgänge), (85 u. älter zusammengefasst)",L06,L06
+a331f151-7c97-4f78-a053-ef08e9e28901,Adressen,L04,L04
+9d03916b-7d2c-487d-99e5-84f4908b4f43,Hochwasserschutzanlagen in der Zuständigkeit der Landestalsperrenverwaltung Sachsen (LTV),L04,L04
+3d93f888-3f2e-4bfd-a016-c771f95bfa14,Städtische Toiletten,L04,L04
+85d90cf2-2c42-475e-a8c3-9b6155a8fb06,Wohnungsleerstand,L04,L04
+http://statistik.leipzig.de/resource/ds-kd6-3-y,"Baufertigstellungen (Jahreszahlen, kleinräumig)",L04,L04
+http://statistik.leipzig.de/resource/ds-kd6-1-y,"Baugenehmigungen (Jahreszahlen, kleinräumig)",L04,L04
+4a3ab693-ec5b-4b9e-93a8-2a7eec2759f8,Kommunale Gewerbegebiete - Einzelflächen,L07,L07
+4493,"Einwohner   (MD_3.2e) 2016 - 31.12. (OD_Bevölkerung): ab Stadtteil, Hauptwohner, Geschlecht, Familienstand",L06,L06
+c8706f5b-6afb-4b8c-9d1f-0681980fa790,Städtische Einrichtungen und Unternehmen,L07,L07
+4511,"Einwohner   (MD_3.4e) 2014 - 30.06. (OD_Bevölkerung): ab Stadtteil, Hauptwohner, Geschlecht, Deutsche / Ausländer",L06,L06
+http://statistik.leipzig.de/resource/ds-kd7-3-y,"Arbeitslose (Jahreszahlen, kleinräumig)",L07,L07
+4527,"Einwohner   (MD_3.5e) 2004 ff. - Quartale (OD_Bevölkerung): ab Stadtteil, Hauptwohner, 13 Altersklassen, Geschlecht",L06,L06
+46c0f4e1-54dc-41fc-a0bf-b21c0d5047b8,Bestand ukrainischer Einwohnerinnen und Einwohner in Leipzig am 31.12.2022 nach Alter,L06,L06
+9ccc0914-5c6a-499d-8144-1c851ceb312c,Arbeitslosigkeit,L07,L07
+d29bb8ad-47c5-4e78-8d89-6a6e55a516b4,"Hochwasser 2013 - Gewässer 2. Ordnung, tatsächlich überschwemmte Flächen",L03,L03
+3d06c175-7017-4eb4-be3a-553efdcba623,Beschäftigung am Wohnort,L07,L07
+a4f4f881-4c14-451c-9b22-3d3730b18a73,Natürliche Bodenfruchtbarkeit,L03,L03
+4ae3ee79-56ea-4d67-bf3c-dd4c6d8fddc1,Relative Entwicklung der Einwohnerzahl nach Ortsteilen,L06,L06
+c94651ad-3b90-47a4-9ecb-ba34c12a2348,Potentielle natürliche Vegetation (pnV) in Sachsen 1:300 000,L03,L03
+97ff6b6d-47c5-4b82-a737-649deef00a14,Übertrittsstellen und Akkumulationen,L03,L03
+4809,Arbeitslose 2012 - 2017 (MD1) 4. Quartal,L07,L07
+4641,Arbeitslose 2018ff. (MD1): Quartalszahlen,L07,L07
+5005,Steuerstatistik Dresden Jahre (BD0),L07,L07|L06
+4838,Steuerstatistik Dresden Quartale (MD1),L07,L07
+4662,Steuerstatistik pro Einwohner Dresden Jahre (MD1),L07,L07|L06
+4784,"Unternehmen - IHK 2009 ff.: ab Stadtbezirk, Betriebe",L07,L07
+4972,"Unternehmen - Register StaLa (MD5) OpenData 2006 - 2017: Beschäftigte, Beschäftigtenklassen, Betriebe",L07,L07
+4970,"Unternehmen - Register StaLa (MD5) OpenData 2018: Beschäftigte, Beschäftigtenklassen, Niederlassungen",L07,L07
+4968,"Unternehmen - Register StaLa (MD5) OpenData 2019 - 2020.: ab Stadtteil, WZ 2008 (2-Steller), Beschäftigtengrößenklassen, Niederlassungen",L07,L07
+4673,Einwohner Geborene (MD1.2.1) 2013 (OD_Bevölkerung) ab Stadtteil,L06,L06

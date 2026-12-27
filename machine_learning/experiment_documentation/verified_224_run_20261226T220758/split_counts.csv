@@ -1,0 +1,4 @@
+﻿split,graphs,node_count,edge_count,supervised,unsupervised
+train,156,2052,37692,1631,421
+validation,34,467,9290,344,123
+test,34,427,6706,279,148

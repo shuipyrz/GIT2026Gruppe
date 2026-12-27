@@ -1,5 +1,7 @@
 # GeoChat
 
+GeoDienst 机器学习训练的环境准备、数据路径和四模型运行方法见 [中文训练指南](machine_learning/README_training_zh.md)。
+
 GeoChat is a GIS agent application built with Streamlit, DeepSeek, and LangGraph. Users can upload geospatial data and use natural language to create maps, run spatial analyses, manage layers, and export maps or data.
 
 ## 1. For Developers: Project Structure

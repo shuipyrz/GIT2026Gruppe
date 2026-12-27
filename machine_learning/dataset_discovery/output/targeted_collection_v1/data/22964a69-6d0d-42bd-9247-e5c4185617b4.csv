@@ -1,0 +1,516 @@
+﻿gml_id,id,mass_nr,lokation,prioritaet,status,kostenklasse,hinweis,ds_modified
+L1567.178,178,600,"Magdeburger Straße, Ecke Ausfahrt Parkplatz Eissporthalle",1,umgesetzt,2.0,,2025-12-15 09:16:07.671000
+L1567.314,314,253,"Strehlener Straße, Ecke Semperstraße",2,in Planung,2.0,,2026-02-02 07:53:04.976000
+L1567.102,102,570,Rosa-Menzer-Straße auf Höhe 51. Grundschule,1,umgesetzt,2.0,,2026-09-16 14:26:48.749000
+L1567.3,3,166,"OT Gönnsdorf, Pappritzer Straße auf Höhe Haltestelle Zachengrundring",2,im Bau,2.0,,2026-09-17 08:39:12.269000
+L1567.150,150,533,"Stauffenbergallee, Kreuzung Hammerweg ",1,umgesetzt,1.0,,2026-10-01 10:57:27.075000
+L1567.198,198,537,"OT Schönborn, Langebrücker Straße auf Höhe Hausnummer 9",4,offen,2.0,,2025-12-03 07:55:37.903000
+L1567.173,173,526,Nöthnitzer Straße auf Höhe Haltestelle Helmholtzstraße,1,umgesetzt,2.0,,2025-11-26 13:04:32.458000
+L1567.15,15,513,"Bautzner Landstraße, Ecke Am Weißen Adler",3,umgesetzt,3.0,"Komplexmaßnahme Bautzner Landstraße, 
+markierte Gehwegvorstrckung",2025-11-26 13:55:30.717000
+L1567.327,327,26,"Pfotenhauerstraße, Ecke Hertelstraße",1,umgesetzt,2.0,Verlegung der Maßnahme an Pfotenhauerstraße 55 gemeinsam mit Maßsnahme 279,2025-11-26 13:16:01.280000
+L1567.68,68,208,"Am Lehmberg, Ecke Heroldstraße",1,umgesetzt,2.0,Fußgängerüberweg,2025-11-26 14:03:54.285000
+L1567.263,263,4,"Hechtstraße, Ecke Buchenstraße",1,umgesetzt,3.0,"Fußgänger-Lichtsignalanlage 
+(Maßnahme wurde auf der Hechtstraße etwa 75 Meter nördlich umgesetzt)",2025-11-26 14:35:03.375000
+L1567.53,53,197,"Aachener Straße, Ecke Kopernikusstraße",2,umgesetzt,2.0,Fußgängerüberweg,2025-11-26 14:18:09.245000
+L1567.197,197,583,Tittmannstraße Kreuzung Augsburger Straße,1,offen,1.0,,2025-12-03 07:55:37.778000
+L1567.28,28,544,"Kesselsdorfer Straße, Ecke Wernerstraße",4,offen,1.0,gesicherte Querungsmöglichkeit mit Lichtsignalanlage über östlichen Knotenpunktarm und Wernerstraße eingerichtet,2025-12-03 07:55:37.903000
+L1567.309,309,49,"Leisniger Platz, Übergang Trachenberger Straße",1,umgesetzt,3.0,,2026-09-17 14:04:27.664000
+L1567.248,248,231,"Bautzner Landstraße, Ecke Kirschauer Straße",1,offen,1.0,Komplexmaßnahme Bautzner Landstraße,2025-12-03 07:55:37.778000
+L1567.269,269,555,"Buchenstraße, Ecke Schanzenstraße",2,umgesetzt,2.0,Fußgängerüberweg,2025-11-26 13:37:59.228000
+L1567.29,29,98,"Schandauer Straße, Ecke Dornblüthstraße",2,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.92,92,576,Mühlweg auf Höhe Haltestelle Lößnitzweg,2,offen,3.0,,2025-12-03 07:55:37.809000
+L1567.16,16,48,"Würzburger Straße, Ecke Zwickauer Straße",2,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.9,9,50,"Hansastraße, Ecke Conradstraße",2,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.1,1,232,"Industriestraße, Ecke Am Trachauer Bahnhof",2,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.187,187,78,St Petersburger Straße auf Höhe Studentenwerk,3,offen,2.0,,2025-12-03 07:55:37.856000
+L1567.283,283,65,"Borsbergstraße, Ecke Anton-Graff-Straße",3,offen,1.0,,2025-12-03 07:55:37.856000
+L1567.31,31,80,"Bahnhofstraße, Ecke Niedersedlitz",3,offen,1.0,,2025-12-03 07:55:37.856000
+L1567.286,286,66,"Riesaer Straße, Ecke Leisniger Platz",1,umgesetzt,3.0,,2026-09-16 14:22:23.134000
+L1567.37,37,267,"Käthe-Kollwitz-Ufer, Ecke Hertelstraße",1,offen,2.0,,2025-12-03 07:55:37.778000
+L1567.30,30,240,"Bautzner Landstraße, Ecke Rißweg",1,offen,1.0,Komplexmaßnahme Bautzner Landstraße,2025-12-03 07:55:37.778000
+L1567.13,13,35,"Bürgerstraße, Ecke Leisniger Straße",4,offen,1.0,,2025-12-03 07:55:37.903000
+L1567.71,71,235,"Käthe-Kollwitz-Ufer, Ecke Altstadt II",1,in Planung,2.0,,2026-02-02 07:51:44.508000
+L1567.47,47,229,"Cottaer Straße, Ecke Behringstraße",2,umgesetzt,3.0,,2026-10-01 10:50:25.886000
+L1567.54,54,560,Münchner Platz,2,in Planung,3.0,,2025-11-03 16:17:23.014000
+L1567.55,55,217,"Pfotenhauerstraße, Ecke Elisenstraße",3,in Planung,2.0,Komplexmaßnahme Stadtbahn Pfotenhauerstraße,2025-11-03 16:21:04.235000
+L1567.58,58,41,"Tharandter Straße, Ecke Clara-Viebig-Straße",1,offen,2.0,,2025-12-03 07:55:37.778000
+L1567.106,106,584,Tittmannstraße Kreuzung Haydnstraße,1,offen,1.0,,2025-12-03 07:55:37.794000
+L1567.88,88,564,"Kreischaer Straße, Ecke Kaitzbachweg",1,in Planung,2.0,,2025-11-04 14:20:31.181000
+L1567.108,108,40,"Meißner Landstraße, Ecke Alter Meißner Landstraße",1,in Planung,1.0,"Komplexmaßnahme Meißner Landstraße, Hamburger Straße ",2025-11-03 16:15:55.018000
+L1567.96,96,581,Querung über Bunsenstr. an Einmündung Lommatzscher Str.,1,offen,1.0,,2025-12-03 07:55:37.794000
+L1567.136,136,206,"Hüblerstraße, Ecke Wägnerstraße",2,in Planung,2.0,,2025-11-04 14:16:40.285000
+L1567.120,120,557,Kreisverkehr Augsburger Straße / Bergmannstraße,1,offen,2.0,,2025-12-03 07:55:37.794000
+L1567.205,205,510,Quohrener Straße in Höhe Gymnasium Bühlau,2,in Planung,2.0,,2025-11-03 16:23:00.203000
+L1567.137,137,558,"Kohlenstraße, Ecke östliche Ausfahrt der Hausnummern 34 - 42",1,offen,3.0,,2025-12-03 07:55:37.794000
+L1567.159,159,250,"Marienberger Straße, Ecke Altenberger Straße",1,offen,1.0,,2025-12-03 07:55:37.794000
+L1567.177,177,575,Hechtstraße auf Höhe 30. Grundschule,1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.176,176,529,Tharandter Straße auf Höhe Haltestelle Gitterseebrücke,2,offen,2.0,,2025-12-03 07:55:37.825000
+L1567.225,225,540,Reicker Straße auf Höhe Haltestelle Eugen-Bracht-Straße,1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.213,213,508,"OT Schönfeld, Borsbergstraße auf Höhe Bushaltestelle Schule",1,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.226,226,7,"Antonstraße, Ecke Tunerweg",2,offen,1.0,,2025-12-03 07:55:37.825000
+L1567.233,233,542,"Spitzwegstraße, Ecke Robert-Sterl-Straße",1,im Bau,2.0,,2026-11-23 09:23:54.131000
+L1567.231,231,2,"Tharandter Straße, Ecke Anton-Weck-Straße",1,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.275,275,24,"Güntzstraße Ecke, Dürerstraße",1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.251,251,88,"Königsbrücker Landstraße, Ecke Gertrud-Caspari-Straße",2,in Planung,1.0,Komplexmaßnahme Königsbrücker Landstraße,2025-10-29 13:42:37.597000
+L1567.260,260,8,"Albertplatz, Ecke Carolinenstraße",2,offen,1.0,,2025-12-03 07:55:37.840000
+L1567.273,273,11,"Rehefelder Straße, Ecke Mohnstraße",2,offen,3.0,,2025-12-03 07:55:37.840000
+L1567.264,264,94,Teplitzer Straße auf Höhe Defreggerstraße,3,offen,1.0,,2025-12-03 07:55:37.887000
+L1567.333,333,610,"Löbtauer Straße, Ecke Bauhofstraße",1,offen,,,2025-12-03 07:55:37.809000
+L1567.265,265,79,Zellescher Weg auf Höhe Haltestelle Zellescher Weg,3,in Planung,2.0,Komplexmaßnahme Campuslinie,2025-11-03 16:29:38.086000
+L1567.332,332,549,Kreisverkehr Sternstraße / Scharfenberger Straße / Rethelstraße,1,umgesetzt,2.0,,2025-11-17 15:28:29.466000
+L1567.326,326,279,"Pfotenhauerstraße, Ecke Gutenbergstraße",1,umgesetzt,2.0,Verlegung der Maßnahme an Pfotenhauerstraße 55 gemeinsam mit Maßsnahme 26,2025-11-26 13:16:01.280000
+L1567.160,160,222,"Königsbrücker Landstraße, Ecke Boltenhagener Straße",2,in Planung,1.0,Komplexmaßnahme Königsbrücker Landstraße,2025-10-29 14:17:39.531000
+L1567.328,328,182,"Saalhausener Straße, Ecke Düsseldorfer Straße",1,umgesetzt,2.0,Fußgänger-Lichtsignalanlage,2025-11-26 14:20:20.747000
+L1567.329,329,165,Grenzstraße auf Höhe S-Bahn Haltestelle Grenzstraße,1,umgesetzt,2.0,Fußgänger-Lichtsignalanlage,2025-11-26 14:23:41.306000
+L1567.70,70,87,"Schweriner Straße, Ecke Wettiner Platz (westlich)",1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.277,277,96,"Terrassenufer, Ecke Altstadt I",2,offen,2.0,,2025-12-03 07:55:37.840000
+L1567.139,139,186,"Bergstraße, Ecke Böllstraße",2,offen,1.0,,2025-12-03 07:55:37.840000
+L1567.8,8,67,"Aachener Straße, Ecke Halleystraße",3,offen,1.0,,2025-12-03 07:55:37.903000
+L1567.140,140,531,Stauffenbergallee auf Höhe Hausnummer 12h,2,umgesetzt,3.0,,2026-10-01 10:55:57.711000
+L1567.142,142,532,Stauffenbergallee auf Höhe Hausnummer 18,2,umgesetzt,3.0,,2026-10-01 10:56:34.575000
+L1567.220,220,593,Pirnaer Landstraße auf Höhe Hausnummer 191,2,in Planung,3.0,,2025-11-03 15:15:43.062000
+L1567.246,246,74,"Königsbrücker Straße, Ecke Katharinenstraße",1,in Planung,1.0,Komplexmaßnahme Königsbrücker Straße,2025-10-29 13:42:37.582000
+L1567.109,109,521,Strehlener Platz,2,offen,2.0,Komplexmaßnahme Strehlener Platz,2025-12-03 07:55:37.840000
+L1567.128,128,266,"Nürnberger Straße, Ecke Hübnerstraße",1,in Planung,2.0,Komplexmaßnahme Campuslinie,2025-11-03 16:19:29.106000
+L1567.330,330,530,"Stauffenbergallee, Ecke Rudolf-Leonhard-Straße",1,umgesetzt,1.0,Lichtsignalanlage,2025-11-26 13:40:58.329000
+L1567.103,103,514,"Bautzner Landstraße, Ecke Am Heiderand",3,umgesetzt,3.0,"Komplexmaßnahme Bautzner Landstraße, markierte Gehwegvorstreckung",2025-11-26 13:53:47.645000
+L1567.331,331,567,"Osterbergstraße, Ecke Markusstraße / Markusplatz",1,umgesetzt,3.0,bauliche Gehwegvorstreckung,2025-11-26 14:22:33.232000
+L1567.18,18,89,"Großenhainer Straße, Ecke Platanenstraße",2,offen,2.0,Komplexmaßnahme Großenhainer Straße,2025-12-03 07:55:37.840000
+L1567.313,313,199,"Plauenscher Ring, Ecke Bernhardstraße",1,umgesetzt,2.0,,2026-11-23 13:59:53.385000
+L1567.274,274,177,"Wernerstraße, Ecke Lübecker Straße",1,umgesetzt,1.0,,2025-10-29 10:41:54.534000
+L1567.117,117,130,"OT Langebrück, Dresdner Straße, Kreuzung Hakenweg",2,offen,3.0,,2025-12-03 07:55:37.825000
+L1567.49,49,518,"Fetscherstraße, Übergang Südrampe Waldschlößchenbrücke",1,umgesetzt,1.0,,2025-10-29 14:23:15.800000
+L1567.126,126,275,"Dornblüthstraße, Ecke Eisenacher Straße",2,offen,1.0,,2025-12-03 07:55:37.825000
+L1567.22,22,524,"Nürnberger Straße, Kreuzung Hohe Straße",1,in Planung,1.0,Komplexmaßnahme Campuslinie,2025-11-03 16:19:47.979000
+L1567.83,83,566,"Pirnaer Landstraße, Ecke Neudobritzer Weg",1,in Planung,2.0,,2025-11-03 16:21:52.448000
+L1567.74,74,93,"Strehlener Straße, Ecke Franklinstraße",1,in Planung,1.0,,2025-11-03 16:26:58
+L1567.229,229,269,"Erich-Kästner-Straße, Ecke Heinrich-Mann-Straße",1,in Planung,2.0,,2025-11-04 13:01:25.655000
+L1567.11,11,148,"Steinbacher Straße, Ecke Gorbitzer Straße",2,offen,2.0,,2025-12-03 07:55:37.856000
+L1567.38,38,215,"Nöthnitzer Straße, Ecke Hohe Straße",2,offen,2.0,,2025-12-03 07:55:37.856000
+L1567.184,184,173,"Wurgwitzer Straße, Ecke Altdölzschen",4,umgesetzt,3.0,,2026-10-01 10:53:16.879000
+L1567.255,255,14,"Bautzner Straße, Ecke Diakonissenweg",3,umgesetzt,1.0,"Komplexmaßnahme Bautzner Straße, Fußgänger-Lichtsignalanlage",2025-11-26 14:30:58.919000
+L1567.87,87,585,"Ermelstraße, Kreuzung Eichstraße / Niederwaldstraße",2,umgesetzt,1.0,markierte Gehwegvorstreckung,2025-11-26 13:32:49.453000
+L1567.237,237,27,"Bautzner Straße, Ecke Wolfsgasse",1,umgesetzt,1.0,"Komplexmaßnahme Bautzner Straße, Fußgänger-Lichtsignalanlage 
+(Umsetzung auf der Bautzner Straße, Ecke Prießnitzstraße; westlich der Haltestelle Diakonissenkrankenhaus)",2025-11-26 14:32:19.282000
+L1567.44,44,64,"Striesener Straße, Ecke Permoserstraße",2,offen,2.0,,2025-12-03 07:55:37.840000
+L1567.48,48,201,"Fröbelstraße, Ecke Behringstraße",2,offen,1.0,,2025-12-03 07:55:37.840000
+L1567.156,156,13,"Clara-Zetkin-Straße, Ecke Bünaustraße",3,offen,2.0,,2025-12-03 07:55:37.872000
+L1567.195,195,84,"Lößnitzstraße, Ecke Dr.-Friedrich-Wolf-Straße",1,umgesetzt,1.0,,2026-09-16 14:20:48.609000
+L1567.104,104,156,"OT Gönnsdorf, Schönfelder Landstraße, Ecke Zum Turmberg",2,umgesetzt,2.0,,2026-10-21 09:11:57.126000
+L1567.245,245,15,"Königsbrücker Straße, Ecke Stetzscher Straße",2,in Planung,1.0,Komplexmaßnahme Königsbrücker Straße,2025-10-29 13:24:06.101000
+L1567.189,189,76,"Dr.-Külz-Ring, Ecke Pfarrgasse",3,umgesetzt,1.0,,2025-10-29 13:42:37.597000
+L1567.196,196,77,"Waisenhausstraße, Ecke Pfarrgasse",3,umgesetzt,1.0,,2025-10-29 13:42:37.597000
+L1567.5,5,601,"Bahnhofstraße, Ecke Schönaer Straße",1,in Planung,2.0,,2025-11-04 12:50:58.692000
+L1567.178,178,600,"Magdeburger Straße, Ecke Ausfahrt Parkplatz Eissporthalle",1,umgesetzt,2.0,,2025-12-15 09:16:07.671000
+L1567.314,314,253,"Strehlener Straße, Ecke Semperstraße",2,in Planung,2.0,,2026-02-02 07:53:04.976000
+L1567.102,102,570,Rosa-Menzer-Straße auf Höhe 51. Grundschule,1,umgesetzt,2.0,,2026-09-16 14:26:48.749000
+L1567.3,3,166,"OT Gönnsdorf, Pappritzer Straße auf Höhe Haltestelle Zachengrundring",2,im Bau,2.0,,2026-09-17 08:39:12.269000
+L1567.150,150,533,"Stauffenbergallee, Kreuzung Hammerweg ",1,umgesetzt,1.0,,2026-10-01 10:57:27.075000
+L1567.198,198,537,"OT Schönborn, Langebrücker Straße auf Höhe Hausnummer 9",4,offen,2.0,,2025-12-03 07:55:37.903000
+L1567.173,173,526,Nöthnitzer Straße auf Höhe Haltestelle Helmholtzstraße,1,umgesetzt,2.0,,2025-11-26 13:04:32.458000
+L1567.15,15,513,"Bautzner Landstraße, Ecke Am Weißen Adler",3,umgesetzt,3.0,"Komplexmaßnahme Bautzner Landstraße, 
+markierte Gehwegvorstrckung",2025-11-26 13:55:30.717000
+L1567.327,327,26,"Pfotenhauerstraße, Ecke Hertelstraße",1,umgesetzt,2.0,Verlegung der Maßnahme an Pfotenhauerstraße 55 gemeinsam mit Maßsnahme 279,2025-11-26 13:16:01.280000
+L1567.68,68,208,"Am Lehmberg, Ecke Heroldstraße",1,umgesetzt,2.0,Fußgängerüberweg,2025-11-26 14:03:54.285000
+L1567.263,263,4,"Hechtstraße, Ecke Buchenstraße",1,umgesetzt,3.0,"Fußgänger-Lichtsignalanlage 
+(Maßnahme wurde auf der Hechtstraße etwa 75 Meter nördlich umgesetzt)",2025-11-26 14:35:03.375000
+L1567.53,53,197,"Aachener Straße, Ecke Kopernikusstraße",2,umgesetzt,2.0,Fußgängerüberweg,2025-11-26 14:18:09.245000
+L1567.197,197,583,Tittmannstraße Kreuzung Augsburger Straße,1,offen,1.0,,2025-12-03 07:55:37.778000
+L1567.28,28,544,"Kesselsdorfer Straße, Ecke Wernerstraße",4,offen,1.0,gesicherte Querungsmöglichkeit mit Lichtsignalanlage über östlichen Knotenpunktarm und Wernerstraße eingerichtet,2025-12-03 07:55:37.903000
+L1567.309,309,49,"Leisniger Platz, Übergang Trachenberger Straße",1,umgesetzt,3.0,,2026-09-17 14:04:27.664000
+L1567.248,248,231,"Bautzner Landstraße, Ecke Kirschauer Straße",1,offen,1.0,Komplexmaßnahme Bautzner Landstraße,2025-12-03 07:55:37.778000
+L1567.269,269,555,"Buchenstraße, Ecke Schanzenstraße",2,umgesetzt,2.0,Fußgängerüberweg,2025-11-26 13:37:59.228000
+L1567.29,29,98,"Schandauer Straße, Ecke Dornblüthstraße",2,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.92,92,576,Mühlweg auf Höhe Haltestelle Lößnitzweg,2,offen,3.0,,2025-12-03 07:55:37.809000
+L1567.16,16,48,"Würzburger Straße, Ecke Zwickauer Straße",2,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.9,9,50,"Hansastraße, Ecke Conradstraße",2,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.1,1,232,"Industriestraße, Ecke Am Trachauer Bahnhof",2,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.187,187,78,St Petersburger Straße auf Höhe Studentenwerk,3,offen,2.0,,2025-12-03 07:55:37.856000
+L1567.283,283,65,"Borsbergstraße, Ecke Anton-Graff-Straße",3,offen,1.0,,2025-12-03 07:55:37.856000
+L1567.31,31,80,"Bahnhofstraße, Ecke Niedersedlitz",3,offen,1.0,,2025-12-03 07:55:37.856000
+L1567.286,286,66,"Riesaer Straße, Ecke Leisniger Platz",1,umgesetzt,3.0,,2026-09-16 14:22:23.134000
+L1567.37,37,267,"Käthe-Kollwitz-Ufer, Ecke Hertelstraße",1,offen,2.0,,2025-12-03 07:55:37.778000
+L1567.30,30,240,"Bautzner Landstraße, Ecke Rißweg",1,offen,1.0,Komplexmaßnahme Bautzner Landstraße,2025-12-03 07:55:37.778000
+L1567.13,13,35,"Bürgerstraße, Ecke Leisniger Straße",4,offen,1.0,,2025-12-03 07:55:37.903000
+L1567.71,71,235,"Käthe-Kollwitz-Ufer, Ecke Altstadt II",1,in Planung,2.0,,2026-02-02 07:51:44.508000
+L1567.47,47,229,"Cottaer Straße, Ecke Behringstraße",2,umgesetzt,3.0,,2026-10-01 10:50:25.886000
+L1567.54,54,560,Münchner Platz,2,in Planung,3.0,,2025-11-03 16:17:23.014000
+L1567.55,55,217,"Pfotenhauerstraße, Ecke Elisenstraße",3,in Planung,2.0,Komplexmaßnahme Stadtbahn Pfotenhauerstraße,2025-11-03 16:21:04.235000
+L1567.58,58,41,"Tharandter Straße, Ecke Clara-Viebig-Straße",1,offen,2.0,,2025-12-03 07:55:37.778000
+L1567.106,106,584,Tittmannstraße Kreuzung Haydnstraße,1,offen,1.0,,2025-12-03 07:55:37.794000
+L1567.88,88,564,"Kreischaer Straße, Ecke Kaitzbachweg",1,in Planung,2.0,,2025-11-04 14:20:31.181000
+L1567.108,108,40,"Meißner Landstraße, Ecke Alter Meißner Landstraße",1,in Planung,1.0,"Komplexmaßnahme Meißner Landstraße, Hamburger Straße ",2025-11-03 16:15:55.018000
+L1567.96,96,581,Querung über Bunsenstr. an Einmündung Lommatzscher Str.,1,offen,1.0,,2025-12-03 07:55:37.794000
+L1567.136,136,206,"Hüblerstraße, Ecke Wägnerstraße",2,in Planung,2.0,,2025-11-04 14:16:40.285000
+L1567.120,120,557,Kreisverkehr Augsburger Straße / Bergmannstraße,1,offen,2.0,,2025-12-03 07:55:37.794000
+L1567.205,205,510,Quohrener Straße in Höhe Gymnasium Bühlau,2,in Planung,2.0,,2025-11-03 16:23:00.203000
+L1567.137,137,558,"Kohlenstraße, Ecke östliche Ausfahrt der Hausnummern 34 - 42",1,offen,3.0,,2025-12-03 07:55:37.794000
+L1567.159,159,250,"Marienberger Straße, Ecke Altenberger Straße",1,offen,1.0,,2025-12-03 07:55:37.794000
+L1567.177,177,575,Hechtstraße auf Höhe 30. Grundschule,1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.176,176,529,Tharandter Straße auf Höhe Haltestelle Gitterseebrücke,2,offen,2.0,,2025-12-03 07:55:37.825000
+L1567.225,225,540,Reicker Straße auf Höhe Haltestelle Eugen-Bracht-Straße,1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.213,213,508,"OT Schönfeld, Borsbergstraße auf Höhe Bushaltestelle Schule",1,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.226,226,7,"Antonstraße, Ecke Tunerweg",2,offen,1.0,,2025-12-03 07:55:37.825000
+L1567.233,233,542,"Spitzwegstraße, Ecke Robert-Sterl-Straße",1,im Bau,2.0,,2026-11-23 09:23:54.131000
+L1567.231,231,2,"Tharandter Straße, Ecke Anton-Weck-Straße",1,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.275,275,24,"Güntzstraße Ecke, Dürerstraße",1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.251,251,88,"Königsbrücker Landstraße, Ecke Gertrud-Caspari-Straße",2,in Planung,1.0,Komplexmaßnahme Königsbrücker Landstraße,2025-10-29 13:42:37.597000
+L1567.260,260,8,"Albertplatz, Ecke Carolinenstraße",2,offen,1.0,,2025-12-03 07:55:37.840000
+L1567.273,273,11,"Rehefelder Straße, Ecke Mohnstraße",2,offen,3.0,,2025-12-03 07:55:37.840000
+L1567.264,264,94,Teplitzer Straße auf Höhe Defreggerstraße,3,offen,1.0,,2025-12-03 07:55:37.887000
+L1567.333,333,610,"Löbtauer Straße, Ecke Bauhofstraße",1,offen,,,2025-12-03 07:55:37.809000
+L1567.265,265,79,Zellescher Weg auf Höhe Haltestelle Zellescher Weg,3,in Planung,2.0,Komplexmaßnahme Campuslinie,2025-11-03 16:29:38.086000
+L1567.332,332,549,Kreisverkehr Sternstraße / Scharfenberger Straße / Rethelstraße,1,umgesetzt,2.0,,2025-11-17 15:28:29.466000
+L1567.326,326,279,"Pfotenhauerstraße, Ecke Gutenbergstraße",1,umgesetzt,2.0,Verlegung der Maßnahme an Pfotenhauerstraße 55 gemeinsam mit Maßsnahme 26,2025-11-26 13:16:01.280000
+L1567.160,160,222,"Königsbrücker Landstraße, Ecke Boltenhagener Straße",2,in Planung,1.0,Komplexmaßnahme Königsbrücker Landstraße,2025-10-29 14:17:39.531000
+L1567.328,328,182,"Saalhausener Straße, Ecke Düsseldorfer Straße",1,umgesetzt,2.0,Fußgänger-Lichtsignalanlage,2025-11-26 14:20:20.747000
+L1567.329,329,165,Grenzstraße auf Höhe S-Bahn Haltestelle Grenzstraße,1,umgesetzt,2.0,Fußgänger-Lichtsignalanlage,2025-11-26 14:23:41.306000
+L1567.70,70,87,"Schweriner Straße, Ecke Wettiner Platz (westlich)",1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.277,277,96,"Terrassenufer, Ecke Altstadt I",2,offen,2.0,,2025-12-03 07:55:37.840000
+L1567.139,139,186,"Bergstraße, Ecke Böllstraße",2,offen,1.0,,2025-12-03 07:55:37.840000
+L1567.8,8,67,"Aachener Straße, Ecke Halleystraße",3,offen,1.0,,2025-12-03 07:55:37.903000
+L1567.140,140,531,Stauffenbergallee auf Höhe Hausnummer 12h,2,umgesetzt,3.0,,2026-10-01 10:55:57.711000
+L1567.142,142,532,Stauffenbergallee auf Höhe Hausnummer 18,2,umgesetzt,3.0,,2026-10-01 10:56:34.575000
+L1567.220,220,593,Pirnaer Landstraße auf Höhe Hausnummer 191,2,in Planung,3.0,,2025-11-03 15:15:43.062000
+L1567.246,246,74,"Königsbrücker Straße, Ecke Katharinenstraße",1,in Planung,1.0,Komplexmaßnahme Königsbrücker Straße,2025-10-29 13:42:37.582000
+L1567.109,109,521,Strehlener Platz,2,offen,2.0,Komplexmaßnahme Strehlener Platz,2025-12-03 07:55:37.840000
+L1567.128,128,266,"Nürnberger Straße, Ecke Hübnerstraße",1,in Planung,2.0,Komplexmaßnahme Campuslinie,2025-11-03 16:19:29.106000
+L1567.330,330,530,"Stauffenbergallee, Ecke Rudolf-Leonhard-Straße",1,umgesetzt,1.0,Lichtsignalanlage,2025-11-26 13:40:58.329000
+L1567.103,103,514,"Bautzner Landstraße, Ecke Am Heiderand",3,umgesetzt,3.0,"Komplexmaßnahme Bautzner Landstraße, markierte Gehwegvorstreckung",2025-11-26 13:53:47.645000
+L1567.331,331,567,"Osterbergstraße, Ecke Markusstraße / Markusplatz",1,umgesetzt,3.0,bauliche Gehwegvorstreckung,2025-11-26 14:22:33.232000
+L1567.18,18,89,"Großenhainer Straße, Ecke Platanenstraße",2,offen,2.0,Komplexmaßnahme Großenhainer Straße,2025-12-03 07:55:37.840000
+L1567.313,313,199,"Plauenscher Ring, Ecke Bernhardstraße",1,umgesetzt,2.0,,2026-11-23 13:59:53.385000
+L1567.274,274,177,"Wernerstraße, Ecke Lübecker Straße",1,umgesetzt,1.0,,2025-10-29 10:41:54.534000
+L1567.117,117,130,"OT Langebrück, Dresdner Straße, Kreuzung Hakenweg",2,offen,3.0,,2025-12-03 07:55:37.825000
+L1567.49,49,518,"Fetscherstraße, Übergang Südrampe Waldschlößchenbrücke",1,umgesetzt,1.0,,2025-10-29 14:23:15.800000
+L1567.126,126,275,"Dornblüthstraße, Ecke Eisenacher Straße",2,offen,1.0,,2025-12-03 07:55:37.825000
+L1567.22,22,524,"Nürnberger Straße, Kreuzung Hohe Straße",1,in Planung,1.0,Komplexmaßnahme Campuslinie,2025-11-03 16:19:47.979000
+L1567.83,83,566,"Pirnaer Landstraße, Ecke Neudobritzer Weg",1,in Planung,2.0,,2025-11-03 16:21:52.448000
+L1567.74,74,93,"Strehlener Straße, Ecke Franklinstraße",1,in Planung,1.0,,2025-11-03 16:26:58
+L1567.229,229,269,"Erich-Kästner-Straße, Ecke Heinrich-Mann-Straße",1,in Planung,2.0,,2025-11-04 13:01:25.655000
+L1567.11,11,148,"Steinbacher Straße, Ecke Gorbitzer Straße",2,offen,2.0,,2025-12-03 07:55:37.856000
+L1567.38,38,215,"Nöthnitzer Straße, Ecke Hohe Straße",2,offen,2.0,,2025-12-03 07:55:37.856000
+L1567.184,184,173,"Wurgwitzer Straße, Ecke Altdölzschen",4,umgesetzt,3.0,,2026-10-01 10:53:16.879000
+L1567.255,255,14,"Bautzner Straße, Ecke Diakonissenweg",3,umgesetzt,1.0,"Komplexmaßnahme Bautzner Straße, Fußgänger-Lichtsignalanlage",2025-11-26 14:30:58.919000
+L1567.87,87,585,"Ermelstraße, Kreuzung Eichstraße / Niederwaldstraße",2,umgesetzt,1.0,markierte Gehwegvorstreckung,2025-11-26 13:32:49.453000
+L1567.237,237,27,"Bautzner Straße, Ecke Wolfsgasse",1,umgesetzt,1.0,"Komplexmaßnahme Bautzner Straße, Fußgänger-Lichtsignalanlage 
+(Umsetzung auf der Bautzner Straße, Ecke Prießnitzstraße; westlich der Haltestelle Diakonissenkrankenhaus)",2025-11-26 14:32:19.282000
+L1567.44,44,64,"Striesener Straße, Ecke Permoserstraße",2,offen,2.0,,2025-12-03 07:55:37.840000
+L1567.48,48,201,"Fröbelstraße, Ecke Behringstraße",2,offen,1.0,,2025-12-03 07:55:37.840000
+L1567.156,156,13,"Clara-Zetkin-Straße, Ecke Bünaustraße",3,offen,2.0,,2025-12-03 07:55:37.872000
+L1567.195,195,84,"Lößnitzstraße, Ecke Dr.-Friedrich-Wolf-Straße",1,umgesetzt,1.0,,2026-09-16 14:20:48.609000
+L1567.104,104,156,"OT Gönnsdorf, Schönfelder Landstraße, Ecke Zum Turmberg",2,umgesetzt,2.0,,2026-10-21 09:11:57.126000
+L1567.245,245,15,"Königsbrücker Straße, Ecke Stetzscher Straße",2,in Planung,1.0,Komplexmaßnahme Königsbrücker Straße,2025-10-29 13:24:06.101000
+L1567.189,189,76,"Dr.-Külz-Ring, Ecke Pfarrgasse",3,umgesetzt,1.0,,2025-10-29 13:42:37.597000
+L1567.196,196,77,"Waisenhausstraße, Ecke Pfarrgasse",3,umgesetzt,1.0,,2025-10-29 13:42:37.597000
+L1567.5,5,601,"Bahnhofstraße, Ecke Schönaer Straße",1,in Planung,2.0,,2025-11-04 12:50:58.692000
+L1567.178,178,600,"Magdeburger Straße, Ecke Ausfahrt Parkplatz Eissporthalle",1,umgesetzt,2.0,,2025-12-15 09:16:07.671000
+L1567.314,314,253,"Strehlener Straße, Ecke Semperstraße",2,in Planung,2.0,,2026-02-02 07:53:04.976000
+L1567.102,102,570,Rosa-Menzer-Straße auf Höhe 51. Grundschule,1,umgesetzt,2.0,,2026-09-16 14:26:48.749000
+L1567.3,3,166,"OT Gönnsdorf, Pappritzer Straße auf Höhe Haltestelle Zachengrundring",2,im Bau,2.0,,2026-09-17 08:39:12.269000
+L1567.150,150,533,"Stauffenbergallee, Kreuzung Hammerweg ",1,umgesetzt,1.0,,2026-10-01 10:57:27.075000
+L1567.198,198,537,"OT Schönborn, Langebrücker Straße auf Höhe Hausnummer 9",4,offen,2.0,,2025-12-03 07:55:37.903000
+L1567.173,173,526,Nöthnitzer Straße auf Höhe Haltestelle Helmholtzstraße,1,umgesetzt,2.0,,2025-11-26 13:04:32.458000
+L1567.15,15,513,"Bautzner Landstraße, Ecke Am Weißen Adler",3,umgesetzt,3.0,"Komplexmaßnahme Bautzner Landstraße, 
+markierte Gehwegvorstrckung",2025-11-26 13:55:30.717000
+L1567.327,327,26,"Pfotenhauerstraße, Ecke Hertelstraße",1,umgesetzt,2.0,Verlegung der Maßnahme an Pfotenhauerstraße 55 gemeinsam mit Maßsnahme 279,2025-11-26 13:16:01.280000
+L1567.68,68,208,"Am Lehmberg, Ecke Heroldstraße",1,umgesetzt,2.0,Fußgängerüberweg,2025-11-26 14:03:54.285000
+L1567.263,263,4,"Hechtstraße, Ecke Buchenstraße",1,umgesetzt,3.0,"Fußgänger-Lichtsignalanlage 
+(Maßnahme wurde auf der Hechtstraße etwa 75 Meter nördlich umgesetzt)",2025-11-26 14:35:03.375000
+L1567.53,53,197,"Aachener Straße, Ecke Kopernikusstraße",2,umgesetzt,2.0,Fußgängerüberweg,2025-11-26 14:18:09.245000
+L1567.197,197,583,Tittmannstraße Kreuzung Augsburger Straße,1,offen,1.0,,2025-12-03 07:55:37.778000
+L1567.28,28,544,"Kesselsdorfer Straße, Ecke Wernerstraße",4,offen,1.0,gesicherte Querungsmöglichkeit mit Lichtsignalanlage über östlichen Knotenpunktarm und Wernerstraße eingerichtet,2025-12-03 07:55:37.903000
+L1567.309,309,49,"Leisniger Platz, Übergang Trachenberger Straße",1,umgesetzt,3.0,,2026-09-17 14:04:27.664000
+L1567.248,248,231,"Bautzner Landstraße, Ecke Kirschauer Straße",1,offen,1.0,Komplexmaßnahme Bautzner Landstraße,2025-12-03 07:55:37.778000
+L1567.269,269,555,"Buchenstraße, Ecke Schanzenstraße",2,umgesetzt,2.0,Fußgängerüberweg,2025-11-26 13:37:59.228000
+L1567.29,29,98,"Schandauer Straße, Ecke Dornblüthstraße",2,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.92,92,576,Mühlweg auf Höhe Haltestelle Lößnitzweg,2,offen,3.0,,2025-12-03 07:55:37.809000
+L1567.16,16,48,"Würzburger Straße, Ecke Zwickauer Straße",2,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.9,9,50,"Hansastraße, Ecke Conradstraße",2,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.1,1,232,"Industriestraße, Ecke Am Trachauer Bahnhof",2,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.187,187,78,St Petersburger Straße auf Höhe Studentenwerk,3,offen,2.0,,2025-12-03 07:55:37.856000
+L1567.283,283,65,"Borsbergstraße, Ecke Anton-Graff-Straße",3,offen,1.0,,2025-12-03 07:55:37.856000
+L1567.31,31,80,"Bahnhofstraße, Ecke Niedersedlitz",3,offen,1.0,,2025-12-03 07:55:37.856000
+L1567.286,286,66,"Riesaer Straße, Ecke Leisniger Platz",1,umgesetzt,3.0,,2026-09-16 14:22:23.134000
+L1567.37,37,267,"Käthe-Kollwitz-Ufer, Ecke Hertelstraße",1,offen,2.0,,2025-12-03 07:55:37.778000
+L1567.30,30,240,"Bautzner Landstraße, Ecke Rißweg",1,offen,1.0,Komplexmaßnahme Bautzner Landstraße,2025-12-03 07:55:37.778000
+L1567.13,13,35,"Bürgerstraße, Ecke Leisniger Straße",4,offen,1.0,,2025-12-03 07:55:37.903000
+L1567.71,71,235,"Käthe-Kollwitz-Ufer, Ecke Altstadt II",1,in Planung,2.0,,2026-02-02 07:51:44.508000
+L1567.47,47,229,"Cottaer Straße, Ecke Behringstraße",2,umgesetzt,3.0,,2026-10-01 10:50:25.886000
+L1567.54,54,560,Münchner Platz,2,in Planung,3.0,,2025-11-03 16:17:23.014000
+L1567.55,55,217,"Pfotenhauerstraße, Ecke Elisenstraße",3,in Planung,2.0,Komplexmaßnahme Stadtbahn Pfotenhauerstraße,2025-11-03 16:21:04.235000
+L1567.58,58,41,"Tharandter Straße, Ecke Clara-Viebig-Straße",1,offen,2.0,,2025-12-03 07:55:37.778000
+L1567.106,106,584,Tittmannstraße Kreuzung Haydnstraße,1,offen,1.0,,2025-12-03 07:55:37.794000
+L1567.88,88,564,"Kreischaer Straße, Ecke Kaitzbachweg",1,in Planung,2.0,,2025-11-04 14:20:31.181000
+L1567.108,108,40,"Meißner Landstraße, Ecke Alter Meißner Landstraße",1,in Planung,1.0,"Komplexmaßnahme Meißner Landstraße, Hamburger Straße ",2025-11-03 16:15:55.018000
+L1567.96,96,581,Querung über Bunsenstr. an Einmündung Lommatzscher Str.,1,offen,1.0,,2025-12-03 07:55:37.794000
+L1567.136,136,206,"Hüblerstraße, Ecke Wägnerstraße",2,in Planung,2.0,,2025-11-04 14:16:40.285000
+L1567.120,120,557,Kreisverkehr Augsburger Straße / Bergmannstraße,1,offen,2.0,,2025-12-03 07:55:37.794000
+L1567.205,205,510,Quohrener Straße in Höhe Gymnasium Bühlau,2,in Planung,2.0,,2025-11-03 16:23:00.203000
+L1567.137,137,558,"Kohlenstraße, Ecke östliche Ausfahrt der Hausnummern 34 - 42",1,offen,3.0,,2025-12-03 07:55:37.794000
+L1567.159,159,250,"Marienberger Straße, Ecke Altenberger Straße",1,offen,1.0,,2025-12-03 07:55:37.794000
+L1567.177,177,575,Hechtstraße auf Höhe 30. Grundschule,1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.176,176,529,Tharandter Straße auf Höhe Haltestelle Gitterseebrücke,2,offen,2.0,,2025-12-03 07:55:37.825000
+L1567.225,225,540,Reicker Straße auf Höhe Haltestelle Eugen-Bracht-Straße,1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.213,213,508,"OT Schönfeld, Borsbergstraße auf Höhe Bushaltestelle Schule",1,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.226,226,7,"Antonstraße, Ecke Tunerweg",2,offen,1.0,,2025-12-03 07:55:37.825000
+L1567.233,233,542,"Spitzwegstraße, Ecke Robert-Sterl-Straße",1,im Bau,2.0,,2026-11-23 09:23:54.131000
+L1567.231,231,2,"Tharandter Straße, Ecke Anton-Weck-Straße",1,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.275,275,24,"Güntzstraße Ecke, Dürerstraße",1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.251,251,88,"Königsbrücker Landstraße, Ecke Gertrud-Caspari-Straße",2,in Planung,1.0,Komplexmaßnahme Königsbrücker Landstraße,2025-10-29 13:42:37.597000
+L1567.260,260,8,"Albertplatz, Ecke Carolinenstraße",2,offen,1.0,,2025-12-03 07:55:37.840000
+L1567.273,273,11,"Rehefelder Straße, Ecke Mohnstraße",2,offen,3.0,,2025-12-03 07:55:37.840000
+L1567.264,264,94,Teplitzer Straße auf Höhe Defreggerstraße,3,offen,1.0,,2025-12-03 07:55:37.887000
+L1567.333,333,610,"Löbtauer Straße, Ecke Bauhofstraße",1,offen,,,2025-12-03 07:55:37.809000
+L1567.265,265,79,Zellescher Weg auf Höhe Haltestelle Zellescher Weg,3,in Planung,2.0,Komplexmaßnahme Campuslinie,2025-11-03 16:29:38.086000
+L1567.332,332,549,Kreisverkehr Sternstraße / Scharfenberger Straße / Rethelstraße,1,umgesetzt,2.0,,2025-11-17 15:28:29.466000
+L1567.326,326,279,"Pfotenhauerstraße, Ecke Gutenbergstraße",1,umgesetzt,2.0,Verlegung der Maßnahme an Pfotenhauerstraße 55 gemeinsam mit Maßsnahme 26,2025-11-26 13:16:01.280000
+L1567.160,160,222,"Königsbrücker Landstraße, Ecke Boltenhagener Straße",2,in Planung,1.0,Komplexmaßnahme Königsbrücker Landstraße,2025-10-29 14:17:39.531000
+L1567.328,328,182,"Saalhausener Straße, Ecke Düsseldorfer Straße",1,umgesetzt,2.0,Fußgänger-Lichtsignalanlage,2025-11-26 14:20:20.747000
+L1567.329,329,165,Grenzstraße auf Höhe S-Bahn Haltestelle Grenzstraße,1,umgesetzt,2.0,Fußgänger-Lichtsignalanlage,2025-11-26 14:23:41.306000
+L1567.70,70,87,"Schweriner Straße, Ecke Wettiner Platz (westlich)",1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.277,277,96,"Terrassenufer, Ecke Altstadt I",2,offen,2.0,,2025-12-03 07:55:37.840000
+L1567.139,139,186,"Bergstraße, Ecke Böllstraße",2,offen,1.0,,2025-12-03 07:55:37.840000
+L1567.8,8,67,"Aachener Straße, Ecke Halleystraße",3,offen,1.0,,2025-12-03 07:55:37.903000
+L1567.140,140,531,Stauffenbergallee auf Höhe Hausnummer 12h,2,umgesetzt,3.0,,2026-10-01 10:55:57.711000
+L1567.142,142,532,Stauffenbergallee auf Höhe Hausnummer 18,2,umgesetzt,3.0,,2026-10-01 10:56:34.575000
+L1567.220,220,593,Pirnaer Landstraße auf Höhe Hausnummer 191,2,in Planung,3.0,,2025-11-03 15:15:43.062000
+L1567.246,246,74,"Königsbrücker Straße, Ecke Katharinenstraße",1,in Planung,1.0,Komplexmaßnahme Königsbrücker Straße,2025-10-29 13:42:37.582000
+L1567.109,109,521,Strehlener Platz,2,offen,2.0,Komplexmaßnahme Strehlener Platz,2025-12-03 07:55:37.840000
+L1567.128,128,266,"Nürnberger Straße, Ecke Hübnerstraße",1,in Planung,2.0,Komplexmaßnahme Campuslinie,2025-11-03 16:19:29.106000
+L1567.330,330,530,"Stauffenbergallee, Ecke Rudolf-Leonhard-Straße",1,umgesetzt,1.0,Lichtsignalanlage,2025-11-26 13:40:58.329000
+L1567.103,103,514,"Bautzner Landstraße, Ecke Am Heiderand",3,umgesetzt,3.0,"Komplexmaßnahme Bautzner Landstraße, markierte Gehwegvorstreckung",2025-11-26 13:53:47.645000
+L1567.331,331,567,"Osterbergstraße, Ecke Markusstraße / Markusplatz",1,umgesetzt,3.0,bauliche Gehwegvorstreckung,2025-11-26 14:22:33.232000
+L1567.18,18,89,"Großenhainer Straße, Ecke Platanenstraße",2,offen,2.0,Komplexmaßnahme Großenhainer Straße,2025-12-03 07:55:37.840000
+L1567.313,313,199,"Plauenscher Ring, Ecke Bernhardstraße",1,umgesetzt,2.0,,2026-11-23 13:59:53.385000
+L1567.274,274,177,"Wernerstraße, Ecke Lübecker Straße",1,umgesetzt,1.0,,2025-10-29 10:41:54.534000
+L1567.117,117,130,"OT Langebrück, Dresdner Straße, Kreuzung Hakenweg",2,offen,3.0,,2025-12-03 07:55:37.825000
+L1567.49,49,518,"Fetscherstraße, Übergang Südrampe Waldschlößchenbrücke",1,umgesetzt,1.0,,2025-10-29 14:23:15.800000
+L1567.126,126,275,"Dornblüthstraße, Ecke Eisenacher Straße",2,offen,1.0,,2025-12-03 07:55:37.825000
+L1567.22,22,524,"Nürnberger Straße, Kreuzung Hohe Straße",1,in Planung,1.0,Komplexmaßnahme Campuslinie,2025-11-03 16:19:47.979000
+L1567.83,83,566,"Pirnaer Landstraße, Ecke Neudobritzer Weg",1,in Planung,2.0,,2025-11-03 16:21:52.448000
+L1567.74,74,93,"Strehlener Straße, Ecke Franklinstraße",1,in Planung,1.0,,2025-11-03 16:26:58
+L1567.229,229,269,"Erich-Kästner-Straße, Ecke Heinrich-Mann-Straße",1,in Planung,2.0,,2025-11-04 13:01:25.655000
+L1567.11,11,148,"Steinbacher Straße, Ecke Gorbitzer Straße",2,offen,2.0,,2025-12-03 07:55:37.856000
+L1567.38,38,215,"Nöthnitzer Straße, Ecke Hohe Straße",2,offen,2.0,,2025-12-03 07:55:37.856000
+L1567.184,184,173,"Wurgwitzer Straße, Ecke Altdölzschen",4,umgesetzt,3.0,,2026-10-01 10:53:16.879000
+L1567.255,255,14,"Bautzner Straße, Ecke Diakonissenweg",3,umgesetzt,1.0,"Komplexmaßnahme Bautzner Straße, Fußgänger-Lichtsignalanlage",2025-11-26 14:30:58.919000
+L1567.87,87,585,"Ermelstraße, Kreuzung Eichstraße / Niederwaldstraße",2,umgesetzt,1.0,markierte Gehwegvorstreckung,2025-11-26 13:32:49.453000
+L1567.237,237,27,"Bautzner Straße, Ecke Wolfsgasse",1,umgesetzt,1.0,"Komplexmaßnahme Bautzner Straße, Fußgänger-Lichtsignalanlage 
+(Umsetzung auf der Bautzner Straße, Ecke Prießnitzstraße; westlich der Haltestelle Diakonissenkrankenhaus)",2025-11-26 14:32:19.282000
+L1567.44,44,64,"Striesener Straße, Ecke Permoserstraße",2,offen,2.0,,2025-12-03 07:55:37.840000
+L1567.48,48,201,"Fröbelstraße, Ecke Behringstraße",2,offen,1.0,,2025-12-03 07:55:37.840000
+L1567.156,156,13,"Clara-Zetkin-Straße, Ecke Bünaustraße",3,offen,2.0,,2025-12-03 07:55:37.872000
+L1567.195,195,84,"Lößnitzstraße, Ecke Dr.-Friedrich-Wolf-Straße",1,umgesetzt,1.0,,2026-09-16 14:20:48.609000
+L1567.104,104,156,"OT Gönnsdorf, Schönfelder Landstraße, Ecke Zum Turmberg",2,umgesetzt,2.0,,2026-10-21 09:11:57.126000
+L1567.245,245,15,"Königsbrücker Straße, Ecke Stetzscher Straße",2,in Planung,1.0,Komplexmaßnahme Königsbrücker Straße,2025-10-29 13:24:06.101000
+L1567.189,189,76,"Dr.-Külz-Ring, Ecke Pfarrgasse",3,umgesetzt,1.0,,2025-10-29 13:42:37.597000
+L1567.196,196,77,"Waisenhausstraße, Ecke Pfarrgasse",3,umgesetzt,1.0,,2025-10-29 13:42:37.597000
+L1567.5,5,601,"Bahnhofstraße, Ecke Schönaer Straße",1,in Planung,2.0,,2025-11-04 12:50:58.692000
+L1567.178,178,600,"Magdeburger Straße, Ecke Ausfahrt Parkplatz Eissporthalle",1,umgesetzt,2.0,,2025-12-15 09:16:07.671000
+L1567.314,314,253,"Strehlener Straße, Ecke Semperstraße",2,in Planung,2.0,,2026-02-02 07:53:04.976000
+L1567.102,102,570,Rosa-Menzer-Straße auf Höhe 51. Grundschule,1,umgesetzt,2.0,,2026-09-16 14:26:48.749000
+L1567.3,3,166,"OT Gönnsdorf, Pappritzer Straße auf Höhe Haltestelle Zachengrundring",2,im Bau,2.0,,2026-09-17 08:39:12.269000
+L1567.150,150,533,"Stauffenbergallee, Kreuzung Hammerweg ",1,umgesetzt,1.0,,2026-10-01 10:57:27.075000
+L1567.198,198,537,"OT Schönborn, Langebrücker Straße auf Höhe Hausnummer 9",4,offen,2.0,,2025-12-03 07:55:37.903000
+L1567.173,173,526,Nöthnitzer Straße auf Höhe Haltestelle Helmholtzstraße,1,umgesetzt,2.0,,2025-11-26 13:04:32.458000
+L1567.15,15,513,"Bautzner Landstraße, Ecke Am Weißen Adler",3,umgesetzt,3.0,"Komplexmaßnahme Bautzner Landstraße, 
+markierte Gehwegvorstrckung",2025-11-26 13:55:30.717000
+L1567.327,327,26,"Pfotenhauerstraße, Ecke Hertelstraße",1,umgesetzt,2.0,Verlegung der Maßnahme an Pfotenhauerstraße 55 gemeinsam mit Maßsnahme 279,2025-11-26 13:16:01.280000
+L1567.68,68,208,"Am Lehmberg, Ecke Heroldstraße",1,umgesetzt,2.0,Fußgängerüberweg,2025-11-26 14:03:54.285000
+L1567.263,263,4,"Hechtstraße, Ecke Buchenstraße",1,umgesetzt,3.0,"Fußgänger-Lichtsignalanlage 
+(Maßnahme wurde auf der Hechtstraße etwa 75 Meter nördlich umgesetzt)",2025-11-26 14:35:03.375000
+L1567.53,53,197,"Aachener Straße, Ecke Kopernikusstraße",2,umgesetzt,2.0,Fußgängerüberweg,2025-11-26 14:18:09.245000
+L1567.197,197,583,Tittmannstraße Kreuzung Augsburger Straße,1,offen,1.0,,2025-12-03 07:55:37.778000
+L1567.28,28,544,"Kesselsdorfer Straße, Ecke Wernerstraße",4,offen,1.0,gesicherte Querungsmöglichkeit mit Lichtsignalanlage über östlichen Knotenpunktarm und Wernerstraße eingerichtet,2025-12-03 07:55:37.903000
+L1567.309,309,49,"Leisniger Platz, Übergang Trachenberger Straße",1,umgesetzt,3.0,,2026-09-17 14:04:27.664000
+L1567.248,248,231,"Bautzner Landstraße, Ecke Kirschauer Straße",1,offen,1.0,Komplexmaßnahme Bautzner Landstraße,2025-12-03 07:55:37.778000
+L1567.269,269,555,"Buchenstraße, Ecke Schanzenstraße",2,umgesetzt,2.0,Fußgängerüberweg,2025-11-26 13:37:59.228000
+L1567.29,29,98,"Schandauer Straße, Ecke Dornblüthstraße",2,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.92,92,576,Mühlweg auf Höhe Haltestelle Lößnitzweg,2,offen,3.0,,2025-12-03 07:55:37.809000
+L1567.16,16,48,"Würzburger Straße, Ecke Zwickauer Straße",2,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.9,9,50,"Hansastraße, Ecke Conradstraße",2,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.1,1,232,"Industriestraße, Ecke Am Trachauer Bahnhof",2,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.187,187,78,St Petersburger Straße auf Höhe Studentenwerk,3,offen,2.0,,2025-12-03 07:55:37.856000
+L1567.283,283,65,"Borsbergstraße, Ecke Anton-Graff-Straße",3,offen,1.0,,2025-12-03 07:55:37.856000
+L1567.31,31,80,"Bahnhofstraße, Ecke Niedersedlitz",3,offen,1.0,,2025-12-03 07:55:37.856000
+L1567.286,286,66,"Riesaer Straße, Ecke Leisniger Platz",1,umgesetzt,3.0,,2026-09-16 14:22:23.134000
+L1567.37,37,267,"Käthe-Kollwitz-Ufer, Ecke Hertelstraße",1,offen,2.0,,2025-12-03 07:55:37.778000
+L1567.30,30,240,"Bautzner Landstraße, Ecke Rißweg",1,offen,1.0,Komplexmaßnahme Bautzner Landstraße,2025-12-03 07:55:37.778000
+L1567.13,13,35,"Bürgerstraße, Ecke Leisniger Straße",4,offen,1.0,,2025-12-03 07:55:37.903000
+L1567.71,71,235,"Käthe-Kollwitz-Ufer, Ecke Altstadt II",1,in Planung,2.0,,2026-02-02 07:51:44.508000
+L1567.47,47,229,"Cottaer Straße, Ecke Behringstraße",2,umgesetzt,3.0,,2026-10-01 10:50:25.886000
+L1567.54,54,560,Münchner Platz,2,in Planung,3.0,,2025-11-03 16:17:23.014000
+L1567.55,55,217,"Pfotenhauerstraße, Ecke Elisenstraße",3,in Planung,2.0,Komplexmaßnahme Stadtbahn Pfotenhauerstraße,2025-11-03 16:21:04.235000
+L1567.58,58,41,"Tharandter Straße, Ecke Clara-Viebig-Straße",1,offen,2.0,,2025-12-03 07:55:37.778000
+L1567.106,106,584,Tittmannstraße Kreuzung Haydnstraße,1,offen,1.0,,2025-12-03 07:55:37.794000
+L1567.88,88,564,"Kreischaer Straße, Ecke Kaitzbachweg",1,in Planung,2.0,,2025-11-04 14:20:31.181000
+L1567.108,108,40,"Meißner Landstraße, Ecke Alter Meißner Landstraße",1,in Planung,1.0,"Komplexmaßnahme Meißner Landstraße, Hamburger Straße ",2025-11-03 16:15:55.018000
+L1567.96,96,581,Querung über Bunsenstr. an Einmündung Lommatzscher Str.,1,offen,1.0,,2025-12-03 07:55:37.794000
+L1567.136,136,206,"Hüblerstraße, Ecke Wägnerstraße",2,in Planung,2.0,,2025-11-04 14:16:40.285000
+L1567.120,120,557,Kreisverkehr Augsburger Straße / Bergmannstraße,1,offen,2.0,,2025-12-03 07:55:37.794000
+L1567.205,205,510,Quohrener Straße in Höhe Gymnasium Bühlau,2,in Planung,2.0,,2025-11-03 16:23:00.203000
+L1567.137,137,558,"Kohlenstraße, Ecke östliche Ausfahrt der Hausnummern 34 - 42",1,offen,3.0,,2025-12-03 07:55:37.794000
+L1567.159,159,250,"Marienberger Straße, Ecke Altenberger Straße",1,offen,1.0,,2025-12-03 07:55:37.794000
+L1567.177,177,575,Hechtstraße auf Höhe 30. Grundschule,1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.176,176,529,Tharandter Straße auf Höhe Haltestelle Gitterseebrücke,2,offen,2.0,,2025-12-03 07:55:37.825000
+L1567.225,225,540,Reicker Straße auf Höhe Haltestelle Eugen-Bracht-Straße,1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.213,213,508,"OT Schönfeld, Borsbergstraße auf Höhe Bushaltestelle Schule",1,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.226,226,7,"Antonstraße, Ecke Tunerweg",2,offen,1.0,,2025-12-03 07:55:37.825000
+L1567.233,233,542,"Spitzwegstraße, Ecke Robert-Sterl-Straße",1,im Bau,2.0,,2026-11-23 09:23:54.131000
+L1567.231,231,2,"Tharandter Straße, Ecke Anton-Weck-Straße",1,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.275,275,24,"Güntzstraße Ecke, Dürerstraße",1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.251,251,88,"Königsbrücker Landstraße, Ecke Gertrud-Caspari-Straße",2,in Planung,1.0,Komplexmaßnahme Königsbrücker Landstraße,2025-10-29 13:42:37.597000
+L1567.260,260,8,"Albertplatz, Ecke Carolinenstraße",2,offen,1.0,,2025-12-03 07:55:37.840000
+L1567.273,273,11,"Rehefelder Straße, Ecke Mohnstraße",2,offen,3.0,,2025-12-03 07:55:37.840000
+L1567.264,264,94,Teplitzer Straße auf Höhe Defreggerstraße,3,offen,1.0,,2025-12-03 07:55:37.887000
+L1567.333,333,610,"Löbtauer Straße, Ecke Bauhofstraße",1,offen,,,2025-12-03 07:55:37.809000
+L1567.265,265,79,Zellescher Weg auf Höhe Haltestelle Zellescher Weg,3,in Planung,2.0,Komplexmaßnahme Campuslinie,2025-11-03 16:29:38.086000
+L1567.332,332,549,Kreisverkehr Sternstraße / Scharfenberger Straße / Rethelstraße,1,umgesetzt,2.0,,2025-11-17 15:28:29.466000
+L1567.326,326,279,"Pfotenhauerstraße, Ecke Gutenbergstraße",1,umgesetzt,2.0,Verlegung der Maßnahme an Pfotenhauerstraße 55 gemeinsam mit Maßsnahme 26,2025-11-26 13:16:01.280000
+L1567.160,160,222,"Königsbrücker Landstraße, Ecke Boltenhagener Straße",2,in Planung,1.0,Komplexmaßnahme Königsbrücker Landstraße,2025-10-29 14:17:39.531000
+L1567.328,328,182,"Saalhausener Straße, Ecke Düsseldorfer Straße",1,umgesetzt,2.0,Fußgänger-Lichtsignalanlage,2025-11-26 14:20:20.747000
+L1567.329,329,165,Grenzstraße auf Höhe S-Bahn Haltestelle Grenzstraße,1,umgesetzt,2.0,Fußgänger-Lichtsignalanlage,2025-11-26 14:23:41.306000
+L1567.70,70,87,"Schweriner Straße, Ecke Wettiner Platz (westlich)",1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.277,277,96,"Terrassenufer, Ecke Altstadt I",2,offen,2.0,,2025-12-03 07:55:37.840000
+L1567.139,139,186,"Bergstraße, Ecke Böllstraße",2,offen,1.0,,2025-12-03 07:55:37.840000
+L1567.8,8,67,"Aachener Straße, Ecke Halleystraße",3,offen,1.0,,2025-12-03 07:55:37.903000
+L1567.140,140,531,Stauffenbergallee auf Höhe Hausnummer 12h,2,umgesetzt,3.0,,2026-10-01 10:55:57.711000
+L1567.142,142,532,Stauffenbergallee auf Höhe Hausnummer 18,2,umgesetzt,3.0,,2026-10-01 10:56:34.575000
+L1567.220,220,593,Pirnaer Landstraße auf Höhe Hausnummer 191,2,in Planung,3.0,,2025-11-03 15:15:43.062000
+L1567.246,246,74,"Königsbrücker Straße, Ecke Katharinenstraße",1,in Planung,1.0,Komplexmaßnahme Königsbrücker Straße,2025-10-29 13:42:37.582000
+L1567.109,109,521,Strehlener Platz,2,offen,2.0,Komplexmaßnahme Strehlener Platz,2025-12-03 07:55:37.840000
+L1567.128,128,266,"Nürnberger Straße, Ecke Hübnerstraße",1,in Planung,2.0,Komplexmaßnahme Campuslinie,2025-11-03 16:19:29.106000
+L1567.330,330,530,"Stauffenbergallee, Ecke Rudolf-Leonhard-Straße",1,umgesetzt,1.0,Lichtsignalanlage,2025-11-26 13:40:58.329000
+L1567.103,103,514,"Bautzner Landstraße, Ecke Am Heiderand",3,umgesetzt,3.0,"Komplexmaßnahme Bautzner Landstraße, markierte Gehwegvorstreckung",2025-11-26 13:53:47.645000
+L1567.331,331,567,"Osterbergstraße, Ecke Markusstraße / Markusplatz",1,umgesetzt,3.0,bauliche Gehwegvorstreckung,2025-11-26 14:22:33.232000
+L1567.18,18,89,"Großenhainer Straße, Ecke Platanenstraße",2,offen,2.0,Komplexmaßnahme Großenhainer Straße,2025-12-03 07:55:37.840000
+L1567.313,313,199,"Plauenscher Ring, Ecke Bernhardstraße",1,umgesetzt,2.0,,2026-11-23 13:59:53.385000
+L1567.274,274,177,"Wernerstraße, Ecke Lübecker Straße",1,umgesetzt,1.0,,2025-10-29 10:41:54.534000
+L1567.117,117,130,"OT Langebrück, Dresdner Straße, Kreuzung Hakenweg",2,offen,3.0,,2025-12-03 07:55:37.825000
+L1567.49,49,518,"Fetscherstraße, Übergang Südrampe Waldschlößchenbrücke",1,umgesetzt,1.0,,2025-10-29 14:23:15.800000
+L1567.126,126,275,"Dornblüthstraße, Ecke Eisenacher Straße",2,offen,1.0,,2025-12-03 07:55:37.825000
+L1567.22,22,524,"Nürnberger Straße, Kreuzung Hohe Straße",1,in Planung,1.0,Komplexmaßnahme Campuslinie,2025-11-03 16:19:47.979000
+L1567.83,83,566,"Pirnaer Landstraße, Ecke Neudobritzer Weg",1,in Planung,2.0,,2025-11-03 16:21:52.448000
+L1567.74,74,93,"Strehlener Straße, Ecke Franklinstraße",1,in Planung,1.0,,2025-11-03 16:26:58
+L1567.229,229,269,"Erich-Kästner-Straße, Ecke Heinrich-Mann-Straße",1,in Planung,2.0,,2025-11-04 13:01:25.655000
+L1567.11,11,148,"Steinbacher Straße, Ecke Gorbitzer Straße",2,offen,2.0,,2025-12-03 07:55:37.856000
+L1567.38,38,215,"Nöthnitzer Straße, Ecke Hohe Straße",2,offen,2.0,,2025-12-03 07:55:37.856000
+L1567.184,184,173,"Wurgwitzer Straße, Ecke Altdölzschen",4,umgesetzt,3.0,,2026-10-01 10:53:16.879000
+L1567.255,255,14,"Bautzner Straße, Ecke Diakonissenweg",3,umgesetzt,1.0,"Komplexmaßnahme Bautzner Straße, Fußgänger-Lichtsignalanlage",2025-11-26 14:30:58.919000
+L1567.87,87,585,"Ermelstraße, Kreuzung Eichstraße / Niederwaldstraße",2,umgesetzt,1.0,markierte Gehwegvorstreckung,2025-11-26 13:32:49.453000
+L1567.237,237,27,"Bautzner Straße, Ecke Wolfsgasse",1,umgesetzt,1.0,"Komplexmaßnahme Bautzner Straße, Fußgänger-Lichtsignalanlage 
+(Umsetzung auf der Bautzner Straße, Ecke Prießnitzstraße; westlich der Haltestelle Diakonissenkrankenhaus)",2025-11-26 14:32:19.282000
+L1567.44,44,64,"Striesener Straße, Ecke Permoserstraße",2,offen,2.0,,2025-12-03 07:55:37.840000
+L1567.48,48,201,"Fröbelstraße, Ecke Behringstraße",2,offen,1.0,,2025-12-03 07:55:37.840000
+L1567.156,156,13,"Clara-Zetkin-Straße, Ecke Bünaustraße",3,offen,2.0,,2025-12-03 07:55:37.872000
+L1567.195,195,84,"Lößnitzstraße, Ecke Dr.-Friedrich-Wolf-Straße",1,umgesetzt,1.0,,2026-09-16 14:20:48.609000
+L1567.104,104,156,"OT Gönnsdorf, Schönfelder Landstraße, Ecke Zum Turmberg",2,umgesetzt,2.0,,2026-10-21 09:11:57.126000
+L1567.245,245,15,"Königsbrücker Straße, Ecke Stetzscher Straße",2,in Planung,1.0,Komplexmaßnahme Königsbrücker Straße,2025-10-29 13:24:06.101000
+L1567.189,189,76,"Dr.-Külz-Ring, Ecke Pfarrgasse",3,umgesetzt,1.0,,2025-10-29 13:42:37.597000
+L1567.196,196,77,"Waisenhausstraße, Ecke Pfarrgasse",3,umgesetzt,1.0,,2025-10-29 13:42:37.597000
+L1567.5,5,601,"Bahnhofstraße, Ecke Schönaer Straße",1,in Planung,2.0,,2025-11-04 12:50:58.692000
+L1567.178,178,600,"Magdeburger Straße, Ecke Ausfahrt Parkplatz Eissporthalle",1,umgesetzt,2.0,,2025-12-15 09:16:07.671000
+L1567.314,314,253,"Strehlener Straße, Ecke Semperstraße",2,in Planung,2.0,,2026-02-02 07:53:04.976000
+L1567.102,102,570,Rosa-Menzer-Straße auf Höhe 51. Grundschule,1,umgesetzt,2.0,,2026-09-16 14:26:48.749000
+L1567.3,3,166,"OT Gönnsdorf, Pappritzer Straße auf Höhe Haltestelle Zachengrundring",2,im Bau,2.0,,2026-09-17 08:39:12.269000
+L1567.150,150,533,"Stauffenbergallee, Kreuzung Hammerweg ",1,umgesetzt,1.0,,2026-10-01 10:57:27.075000
+L1567.198,198,537,"OT Schönborn, Langebrücker Straße auf Höhe Hausnummer 9",4,offen,2.0,,2025-12-03 07:55:37.903000
+L1567.173,173,526,Nöthnitzer Straße auf Höhe Haltestelle Helmholtzstraße,1,umgesetzt,2.0,,2025-11-26 13:04:32.458000
+L1567.15,15,513,"Bautzner Landstraße, Ecke Am Weißen Adler",3,umgesetzt,3.0,"Komplexmaßnahme Bautzner Landstraße, 
+markierte Gehwegvorstrckung",2025-11-26 13:55:30.717000
+L1567.327,327,26,"Pfotenhauerstraße, Ecke Hertelstraße",1,umgesetzt,2.0,Verlegung der Maßnahme an Pfotenhauerstraße 55 gemeinsam mit Maßsnahme 279,2025-11-26 13:16:01.280000
+L1567.68,68,208,"Am Lehmberg, Ecke Heroldstraße",1,umgesetzt,2.0,Fußgängerüberweg,2025-11-26 14:03:54.285000
+L1567.263,263,4,"Hechtstraße, Ecke Buchenstraße",1,umgesetzt,3.0,"Fußgänger-Lichtsignalanlage 
+(Maßnahme wurde auf der Hechtstraße etwa 75 Meter nördlich umgesetzt)",2025-11-26 14:35:03.375000
+L1567.53,53,197,"Aachener Straße, Ecke Kopernikusstraße",2,umgesetzt,2.0,Fußgängerüberweg,2025-11-26 14:18:09.245000
+L1567.197,197,583,Tittmannstraße Kreuzung Augsburger Straße,1,offen,1.0,,2025-12-03 07:55:37.778000
+L1567.28,28,544,"Kesselsdorfer Straße, Ecke Wernerstraße",4,offen,1.0,gesicherte Querungsmöglichkeit mit Lichtsignalanlage über östlichen Knotenpunktarm und Wernerstraße eingerichtet,2025-12-03 07:55:37.903000
+L1567.309,309,49,"Leisniger Platz, Übergang Trachenberger Straße",1,umgesetzt,3.0,,2026-09-17 14:04:27.664000
+L1567.248,248,231,"Bautzner Landstraße, Ecke Kirschauer Straße",1,offen,1.0,Komplexmaßnahme Bautzner Landstraße,2025-12-03 07:55:37.778000
+L1567.269,269,555,"Buchenstraße, Ecke Schanzenstraße",2,umgesetzt,2.0,Fußgängerüberweg,2025-11-26 13:37:59.228000
+L1567.29,29,98,"Schandauer Straße, Ecke Dornblüthstraße",2,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.92,92,576,Mühlweg auf Höhe Haltestelle Lößnitzweg,2,offen,3.0,,2025-12-03 07:55:37.809000
+L1567.16,16,48,"Würzburger Straße, Ecke Zwickauer Straße",2,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.9,9,50,"Hansastraße, Ecke Conradstraße",2,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.1,1,232,"Industriestraße, Ecke Am Trachauer Bahnhof",2,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.187,187,78,St Petersburger Straße auf Höhe Studentenwerk,3,offen,2.0,,2025-12-03 07:55:37.856000
+L1567.283,283,65,"Borsbergstraße, Ecke Anton-Graff-Straße",3,offen,1.0,,2025-12-03 07:55:37.856000
+L1567.31,31,80,"Bahnhofstraße, Ecke Niedersedlitz",3,offen,1.0,,2025-12-03 07:55:37.856000
+L1567.286,286,66,"Riesaer Straße, Ecke Leisniger Platz",1,umgesetzt,3.0,,2026-09-16 14:22:23.134000
+L1567.37,37,267,"Käthe-Kollwitz-Ufer, Ecke Hertelstraße",1,offen,2.0,,2025-12-03 07:55:37.778000
+L1567.30,30,240,"Bautzner Landstraße, Ecke Rißweg",1,offen,1.0,Komplexmaßnahme Bautzner Landstraße,2025-12-03 07:55:37.778000
+L1567.13,13,35,"Bürgerstraße, Ecke Leisniger Straße",4,offen,1.0,,2025-12-03 07:55:37.903000
+L1567.71,71,235,"Käthe-Kollwitz-Ufer, Ecke Altstadt II",1,in Planung,2.0,,2026-02-02 07:51:44.508000
+L1567.47,47,229,"Cottaer Straße, Ecke Behringstraße",2,umgesetzt,3.0,,2026-10-01 10:50:25.886000
+L1567.54,54,560,Münchner Platz,2,in Planung,3.0,,2025-11-03 16:17:23.014000
+L1567.55,55,217,"Pfotenhauerstraße, Ecke Elisenstraße",3,in Planung,2.0,Komplexmaßnahme Stadtbahn Pfotenhauerstraße,2025-11-03 16:21:04.235000
+L1567.58,58,41,"Tharandter Straße, Ecke Clara-Viebig-Straße",1,offen,2.0,,2025-12-03 07:55:37.778000
+L1567.106,106,584,Tittmannstraße Kreuzung Haydnstraße,1,offen,1.0,,2025-12-03 07:55:37.794000
+L1567.88,88,564,"Kreischaer Straße, Ecke Kaitzbachweg",1,in Planung,2.0,,2025-11-04 14:20:31.181000
+L1567.108,108,40,"Meißner Landstraße, Ecke Alter Meißner Landstraße",1,in Planung,1.0,"Komplexmaßnahme Meißner Landstraße, Hamburger Straße ",2025-11-03 16:15:55.018000
+L1567.96,96,581,Querung über Bunsenstr. an Einmündung Lommatzscher Str.,1,offen,1.0,,2025-12-03 07:55:37.794000
+L1567.136,136,206,"Hüblerstraße, Ecke Wägnerstraße",2,in Planung,2.0,,2025-11-04 14:16:40.285000
+L1567.120,120,557,Kreisverkehr Augsburger Straße / Bergmannstraße,1,offen,2.0,,2025-12-03 07:55:37.794000
+L1567.205,205,510,Quohrener Straße in Höhe Gymnasium Bühlau,2,in Planung,2.0,,2025-11-03 16:23:00.203000
+L1567.137,137,558,"Kohlenstraße, Ecke östliche Ausfahrt der Hausnummern 34 - 42",1,offen,3.0,,2025-12-03 07:55:37.794000
+L1567.159,159,250,"Marienberger Straße, Ecke Altenberger Straße",1,offen,1.0,,2025-12-03 07:55:37.794000
+L1567.177,177,575,Hechtstraße auf Höhe 30. Grundschule,1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.176,176,529,Tharandter Straße auf Höhe Haltestelle Gitterseebrücke,2,offen,2.0,,2025-12-03 07:55:37.825000
+L1567.225,225,540,Reicker Straße auf Höhe Haltestelle Eugen-Bracht-Straße,1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.213,213,508,"OT Schönfeld, Borsbergstraße auf Höhe Bushaltestelle Schule",1,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.226,226,7,"Antonstraße, Ecke Tunerweg",2,offen,1.0,,2025-12-03 07:55:37.825000
+L1567.233,233,542,"Spitzwegstraße, Ecke Robert-Sterl-Straße",1,im Bau,2.0,,2026-11-23 09:23:54.131000
+L1567.231,231,2,"Tharandter Straße, Ecke Anton-Weck-Straße",1,offen,1.0,,2025-12-03 07:55:37.809000
+L1567.275,275,24,"Güntzstraße Ecke, Dürerstraße",1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.251,251,88,"Königsbrücker Landstraße, Ecke Gertrud-Caspari-Straße",2,in Planung,1.0,Komplexmaßnahme Königsbrücker Landstraße,2025-10-29 13:42:37.597000
+L1567.260,260,8,"Albertplatz, Ecke Carolinenstraße",2,offen,1.0,,2025-12-03 07:55:37.840000
+L1567.273,273,11,"Rehefelder Straße, Ecke Mohnstraße",2,offen,3.0,,2025-12-03 07:55:37.840000
+L1567.264,264,94,Teplitzer Straße auf Höhe Defreggerstraße,3,offen,1.0,,2025-12-03 07:55:37.887000
+L1567.333,333,610,"Löbtauer Straße, Ecke Bauhofstraße",1,offen,,,2025-12-03 07:55:37.809000
+L1567.265,265,79,Zellescher Weg auf Höhe Haltestelle Zellescher Weg,3,in Planung,2.0,Komplexmaßnahme Campuslinie,2025-11-03 16:29:38.086000
+L1567.332,332,549,Kreisverkehr Sternstraße / Scharfenberger Straße / Rethelstraße,1,umgesetzt,2.0,,2025-11-17 15:28:29.466000
+L1567.326,326,279,"Pfotenhauerstraße, Ecke Gutenbergstraße",1,umgesetzt,2.0,Verlegung der Maßnahme an Pfotenhauerstraße 55 gemeinsam mit Maßsnahme 26,2025-11-26 13:16:01.280000
+L1567.160,160,222,"Königsbrücker Landstraße, Ecke Boltenhagener Straße",2,in Planung,1.0,Komplexmaßnahme Königsbrücker Landstraße,2025-10-29 14:17:39.531000
+L1567.328,328,182,"Saalhausener Straße, Ecke Düsseldorfer Straße",1,umgesetzt,2.0,Fußgänger-Lichtsignalanlage,2025-11-26 14:20:20.747000
+L1567.329,329,165,Grenzstraße auf Höhe S-Bahn Haltestelle Grenzstraße,1,umgesetzt,2.0,Fußgänger-Lichtsignalanlage,2025-11-26 14:23:41.306000
+L1567.70,70,87,"Schweriner Straße, Ecke Wettiner Platz (westlich)",1,offen,2.0,,2025-12-03 07:55:37.809000
+L1567.277,277,96,"Terrassenufer, Ecke Altstadt I",2,offen,2.0,,2025-12-03 07:55:37.840000
+L1567.139,139,186,"Bergstraße, Ecke Böllstraße",2,offen,1.0,,2025-12-03 07:55:37.840000
+L1567.8,8,67,"Aachener Straße, Ecke Halleystraße",3,offen,1.0,,2025-12-03 07:55:37.903000
+L1567.140,140,531,Stauffenbergallee auf Höhe Hausnummer 12h,2,umgesetzt,3.0,,2026-10-01 10:55:57.711000
+L1567.142,142,532,Stauffenbergallee auf Höhe Hausnummer 18,2,umgesetzt,3.0,,2026-10-01 10:56:34.575000
+L1567.220,220,593,Pirnaer Landstraße auf Höhe Hausnummer 191,2,in Planung,3.0,,2025-11-03 15:15:43.062000
+L1567.246,246,74,"Königsbrücker Straße, Ecke Katharinenstraße",1,in Planung,1.0,Komplexmaßnahme Königsbrücker Straße,2025-10-29 13:42:37.582000
+L1567.109,109,521,Strehlener Platz,2,offen,2.0,Komplexmaßnahme Strehlener Platz,2025-12-03 07:55:37.840000
+L1567.128,128,266,"Nürnberger Straße, Ecke Hübnerstraße",1,in Planung,2.0,Komplexmaßnahme Campuslinie,2025-11-03 16:19:29.106000
+L1567.330,330,530,"Stauffenbergallee, Ecke Rudolf-Leonhard-Straße",1,umgesetzt,1.0,Lichtsignalanlage,2025-11-26 13:40:58.329000
+L1567.103,103,514,"Bautzner Landstraße, Ecke Am Heiderand",3,umgesetzt,3.0,"Komplexmaßnahme Bautzner Landstraße, markierte Gehwegvorstreckung",2025-11-26 13:53:47.645000
+L1567.331,331,567,"Osterbergstraße, Ecke Markusstraße / Markusplatz",1,umgesetzt,3.0,bauliche Gehwegvorstreckung,2025-11-26 14:22:33.232000
+L1567.18,18,89,"Großenhainer Straße, Ecke Platanenstraße",2,offen,2.0,Komplexmaßnahme Großenhainer Straße,2025-12-03 07:55:37.840000
+L1567.313,313,199,"Plauenscher Ring, Ecke Bernhardstraße",1,umgesetzt,2.0,,2026-11-23 13:59:53.385000
+L1567.274,274,177,"Wernerstraße, Ecke Lübecker Straße",1,umgesetzt,1.0,,2025-10-29 10:41:54.534000
+L1567.117,117,130,"OT Langebrück, Dresdner Straße, Kreuzung Hakenweg",2,offen,3.0,,2025-12-03 07:55:37.825000
+L1567.49,49,518,"Fetscherstraße, Übergang Südrampe Waldschlößchenbrücke",1,umgesetzt,1.0,,2025-10-29 14:23:15.800000
+L1567.126,126,275,"Dornblüthstraße, Ecke Eisenacher Straße",2,offen,1.0,,2025-12-03 07:55:37.825000
+L1567.22,22,524,"Nürnberger Straße, Kreuzung Hohe Straße",1,in Planung,1.0,Komplexmaßnahme Campuslinie,2025-11-03 16:19:47.979000
+L1567.83,83,566,"Pirnaer Landstraße, Ecke Neudobritzer Weg",1,in Planung,2.0,,2025-11-03 16:21:52.448000
+L1567.74,74,93,"Strehlener Straße, Ecke Franklinstraße",1,in Planung,1.0,,2025-11-03 16:26:58
+L1567.229,229,269,"Erich-Kästner-Straße, Ecke Heinrich-Mann-Straße",1,in Planung,2.0,,2025-11-04 13:01:25.655000
+L1567.11,11,148,"Steinbacher Straße, Ecke Gorbitzer Straße",2,offen,2.0,,2025-12-03 07:55:37.856000
+L1567.38,38,215,"Nöthnitzer Straße, Ecke Hohe Straße",2,offen,2.0,,2025-12-03 07:55:37.856000
+L1567.184,184,173,"Wurgwitzer Straße, Ecke Altdölzschen",4,umgesetzt,3.0,,2026-10-01 10:53:16.879000
+L1567.255,255,14,"Bautzner Straße, Ecke Diakonissenweg",3,umgesetzt,1.0,"Komplexmaßnahme Bautzner Straße, Fußgänger-Lichtsignalanlage",2025-11-26 14:30:58.919000
+L1567.87,87,585,"Ermelstraße, Kreuzung Eichstraße / Niederwaldstraße",2,umgesetzt,1.0,markierte Gehwegvorstreckung,2025-11-26 13:32:49.453000
+L1567.237,237,27,"Bautzner Straße, Ecke Wolfsgasse",1,umgesetzt,1.0,"Komplexmaßnahme Bautzner Straße, Fußgänger-Lichtsignalanlage 
+(Umsetzung auf der Bautzner Straße, Ecke Prießnitzstraße; westlich der Haltestelle Diakonissenkrankenhaus)",2025-11-26 14:32:19.282000
+L1567.44,44,64,"Striesener Straße, Ecke Permoserstraße",2,offen,2.0,,2025-12-03 07:55:37.840000
+L1567.48,48,201,"Fröbelstraße, Ecke Behringstraße",2,offen,1.0,,2025-12-03 07:55:37.840000
+L1567.156,156,13,"Clara-Zetkin-Straße, Ecke Bünaustraße",3,offen,2.0,,2025-12-03 07:55:37.872000
+L1567.195,195,84,"Lößnitzstraße, Ecke Dr.-Friedrich-Wolf-Straße",1,umgesetzt,1.0,,2026-09-16 14:20:48.609000
+L1567.104,104,156,"OT Gönnsdorf, Schönfelder Landstraße, Ecke Zum Turmberg",2,umgesetzt,2.0,,2026-10-21 09:11:57.126000
+L1567.245,245,15,"Königsbrücker Straße, Ecke Stetzscher Straße",2,in Planung,1.0,Komplexmaßnahme Königsbrücker Straße,2025-10-29 13:24:06.101000
+L1567.189,189,76,"Dr.-Külz-Ring, Ecke Pfarrgasse",3,umgesetzt,1.0,,2025-10-29 13:42:37.597000
+L1567.196,196,77,"Waisenhausstraße, Ecke Pfarrgasse",3,umgesetzt,1.0,,2025-10-29 13:42:37.597000
+L1567.5,5,601,"Bahnhofstraße, Ecke Schönaer Straße",1,in Planung,2.0,,2025-11-04 12:50:58.692000

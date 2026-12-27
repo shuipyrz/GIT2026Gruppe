@@ -1,0 +1,501 @@
+﻿gml_id,autoid,id_obj,bezeichnung,art_bez,id_gew,id_obj_p,val_to,id_geom,layertag,symbolnr,id_gt,bez,gkz,gewaesser
+L64.22054,22054,30161,UP-DV-D2 Lober Leine Kanal rechts / Lober-Leine-Kanal-re-Sausedlitz-östl Rückstaudeich / Deichkilometer 2,Deichkilometer,37024,30151,,390180,DEFAULT,4,62,Mittellinie Deichkrone,5496 [A],Lober-Leine-Kanal
+L64.22055,22055,30721,Elbe-re-Gohlis-Zschepa / Deichkilometer 2,Deichkilometer,36171,30711,,381020,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22391,22391,57131,UP-DV-TO2 Elbedeiche links (westelbisch) südlich Torgau / Elbe-li-Torgau-Kranichau Siel Weßnig / Deichkilometer 1,Deichkilometer,36171,729,,399016,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21973,21973,91502,Spree-li-Klix-Bahndamm-Parkwehr-31-1 / DeichMSWI-Kilometer 1,DeichMSWI-Kilometer,37257,91501,,434838,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.21974,21974,96283,Würschnitz-li-Harthau-Zusfluss bis Gießereiw / Wandkilometer 1,Wandkilometer,36799,96282,,439577,DEFAULT,4,62,Mittellinie Deichkrone,54182 [A],Würschnitz
+L64.21975,21975,96288,Flöha-li-Flöha-Pommselwiese-A9 / Flöha-li-Flöha-Pommselwiese-A9-Deich / Deichkilometer 1,Deichkilometer,36921,96287,,439590,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.21976,21976,47527,SP-DV-45-4 Neiße Zittau / Lausitzer Neiße-li-Hartau-45-5 / Deichkilometer 2,Deichkilometer,37365,47511,,389101,DEFAULT,4,62,Mittellinie Deichkrone,674,Lausitzer Neiße
+L64.22056,22056,30752,Elbe-re-Zschepa-Lorenzkirch / Deichkilometer 1,Deichkilometer,36171,30751,,381115,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22057,22057,30774,Elbe-re-Zschepa-Lorenzkirch / Deichkilometer 3,Deichkilometer,36171,30751,,381124,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22058,22058,94635,Flöha-li-Pockau-Doeltzschbach-Rueckstau / Flöha-li-Pockau-Doeltzschbach-Rueckstau-Wand / Wandkilometer 1,Wandkilometer,36921,94634,,437928,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22059,22059,29252,UP-DV-SL1 Weiße Elster Deiche links / Elsterflutbett-li-Leipzig-Schleußig / Deichkilometer 1,Deichkilometer,37230,29251,,391535,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22392,22392,57135,Flöha-re-Flöha-unterstrom Schwarze Brücke A13 / Deichkilometer 1,Deichkilometer,36921,879,,399017,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22436,22436,57611,UP-DV-D4 Muldedeiche rechts / Vereinigte Mulde-re-Eilenburg-Kastanienallee / Deichkilometer 1,Deichkilometer,36655,376,,399134,DEFAULT,4,62,Mittellinie Deichkrone,54 [A],Vereinigte Mulde
+L64.21977,21977,91075,Weißer Schöps-re-Kodersdorf-34-3 / DeichMSWI-Kilometer 1,DeichMSWI-Kilometer,37335,91074,,434365,DEFAULT,4,62,Mittellinie Deichkrone,58246,Weißer Schöps
+L64.21978,21978,91080,Weißer Schöps-re-Kodersdorf-34-3 / DeichMSWI-Kilometer 2,DeichMSWI-Kilometer,37335,91074,,434376,DEFAULT,4,62,Mittellinie Deichkrone,58246,Weißer Schöps
+L64.22393,22393,57139,HoySchwarzwasser-li-Großsärchen-16-4 / Deichkilometer 1,Deichkilometer,36579,890,,399018,DEFAULT,4,62,Mittellinie Deichkrone,53814,Hoyerswerdaer Schwarzwasser
+L64.21979,21979,46760,Neugraben-re-Mittelhorka-27-2 / Deichkilometer 2,Deichkilometer,37346,46751,,387940,DEFAULT,4,62,Mittellinie Deichkrone,582466,Neugraben Weißer Schöps
+L64.21980,21980,94458,Weißer Schöps-li-HWSA-Hammerstadt / Wandkilometer 1,Wandkilometer,37335,94457,,437690,DEFAULT,4,62,Mittellinie Deichkrone,58246,Weißer Schöps
+L64.22394,22394,57143,SP-DV-19-1 Spree Uhyst / Spree-li-Uhyst-19-1 a / Deichkilometer 1,Deichkilometer,37257,394,,399019,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22395,22395,57159,SP-DV-6-2 Straßenbrücke Spohla - Mündung Wudra / HoySchwarzwasser-re-Zeißig-Hoyerswerda 6-2 / Deichkilometer 1,Deichkilometer,36579,1328,,399023,DEFAULT,4,62,Mittellinie Deichkrone,53814,Hoyerswerdaer Schwarzwasser
+L64.22060,22060,29260,UP-DV-SL1 Weiße Elster Deiche links / Elsterflutbett-li-Leipzig-Schleußig / Deichkilometer 2,Deichkilometer,37230,29251,,391540,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22659,22659,94996,Natzschung-li-Rothenthal-Legler-Deich / Deichkilometer 1,Deichkilometer,36929,94995,,438371,DEFAULT,4,62,Mittellinie Deichkrone,542684 [A],Natzschung
+L64.22124,22124,43653,Röderneugraben links / Röderneugraben-li-GRH-Ortlebbrücke-Reiherhof-RNL2 / Deichkilometer 2,Deichkilometer,36640,43641,,385740,DEFAULT,4,62,Mittellinie Deichkrone,538492,Röderneugraben
+L64.22713,22713,87754,Zwönitz-re-Einsiedel-oh-Br-Kurt-Franke-Str-W / Wandkilometer 1,Wandkilometer,36791,87753,,430890,DEFAULT,4,62,Mittellinie Deichkrone,5418 [B],Zwönitz
+L64.21981,21981,44140,Weiße Elster-re-Plauen-Rückstaudeich Friesenbach li / Deichkilometer 1,Deichkilometer,37049,44139,,385935,DEFAULT,4,62,Mittellinie Deichkrone,566,Weiße Elster
+L64.21982,21982,11125,Flöha-re-Flöha-Gückelsberg oberstrom Wehr A12b / Deichkilometer 1,Deichkilometer,36921,11124,,379195,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.21983,21983,11131,Chemnitz-li-Chemnitz-OT Glösa uh Brücke Bornaer Str bis BAB4 / Deichkilometer 1,Deichkilometer,36790,11130,,379335,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.21984,21984,96905,Elbe-li-Dresden-Stetzsch-Gohlis-Cossebaude-SGC / Elbe-li-Dresden-PWGrünerWeg-PWDorfstraße-SGC2 / Wandkilometer 1,Wandkilometer,36171,96904,,440077,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21985,21985,91573,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Leipziger-Böcklinstraße-KFN1 / Wandkilometer 1,Wandkilometer,36171,91572,,434907,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22146,22146,41432,Deiche Große Röder links / Große Röder-li-Raden-oh-Mühle-GRL1 / Deichkilometer 1,Deichkilometer,36607,41431,,384375,DEFAULT,4,62,Mittellinie Deichkrone,5384,Große Röder
+L64.21986,21986,53832,ZwMulde-li-Waldenburg-Schlagwitz / Deichkilometer 1,Deichkilometer,36657,53831,,395275,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.21987,21987,53792,ZM-DV-27 Abwinkelung Herrschaftlicher Vorflutgraben - B-175 / ZwMulde-li-Glauchau-Jerisau Rückstau Herrsch Vorflutgraben / Deichkilometer 1,Deichkilometer,36657,53791,,395255,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.21988,21988,11119,Flöha-re-Flöha-Gückelsberg unterstrom Wehr A12a / Deichkilometer 1,Deichkilometer,36921,11118,,379175,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22147,22147,42252,Bielabach-li-Olbernhau-Niederneuschönberg A20 / Deichkilometer 1,Deichkilometer,42231,42251,,384915,DEFAULT,4,62,Mittellinie Deichkrone,54268532,Bielabach Abschlag
+L64.22029,22029,26776,Spree-re-Spreewitz-Zerre 1-4 / Deichkilometer 2,Deichkilometer,37257,26767,,386840,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22030,22030,26784,Spree-re-Spreewitz-Zerre 1-4 / Deichkilometer 3,Deichkilometer,37257,26767,,386845,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.21989,21989,55132,Weiße Elster-li-Plauen-OT Possig Br bis Gelände Zellwolle / Deichkilometer 1,Deichkilometer,37049,55131,,397035,DEFAULT,4,62,Mittellinie Deichkrone,566,Weiße Elster
+L64.21990,21990,10973,Chemnitz-li-Altchemnitz-uh Brücke Harthauer Str / Deichkilometer 1,Deichkilometer,36790,10972,,384675,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22031,22031,26799,Spree-re-Zerre-1-5 / Deichkilometer 1,Deichkilometer,37257,26798,,386675,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.21991,21991,10978,Zschopau-re-Flöha-Auenstadion Gymnasium A2 / Deichkilometer 1,Deichkilometer,36888,10977,,379455,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.21992,21992,91598,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Querung-Böcklinstraße-KFN2 / mHWSS-Kilometer 1,mHWSS-Kilometer,36171,91597,,434940,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22032,22032,26815,Spree-li-Zerre-1-6 / Deichkilometer 2,Deichkilometer,37257,26804,,386660,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22061,22061,29281,UP-DV-SL2 Weiße Elster Deiche rechts / Elsterflutbett-re-Leipzig-Stadt / Deichkilometer 1,Deichkilometer,37230,29280,,390455,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22062,22062,29323,UP-DV-SL1 Weiße Elster Deiche links / Elsterhochflutbett-li-Leipzig-Stadt / Deichkilometer 1,Deichkilometer,37239,29322,,390815,DEFAULT,4,62,Mittellinie Deichkrone,5666982,Elsterhochflutbett
+L64.22063,22063,28678,Kleine Spree-re-Lohsa-9-6 / Deichkilometer 1,Deichkilometer,37357,28677,,388635,DEFAULT,4,62,Mittellinie Deichkrone,58252,Kleine Spree
+L64.22064,22064,30472,Elbe-re-Nünchritz-Einkaufspark Nuen3 / Deichkilometer 1,Deichkilometer,36171,30471,,380875,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22065,22065,30493,Elbe-re-Nünchritz-Kläranlage Nuen4 / Deichkilometer 1,Deichkilometer,36171,30492,,380895,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22165,22165,29616,UP-DV-SL5 Nahle Deiche links / Nahle-li-Leipzig-KA Böhltz Ehrenberg / Deichkilometer 1,Deichkilometer,37254,29615,,390515,DEFAULT,4,62,Mittellinie Deichkrone,5669212,Nahle / Alte Luppe
+L64.22166,22166,29624,UP-DV-SL5 Nahle Deiche links / Nahle-li-Leipzig-Wilder Mann / Deichkilometer 1,Deichkilometer,37254,29623,,390535,DEFAULT,4,62,Mittellinie Deichkrone,5669212,Nahle / Alte Luppe
+L64.22066,22066,30513,Elbe-re-Grödel-Promnitz / Deichkilometer 1,Deichkilometer,36171,30512,,380915,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22199,22199,29917,UP-DV-L7 Schnauder Deiche links / Schnauder-li-Oellschütz-Hohendorf 1 / Deichkilometer 2,Deichkilometer,37183,29911,,389500,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.21993,21993,11154,Flöha-re-Hohenfichte-Bullenzuchtstation A15 / Deichkilometer 1,Deichkilometer,36921,11153,,379215,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.21994,21994,60091,"UP-DV-D5.1 Mulde Mühlgraben links, HWM-Verband Eilenburg links / Vereinigte Mulde-li-Eilenburg-Schlossaue / Wandkilometer 1",Wandkilometer,36655,377,,400851,DEFAULT,4,62,Mittellinie Deichkrone,54 [A],Vereinigte Mulde
+L64.21995,21995,91604,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Böcklin-Sternstraße-KFN4 / Deichkilometer 1,Deichkilometer,36171,91603,,434954,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21996,21996,54992,Weiße Elster-li-Plauen-OT Möschwitz Kläranlage / Deichkilometer 1,Deichkilometer,37049,54991,,396955,DEFAULT,4,62,Mittellinie Deichkrone,566,Weiße Elster
+L64.21997,21997,91628,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-BAB4-Friedhof-Altkaditz-KFN9 / Wandkilometer 1,Wandkilometer,36171,91627,,434986,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21998,21998,11817,ZM-DV-31 Flutrinne links u. rechts / ZwMulde-re-Glauchau-Flutrinne re / Deichkilometer 1,Deichkilometer,36657,11816,,395235,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.21999,21999,11828,ZM-DV-31 Flutrinne links u. rechts / ZwMulde-re-Glauchau-Flutrinne re / Deichkilometer 2,Deichkilometer,36657,11816,,395240,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.22000,22000,10993,Chemnitz-li-Altchemnitz-oh Brücke Harthauer Str / Deichkilometer 1,Deichkilometer,36790,10992,,384695,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22714,22714,87746,Zwönitz-li-Einsiedel-uh-Holzbr-b-Br-Gärtnereiweg-W / Wandkilometer 1,Wandkilometer,36791,87745,,430866,DEFAULT,4,62,Mittellinie Deichkrone,5418 [B],Zwönitz
+L64.22001,22001,11000,Chemnitz-re-Altchemnitz-uh Zusfluss Zwönitz-Würschnitz C9 / Deichkilometer 1,Deichkilometer,36790,10999,,384715,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22033,22033,11884,ZwMulde-li-Zwickau-Schlunzig / Deichkilometer 3,Deichkilometer,36657,11867,,391725,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.22002,22002,11013,Zschopau-re-Braunsdorf-unterstrom Bahnviadukt A1 / Deichkilometer 1,Deichkilometer,36888,11012,,384875,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22003,22003,11032,Zschopau-re-Flöha-Deichscharte A3 / Deichkilometer 1,Deichkilometer,36888,11031,,379355,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22200,22200,29939,UP-DV-L8 Schnauder Deiche rechts / Schnauder-re-Oellschütz-Hohendorf 1 / Deichkilometer 1,Deichkilometer,37183,29938,,389455,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.22004,22004,11042,Flöha-li-Falkenau-oberstrom Schwarze Brücke A14 / Deichkilometer 1,Deichkilometer,36921,11041,,379135,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22724,22724,78952,HoySchwarzwasser-re-Spohla-6-6 / Deichkilometer 1,Deichkilometer,36579,78951,,422732,DEFAULT,4,62,Mittellinie Deichkrone,53814,Hoyerswerdaer Schwarzwasser
+L64.22005,22005,11056,Zschopau-re-Frankenberg-uh KA Frankenberg / Deichkilometer 1,Deichkilometer,36888,11055,,379375,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22446,22446,57187,"UP-DV-D6.1 Mulde Mühlgraben rechts, HWM/HWD-Verband Eilenburg rechts / Eil Mühlgraben-re-Eilenburg-Verband Gärtnerei Trommer / Deichkilometer 1",Deichkilometer,37011,381,,399028,DEFAULT,4,62,Mittellinie Deichkrone,54932,Mühlgraben Eilenburg
+L64.22006,22006,11066,Chemnitz-re-Chemnitz-OT Furth uh Brücke Dammweg / Deichkilometer 1,Deichkilometer,36790,11065,,384735,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22007,22007,11021,Zschopau-re-Braunsdorf-unterstrom Bahnviadukt A1 / Deichkilometer 2,Deichkilometer,36888,11012,,384878,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22123,22123,43642,Röderneugraben links / Röderneugraben-li-GRH-Ortlebbrücke-Reiherhof-RNL2 / Deichkilometer 1,Deichkilometer,36640,43641,,385735,DEFAULT,4,62,Mittellinie Deichkrone,538492,Röderneugraben
+L64.22741,22741,83103,Zschopau-li-Flöha-Plaue-Am-Sattelgut / Zschopau-li-Flöha-Plaue-Sattelgut-Wand-alt-A / Wandkilometer 1,Wandkilometer,36888,83102,,426680,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22008,22008,11181,Flöha-re-Olbernhau-Blumenau A18 / Deichkilometer 1,Deichkilometer,36921,11180,,384835,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22009,22009,46872,Neugraben-re-Neuhammer-21-1 / Deichkilometer 1,Deichkilometer,37346,46871,,387995,DEFAULT,4,62,Mittellinie Deichkrone,582466,Neugraben Weißer Schöps
+L64.22010,22010,11075,Chemnitz-re-Chemnitz-OT Furth oh Brücke Fischweg / Deichkilometer 1,Deichkilometer,36790,11074,,384755,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22067,22067,30520,Elbe-re-Grödel-Promnitz / Deichkilometer 2,Deichkilometer,36171,30512,,380920,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22011,22011,11084,Flöha-li-Flöha-oh-Kirchbr / Flöha-li-Flöha-Fußgängerbrücke Lessingstr A8 / Deichkilometer 1,Deichkilometer,36921,11083,,379155,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22012,22012,11954,"ZM-DV-25 Kläranlage bis Einmündung Oberrothenbacher Bach, links / ZwMulde-li-Zwickau-Crossen KA bis Mdg Oberrothenb Bach / Deichkilometer 1",Deichkilometer,36657,11953,,391835,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.22013,22013,30321,Elbe-re-Dresden-Kaditz / Deichkilometer 2,Deichkilometer,36171,30311,,380800,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22014,22014,30372,Elbe-re-Diesbar-Seußlitz / Deichkilometer 1,Deichkilometer,36171,30371,,378775,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22015,22015,30412,Elbe-re-Nünchritz-uh Chemiewerk Nuen1 / Deichkilometer 1,Deichkilometer,36171,30411,,380835,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22016,22016,28508,Kleine Spree-li-Burghammer-Burgneudorf 10-1 / Deichkilometer 2,Deichkilometer,37357,28492,,387280,DEFAULT,4,62,Mittellinie Deichkrone,58252,Kleine Spree
+L64.22017,22017,28522,Kleine Spree-li-Burghammer-uh Br Bernsteinstr / Deichkilometer 1,Deichkilometer,37357,28521,,387295,DEFAULT,4,62,Mittellinie Deichkrone,58252,Kleine Spree
+L64.22034,22034,26805,Spree-li-Zerre-1-6 / Deichkilometer 1,Deichkilometer,37257,26804,,386655,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22742,22742,83139,Striegis-re-Böhrigen-uh-Br-Mioba-W1 / Wandkilometer 1,Wandkilometer,36870,83138,,426726,DEFAULT,4,62,Mittellinie Deichkrone,5424 [A],Striegis
+L64.22743,22743,83155,Striegis-re-Böhrigen-uh-Br-Mioba-W2 / Wandkilometer 1,Wandkilometer,36870,83154,,426748,DEFAULT,4,62,Mittellinie Deichkrone,5424 [A],Striegis
+L64.22035,22035,29712,UP-DV-SL3 Neue Luppe Deiche links / Neue Luppe-li-Leipzig-Möckernscher Winkel / Deichkilometer 1,Deichkilometer,37253,29711,,390375,DEFAULT,4,62,Mittellinie Deichkrone,56692,Neue Luppe
+L64.22260,22260,49552,UP-DV-L5 Pleiße Deiche links / Pleiße-li-Deutzen-Lobstädt Tagebau / Deichkilometer 1,Deichkilometer,37196,49551,,395155,DEFAULT,4,62,Mittellinie Deichkrone,5666 [C],Pleiße
+L64.22036,22036,29853,UP-DV-L7 Schnauder Deiche links / Schnauder-li-Berndorf-Nehmitz / Deichkilometer 1,Deichkilometer,37183,29852,,390415,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.22037,22037,29875,UP-DV-L8 Schnauder Deiche rechts / Schnauder-re-Nehmitz-Gieltzschgraben / Deichkilometer 1,Deichkilometer,37183,29874,,389515,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.22038,22038,29291,UP-DV-SL2 Weiße Elster Deiche rechts / Elsterflutbett-re-Leipzig-Stadt / Deichkilometer 2,Deichkilometer,37230,29280,,390460,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22068,22068,30527,Elbe-re-Grödel-Promnitz / Deichkilometer 3,Deichkilometer,36171,30512,,380925,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22039,22039,29375,UP-DV-SL2 Weiße Elster Deiche rechts / Elsterhochflutbett-re-Leipzig-Cospudener See / Deichkilometer 4,Deichkilometer,37239,29351,,389610,DEFAULT,4,62,Mittellinie Deichkrone,5666982,Elsterhochflutbett
+L64.22069,22069,30534,Elbe-re-Grödel-Promnitz / Deichkilometer 4,Deichkilometer,36171,30512,,380930,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22070,22070,40912,Zschopau-re-Sachsenburg-Bad / Deichkilometer 1,Deichkilometer,36888,40911,,384135,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22071,22071,91661,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Stern-Washingtonstraße-KFN6 / Deichkilometer 1,Deichkilometer,36171,91660,,435043,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22072,22072,41385,Deiche Große Röder rechts / Große Röder-re-Wildenhain-B98-NeumühleSkassa-GRR6 / Deichkilometer 2,Deichkilometer,36607,41371,,384360,DEFAULT,4,62,Mittellinie Deichkrone,5384,Große Röder
+L64.22084,22084,11213,Flöha-re-Olbernhau-Blumenau A18 / Deichkilometer 5,Deichkilometer,36921,11180,,384855,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22018,22018,29052,Deiche Große Röder rechts / Große Röder-re-Zabeltitz-uh-DükerElligastbach-GRR2 / Deichkilometer 1,Deichkilometer,36607,29051,,384295,DEFAULT,4,62,Mittellinie Deichkrone,5384,Große Röder
+L64.22054,22054,30161,UP-DV-D2 Lober Leine Kanal rechts / Lober-Leine-Kanal-re-Sausedlitz-östl Rückstaudeich / Deichkilometer 2,Deichkilometer,37024,30151,,390180,DEFAULT,4,62,Mittellinie Deichkrone,5496 [A],Lober-Leine-Kanal
+L64.22055,22055,30721,Elbe-re-Gohlis-Zschepa / Deichkilometer 2,Deichkilometer,36171,30711,,381020,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22391,22391,57131,UP-DV-TO2 Elbedeiche links (westelbisch) südlich Torgau / Elbe-li-Torgau-Kranichau Siel Weßnig / Deichkilometer 1,Deichkilometer,36171,729,,399016,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21973,21973,91502,Spree-li-Klix-Bahndamm-Parkwehr-31-1 / DeichMSWI-Kilometer 1,DeichMSWI-Kilometer,37257,91501,,434838,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.21974,21974,96283,Würschnitz-li-Harthau-Zusfluss bis Gießereiw / Wandkilometer 1,Wandkilometer,36799,96282,,439577,DEFAULT,4,62,Mittellinie Deichkrone,54182 [A],Würschnitz
+L64.21975,21975,96288,Flöha-li-Flöha-Pommselwiese-A9 / Flöha-li-Flöha-Pommselwiese-A9-Deich / Deichkilometer 1,Deichkilometer,36921,96287,,439590,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.21976,21976,47527,SP-DV-45-4 Neiße Zittau / Lausitzer Neiße-li-Hartau-45-5 / Deichkilometer 2,Deichkilometer,37365,47511,,389101,DEFAULT,4,62,Mittellinie Deichkrone,674,Lausitzer Neiße
+L64.22056,22056,30752,Elbe-re-Zschepa-Lorenzkirch / Deichkilometer 1,Deichkilometer,36171,30751,,381115,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22057,22057,30774,Elbe-re-Zschepa-Lorenzkirch / Deichkilometer 3,Deichkilometer,36171,30751,,381124,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22058,22058,94635,Flöha-li-Pockau-Doeltzschbach-Rueckstau / Flöha-li-Pockau-Doeltzschbach-Rueckstau-Wand / Wandkilometer 1,Wandkilometer,36921,94634,,437928,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22059,22059,29252,UP-DV-SL1 Weiße Elster Deiche links / Elsterflutbett-li-Leipzig-Schleußig / Deichkilometer 1,Deichkilometer,37230,29251,,391535,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22392,22392,57135,Flöha-re-Flöha-unterstrom Schwarze Brücke A13 / Deichkilometer 1,Deichkilometer,36921,879,,399017,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22436,22436,57611,UP-DV-D4 Muldedeiche rechts / Vereinigte Mulde-re-Eilenburg-Kastanienallee / Deichkilometer 1,Deichkilometer,36655,376,,399134,DEFAULT,4,62,Mittellinie Deichkrone,54 [A],Vereinigte Mulde
+L64.21977,21977,91075,Weißer Schöps-re-Kodersdorf-34-3 / DeichMSWI-Kilometer 1,DeichMSWI-Kilometer,37335,91074,,434365,DEFAULT,4,62,Mittellinie Deichkrone,58246,Weißer Schöps
+L64.21978,21978,91080,Weißer Schöps-re-Kodersdorf-34-3 / DeichMSWI-Kilometer 2,DeichMSWI-Kilometer,37335,91074,,434376,DEFAULT,4,62,Mittellinie Deichkrone,58246,Weißer Schöps
+L64.22393,22393,57139,HoySchwarzwasser-li-Großsärchen-16-4 / Deichkilometer 1,Deichkilometer,36579,890,,399018,DEFAULT,4,62,Mittellinie Deichkrone,53814,Hoyerswerdaer Schwarzwasser
+L64.21979,21979,46760,Neugraben-re-Mittelhorka-27-2 / Deichkilometer 2,Deichkilometer,37346,46751,,387940,DEFAULT,4,62,Mittellinie Deichkrone,582466,Neugraben Weißer Schöps
+L64.21980,21980,94458,Weißer Schöps-li-HWSA-Hammerstadt / Wandkilometer 1,Wandkilometer,37335,94457,,437690,DEFAULT,4,62,Mittellinie Deichkrone,58246,Weißer Schöps
+L64.22394,22394,57143,SP-DV-19-1 Spree Uhyst / Spree-li-Uhyst-19-1 a / Deichkilometer 1,Deichkilometer,37257,394,,399019,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22395,22395,57159,SP-DV-6-2 Straßenbrücke Spohla - Mündung Wudra / HoySchwarzwasser-re-Zeißig-Hoyerswerda 6-2 / Deichkilometer 1,Deichkilometer,36579,1328,,399023,DEFAULT,4,62,Mittellinie Deichkrone,53814,Hoyerswerdaer Schwarzwasser
+L64.22060,22060,29260,UP-DV-SL1 Weiße Elster Deiche links / Elsterflutbett-li-Leipzig-Schleußig / Deichkilometer 2,Deichkilometer,37230,29251,,391540,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22659,22659,94996,Natzschung-li-Rothenthal-Legler-Deich / Deichkilometer 1,Deichkilometer,36929,94995,,438371,DEFAULT,4,62,Mittellinie Deichkrone,542684 [A],Natzschung
+L64.22124,22124,43653,Röderneugraben links / Röderneugraben-li-GRH-Ortlebbrücke-Reiherhof-RNL2 / Deichkilometer 2,Deichkilometer,36640,43641,,385740,DEFAULT,4,62,Mittellinie Deichkrone,538492,Röderneugraben
+L64.22713,22713,87754,Zwönitz-re-Einsiedel-oh-Br-Kurt-Franke-Str-W / Wandkilometer 1,Wandkilometer,36791,87753,,430890,DEFAULT,4,62,Mittellinie Deichkrone,5418 [B],Zwönitz
+L64.21981,21981,44140,Weiße Elster-re-Plauen-Rückstaudeich Friesenbach li / Deichkilometer 1,Deichkilometer,37049,44139,,385935,DEFAULT,4,62,Mittellinie Deichkrone,566,Weiße Elster
+L64.21982,21982,11125,Flöha-re-Flöha-Gückelsberg oberstrom Wehr A12b / Deichkilometer 1,Deichkilometer,36921,11124,,379195,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.21983,21983,11131,Chemnitz-li-Chemnitz-OT Glösa uh Brücke Bornaer Str bis BAB4 / Deichkilometer 1,Deichkilometer,36790,11130,,379335,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.21984,21984,96905,Elbe-li-Dresden-Stetzsch-Gohlis-Cossebaude-SGC / Elbe-li-Dresden-PWGrünerWeg-PWDorfstraße-SGC2 / Wandkilometer 1,Wandkilometer,36171,96904,,440077,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21985,21985,91573,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Leipziger-Böcklinstraße-KFN1 / Wandkilometer 1,Wandkilometer,36171,91572,,434907,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22146,22146,41432,Deiche Große Röder links / Große Röder-li-Raden-oh-Mühle-GRL1 / Deichkilometer 1,Deichkilometer,36607,41431,,384375,DEFAULT,4,62,Mittellinie Deichkrone,5384,Große Röder
+L64.21986,21986,53832,ZwMulde-li-Waldenburg-Schlagwitz / Deichkilometer 1,Deichkilometer,36657,53831,,395275,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.21987,21987,53792,ZM-DV-27 Abwinkelung Herrschaftlicher Vorflutgraben - B-175 / ZwMulde-li-Glauchau-Jerisau Rückstau Herrsch Vorflutgraben / Deichkilometer 1,Deichkilometer,36657,53791,,395255,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.21988,21988,11119,Flöha-re-Flöha-Gückelsberg unterstrom Wehr A12a / Deichkilometer 1,Deichkilometer,36921,11118,,379175,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22147,22147,42252,Bielabach-li-Olbernhau-Niederneuschönberg A20 / Deichkilometer 1,Deichkilometer,42231,42251,,384915,DEFAULT,4,62,Mittellinie Deichkrone,54268532,Bielabach Abschlag
+L64.22029,22029,26776,Spree-re-Spreewitz-Zerre 1-4 / Deichkilometer 2,Deichkilometer,37257,26767,,386840,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22030,22030,26784,Spree-re-Spreewitz-Zerre 1-4 / Deichkilometer 3,Deichkilometer,37257,26767,,386845,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.21989,21989,55132,Weiße Elster-li-Plauen-OT Possig Br bis Gelände Zellwolle / Deichkilometer 1,Deichkilometer,37049,55131,,397035,DEFAULT,4,62,Mittellinie Deichkrone,566,Weiße Elster
+L64.21990,21990,10973,Chemnitz-li-Altchemnitz-uh Brücke Harthauer Str / Deichkilometer 1,Deichkilometer,36790,10972,,384675,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22031,22031,26799,Spree-re-Zerre-1-5 / Deichkilometer 1,Deichkilometer,37257,26798,,386675,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.21991,21991,10978,Zschopau-re-Flöha-Auenstadion Gymnasium A2 / Deichkilometer 1,Deichkilometer,36888,10977,,379455,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.21992,21992,91598,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Querung-Böcklinstraße-KFN2 / mHWSS-Kilometer 1,mHWSS-Kilometer,36171,91597,,434940,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22032,22032,26815,Spree-li-Zerre-1-6 / Deichkilometer 2,Deichkilometer,37257,26804,,386660,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22061,22061,29281,UP-DV-SL2 Weiße Elster Deiche rechts / Elsterflutbett-re-Leipzig-Stadt / Deichkilometer 1,Deichkilometer,37230,29280,,390455,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22062,22062,29323,UP-DV-SL1 Weiße Elster Deiche links / Elsterhochflutbett-li-Leipzig-Stadt / Deichkilometer 1,Deichkilometer,37239,29322,,390815,DEFAULT,4,62,Mittellinie Deichkrone,5666982,Elsterhochflutbett
+L64.22063,22063,28678,Kleine Spree-re-Lohsa-9-6 / Deichkilometer 1,Deichkilometer,37357,28677,,388635,DEFAULT,4,62,Mittellinie Deichkrone,58252,Kleine Spree
+L64.22064,22064,30472,Elbe-re-Nünchritz-Einkaufspark Nuen3 / Deichkilometer 1,Deichkilometer,36171,30471,,380875,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22065,22065,30493,Elbe-re-Nünchritz-Kläranlage Nuen4 / Deichkilometer 1,Deichkilometer,36171,30492,,380895,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22165,22165,29616,UP-DV-SL5 Nahle Deiche links / Nahle-li-Leipzig-KA Böhltz Ehrenberg / Deichkilometer 1,Deichkilometer,37254,29615,,390515,DEFAULT,4,62,Mittellinie Deichkrone,5669212,Nahle / Alte Luppe
+L64.22166,22166,29624,UP-DV-SL5 Nahle Deiche links / Nahle-li-Leipzig-Wilder Mann / Deichkilometer 1,Deichkilometer,37254,29623,,390535,DEFAULT,4,62,Mittellinie Deichkrone,5669212,Nahle / Alte Luppe
+L64.22066,22066,30513,Elbe-re-Grödel-Promnitz / Deichkilometer 1,Deichkilometer,36171,30512,,380915,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22199,22199,29917,UP-DV-L7 Schnauder Deiche links / Schnauder-li-Oellschütz-Hohendorf 1 / Deichkilometer 2,Deichkilometer,37183,29911,,389500,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.21993,21993,11154,Flöha-re-Hohenfichte-Bullenzuchtstation A15 / Deichkilometer 1,Deichkilometer,36921,11153,,379215,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.21994,21994,60091,"UP-DV-D5.1 Mulde Mühlgraben links, HWM-Verband Eilenburg links / Vereinigte Mulde-li-Eilenburg-Schlossaue / Wandkilometer 1",Wandkilometer,36655,377,,400851,DEFAULT,4,62,Mittellinie Deichkrone,54 [A],Vereinigte Mulde
+L64.21995,21995,91604,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Böcklin-Sternstraße-KFN4 / Deichkilometer 1,Deichkilometer,36171,91603,,434954,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21996,21996,54992,Weiße Elster-li-Plauen-OT Möschwitz Kläranlage / Deichkilometer 1,Deichkilometer,37049,54991,,396955,DEFAULT,4,62,Mittellinie Deichkrone,566,Weiße Elster
+L64.21997,21997,91628,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-BAB4-Friedhof-Altkaditz-KFN9 / Wandkilometer 1,Wandkilometer,36171,91627,,434986,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21998,21998,11817,ZM-DV-31 Flutrinne links u. rechts / ZwMulde-re-Glauchau-Flutrinne re / Deichkilometer 1,Deichkilometer,36657,11816,,395235,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.21999,21999,11828,ZM-DV-31 Flutrinne links u. rechts / ZwMulde-re-Glauchau-Flutrinne re / Deichkilometer 2,Deichkilometer,36657,11816,,395240,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.22000,22000,10993,Chemnitz-li-Altchemnitz-oh Brücke Harthauer Str / Deichkilometer 1,Deichkilometer,36790,10992,,384695,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22714,22714,87746,Zwönitz-li-Einsiedel-uh-Holzbr-b-Br-Gärtnereiweg-W / Wandkilometer 1,Wandkilometer,36791,87745,,430866,DEFAULT,4,62,Mittellinie Deichkrone,5418 [B],Zwönitz
+L64.22001,22001,11000,Chemnitz-re-Altchemnitz-uh Zusfluss Zwönitz-Würschnitz C9 / Deichkilometer 1,Deichkilometer,36790,10999,,384715,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22033,22033,11884,ZwMulde-li-Zwickau-Schlunzig / Deichkilometer 3,Deichkilometer,36657,11867,,391725,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.22002,22002,11013,Zschopau-re-Braunsdorf-unterstrom Bahnviadukt A1 / Deichkilometer 1,Deichkilometer,36888,11012,,384875,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22003,22003,11032,Zschopau-re-Flöha-Deichscharte A3 / Deichkilometer 1,Deichkilometer,36888,11031,,379355,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22200,22200,29939,UP-DV-L8 Schnauder Deiche rechts / Schnauder-re-Oellschütz-Hohendorf 1 / Deichkilometer 1,Deichkilometer,37183,29938,,389455,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.22004,22004,11042,Flöha-li-Falkenau-oberstrom Schwarze Brücke A14 / Deichkilometer 1,Deichkilometer,36921,11041,,379135,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22724,22724,78952,HoySchwarzwasser-re-Spohla-6-6 / Deichkilometer 1,Deichkilometer,36579,78951,,422732,DEFAULT,4,62,Mittellinie Deichkrone,53814,Hoyerswerdaer Schwarzwasser
+L64.22005,22005,11056,Zschopau-re-Frankenberg-uh KA Frankenberg / Deichkilometer 1,Deichkilometer,36888,11055,,379375,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22446,22446,57187,"UP-DV-D6.1 Mulde Mühlgraben rechts, HWM/HWD-Verband Eilenburg rechts / Eil Mühlgraben-re-Eilenburg-Verband Gärtnerei Trommer / Deichkilometer 1",Deichkilometer,37011,381,,399028,DEFAULT,4,62,Mittellinie Deichkrone,54932,Mühlgraben Eilenburg
+L64.22006,22006,11066,Chemnitz-re-Chemnitz-OT Furth uh Brücke Dammweg / Deichkilometer 1,Deichkilometer,36790,11065,,384735,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22007,22007,11021,Zschopau-re-Braunsdorf-unterstrom Bahnviadukt A1 / Deichkilometer 2,Deichkilometer,36888,11012,,384878,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22123,22123,43642,Röderneugraben links / Röderneugraben-li-GRH-Ortlebbrücke-Reiherhof-RNL2 / Deichkilometer 1,Deichkilometer,36640,43641,,385735,DEFAULT,4,62,Mittellinie Deichkrone,538492,Röderneugraben
+L64.22741,22741,83103,Zschopau-li-Flöha-Plaue-Am-Sattelgut / Zschopau-li-Flöha-Plaue-Sattelgut-Wand-alt-A / Wandkilometer 1,Wandkilometer,36888,83102,,426680,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22008,22008,11181,Flöha-re-Olbernhau-Blumenau A18 / Deichkilometer 1,Deichkilometer,36921,11180,,384835,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22009,22009,46872,Neugraben-re-Neuhammer-21-1 / Deichkilometer 1,Deichkilometer,37346,46871,,387995,DEFAULT,4,62,Mittellinie Deichkrone,582466,Neugraben Weißer Schöps
+L64.22010,22010,11075,Chemnitz-re-Chemnitz-OT Furth oh Brücke Fischweg / Deichkilometer 1,Deichkilometer,36790,11074,,384755,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22067,22067,30520,Elbe-re-Grödel-Promnitz / Deichkilometer 2,Deichkilometer,36171,30512,,380920,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22011,22011,11084,Flöha-li-Flöha-oh-Kirchbr / Flöha-li-Flöha-Fußgängerbrücke Lessingstr A8 / Deichkilometer 1,Deichkilometer,36921,11083,,379155,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22012,22012,11954,"ZM-DV-25 Kläranlage bis Einmündung Oberrothenbacher Bach, links / ZwMulde-li-Zwickau-Crossen KA bis Mdg Oberrothenb Bach / Deichkilometer 1",Deichkilometer,36657,11953,,391835,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.22013,22013,30321,Elbe-re-Dresden-Kaditz / Deichkilometer 2,Deichkilometer,36171,30311,,380800,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22014,22014,30372,Elbe-re-Diesbar-Seußlitz / Deichkilometer 1,Deichkilometer,36171,30371,,378775,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22015,22015,30412,Elbe-re-Nünchritz-uh Chemiewerk Nuen1 / Deichkilometer 1,Deichkilometer,36171,30411,,380835,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22016,22016,28508,Kleine Spree-li-Burghammer-Burgneudorf 10-1 / Deichkilometer 2,Deichkilometer,37357,28492,,387280,DEFAULT,4,62,Mittellinie Deichkrone,58252,Kleine Spree
+L64.22017,22017,28522,Kleine Spree-li-Burghammer-uh Br Bernsteinstr / Deichkilometer 1,Deichkilometer,37357,28521,,387295,DEFAULT,4,62,Mittellinie Deichkrone,58252,Kleine Spree
+L64.22034,22034,26805,Spree-li-Zerre-1-6 / Deichkilometer 1,Deichkilometer,37257,26804,,386655,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22742,22742,83139,Striegis-re-Böhrigen-uh-Br-Mioba-W1 / Wandkilometer 1,Wandkilometer,36870,83138,,426726,DEFAULT,4,62,Mittellinie Deichkrone,5424 [A],Striegis
+L64.22743,22743,83155,Striegis-re-Böhrigen-uh-Br-Mioba-W2 / Wandkilometer 1,Wandkilometer,36870,83154,,426748,DEFAULT,4,62,Mittellinie Deichkrone,5424 [A],Striegis
+L64.22035,22035,29712,UP-DV-SL3 Neue Luppe Deiche links / Neue Luppe-li-Leipzig-Möckernscher Winkel / Deichkilometer 1,Deichkilometer,37253,29711,,390375,DEFAULT,4,62,Mittellinie Deichkrone,56692,Neue Luppe
+L64.22260,22260,49552,UP-DV-L5 Pleiße Deiche links / Pleiße-li-Deutzen-Lobstädt Tagebau / Deichkilometer 1,Deichkilometer,37196,49551,,395155,DEFAULT,4,62,Mittellinie Deichkrone,5666 [C],Pleiße
+L64.22036,22036,29853,UP-DV-L7 Schnauder Deiche links / Schnauder-li-Berndorf-Nehmitz / Deichkilometer 1,Deichkilometer,37183,29852,,390415,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.22037,22037,29875,UP-DV-L8 Schnauder Deiche rechts / Schnauder-re-Nehmitz-Gieltzschgraben / Deichkilometer 1,Deichkilometer,37183,29874,,389515,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.22038,22038,29291,UP-DV-SL2 Weiße Elster Deiche rechts / Elsterflutbett-re-Leipzig-Stadt / Deichkilometer 2,Deichkilometer,37230,29280,,390460,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22068,22068,30527,Elbe-re-Grödel-Promnitz / Deichkilometer 3,Deichkilometer,36171,30512,,380925,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22039,22039,29375,UP-DV-SL2 Weiße Elster Deiche rechts / Elsterhochflutbett-re-Leipzig-Cospudener See / Deichkilometer 4,Deichkilometer,37239,29351,,389610,DEFAULT,4,62,Mittellinie Deichkrone,5666982,Elsterhochflutbett
+L64.22069,22069,30534,Elbe-re-Grödel-Promnitz / Deichkilometer 4,Deichkilometer,36171,30512,,380930,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22070,22070,40912,Zschopau-re-Sachsenburg-Bad / Deichkilometer 1,Deichkilometer,36888,40911,,384135,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22071,22071,91661,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Stern-Washingtonstraße-KFN6 / Deichkilometer 1,Deichkilometer,36171,91660,,435043,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22072,22072,41385,Deiche Große Röder rechts / Große Röder-re-Wildenhain-B98-NeumühleSkassa-GRR6 / Deichkilometer 2,Deichkilometer,36607,41371,,384360,DEFAULT,4,62,Mittellinie Deichkrone,5384,Große Röder
+L64.22084,22084,11213,Flöha-re-Olbernhau-Blumenau A18 / Deichkilometer 5,Deichkilometer,36921,11180,,384855,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22018,22018,29052,Deiche Große Röder rechts / Große Röder-re-Zabeltitz-uh-DükerElligastbach-GRR2 / Deichkilometer 1,Deichkilometer,36607,29051,,384295,DEFAULT,4,62,Mittellinie Deichkrone,5384,Große Röder
+L64.22054,22054,30161,UP-DV-D2 Lober Leine Kanal rechts / Lober-Leine-Kanal-re-Sausedlitz-östl Rückstaudeich / Deichkilometer 2,Deichkilometer,37024,30151,,390180,DEFAULT,4,62,Mittellinie Deichkrone,5496 [A],Lober-Leine-Kanal
+L64.22055,22055,30721,Elbe-re-Gohlis-Zschepa / Deichkilometer 2,Deichkilometer,36171,30711,,381020,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22391,22391,57131,UP-DV-TO2 Elbedeiche links (westelbisch) südlich Torgau / Elbe-li-Torgau-Kranichau Siel Weßnig / Deichkilometer 1,Deichkilometer,36171,729,,399016,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21973,21973,91502,Spree-li-Klix-Bahndamm-Parkwehr-31-1 / DeichMSWI-Kilometer 1,DeichMSWI-Kilometer,37257,91501,,434838,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.21974,21974,96283,Würschnitz-li-Harthau-Zusfluss bis Gießereiw / Wandkilometer 1,Wandkilometer,36799,96282,,439577,DEFAULT,4,62,Mittellinie Deichkrone,54182 [A],Würschnitz
+L64.21975,21975,96288,Flöha-li-Flöha-Pommselwiese-A9 / Flöha-li-Flöha-Pommselwiese-A9-Deich / Deichkilometer 1,Deichkilometer,36921,96287,,439590,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.21976,21976,47527,SP-DV-45-4 Neiße Zittau / Lausitzer Neiße-li-Hartau-45-5 / Deichkilometer 2,Deichkilometer,37365,47511,,389101,DEFAULT,4,62,Mittellinie Deichkrone,674,Lausitzer Neiße
+L64.22056,22056,30752,Elbe-re-Zschepa-Lorenzkirch / Deichkilometer 1,Deichkilometer,36171,30751,,381115,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22057,22057,30774,Elbe-re-Zschepa-Lorenzkirch / Deichkilometer 3,Deichkilometer,36171,30751,,381124,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22058,22058,94635,Flöha-li-Pockau-Doeltzschbach-Rueckstau / Flöha-li-Pockau-Doeltzschbach-Rueckstau-Wand / Wandkilometer 1,Wandkilometer,36921,94634,,437928,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22059,22059,29252,UP-DV-SL1 Weiße Elster Deiche links / Elsterflutbett-li-Leipzig-Schleußig / Deichkilometer 1,Deichkilometer,37230,29251,,391535,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22392,22392,57135,Flöha-re-Flöha-unterstrom Schwarze Brücke A13 / Deichkilometer 1,Deichkilometer,36921,879,,399017,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22436,22436,57611,UP-DV-D4 Muldedeiche rechts / Vereinigte Mulde-re-Eilenburg-Kastanienallee / Deichkilometer 1,Deichkilometer,36655,376,,399134,DEFAULT,4,62,Mittellinie Deichkrone,54 [A],Vereinigte Mulde
+L64.21977,21977,91075,Weißer Schöps-re-Kodersdorf-34-3 / DeichMSWI-Kilometer 1,DeichMSWI-Kilometer,37335,91074,,434365,DEFAULT,4,62,Mittellinie Deichkrone,58246,Weißer Schöps
+L64.21978,21978,91080,Weißer Schöps-re-Kodersdorf-34-3 / DeichMSWI-Kilometer 2,DeichMSWI-Kilometer,37335,91074,,434376,DEFAULT,4,62,Mittellinie Deichkrone,58246,Weißer Schöps
+L64.22393,22393,57139,HoySchwarzwasser-li-Großsärchen-16-4 / Deichkilometer 1,Deichkilometer,36579,890,,399018,DEFAULT,4,62,Mittellinie Deichkrone,53814,Hoyerswerdaer Schwarzwasser
+L64.21979,21979,46760,Neugraben-re-Mittelhorka-27-2 / Deichkilometer 2,Deichkilometer,37346,46751,,387940,DEFAULT,4,62,Mittellinie Deichkrone,582466,Neugraben Weißer Schöps
+L64.21980,21980,94458,Weißer Schöps-li-HWSA-Hammerstadt / Wandkilometer 1,Wandkilometer,37335,94457,,437690,DEFAULT,4,62,Mittellinie Deichkrone,58246,Weißer Schöps
+L64.22394,22394,57143,SP-DV-19-1 Spree Uhyst / Spree-li-Uhyst-19-1 a / Deichkilometer 1,Deichkilometer,37257,394,,399019,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22395,22395,57159,SP-DV-6-2 Straßenbrücke Spohla - Mündung Wudra / HoySchwarzwasser-re-Zeißig-Hoyerswerda 6-2 / Deichkilometer 1,Deichkilometer,36579,1328,,399023,DEFAULT,4,62,Mittellinie Deichkrone,53814,Hoyerswerdaer Schwarzwasser
+L64.22060,22060,29260,UP-DV-SL1 Weiße Elster Deiche links / Elsterflutbett-li-Leipzig-Schleußig / Deichkilometer 2,Deichkilometer,37230,29251,,391540,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22659,22659,94996,Natzschung-li-Rothenthal-Legler-Deich / Deichkilometer 1,Deichkilometer,36929,94995,,438371,DEFAULT,4,62,Mittellinie Deichkrone,542684 [A],Natzschung
+L64.22124,22124,43653,Röderneugraben links / Röderneugraben-li-GRH-Ortlebbrücke-Reiherhof-RNL2 / Deichkilometer 2,Deichkilometer,36640,43641,,385740,DEFAULT,4,62,Mittellinie Deichkrone,538492,Röderneugraben
+L64.22713,22713,87754,Zwönitz-re-Einsiedel-oh-Br-Kurt-Franke-Str-W / Wandkilometer 1,Wandkilometer,36791,87753,,430890,DEFAULT,4,62,Mittellinie Deichkrone,5418 [B],Zwönitz
+L64.21981,21981,44140,Weiße Elster-re-Plauen-Rückstaudeich Friesenbach li / Deichkilometer 1,Deichkilometer,37049,44139,,385935,DEFAULT,4,62,Mittellinie Deichkrone,566,Weiße Elster
+L64.21982,21982,11125,Flöha-re-Flöha-Gückelsberg oberstrom Wehr A12b / Deichkilometer 1,Deichkilometer,36921,11124,,379195,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.21983,21983,11131,Chemnitz-li-Chemnitz-OT Glösa uh Brücke Bornaer Str bis BAB4 / Deichkilometer 1,Deichkilometer,36790,11130,,379335,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.21984,21984,96905,Elbe-li-Dresden-Stetzsch-Gohlis-Cossebaude-SGC / Elbe-li-Dresden-PWGrünerWeg-PWDorfstraße-SGC2 / Wandkilometer 1,Wandkilometer,36171,96904,,440077,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21985,21985,91573,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Leipziger-Böcklinstraße-KFN1 / Wandkilometer 1,Wandkilometer,36171,91572,,434907,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22146,22146,41432,Deiche Große Röder links / Große Röder-li-Raden-oh-Mühle-GRL1 / Deichkilometer 1,Deichkilometer,36607,41431,,384375,DEFAULT,4,62,Mittellinie Deichkrone,5384,Große Röder
+L64.21986,21986,53832,ZwMulde-li-Waldenburg-Schlagwitz / Deichkilometer 1,Deichkilometer,36657,53831,,395275,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.21987,21987,53792,ZM-DV-27 Abwinkelung Herrschaftlicher Vorflutgraben - B-175 / ZwMulde-li-Glauchau-Jerisau Rückstau Herrsch Vorflutgraben / Deichkilometer 1,Deichkilometer,36657,53791,,395255,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.21988,21988,11119,Flöha-re-Flöha-Gückelsberg unterstrom Wehr A12a / Deichkilometer 1,Deichkilometer,36921,11118,,379175,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22147,22147,42252,Bielabach-li-Olbernhau-Niederneuschönberg A20 / Deichkilometer 1,Deichkilometer,42231,42251,,384915,DEFAULT,4,62,Mittellinie Deichkrone,54268532,Bielabach Abschlag
+L64.22029,22029,26776,Spree-re-Spreewitz-Zerre 1-4 / Deichkilometer 2,Deichkilometer,37257,26767,,386840,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22030,22030,26784,Spree-re-Spreewitz-Zerre 1-4 / Deichkilometer 3,Deichkilometer,37257,26767,,386845,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.21989,21989,55132,Weiße Elster-li-Plauen-OT Possig Br bis Gelände Zellwolle / Deichkilometer 1,Deichkilometer,37049,55131,,397035,DEFAULT,4,62,Mittellinie Deichkrone,566,Weiße Elster
+L64.21990,21990,10973,Chemnitz-li-Altchemnitz-uh Brücke Harthauer Str / Deichkilometer 1,Deichkilometer,36790,10972,,384675,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22031,22031,26799,Spree-re-Zerre-1-5 / Deichkilometer 1,Deichkilometer,37257,26798,,386675,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.21991,21991,10978,Zschopau-re-Flöha-Auenstadion Gymnasium A2 / Deichkilometer 1,Deichkilometer,36888,10977,,379455,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.21992,21992,91598,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Querung-Böcklinstraße-KFN2 / mHWSS-Kilometer 1,mHWSS-Kilometer,36171,91597,,434940,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22032,22032,26815,Spree-li-Zerre-1-6 / Deichkilometer 2,Deichkilometer,37257,26804,,386660,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22061,22061,29281,UP-DV-SL2 Weiße Elster Deiche rechts / Elsterflutbett-re-Leipzig-Stadt / Deichkilometer 1,Deichkilometer,37230,29280,,390455,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22062,22062,29323,UP-DV-SL1 Weiße Elster Deiche links / Elsterhochflutbett-li-Leipzig-Stadt / Deichkilometer 1,Deichkilometer,37239,29322,,390815,DEFAULT,4,62,Mittellinie Deichkrone,5666982,Elsterhochflutbett
+L64.22063,22063,28678,Kleine Spree-re-Lohsa-9-6 / Deichkilometer 1,Deichkilometer,37357,28677,,388635,DEFAULT,4,62,Mittellinie Deichkrone,58252,Kleine Spree
+L64.22064,22064,30472,Elbe-re-Nünchritz-Einkaufspark Nuen3 / Deichkilometer 1,Deichkilometer,36171,30471,,380875,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22065,22065,30493,Elbe-re-Nünchritz-Kläranlage Nuen4 / Deichkilometer 1,Deichkilometer,36171,30492,,380895,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22165,22165,29616,UP-DV-SL5 Nahle Deiche links / Nahle-li-Leipzig-KA Böhltz Ehrenberg / Deichkilometer 1,Deichkilometer,37254,29615,,390515,DEFAULT,4,62,Mittellinie Deichkrone,5669212,Nahle / Alte Luppe
+L64.22166,22166,29624,UP-DV-SL5 Nahle Deiche links / Nahle-li-Leipzig-Wilder Mann / Deichkilometer 1,Deichkilometer,37254,29623,,390535,DEFAULT,4,62,Mittellinie Deichkrone,5669212,Nahle / Alte Luppe
+L64.22066,22066,30513,Elbe-re-Grödel-Promnitz / Deichkilometer 1,Deichkilometer,36171,30512,,380915,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22199,22199,29917,UP-DV-L7 Schnauder Deiche links / Schnauder-li-Oellschütz-Hohendorf 1 / Deichkilometer 2,Deichkilometer,37183,29911,,389500,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.21993,21993,11154,Flöha-re-Hohenfichte-Bullenzuchtstation A15 / Deichkilometer 1,Deichkilometer,36921,11153,,379215,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.21994,21994,60091,"UP-DV-D5.1 Mulde Mühlgraben links, HWM-Verband Eilenburg links / Vereinigte Mulde-li-Eilenburg-Schlossaue / Wandkilometer 1",Wandkilometer,36655,377,,400851,DEFAULT,4,62,Mittellinie Deichkrone,54 [A],Vereinigte Mulde
+L64.21995,21995,91604,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Böcklin-Sternstraße-KFN4 / Deichkilometer 1,Deichkilometer,36171,91603,,434954,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21996,21996,54992,Weiße Elster-li-Plauen-OT Möschwitz Kläranlage / Deichkilometer 1,Deichkilometer,37049,54991,,396955,DEFAULT,4,62,Mittellinie Deichkrone,566,Weiße Elster
+L64.21997,21997,91628,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-BAB4-Friedhof-Altkaditz-KFN9 / Wandkilometer 1,Wandkilometer,36171,91627,,434986,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21998,21998,11817,ZM-DV-31 Flutrinne links u. rechts / ZwMulde-re-Glauchau-Flutrinne re / Deichkilometer 1,Deichkilometer,36657,11816,,395235,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.21999,21999,11828,ZM-DV-31 Flutrinne links u. rechts / ZwMulde-re-Glauchau-Flutrinne re / Deichkilometer 2,Deichkilometer,36657,11816,,395240,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.22000,22000,10993,Chemnitz-li-Altchemnitz-oh Brücke Harthauer Str / Deichkilometer 1,Deichkilometer,36790,10992,,384695,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22714,22714,87746,Zwönitz-li-Einsiedel-uh-Holzbr-b-Br-Gärtnereiweg-W / Wandkilometer 1,Wandkilometer,36791,87745,,430866,DEFAULT,4,62,Mittellinie Deichkrone,5418 [B],Zwönitz
+L64.22001,22001,11000,Chemnitz-re-Altchemnitz-uh Zusfluss Zwönitz-Würschnitz C9 / Deichkilometer 1,Deichkilometer,36790,10999,,384715,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22033,22033,11884,ZwMulde-li-Zwickau-Schlunzig / Deichkilometer 3,Deichkilometer,36657,11867,,391725,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.22002,22002,11013,Zschopau-re-Braunsdorf-unterstrom Bahnviadukt A1 / Deichkilometer 1,Deichkilometer,36888,11012,,384875,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22003,22003,11032,Zschopau-re-Flöha-Deichscharte A3 / Deichkilometer 1,Deichkilometer,36888,11031,,379355,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22200,22200,29939,UP-DV-L8 Schnauder Deiche rechts / Schnauder-re-Oellschütz-Hohendorf 1 / Deichkilometer 1,Deichkilometer,37183,29938,,389455,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.22004,22004,11042,Flöha-li-Falkenau-oberstrom Schwarze Brücke A14 / Deichkilometer 1,Deichkilometer,36921,11041,,379135,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22724,22724,78952,HoySchwarzwasser-re-Spohla-6-6 / Deichkilometer 1,Deichkilometer,36579,78951,,422732,DEFAULT,4,62,Mittellinie Deichkrone,53814,Hoyerswerdaer Schwarzwasser
+L64.22005,22005,11056,Zschopau-re-Frankenberg-uh KA Frankenberg / Deichkilometer 1,Deichkilometer,36888,11055,,379375,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22446,22446,57187,"UP-DV-D6.1 Mulde Mühlgraben rechts, HWM/HWD-Verband Eilenburg rechts / Eil Mühlgraben-re-Eilenburg-Verband Gärtnerei Trommer / Deichkilometer 1",Deichkilometer,37011,381,,399028,DEFAULT,4,62,Mittellinie Deichkrone,54932,Mühlgraben Eilenburg
+L64.22006,22006,11066,Chemnitz-re-Chemnitz-OT Furth uh Brücke Dammweg / Deichkilometer 1,Deichkilometer,36790,11065,,384735,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22007,22007,11021,Zschopau-re-Braunsdorf-unterstrom Bahnviadukt A1 / Deichkilometer 2,Deichkilometer,36888,11012,,384878,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22123,22123,43642,Röderneugraben links / Röderneugraben-li-GRH-Ortlebbrücke-Reiherhof-RNL2 / Deichkilometer 1,Deichkilometer,36640,43641,,385735,DEFAULT,4,62,Mittellinie Deichkrone,538492,Röderneugraben
+L64.22741,22741,83103,Zschopau-li-Flöha-Plaue-Am-Sattelgut / Zschopau-li-Flöha-Plaue-Sattelgut-Wand-alt-A / Wandkilometer 1,Wandkilometer,36888,83102,,426680,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22008,22008,11181,Flöha-re-Olbernhau-Blumenau A18 / Deichkilometer 1,Deichkilometer,36921,11180,,384835,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22009,22009,46872,Neugraben-re-Neuhammer-21-1 / Deichkilometer 1,Deichkilometer,37346,46871,,387995,DEFAULT,4,62,Mittellinie Deichkrone,582466,Neugraben Weißer Schöps
+L64.22010,22010,11075,Chemnitz-re-Chemnitz-OT Furth oh Brücke Fischweg / Deichkilometer 1,Deichkilometer,36790,11074,,384755,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22067,22067,30520,Elbe-re-Grödel-Promnitz / Deichkilometer 2,Deichkilometer,36171,30512,,380920,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22011,22011,11084,Flöha-li-Flöha-oh-Kirchbr / Flöha-li-Flöha-Fußgängerbrücke Lessingstr A8 / Deichkilometer 1,Deichkilometer,36921,11083,,379155,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22012,22012,11954,"ZM-DV-25 Kläranlage bis Einmündung Oberrothenbacher Bach, links / ZwMulde-li-Zwickau-Crossen KA bis Mdg Oberrothenb Bach / Deichkilometer 1",Deichkilometer,36657,11953,,391835,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.22013,22013,30321,Elbe-re-Dresden-Kaditz / Deichkilometer 2,Deichkilometer,36171,30311,,380800,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22014,22014,30372,Elbe-re-Diesbar-Seußlitz / Deichkilometer 1,Deichkilometer,36171,30371,,378775,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22015,22015,30412,Elbe-re-Nünchritz-uh Chemiewerk Nuen1 / Deichkilometer 1,Deichkilometer,36171,30411,,380835,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22016,22016,28508,Kleine Spree-li-Burghammer-Burgneudorf 10-1 / Deichkilometer 2,Deichkilometer,37357,28492,,387280,DEFAULT,4,62,Mittellinie Deichkrone,58252,Kleine Spree
+L64.22017,22017,28522,Kleine Spree-li-Burghammer-uh Br Bernsteinstr / Deichkilometer 1,Deichkilometer,37357,28521,,387295,DEFAULT,4,62,Mittellinie Deichkrone,58252,Kleine Spree
+L64.22034,22034,26805,Spree-li-Zerre-1-6 / Deichkilometer 1,Deichkilometer,37257,26804,,386655,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22742,22742,83139,Striegis-re-Böhrigen-uh-Br-Mioba-W1 / Wandkilometer 1,Wandkilometer,36870,83138,,426726,DEFAULT,4,62,Mittellinie Deichkrone,5424 [A],Striegis
+L64.22743,22743,83155,Striegis-re-Böhrigen-uh-Br-Mioba-W2 / Wandkilometer 1,Wandkilometer,36870,83154,,426748,DEFAULT,4,62,Mittellinie Deichkrone,5424 [A],Striegis
+L64.22035,22035,29712,UP-DV-SL3 Neue Luppe Deiche links / Neue Luppe-li-Leipzig-Möckernscher Winkel / Deichkilometer 1,Deichkilometer,37253,29711,,390375,DEFAULT,4,62,Mittellinie Deichkrone,56692,Neue Luppe
+L64.22260,22260,49552,UP-DV-L5 Pleiße Deiche links / Pleiße-li-Deutzen-Lobstädt Tagebau / Deichkilometer 1,Deichkilometer,37196,49551,,395155,DEFAULT,4,62,Mittellinie Deichkrone,5666 [C],Pleiße
+L64.22036,22036,29853,UP-DV-L7 Schnauder Deiche links / Schnauder-li-Berndorf-Nehmitz / Deichkilometer 1,Deichkilometer,37183,29852,,390415,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.22037,22037,29875,UP-DV-L8 Schnauder Deiche rechts / Schnauder-re-Nehmitz-Gieltzschgraben / Deichkilometer 1,Deichkilometer,37183,29874,,389515,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.22038,22038,29291,UP-DV-SL2 Weiße Elster Deiche rechts / Elsterflutbett-re-Leipzig-Stadt / Deichkilometer 2,Deichkilometer,37230,29280,,390460,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22068,22068,30527,Elbe-re-Grödel-Promnitz / Deichkilometer 3,Deichkilometer,36171,30512,,380925,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22039,22039,29375,UP-DV-SL2 Weiße Elster Deiche rechts / Elsterhochflutbett-re-Leipzig-Cospudener See / Deichkilometer 4,Deichkilometer,37239,29351,,389610,DEFAULT,4,62,Mittellinie Deichkrone,5666982,Elsterhochflutbett
+L64.22069,22069,30534,Elbe-re-Grödel-Promnitz / Deichkilometer 4,Deichkilometer,36171,30512,,380930,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22070,22070,40912,Zschopau-re-Sachsenburg-Bad / Deichkilometer 1,Deichkilometer,36888,40911,,384135,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22071,22071,91661,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Stern-Washingtonstraße-KFN6 / Deichkilometer 1,Deichkilometer,36171,91660,,435043,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22072,22072,41385,Deiche Große Röder rechts / Große Röder-re-Wildenhain-B98-NeumühleSkassa-GRR6 / Deichkilometer 2,Deichkilometer,36607,41371,,384360,DEFAULT,4,62,Mittellinie Deichkrone,5384,Große Röder
+L64.22084,22084,11213,Flöha-re-Olbernhau-Blumenau A18 / Deichkilometer 5,Deichkilometer,36921,11180,,384855,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22018,22018,29052,Deiche Große Röder rechts / Große Röder-re-Zabeltitz-uh-DükerElligastbach-GRR2 / Deichkilometer 1,Deichkilometer,36607,29051,,384295,DEFAULT,4,62,Mittellinie Deichkrone,5384,Große Röder
+L64.22054,22054,30161,UP-DV-D2 Lober Leine Kanal rechts / Lober-Leine-Kanal-re-Sausedlitz-östl Rückstaudeich / Deichkilometer 2,Deichkilometer,37024,30151,,390180,DEFAULT,4,62,Mittellinie Deichkrone,5496 [A],Lober-Leine-Kanal
+L64.22055,22055,30721,Elbe-re-Gohlis-Zschepa / Deichkilometer 2,Deichkilometer,36171,30711,,381020,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22391,22391,57131,UP-DV-TO2 Elbedeiche links (westelbisch) südlich Torgau / Elbe-li-Torgau-Kranichau Siel Weßnig / Deichkilometer 1,Deichkilometer,36171,729,,399016,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21973,21973,91502,Spree-li-Klix-Bahndamm-Parkwehr-31-1 / DeichMSWI-Kilometer 1,DeichMSWI-Kilometer,37257,91501,,434838,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.21974,21974,96283,Würschnitz-li-Harthau-Zusfluss bis Gießereiw / Wandkilometer 1,Wandkilometer,36799,96282,,439577,DEFAULT,4,62,Mittellinie Deichkrone,54182 [A],Würschnitz
+L64.21975,21975,96288,Flöha-li-Flöha-Pommselwiese-A9 / Flöha-li-Flöha-Pommselwiese-A9-Deich / Deichkilometer 1,Deichkilometer,36921,96287,,439590,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.21976,21976,47527,SP-DV-45-4 Neiße Zittau / Lausitzer Neiße-li-Hartau-45-5 / Deichkilometer 2,Deichkilometer,37365,47511,,389101,DEFAULT,4,62,Mittellinie Deichkrone,674,Lausitzer Neiße
+L64.22056,22056,30752,Elbe-re-Zschepa-Lorenzkirch / Deichkilometer 1,Deichkilometer,36171,30751,,381115,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22057,22057,30774,Elbe-re-Zschepa-Lorenzkirch / Deichkilometer 3,Deichkilometer,36171,30751,,381124,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22058,22058,94635,Flöha-li-Pockau-Doeltzschbach-Rueckstau / Flöha-li-Pockau-Doeltzschbach-Rueckstau-Wand / Wandkilometer 1,Wandkilometer,36921,94634,,437928,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22059,22059,29252,UP-DV-SL1 Weiße Elster Deiche links / Elsterflutbett-li-Leipzig-Schleußig / Deichkilometer 1,Deichkilometer,37230,29251,,391535,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22392,22392,57135,Flöha-re-Flöha-unterstrom Schwarze Brücke A13 / Deichkilometer 1,Deichkilometer,36921,879,,399017,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22436,22436,57611,UP-DV-D4 Muldedeiche rechts / Vereinigte Mulde-re-Eilenburg-Kastanienallee / Deichkilometer 1,Deichkilometer,36655,376,,399134,DEFAULT,4,62,Mittellinie Deichkrone,54 [A],Vereinigte Mulde
+L64.21977,21977,91075,Weißer Schöps-re-Kodersdorf-34-3 / DeichMSWI-Kilometer 1,DeichMSWI-Kilometer,37335,91074,,434365,DEFAULT,4,62,Mittellinie Deichkrone,58246,Weißer Schöps
+L64.21978,21978,91080,Weißer Schöps-re-Kodersdorf-34-3 / DeichMSWI-Kilometer 2,DeichMSWI-Kilometer,37335,91074,,434376,DEFAULT,4,62,Mittellinie Deichkrone,58246,Weißer Schöps
+L64.22393,22393,57139,HoySchwarzwasser-li-Großsärchen-16-4 / Deichkilometer 1,Deichkilometer,36579,890,,399018,DEFAULT,4,62,Mittellinie Deichkrone,53814,Hoyerswerdaer Schwarzwasser
+L64.21979,21979,46760,Neugraben-re-Mittelhorka-27-2 / Deichkilometer 2,Deichkilometer,37346,46751,,387940,DEFAULT,4,62,Mittellinie Deichkrone,582466,Neugraben Weißer Schöps
+L64.21980,21980,94458,Weißer Schöps-li-HWSA-Hammerstadt / Wandkilometer 1,Wandkilometer,37335,94457,,437690,DEFAULT,4,62,Mittellinie Deichkrone,58246,Weißer Schöps
+L64.22394,22394,57143,SP-DV-19-1 Spree Uhyst / Spree-li-Uhyst-19-1 a / Deichkilometer 1,Deichkilometer,37257,394,,399019,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22395,22395,57159,SP-DV-6-2 Straßenbrücke Spohla - Mündung Wudra / HoySchwarzwasser-re-Zeißig-Hoyerswerda 6-2 / Deichkilometer 1,Deichkilometer,36579,1328,,399023,DEFAULT,4,62,Mittellinie Deichkrone,53814,Hoyerswerdaer Schwarzwasser
+L64.22060,22060,29260,UP-DV-SL1 Weiße Elster Deiche links / Elsterflutbett-li-Leipzig-Schleußig / Deichkilometer 2,Deichkilometer,37230,29251,,391540,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22659,22659,94996,Natzschung-li-Rothenthal-Legler-Deich / Deichkilometer 1,Deichkilometer,36929,94995,,438371,DEFAULT,4,62,Mittellinie Deichkrone,542684 [A],Natzschung
+L64.22124,22124,43653,Röderneugraben links / Röderneugraben-li-GRH-Ortlebbrücke-Reiherhof-RNL2 / Deichkilometer 2,Deichkilometer,36640,43641,,385740,DEFAULT,4,62,Mittellinie Deichkrone,538492,Röderneugraben
+L64.22713,22713,87754,Zwönitz-re-Einsiedel-oh-Br-Kurt-Franke-Str-W / Wandkilometer 1,Wandkilometer,36791,87753,,430890,DEFAULT,4,62,Mittellinie Deichkrone,5418 [B],Zwönitz
+L64.21981,21981,44140,Weiße Elster-re-Plauen-Rückstaudeich Friesenbach li / Deichkilometer 1,Deichkilometer,37049,44139,,385935,DEFAULT,4,62,Mittellinie Deichkrone,566,Weiße Elster
+L64.21982,21982,11125,Flöha-re-Flöha-Gückelsberg oberstrom Wehr A12b / Deichkilometer 1,Deichkilometer,36921,11124,,379195,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.21983,21983,11131,Chemnitz-li-Chemnitz-OT Glösa uh Brücke Bornaer Str bis BAB4 / Deichkilometer 1,Deichkilometer,36790,11130,,379335,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.21984,21984,96905,Elbe-li-Dresden-Stetzsch-Gohlis-Cossebaude-SGC / Elbe-li-Dresden-PWGrünerWeg-PWDorfstraße-SGC2 / Wandkilometer 1,Wandkilometer,36171,96904,,440077,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21985,21985,91573,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Leipziger-Böcklinstraße-KFN1 / Wandkilometer 1,Wandkilometer,36171,91572,,434907,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22146,22146,41432,Deiche Große Röder links / Große Röder-li-Raden-oh-Mühle-GRL1 / Deichkilometer 1,Deichkilometer,36607,41431,,384375,DEFAULT,4,62,Mittellinie Deichkrone,5384,Große Röder
+L64.21986,21986,53832,ZwMulde-li-Waldenburg-Schlagwitz / Deichkilometer 1,Deichkilometer,36657,53831,,395275,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.21987,21987,53792,ZM-DV-27 Abwinkelung Herrschaftlicher Vorflutgraben - B-175 / ZwMulde-li-Glauchau-Jerisau Rückstau Herrsch Vorflutgraben / Deichkilometer 1,Deichkilometer,36657,53791,,395255,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.21988,21988,11119,Flöha-re-Flöha-Gückelsberg unterstrom Wehr A12a / Deichkilometer 1,Deichkilometer,36921,11118,,379175,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22147,22147,42252,Bielabach-li-Olbernhau-Niederneuschönberg A20 / Deichkilometer 1,Deichkilometer,42231,42251,,384915,DEFAULT,4,62,Mittellinie Deichkrone,54268532,Bielabach Abschlag
+L64.22029,22029,26776,Spree-re-Spreewitz-Zerre 1-4 / Deichkilometer 2,Deichkilometer,37257,26767,,386840,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22030,22030,26784,Spree-re-Spreewitz-Zerre 1-4 / Deichkilometer 3,Deichkilometer,37257,26767,,386845,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.21989,21989,55132,Weiße Elster-li-Plauen-OT Possig Br bis Gelände Zellwolle / Deichkilometer 1,Deichkilometer,37049,55131,,397035,DEFAULT,4,62,Mittellinie Deichkrone,566,Weiße Elster
+L64.21990,21990,10973,Chemnitz-li-Altchemnitz-uh Brücke Harthauer Str / Deichkilometer 1,Deichkilometer,36790,10972,,384675,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22031,22031,26799,Spree-re-Zerre-1-5 / Deichkilometer 1,Deichkilometer,37257,26798,,386675,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.21991,21991,10978,Zschopau-re-Flöha-Auenstadion Gymnasium A2 / Deichkilometer 1,Deichkilometer,36888,10977,,379455,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.21992,21992,91598,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Querung-Böcklinstraße-KFN2 / mHWSS-Kilometer 1,mHWSS-Kilometer,36171,91597,,434940,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22032,22032,26815,Spree-li-Zerre-1-6 / Deichkilometer 2,Deichkilometer,37257,26804,,386660,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22061,22061,29281,UP-DV-SL2 Weiße Elster Deiche rechts / Elsterflutbett-re-Leipzig-Stadt / Deichkilometer 1,Deichkilometer,37230,29280,,390455,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22062,22062,29323,UP-DV-SL1 Weiße Elster Deiche links / Elsterhochflutbett-li-Leipzig-Stadt / Deichkilometer 1,Deichkilometer,37239,29322,,390815,DEFAULT,4,62,Mittellinie Deichkrone,5666982,Elsterhochflutbett
+L64.22063,22063,28678,Kleine Spree-re-Lohsa-9-6 / Deichkilometer 1,Deichkilometer,37357,28677,,388635,DEFAULT,4,62,Mittellinie Deichkrone,58252,Kleine Spree
+L64.22064,22064,30472,Elbe-re-Nünchritz-Einkaufspark Nuen3 / Deichkilometer 1,Deichkilometer,36171,30471,,380875,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22065,22065,30493,Elbe-re-Nünchritz-Kläranlage Nuen4 / Deichkilometer 1,Deichkilometer,36171,30492,,380895,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22165,22165,29616,UP-DV-SL5 Nahle Deiche links / Nahle-li-Leipzig-KA Böhltz Ehrenberg / Deichkilometer 1,Deichkilometer,37254,29615,,390515,DEFAULT,4,62,Mittellinie Deichkrone,5669212,Nahle / Alte Luppe
+L64.22166,22166,29624,UP-DV-SL5 Nahle Deiche links / Nahle-li-Leipzig-Wilder Mann / Deichkilometer 1,Deichkilometer,37254,29623,,390535,DEFAULT,4,62,Mittellinie Deichkrone,5669212,Nahle / Alte Luppe
+L64.22066,22066,30513,Elbe-re-Grödel-Promnitz / Deichkilometer 1,Deichkilometer,36171,30512,,380915,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22199,22199,29917,UP-DV-L7 Schnauder Deiche links / Schnauder-li-Oellschütz-Hohendorf 1 / Deichkilometer 2,Deichkilometer,37183,29911,,389500,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.21993,21993,11154,Flöha-re-Hohenfichte-Bullenzuchtstation A15 / Deichkilometer 1,Deichkilometer,36921,11153,,379215,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.21994,21994,60091,"UP-DV-D5.1 Mulde Mühlgraben links, HWM-Verband Eilenburg links / Vereinigte Mulde-li-Eilenburg-Schlossaue / Wandkilometer 1",Wandkilometer,36655,377,,400851,DEFAULT,4,62,Mittellinie Deichkrone,54 [A],Vereinigte Mulde
+L64.21995,21995,91604,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Böcklin-Sternstraße-KFN4 / Deichkilometer 1,Deichkilometer,36171,91603,,434954,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21996,21996,54992,Weiße Elster-li-Plauen-OT Möschwitz Kläranlage / Deichkilometer 1,Deichkilometer,37049,54991,,396955,DEFAULT,4,62,Mittellinie Deichkrone,566,Weiße Elster
+L64.21997,21997,91628,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-BAB4-Friedhof-Altkaditz-KFN9 / Wandkilometer 1,Wandkilometer,36171,91627,,434986,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21998,21998,11817,ZM-DV-31 Flutrinne links u. rechts / ZwMulde-re-Glauchau-Flutrinne re / Deichkilometer 1,Deichkilometer,36657,11816,,395235,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.21999,21999,11828,ZM-DV-31 Flutrinne links u. rechts / ZwMulde-re-Glauchau-Flutrinne re / Deichkilometer 2,Deichkilometer,36657,11816,,395240,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.22000,22000,10993,Chemnitz-li-Altchemnitz-oh Brücke Harthauer Str / Deichkilometer 1,Deichkilometer,36790,10992,,384695,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22714,22714,87746,Zwönitz-li-Einsiedel-uh-Holzbr-b-Br-Gärtnereiweg-W / Wandkilometer 1,Wandkilometer,36791,87745,,430866,DEFAULT,4,62,Mittellinie Deichkrone,5418 [B],Zwönitz
+L64.22001,22001,11000,Chemnitz-re-Altchemnitz-uh Zusfluss Zwönitz-Würschnitz C9 / Deichkilometer 1,Deichkilometer,36790,10999,,384715,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22033,22033,11884,ZwMulde-li-Zwickau-Schlunzig / Deichkilometer 3,Deichkilometer,36657,11867,,391725,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.22002,22002,11013,Zschopau-re-Braunsdorf-unterstrom Bahnviadukt A1 / Deichkilometer 1,Deichkilometer,36888,11012,,384875,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22003,22003,11032,Zschopau-re-Flöha-Deichscharte A3 / Deichkilometer 1,Deichkilometer,36888,11031,,379355,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22200,22200,29939,UP-DV-L8 Schnauder Deiche rechts / Schnauder-re-Oellschütz-Hohendorf 1 / Deichkilometer 1,Deichkilometer,37183,29938,,389455,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.22004,22004,11042,Flöha-li-Falkenau-oberstrom Schwarze Brücke A14 / Deichkilometer 1,Deichkilometer,36921,11041,,379135,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22724,22724,78952,HoySchwarzwasser-re-Spohla-6-6 / Deichkilometer 1,Deichkilometer,36579,78951,,422732,DEFAULT,4,62,Mittellinie Deichkrone,53814,Hoyerswerdaer Schwarzwasser
+L64.22005,22005,11056,Zschopau-re-Frankenberg-uh KA Frankenberg / Deichkilometer 1,Deichkilometer,36888,11055,,379375,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22446,22446,57187,"UP-DV-D6.1 Mulde Mühlgraben rechts, HWM/HWD-Verband Eilenburg rechts / Eil Mühlgraben-re-Eilenburg-Verband Gärtnerei Trommer / Deichkilometer 1",Deichkilometer,37011,381,,399028,DEFAULT,4,62,Mittellinie Deichkrone,54932,Mühlgraben Eilenburg
+L64.22006,22006,11066,Chemnitz-re-Chemnitz-OT Furth uh Brücke Dammweg / Deichkilometer 1,Deichkilometer,36790,11065,,384735,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22007,22007,11021,Zschopau-re-Braunsdorf-unterstrom Bahnviadukt A1 / Deichkilometer 2,Deichkilometer,36888,11012,,384878,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22123,22123,43642,Röderneugraben links / Röderneugraben-li-GRH-Ortlebbrücke-Reiherhof-RNL2 / Deichkilometer 1,Deichkilometer,36640,43641,,385735,DEFAULT,4,62,Mittellinie Deichkrone,538492,Röderneugraben
+L64.22741,22741,83103,Zschopau-li-Flöha-Plaue-Am-Sattelgut / Zschopau-li-Flöha-Plaue-Sattelgut-Wand-alt-A / Wandkilometer 1,Wandkilometer,36888,83102,,426680,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22008,22008,11181,Flöha-re-Olbernhau-Blumenau A18 / Deichkilometer 1,Deichkilometer,36921,11180,,384835,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22009,22009,46872,Neugraben-re-Neuhammer-21-1 / Deichkilometer 1,Deichkilometer,37346,46871,,387995,DEFAULT,4,62,Mittellinie Deichkrone,582466,Neugraben Weißer Schöps
+L64.22010,22010,11075,Chemnitz-re-Chemnitz-OT Furth oh Brücke Fischweg / Deichkilometer 1,Deichkilometer,36790,11074,,384755,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22067,22067,30520,Elbe-re-Grödel-Promnitz / Deichkilometer 2,Deichkilometer,36171,30512,,380920,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22011,22011,11084,Flöha-li-Flöha-oh-Kirchbr / Flöha-li-Flöha-Fußgängerbrücke Lessingstr A8 / Deichkilometer 1,Deichkilometer,36921,11083,,379155,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22012,22012,11954,"ZM-DV-25 Kläranlage bis Einmündung Oberrothenbacher Bach, links / ZwMulde-li-Zwickau-Crossen KA bis Mdg Oberrothenb Bach / Deichkilometer 1",Deichkilometer,36657,11953,,391835,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.22013,22013,30321,Elbe-re-Dresden-Kaditz / Deichkilometer 2,Deichkilometer,36171,30311,,380800,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22014,22014,30372,Elbe-re-Diesbar-Seußlitz / Deichkilometer 1,Deichkilometer,36171,30371,,378775,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22015,22015,30412,Elbe-re-Nünchritz-uh Chemiewerk Nuen1 / Deichkilometer 1,Deichkilometer,36171,30411,,380835,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22016,22016,28508,Kleine Spree-li-Burghammer-Burgneudorf 10-1 / Deichkilometer 2,Deichkilometer,37357,28492,,387280,DEFAULT,4,62,Mittellinie Deichkrone,58252,Kleine Spree
+L64.22017,22017,28522,Kleine Spree-li-Burghammer-uh Br Bernsteinstr / Deichkilometer 1,Deichkilometer,37357,28521,,387295,DEFAULT,4,62,Mittellinie Deichkrone,58252,Kleine Spree
+L64.22034,22034,26805,Spree-li-Zerre-1-6 / Deichkilometer 1,Deichkilometer,37257,26804,,386655,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22742,22742,83139,Striegis-re-Böhrigen-uh-Br-Mioba-W1 / Wandkilometer 1,Wandkilometer,36870,83138,,426726,DEFAULT,4,62,Mittellinie Deichkrone,5424 [A],Striegis
+L64.22743,22743,83155,Striegis-re-Böhrigen-uh-Br-Mioba-W2 / Wandkilometer 1,Wandkilometer,36870,83154,,426748,DEFAULT,4,62,Mittellinie Deichkrone,5424 [A],Striegis
+L64.22035,22035,29712,UP-DV-SL3 Neue Luppe Deiche links / Neue Luppe-li-Leipzig-Möckernscher Winkel / Deichkilometer 1,Deichkilometer,37253,29711,,390375,DEFAULT,4,62,Mittellinie Deichkrone,56692,Neue Luppe
+L64.22260,22260,49552,UP-DV-L5 Pleiße Deiche links / Pleiße-li-Deutzen-Lobstädt Tagebau / Deichkilometer 1,Deichkilometer,37196,49551,,395155,DEFAULT,4,62,Mittellinie Deichkrone,5666 [C],Pleiße
+L64.22036,22036,29853,UP-DV-L7 Schnauder Deiche links / Schnauder-li-Berndorf-Nehmitz / Deichkilometer 1,Deichkilometer,37183,29852,,390415,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.22037,22037,29875,UP-DV-L8 Schnauder Deiche rechts / Schnauder-re-Nehmitz-Gieltzschgraben / Deichkilometer 1,Deichkilometer,37183,29874,,389515,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.22038,22038,29291,UP-DV-SL2 Weiße Elster Deiche rechts / Elsterflutbett-re-Leipzig-Stadt / Deichkilometer 2,Deichkilometer,37230,29280,,390460,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22068,22068,30527,Elbe-re-Grödel-Promnitz / Deichkilometer 3,Deichkilometer,36171,30512,,380925,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22039,22039,29375,UP-DV-SL2 Weiße Elster Deiche rechts / Elsterhochflutbett-re-Leipzig-Cospudener See / Deichkilometer 4,Deichkilometer,37239,29351,,389610,DEFAULT,4,62,Mittellinie Deichkrone,5666982,Elsterhochflutbett
+L64.22069,22069,30534,Elbe-re-Grödel-Promnitz / Deichkilometer 4,Deichkilometer,36171,30512,,380930,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22070,22070,40912,Zschopau-re-Sachsenburg-Bad / Deichkilometer 1,Deichkilometer,36888,40911,,384135,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22071,22071,91661,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Stern-Washingtonstraße-KFN6 / Deichkilometer 1,Deichkilometer,36171,91660,,435043,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22072,22072,41385,Deiche Große Röder rechts / Große Röder-re-Wildenhain-B98-NeumühleSkassa-GRR6 / Deichkilometer 2,Deichkilometer,36607,41371,,384360,DEFAULT,4,62,Mittellinie Deichkrone,5384,Große Röder
+L64.22084,22084,11213,Flöha-re-Olbernhau-Blumenau A18 / Deichkilometer 5,Deichkilometer,36921,11180,,384855,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22018,22018,29052,Deiche Große Röder rechts / Große Röder-re-Zabeltitz-uh-DükerElligastbach-GRR2 / Deichkilometer 1,Deichkilometer,36607,29051,,384295,DEFAULT,4,62,Mittellinie Deichkrone,5384,Große Röder
+L64.22054,22054,30161,UP-DV-D2 Lober Leine Kanal rechts / Lober-Leine-Kanal-re-Sausedlitz-östl Rückstaudeich / Deichkilometer 2,Deichkilometer,37024,30151,,390180,DEFAULT,4,62,Mittellinie Deichkrone,5496 [A],Lober-Leine-Kanal
+L64.22055,22055,30721,Elbe-re-Gohlis-Zschepa / Deichkilometer 2,Deichkilometer,36171,30711,,381020,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22391,22391,57131,UP-DV-TO2 Elbedeiche links (westelbisch) südlich Torgau / Elbe-li-Torgau-Kranichau Siel Weßnig / Deichkilometer 1,Deichkilometer,36171,729,,399016,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21973,21973,91502,Spree-li-Klix-Bahndamm-Parkwehr-31-1 / DeichMSWI-Kilometer 1,DeichMSWI-Kilometer,37257,91501,,434838,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.21974,21974,96283,Würschnitz-li-Harthau-Zusfluss bis Gießereiw / Wandkilometer 1,Wandkilometer,36799,96282,,439577,DEFAULT,4,62,Mittellinie Deichkrone,54182 [A],Würschnitz
+L64.21975,21975,96288,Flöha-li-Flöha-Pommselwiese-A9 / Flöha-li-Flöha-Pommselwiese-A9-Deich / Deichkilometer 1,Deichkilometer,36921,96287,,439590,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.21976,21976,47527,SP-DV-45-4 Neiße Zittau / Lausitzer Neiße-li-Hartau-45-5 / Deichkilometer 2,Deichkilometer,37365,47511,,389101,DEFAULT,4,62,Mittellinie Deichkrone,674,Lausitzer Neiße
+L64.22056,22056,30752,Elbe-re-Zschepa-Lorenzkirch / Deichkilometer 1,Deichkilometer,36171,30751,,381115,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22057,22057,30774,Elbe-re-Zschepa-Lorenzkirch / Deichkilometer 3,Deichkilometer,36171,30751,,381124,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22058,22058,94635,Flöha-li-Pockau-Doeltzschbach-Rueckstau / Flöha-li-Pockau-Doeltzschbach-Rueckstau-Wand / Wandkilometer 1,Wandkilometer,36921,94634,,437928,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22059,22059,29252,UP-DV-SL1 Weiße Elster Deiche links / Elsterflutbett-li-Leipzig-Schleußig / Deichkilometer 1,Deichkilometer,37230,29251,,391535,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22392,22392,57135,Flöha-re-Flöha-unterstrom Schwarze Brücke A13 / Deichkilometer 1,Deichkilometer,36921,879,,399017,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22436,22436,57611,UP-DV-D4 Muldedeiche rechts / Vereinigte Mulde-re-Eilenburg-Kastanienallee / Deichkilometer 1,Deichkilometer,36655,376,,399134,DEFAULT,4,62,Mittellinie Deichkrone,54 [A],Vereinigte Mulde
+L64.21977,21977,91075,Weißer Schöps-re-Kodersdorf-34-3 / DeichMSWI-Kilometer 1,DeichMSWI-Kilometer,37335,91074,,434365,DEFAULT,4,62,Mittellinie Deichkrone,58246,Weißer Schöps
+L64.21978,21978,91080,Weißer Schöps-re-Kodersdorf-34-3 / DeichMSWI-Kilometer 2,DeichMSWI-Kilometer,37335,91074,,434376,DEFAULT,4,62,Mittellinie Deichkrone,58246,Weißer Schöps
+L64.22393,22393,57139,HoySchwarzwasser-li-Großsärchen-16-4 / Deichkilometer 1,Deichkilometer,36579,890,,399018,DEFAULT,4,62,Mittellinie Deichkrone,53814,Hoyerswerdaer Schwarzwasser
+L64.21979,21979,46760,Neugraben-re-Mittelhorka-27-2 / Deichkilometer 2,Deichkilometer,37346,46751,,387940,DEFAULT,4,62,Mittellinie Deichkrone,582466,Neugraben Weißer Schöps
+L64.21980,21980,94458,Weißer Schöps-li-HWSA-Hammerstadt / Wandkilometer 1,Wandkilometer,37335,94457,,437690,DEFAULT,4,62,Mittellinie Deichkrone,58246,Weißer Schöps
+L64.22394,22394,57143,SP-DV-19-1 Spree Uhyst / Spree-li-Uhyst-19-1 a / Deichkilometer 1,Deichkilometer,37257,394,,399019,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22395,22395,57159,SP-DV-6-2 Straßenbrücke Spohla - Mündung Wudra / HoySchwarzwasser-re-Zeißig-Hoyerswerda 6-2 / Deichkilometer 1,Deichkilometer,36579,1328,,399023,DEFAULT,4,62,Mittellinie Deichkrone,53814,Hoyerswerdaer Schwarzwasser
+L64.22060,22060,29260,UP-DV-SL1 Weiße Elster Deiche links / Elsterflutbett-li-Leipzig-Schleußig / Deichkilometer 2,Deichkilometer,37230,29251,,391540,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22659,22659,94996,Natzschung-li-Rothenthal-Legler-Deich / Deichkilometer 1,Deichkilometer,36929,94995,,438371,DEFAULT,4,62,Mittellinie Deichkrone,542684 [A],Natzschung
+L64.22124,22124,43653,Röderneugraben links / Röderneugraben-li-GRH-Ortlebbrücke-Reiherhof-RNL2 / Deichkilometer 2,Deichkilometer,36640,43641,,385740,DEFAULT,4,62,Mittellinie Deichkrone,538492,Röderneugraben
+L64.22713,22713,87754,Zwönitz-re-Einsiedel-oh-Br-Kurt-Franke-Str-W / Wandkilometer 1,Wandkilometer,36791,87753,,430890,DEFAULT,4,62,Mittellinie Deichkrone,5418 [B],Zwönitz
+L64.21981,21981,44140,Weiße Elster-re-Plauen-Rückstaudeich Friesenbach li / Deichkilometer 1,Deichkilometer,37049,44139,,385935,DEFAULT,4,62,Mittellinie Deichkrone,566,Weiße Elster
+L64.21982,21982,11125,Flöha-re-Flöha-Gückelsberg oberstrom Wehr A12b / Deichkilometer 1,Deichkilometer,36921,11124,,379195,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.21983,21983,11131,Chemnitz-li-Chemnitz-OT Glösa uh Brücke Bornaer Str bis BAB4 / Deichkilometer 1,Deichkilometer,36790,11130,,379335,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.21984,21984,96905,Elbe-li-Dresden-Stetzsch-Gohlis-Cossebaude-SGC / Elbe-li-Dresden-PWGrünerWeg-PWDorfstraße-SGC2 / Wandkilometer 1,Wandkilometer,36171,96904,,440077,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21985,21985,91573,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Leipziger-Böcklinstraße-KFN1 / Wandkilometer 1,Wandkilometer,36171,91572,,434907,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22146,22146,41432,Deiche Große Röder links / Große Röder-li-Raden-oh-Mühle-GRL1 / Deichkilometer 1,Deichkilometer,36607,41431,,384375,DEFAULT,4,62,Mittellinie Deichkrone,5384,Große Röder
+L64.21986,21986,53832,ZwMulde-li-Waldenburg-Schlagwitz / Deichkilometer 1,Deichkilometer,36657,53831,,395275,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.21987,21987,53792,ZM-DV-27 Abwinkelung Herrschaftlicher Vorflutgraben - B-175 / ZwMulde-li-Glauchau-Jerisau Rückstau Herrsch Vorflutgraben / Deichkilometer 1,Deichkilometer,36657,53791,,395255,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.21988,21988,11119,Flöha-re-Flöha-Gückelsberg unterstrom Wehr A12a / Deichkilometer 1,Deichkilometer,36921,11118,,379175,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22147,22147,42252,Bielabach-li-Olbernhau-Niederneuschönberg A20 / Deichkilometer 1,Deichkilometer,42231,42251,,384915,DEFAULT,4,62,Mittellinie Deichkrone,54268532,Bielabach Abschlag
+L64.22029,22029,26776,Spree-re-Spreewitz-Zerre 1-4 / Deichkilometer 2,Deichkilometer,37257,26767,,386840,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22030,22030,26784,Spree-re-Spreewitz-Zerre 1-4 / Deichkilometer 3,Deichkilometer,37257,26767,,386845,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.21989,21989,55132,Weiße Elster-li-Plauen-OT Possig Br bis Gelände Zellwolle / Deichkilometer 1,Deichkilometer,37049,55131,,397035,DEFAULT,4,62,Mittellinie Deichkrone,566,Weiße Elster
+L64.21990,21990,10973,Chemnitz-li-Altchemnitz-uh Brücke Harthauer Str / Deichkilometer 1,Deichkilometer,36790,10972,,384675,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22031,22031,26799,Spree-re-Zerre-1-5 / Deichkilometer 1,Deichkilometer,37257,26798,,386675,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.21991,21991,10978,Zschopau-re-Flöha-Auenstadion Gymnasium A2 / Deichkilometer 1,Deichkilometer,36888,10977,,379455,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.21992,21992,91598,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Querung-Böcklinstraße-KFN2 / mHWSS-Kilometer 1,mHWSS-Kilometer,36171,91597,,434940,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22032,22032,26815,Spree-li-Zerre-1-6 / Deichkilometer 2,Deichkilometer,37257,26804,,386660,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22061,22061,29281,UP-DV-SL2 Weiße Elster Deiche rechts / Elsterflutbett-re-Leipzig-Stadt / Deichkilometer 1,Deichkilometer,37230,29280,,390455,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22062,22062,29323,UP-DV-SL1 Weiße Elster Deiche links / Elsterhochflutbett-li-Leipzig-Stadt / Deichkilometer 1,Deichkilometer,37239,29322,,390815,DEFAULT,4,62,Mittellinie Deichkrone,5666982,Elsterhochflutbett
+L64.22063,22063,28678,Kleine Spree-re-Lohsa-9-6 / Deichkilometer 1,Deichkilometer,37357,28677,,388635,DEFAULT,4,62,Mittellinie Deichkrone,58252,Kleine Spree
+L64.22064,22064,30472,Elbe-re-Nünchritz-Einkaufspark Nuen3 / Deichkilometer 1,Deichkilometer,36171,30471,,380875,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22065,22065,30493,Elbe-re-Nünchritz-Kläranlage Nuen4 / Deichkilometer 1,Deichkilometer,36171,30492,,380895,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22165,22165,29616,UP-DV-SL5 Nahle Deiche links / Nahle-li-Leipzig-KA Böhltz Ehrenberg / Deichkilometer 1,Deichkilometer,37254,29615,,390515,DEFAULT,4,62,Mittellinie Deichkrone,5669212,Nahle / Alte Luppe
+L64.22166,22166,29624,UP-DV-SL5 Nahle Deiche links / Nahle-li-Leipzig-Wilder Mann / Deichkilometer 1,Deichkilometer,37254,29623,,390535,DEFAULT,4,62,Mittellinie Deichkrone,5669212,Nahle / Alte Luppe
+L64.22066,22066,30513,Elbe-re-Grödel-Promnitz / Deichkilometer 1,Deichkilometer,36171,30512,,380915,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22199,22199,29917,UP-DV-L7 Schnauder Deiche links / Schnauder-li-Oellschütz-Hohendorf 1 / Deichkilometer 2,Deichkilometer,37183,29911,,389500,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.21993,21993,11154,Flöha-re-Hohenfichte-Bullenzuchtstation A15 / Deichkilometer 1,Deichkilometer,36921,11153,,379215,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.21994,21994,60091,"UP-DV-D5.1 Mulde Mühlgraben links, HWM-Verband Eilenburg links / Vereinigte Mulde-li-Eilenburg-Schlossaue / Wandkilometer 1",Wandkilometer,36655,377,,400851,DEFAULT,4,62,Mittellinie Deichkrone,54 [A],Vereinigte Mulde
+L64.21995,21995,91604,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Böcklin-Sternstraße-KFN4 / Deichkilometer 1,Deichkilometer,36171,91603,,434954,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21996,21996,54992,Weiße Elster-li-Plauen-OT Möschwitz Kläranlage / Deichkilometer 1,Deichkilometer,37049,54991,,396955,DEFAULT,4,62,Mittellinie Deichkrone,566,Weiße Elster
+L64.21997,21997,91628,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-BAB4-Friedhof-Altkaditz-KFN9 / Wandkilometer 1,Wandkilometer,36171,91627,,434986,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.21998,21998,11817,ZM-DV-31 Flutrinne links u. rechts / ZwMulde-re-Glauchau-Flutrinne re / Deichkilometer 1,Deichkilometer,36657,11816,,395235,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.21999,21999,11828,ZM-DV-31 Flutrinne links u. rechts / ZwMulde-re-Glauchau-Flutrinne re / Deichkilometer 2,Deichkilometer,36657,11816,,395240,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.22000,22000,10993,Chemnitz-li-Altchemnitz-oh Brücke Harthauer Str / Deichkilometer 1,Deichkilometer,36790,10992,,384695,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22714,22714,87746,Zwönitz-li-Einsiedel-uh-Holzbr-b-Br-Gärtnereiweg-W / Wandkilometer 1,Wandkilometer,36791,87745,,430866,DEFAULT,4,62,Mittellinie Deichkrone,5418 [B],Zwönitz
+L64.22001,22001,11000,Chemnitz-re-Altchemnitz-uh Zusfluss Zwönitz-Würschnitz C9 / Deichkilometer 1,Deichkilometer,36790,10999,,384715,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22033,22033,11884,ZwMulde-li-Zwickau-Schlunzig / Deichkilometer 3,Deichkilometer,36657,11867,,391725,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.22002,22002,11013,Zschopau-re-Braunsdorf-unterstrom Bahnviadukt A1 / Deichkilometer 1,Deichkilometer,36888,11012,,384875,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22003,22003,11032,Zschopau-re-Flöha-Deichscharte A3 / Deichkilometer 1,Deichkilometer,36888,11031,,379355,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22200,22200,29939,UP-DV-L8 Schnauder Deiche rechts / Schnauder-re-Oellschütz-Hohendorf 1 / Deichkilometer 1,Deichkilometer,37183,29938,,389455,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.22004,22004,11042,Flöha-li-Falkenau-oberstrom Schwarze Brücke A14 / Deichkilometer 1,Deichkilometer,36921,11041,,379135,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22724,22724,78952,HoySchwarzwasser-re-Spohla-6-6 / Deichkilometer 1,Deichkilometer,36579,78951,,422732,DEFAULT,4,62,Mittellinie Deichkrone,53814,Hoyerswerdaer Schwarzwasser
+L64.22005,22005,11056,Zschopau-re-Frankenberg-uh KA Frankenberg / Deichkilometer 1,Deichkilometer,36888,11055,,379375,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22446,22446,57187,"UP-DV-D6.1 Mulde Mühlgraben rechts, HWM/HWD-Verband Eilenburg rechts / Eil Mühlgraben-re-Eilenburg-Verband Gärtnerei Trommer / Deichkilometer 1",Deichkilometer,37011,381,,399028,DEFAULT,4,62,Mittellinie Deichkrone,54932,Mühlgraben Eilenburg
+L64.22006,22006,11066,Chemnitz-re-Chemnitz-OT Furth uh Brücke Dammweg / Deichkilometer 1,Deichkilometer,36790,11065,,384735,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22007,22007,11021,Zschopau-re-Braunsdorf-unterstrom Bahnviadukt A1 / Deichkilometer 2,Deichkilometer,36888,11012,,384878,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22123,22123,43642,Röderneugraben links / Röderneugraben-li-GRH-Ortlebbrücke-Reiherhof-RNL2 / Deichkilometer 1,Deichkilometer,36640,43641,,385735,DEFAULT,4,62,Mittellinie Deichkrone,538492,Röderneugraben
+L64.22741,22741,83103,Zschopau-li-Flöha-Plaue-Am-Sattelgut / Zschopau-li-Flöha-Plaue-Sattelgut-Wand-alt-A / Wandkilometer 1,Wandkilometer,36888,83102,,426680,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22008,22008,11181,Flöha-re-Olbernhau-Blumenau A18 / Deichkilometer 1,Deichkilometer,36921,11180,,384835,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22009,22009,46872,Neugraben-re-Neuhammer-21-1 / Deichkilometer 1,Deichkilometer,37346,46871,,387995,DEFAULT,4,62,Mittellinie Deichkrone,582466,Neugraben Weißer Schöps
+L64.22010,22010,11075,Chemnitz-re-Chemnitz-OT Furth oh Brücke Fischweg / Deichkilometer 1,Deichkilometer,36790,11074,,384755,DEFAULT,4,62,Mittellinie Deichkrone,5418 [A],Chemnitz
+L64.22067,22067,30520,Elbe-re-Grödel-Promnitz / Deichkilometer 2,Deichkilometer,36171,30512,,380920,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22011,22011,11084,Flöha-li-Flöha-oh-Kirchbr / Flöha-li-Flöha-Fußgängerbrücke Lessingstr A8 / Deichkilometer 1,Deichkilometer,36921,11083,,379155,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22012,22012,11954,"ZM-DV-25 Kläranlage bis Einmündung Oberrothenbacher Bach, links / ZwMulde-li-Zwickau-Crossen KA bis Mdg Oberrothenb Bach / Deichkilometer 1",Deichkilometer,36657,11953,,391835,DEFAULT,4,62,Mittellinie Deichkrone,54 [B],Zwickauer Mulde
+L64.22013,22013,30321,Elbe-re-Dresden-Kaditz / Deichkilometer 2,Deichkilometer,36171,30311,,380800,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22014,22014,30372,Elbe-re-Diesbar-Seußlitz / Deichkilometer 1,Deichkilometer,36171,30371,,378775,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22015,22015,30412,Elbe-re-Nünchritz-uh Chemiewerk Nuen1 / Deichkilometer 1,Deichkilometer,36171,30411,,380835,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22016,22016,28508,Kleine Spree-li-Burghammer-Burgneudorf 10-1 / Deichkilometer 2,Deichkilometer,37357,28492,,387280,DEFAULT,4,62,Mittellinie Deichkrone,58252,Kleine Spree
+L64.22017,22017,28522,Kleine Spree-li-Burghammer-uh Br Bernsteinstr / Deichkilometer 1,Deichkilometer,37357,28521,,387295,DEFAULT,4,62,Mittellinie Deichkrone,58252,Kleine Spree
+L64.22034,22034,26805,Spree-li-Zerre-1-6 / Deichkilometer 1,Deichkilometer,37257,26804,,386655,DEFAULT,4,62,Mittellinie Deichkrone,582,Spree
+L64.22742,22742,83139,Striegis-re-Böhrigen-uh-Br-Mioba-W1 / Wandkilometer 1,Wandkilometer,36870,83138,,426726,DEFAULT,4,62,Mittellinie Deichkrone,5424 [A],Striegis
+L64.22743,22743,83155,Striegis-re-Böhrigen-uh-Br-Mioba-W2 / Wandkilometer 1,Wandkilometer,36870,83154,,426748,DEFAULT,4,62,Mittellinie Deichkrone,5424 [A],Striegis
+L64.22035,22035,29712,UP-DV-SL3 Neue Luppe Deiche links / Neue Luppe-li-Leipzig-Möckernscher Winkel / Deichkilometer 1,Deichkilometer,37253,29711,,390375,DEFAULT,4,62,Mittellinie Deichkrone,56692,Neue Luppe
+L64.22260,22260,49552,UP-DV-L5 Pleiße Deiche links / Pleiße-li-Deutzen-Lobstädt Tagebau / Deichkilometer 1,Deichkilometer,37196,49551,,395155,DEFAULT,4,62,Mittellinie Deichkrone,5666 [C],Pleiße
+L64.22036,22036,29853,UP-DV-L7 Schnauder Deiche links / Schnauder-li-Berndorf-Nehmitz / Deichkilometer 1,Deichkilometer,37183,29852,,390415,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.22037,22037,29875,UP-DV-L8 Schnauder Deiche rechts / Schnauder-re-Nehmitz-Gieltzschgraben / Deichkilometer 1,Deichkilometer,37183,29874,,389515,DEFAULT,4,62,Mittellinie Deichkrone,56658,Schnauder
+L64.22038,22038,29291,UP-DV-SL2 Weiße Elster Deiche rechts / Elsterflutbett-re-Leipzig-Stadt / Deichkilometer 2,Deichkilometer,37230,29280,,390460,DEFAULT,4,62,Mittellinie Deichkrone,566698,Elsterflutbett
+L64.22068,22068,30527,Elbe-re-Grödel-Promnitz / Deichkilometer 3,Deichkilometer,36171,30512,,380925,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22039,22039,29375,UP-DV-SL2 Weiße Elster Deiche rechts / Elsterhochflutbett-re-Leipzig-Cospudener See / Deichkilometer 4,Deichkilometer,37239,29351,,389610,DEFAULT,4,62,Mittellinie Deichkrone,5666982,Elsterhochflutbett
+L64.22069,22069,30534,Elbe-re-Grödel-Promnitz / Deichkilometer 4,Deichkilometer,36171,30512,,380930,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22070,22070,40912,Zschopau-re-Sachsenburg-Bad / Deichkilometer 1,Deichkilometer,36888,40911,,384135,DEFAULT,4,62,Mittellinie Deichkrone,5426,Zschopau
+L64.22071,22071,91661,Elbe-re-Dresden-Pieschen-Altkaditz-KFN / Elbe-re-Dresden-Stern-Washingtonstraße-KFN6 / Deichkilometer 1,Deichkilometer,36171,91660,,435043,DEFAULT,4,62,Mittellinie Deichkrone,5,Elbe
+L64.22072,22072,41385,Deiche Große Röder rechts / Große Röder-re-Wildenhain-B98-NeumühleSkassa-GRR6 / Deichkilometer 2,Deichkilometer,36607,41371,,384360,DEFAULT,4,62,Mittellinie Deichkrone,5384,Große Röder
+L64.22084,22084,11213,Flöha-re-Olbernhau-Blumenau A18 / Deichkilometer 5,Deichkilometer,36921,11180,,384855,DEFAULT,4,62,Mittellinie Deichkrone,54268 [A],Flöha
+L64.22018,22018,29052,Deiche Große Röder rechts / Große Röder-re-Zabeltitz-uh-DükerElligastbach-GRR2 / Deichkilometer 1,Deichkilometer,36607,29051,,384295,DEFAULT,4,62,Mittellinie Deichkrone,5384,Große Röder

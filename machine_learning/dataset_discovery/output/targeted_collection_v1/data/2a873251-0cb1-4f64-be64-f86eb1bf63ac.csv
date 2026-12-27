@@ -1,0 +1,521 @@
+﻿gml_id,objectid,typ,beschreibung,beschreibung_en,radschnellverbindung,radvorrangroute,status_wegweisung,status_touristik,hauptziel_kurz,hauptziel,existenz,historie,ursprung,richtung,ds_modified
+L1657.1,1,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,FRT,Freital,ja,"2023-07-26, THe: bisheriger Verlauf durch Kraftwerksgelände nicht möglich, neuer Verlauf via Oederaner Straße
+",allgemein,0,2024-05-02 11:11:38.401000
+L1657.2760,2760,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 11:53:43.393000
+L1657.2,2,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,FRT,Freital,ja,"2023-07-26, THe: bisheriger Verlauf durch Kraftwerksgelände nicht möglich",Radverkehrskonzept 2017,0,2025-04-28 12:15:42.781000
+L1657.2939,2939,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,"2023-05-23, THe: mit Eröffnung RVR Ost wurde dieser Abschnitt übergeben",Radverkehrskonzept 2017,0,2024-05-02 09:08:11.109000
+L1657.3055,3055,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,"PIL, LEU","Pillnitz, Leuben",ja,,Radverkehrskonzept 2017,0,2024-05-17 13:06:52.522000
+L1657.2052,2052,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,SAP,Sachsenplatz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.781000
+L1657.2053,2053,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.781000
+L1657.2055,2055,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,CSZ,Coschütz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.781000
+L1657.2116,2116,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2051,2051,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-28 14:55:02.137000
+L1657.2064,2064,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,,Radverkehrskonzept 2017,0,2025-04-29 08:08:27.116000
+L1657.2083,2083,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,GGA,Großer Garten,ja,aus id=2083 hervorgegangen,Radverkehrskonzept 2017,0,2024-05-24 13:30:09.313000
+L1657.2073,2073,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,ALM,Altmarkt,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.797000
+L1657.2085,2085,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.797000
+L1657.3,3,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,"2023-07-20, THe: siehe objectid 3109",allgemein,0,2024-05-02 12:00:16.062000
+L1657.2101,2101,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-17 12:51:37.290000
+L1657.2070,2070,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,aus id=2070 hervorgegangen,Radverkehrskonzept 2017,0,2024-05-27 10:08:13.754000
+L1657.2770,2770,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:08:11.109000
+L1657.2077,2077,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,KLZ,Klotzsche,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:54:04.779000
+L1657.2074,2074,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 11:59:06.608000
+L1657.2078,2078,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:09:23.020000
+L1657.2076,2076,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:33:49.791000
+L1657.2075,2075,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:17:14.942000
+L1657.2089,2089,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,STR,Striesen,ja,,Radverkehrskonzept 2017,0,2025-05-05 12:24:16.052000
+L1657.2079,2079,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 07:53:29.636000
+L1657.2080,2080,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 08:09:15.840000
+L1657.2084,2084,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 08:46:29.279000
+L1657.2090,2090,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.813000
+L1657.2105,2105,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.813000
+L1657.2736,2736,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 12:01:40.371000
+L1657.2111,2111,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2118,2118,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,WIM,Wilder Mann,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2119,2119,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,WIM,Wilder Mann,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.3230,3230,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 07:41:52.677000
+L1657.2097,2097,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:59:37.027000
+L1657.2091,2091,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 12:30:26.224000
+L1657.2096,2096,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 07:59:58.490000
+L1657.2103,2103,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 08:40:40.966000
+L1657.2107,2107,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 13:06:55.844000
+L1657.2094,2094,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 13:09:35.355000
+L1657.2106,2106,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-06 15:04:48.981000
+L1657.2109,2109,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 14:31:08.626000
+L1657.2100,2100,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LEU,Leuben,ja,,Radverkehrskonzept 2017,0,2025-05-06 13:24:52.135000
+L1657.2117,2117,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,"2023-12-06, THe: Typ von ""AR/IR II alternativ"" auf ""AR/IR II"" geändert",Radverkehrskonzept 2017,0,2025-05-07 12:09:04.281000
+L1657.2110,2110,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 08:45:47.272000
+L1657.2112,2112,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2025-10-01 12:04:51.840000
+L1657.2126,2126,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2128,2128,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,RBG,Radeberg,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2082,2082,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-17 12:18:06.917000
+L1657.2139,2139,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2141,2141,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2142,2142,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,PIR,Pirna,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2125,2125,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 11:59:56.887000
+L1657.2124,2124,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 12:47:21.785000
+L1657.2140,2140,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 12:59:26.227000
+L1657.2122,2122,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 12:33:16.241000
+L1657.2136,2136,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,ALA,Alaunplatz,ja,,Radverkehrskonzept 2017,0,2025-05-07 14:08:42.807000
+L1657.2132,2132,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,ALA,Alaunplatz,ja,,Radverkehrskonzept 2017,0,2025-05-07 14:05:09.594000
+L1657.2133,2133,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-08 07:43:11.191000
+L1657.2134,2134,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-08 08:08:34.015000
+L1657.2138,2138,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-14 07:19:04.563000
+L1657.2143,2143,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2145,2145,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2146,2146,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,PIR,Pirna,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2147,2147,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,RBG,Radeberg,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2148,2148,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,PIR,Pirna,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2150,2150,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,TU,TU Dresden,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2153,2153,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,Antrag für SachsenNetz Rad,WFF,Wilsdruff,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2156,2156,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2157,2157,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2159,2159,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2160,2160,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2161,2161,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2165,2165,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2166,2166,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,SAP,Sachsenplatz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2164,2164,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-24 14:27:33.228000
+L1657.2115,2115,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,,Radverkehrskonzept 2017,0,2025-05-07 09:42:36.416000
+L1657.2162,2162,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,TU,TU Dresden,ja,"aus id=2162 hervorgegangen, 
+
+
+",Radverkehrskonzept 2017,0,2024-05-24 15:03:20.452000
+L1657.2155,2155,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-24 15:04:59.006000
+L1657.2167,2167,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,SAP,Sachsenplatz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2168,2168,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2170,2170,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2171,2171,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2174,2174,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2175,2175,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2177,2177,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,FRT,Freital,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2179,2179,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2180,2180,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2182,2182,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,Antrag für SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2183,2183,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,Antrag für SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2169,2169,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,GGA,Großer Garten,ja,,Radverkehrskonzept 2017,0,2024-05-24 13:33:30.321000
+L1657.2178,2178,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 08:48:20.397000
+L1657.2185,2185,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,,Radverkehrskonzept 2017,0,2025-04-30 09:43:07.926000
+L1657.3271,3271,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,GGA,Großer Garten,ja,,Radverkehrskonzept 2017,0,2025-05-06 13:16:31.344000
+L1657.2184,2184,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,aus id=2184 hervorgegangen,Radverkehrskonzept 2017,0,2024-05-27 08:55:18.304000
+L1657.2186,2186,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2187,2187,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2188,2188,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2189,2189,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2190,2190,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.1,1,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,FRT,Freital,ja,"2023-07-26, THe: bisheriger Verlauf durch Kraftwerksgelände nicht möglich, neuer Verlauf via Oederaner Straße
+",allgemein,0,2024-05-02 11:11:38.401000
+L1657.2760,2760,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 11:53:43.393000
+L1657.2,2,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,FRT,Freital,ja,"2023-07-26, THe: bisheriger Verlauf durch Kraftwerksgelände nicht möglich",Radverkehrskonzept 2017,0,2025-04-28 12:15:42.781000
+L1657.2939,2939,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,"2023-05-23, THe: mit Eröffnung RVR Ost wurde dieser Abschnitt übergeben",Radverkehrskonzept 2017,0,2024-05-02 09:08:11.109000
+L1657.3055,3055,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,"PIL, LEU","Pillnitz, Leuben",ja,,Radverkehrskonzept 2017,0,2024-05-17 13:06:52.522000
+L1657.2052,2052,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,SAP,Sachsenplatz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.781000
+L1657.2053,2053,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.781000
+L1657.2055,2055,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,CSZ,Coschütz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.781000
+L1657.2116,2116,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2051,2051,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-28 14:55:02.137000
+L1657.2064,2064,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,,Radverkehrskonzept 2017,0,2025-04-29 08:08:27.116000
+L1657.2083,2083,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,GGA,Großer Garten,ja,aus id=2083 hervorgegangen,Radverkehrskonzept 2017,0,2024-05-24 13:30:09.313000
+L1657.2073,2073,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,ALM,Altmarkt,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.797000
+L1657.2085,2085,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.797000
+L1657.3,3,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,"2023-07-20, THe: siehe objectid 3109",allgemein,0,2024-05-02 12:00:16.062000
+L1657.2101,2101,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-17 12:51:37.290000
+L1657.2070,2070,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,aus id=2070 hervorgegangen,Radverkehrskonzept 2017,0,2024-05-27 10:08:13.754000
+L1657.2770,2770,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:08:11.109000
+L1657.2077,2077,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,KLZ,Klotzsche,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:54:04.779000
+L1657.2074,2074,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 11:59:06.608000
+L1657.2078,2078,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:09:23.020000
+L1657.2076,2076,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:33:49.791000
+L1657.2075,2075,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:17:14.942000
+L1657.2089,2089,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,STR,Striesen,ja,,Radverkehrskonzept 2017,0,2025-05-05 12:24:16.052000
+L1657.2079,2079,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 07:53:29.636000
+L1657.2080,2080,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 08:09:15.840000
+L1657.2084,2084,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 08:46:29.279000
+L1657.2090,2090,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.813000
+L1657.2105,2105,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.813000
+L1657.2736,2736,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 12:01:40.371000
+L1657.2111,2111,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2118,2118,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,WIM,Wilder Mann,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2119,2119,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,WIM,Wilder Mann,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.3230,3230,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 07:41:52.677000
+L1657.2097,2097,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:59:37.027000
+L1657.2091,2091,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 12:30:26.224000
+L1657.2096,2096,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 07:59:58.490000
+L1657.2103,2103,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 08:40:40.966000
+L1657.2107,2107,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 13:06:55.844000
+L1657.2094,2094,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 13:09:35.355000
+L1657.2106,2106,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-06 15:04:48.981000
+L1657.2109,2109,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 14:31:08.626000
+L1657.2100,2100,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LEU,Leuben,ja,,Radverkehrskonzept 2017,0,2025-05-06 13:24:52.135000
+L1657.2117,2117,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,"2023-12-06, THe: Typ von ""AR/IR II alternativ"" auf ""AR/IR II"" geändert",Radverkehrskonzept 2017,0,2025-05-07 12:09:04.281000
+L1657.2110,2110,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 08:45:47.272000
+L1657.2112,2112,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2025-10-01 12:04:51.840000
+L1657.2126,2126,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2128,2128,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,RBG,Radeberg,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2082,2082,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-17 12:18:06.917000
+L1657.2139,2139,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2141,2141,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2142,2142,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,PIR,Pirna,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2125,2125,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 11:59:56.887000
+L1657.2124,2124,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 12:47:21.785000
+L1657.2140,2140,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 12:59:26.227000
+L1657.2122,2122,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 12:33:16.241000
+L1657.2136,2136,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,ALA,Alaunplatz,ja,,Radverkehrskonzept 2017,0,2025-05-07 14:08:42.807000
+L1657.2132,2132,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,ALA,Alaunplatz,ja,,Radverkehrskonzept 2017,0,2025-05-07 14:05:09.594000
+L1657.2133,2133,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-08 07:43:11.191000
+L1657.2134,2134,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-08 08:08:34.015000
+L1657.2138,2138,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-14 07:19:04.563000
+L1657.2143,2143,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2145,2145,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2146,2146,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,PIR,Pirna,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2147,2147,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,RBG,Radeberg,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2148,2148,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,PIR,Pirna,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2150,2150,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,TU,TU Dresden,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2153,2153,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,Antrag für SachsenNetz Rad,WFF,Wilsdruff,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2156,2156,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2157,2157,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2159,2159,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2160,2160,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2161,2161,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2165,2165,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2166,2166,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,SAP,Sachsenplatz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2164,2164,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-24 14:27:33.228000
+L1657.2115,2115,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,,Radverkehrskonzept 2017,0,2025-05-07 09:42:36.416000
+L1657.2162,2162,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,TU,TU Dresden,ja,"aus id=2162 hervorgegangen, 
+
+
+",Radverkehrskonzept 2017,0,2024-05-24 15:03:20.452000
+L1657.2155,2155,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-24 15:04:59.006000
+L1657.2167,2167,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,SAP,Sachsenplatz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2168,2168,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2170,2170,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2171,2171,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2174,2174,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2175,2175,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2177,2177,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,FRT,Freital,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2179,2179,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2180,2180,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2182,2182,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,Antrag für SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2183,2183,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,Antrag für SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2169,2169,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,GGA,Großer Garten,ja,,Radverkehrskonzept 2017,0,2024-05-24 13:33:30.321000
+L1657.2178,2178,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 08:48:20.397000
+L1657.2185,2185,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,,Radverkehrskonzept 2017,0,2025-04-30 09:43:07.926000
+L1657.3271,3271,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,GGA,Großer Garten,ja,,Radverkehrskonzept 2017,0,2025-05-06 13:16:31.344000
+L1657.2184,2184,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,aus id=2184 hervorgegangen,Radverkehrskonzept 2017,0,2024-05-27 08:55:18.304000
+L1657.2186,2186,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2187,2187,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2188,2188,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2189,2189,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2190,2190,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.1,1,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,FRT,Freital,ja,"2023-07-26, THe: bisheriger Verlauf durch Kraftwerksgelände nicht möglich, neuer Verlauf via Oederaner Straße
+",allgemein,0,2024-05-02 11:11:38.401000
+L1657.2760,2760,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 11:53:43.393000
+L1657.2,2,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,FRT,Freital,ja,"2023-07-26, THe: bisheriger Verlauf durch Kraftwerksgelände nicht möglich",Radverkehrskonzept 2017,0,2025-04-28 12:15:42.781000
+L1657.2939,2939,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,"2023-05-23, THe: mit Eröffnung RVR Ost wurde dieser Abschnitt übergeben",Radverkehrskonzept 2017,0,2024-05-02 09:08:11.109000
+L1657.3055,3055,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,"PIL, LEU","Pillnitz, Leuben",ja,,Radverkehrskonzept 2017,0,2024-05-17 13:06:52.522000
+L1657.2052,2052,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,SAP,Sachsenplatz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.781000
+L1657.2053,2053,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.781000
+L1657.2055,2055,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,CSZ,Coschütz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.781000
+L1657.2116,2116,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2051,2051,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-28 14:55:02.137000
+L1657.2064,2064,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,,Radverkehrskonzept 2017,0,2025-04-29 08:08:27.116000
+L1657.2083,2083,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,GGA,Großer Garten,ja,aus id=2083 hervorgegangen,Radverkehrskonzept 2017,0,2024-05-24 13:30:09.313000
+L1657.2073,2073,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,ALM,Altmarkt,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.797000
+L1657.2085,2085,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.797000
+L1657.3,3,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,"2023-07-20, THe: siehe objectid 3109",allgemein,0,2024-05-02 12:00:16.062000
+L1657.2101,2101,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-17 12:51:37.290000
+L1657.2070,2070,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,aus id=2070 hervorgegangen,Radverkehrskonzept 2017,0,2024-05-27 10:08:13.754000
+L1657.2770,2770,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:08:11.109000
+L1657.2077,2077,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,KLZ,Klotzsche,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:54:04.779000
+L1657.2074,2074,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 11:59:06.608000
+L1657.2078,2078,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:09:23.020000
+L1657.2076,2076,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:33:49.791000
+L1657.2075,2075,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:17:14.942000
+L1657.2089,2089,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,STR,Striesen,ja,,Radverkehrskonzept 2017,0,2025-05-05 12:24:16.052000
+L1657.2079,2079,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 07:53:29.636000
+L1657.2080,2080,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 08:09:15.840000
+L1657.2084,2084,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 08:46:29.279000
+L1657.2090,2090,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.813000
+L1657.2105,2105,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.813000
+L1657.2736,2736,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 12:01:40.371000
+L1657.2111,2111,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2118,2118,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,WIM,Wilder Mann,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2119,2119,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,WIM,Wilder Mann,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.3230,3230,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 07:41:52.677000
+L1657.2097,2097,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:59:37.027000
+L1657.2091,2091,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 12:30:26.224000
+L1657.2096,2096,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 07:59:58.490000
+L1657.2103,2103,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 08:40:40.966000
+L1657.2107,2107,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 13:06:55.844000
+L1657.2094,2094,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 13:09:35.355000
+L1657.2106,2106,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-06 15:04:48.981000
+L1657.2109,2109,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 14:31:08.626000
+L1657.2100,2100,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LEU,Leuben,ja,,Radverkehrskonzept 2017,0,2025-05-06 13:24:52.135000
+L1657.2117,2117,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,"2023-12-06, THe: Typ von ""AR/IR II alternativ"" auf ""AR/IR II"" geändert",Radverkehrskonzept 2017,0,2025-05-07 12:09:04.281000
+L1657.2110,2110,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 08:45:47.272000
+L1657.2112,2112,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2025-10-01 12:04:51.840000
+L1657.2126,2126,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2128,2128,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,RBG,Radeberg,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2082,2082,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-17 12:18:06.917000
+L1657.2139,2139,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2141,2141,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2142,2142,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,PIR,Pirna,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2125,2125,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 11:59:56.887000
+L1657.2124,2124,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 12:47:21.785000
+L1657.2140,2140,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 12:59:26.227000
+L1657.2122,2122,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 12:33:16.241000
+L1657.2136,2136,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,ALA,Alaunplatz,ja,,Radverkehrskonzept 2017,0,2025-05-07 14:08:42.807000
+L1657.2132,2132,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,ALA,Alaunplatz,ja,,Radverkehrskonzept 2017,0,2025-05-07 14:05:09.594000
+L1657.2133,2133,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-08 07:43:11.191000
+L1657.2134,2134,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-08 08:08:34.015000
+L1657.2138,2138,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-14 07:19:04.563000
+L1657.2143,2143,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2145,2145,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2146,2146,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,PIR,Pirna,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2147,2147,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,RBG,Radeberg,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2148,2148,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,PIR,Pirna,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2150,2150,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,TU,TU Dresden,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2153,2153,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,Antrag für SachsenNetz Rad,WFF,Wilsdruff,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2156,2156,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2157,2157,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2159,2159,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2160,2160,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2161,2161,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2165,2165,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2166,2166,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,SAP,Sachsenplatz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2164,2164,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-24 14:27:33.228000
+L1657.2115,2115,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,,Radverkehrskonzept 2017,0,2025-05-07 09:42:36.416000
+L1657.2162,2162,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,TU,TU Dresden,ja,"aus id=2162 hervorgegangen, 
+
+
+",Radverkehrskonzept 2017,0,2024-05-24 15:03:20.452000
+L1657.2155,2155,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-24 15:04:59.006000
+L1657.2167,2167,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,SAP,Sachsenplatz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2168,2168,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2170,2170,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2171,2171,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2174,2174,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2175,2175,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2177,2177,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,FRT,Freital,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2179,2179,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2180,2180,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2182,2182,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,Antrag für SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2183,2183,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,Antrag für SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2169,2169,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,GGA,Großer Garten,ja,,Radverkehrskonzept 2017,0,2024-05-24 13:33:30.321000
+L1657.2178,2178,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 08:48:20.397000
+L1657.2185,2185,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,,Radverkehrskonzept 2017,0,2025-04-30 09:43:07.926000
+L1657.3271,3271,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,GGA,Großer Garten,ja,,Radverkehrskonzept 2017,0,2025-05-06 13:16:31.344000
+L1657.2184,2184,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,aus id=2184 hervorgegangen,Radverkehrskonzept 2017,0,2024-05-27 08:55:18.304000
+L1657.2186,2186,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2187,2187,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2188,2188,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2189,2189,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2190,2190,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.1,1,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,FRT,Freital,ja,"2023-07-26, THe: bisheriger Verlauf durch Kraftwerksgelände nicht möglich, neuer Verlauf via Oederaner Straße
+",allgemein,0,2024-05-02 11:11:38.401000
+L1657.2760,2760,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 11:53:43.393000
+L1657.2,2,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,FRT,Freital,ja,"2023-07-26, THe: bisheriger Verlauf durch Kraftwerksgelände nicht möglich",Radverkehrskonzept 2017,0,2025-04-28 12:15:42.781000
+L1657.2939,2939,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,"2023-05-23, THe: mit Eröffnung RVR Ost wurde dieser Abschnitt übergeben",Radverkehrskonzept 2017,0,2024-05-02 09:08:11.109000
+L1657.3055,3055,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,"PIL, LEU","Pillnitz, Leuben",ja,,Radverkehrskonzept 2017,0,2024-05-17 13:06:52.522000
+L1657.2052,2052,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,SAP,Sachsenplatz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.781000
+L1657.2053,2053,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.781000
+L1657.2055,2055,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,CSZ,Coschütz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.781000
+L1657.2116,2116,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2051,2051,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-28 14:55:02.137000
+L1657.2064,2064,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,,Radverkehrskonzept 2017,0,2025-04-29 08:08:27.116000
+L1657.2083,2083,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,GGA,Großer Garten,ja,aus id=2083 hervorgegangen,Radverkehrskonzept 2017,0,2024-05-24 13:30:09.313000
+L1657.2073,2073,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,ALM,Altmarkt,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.797000
+L1657.2085,2085,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.797000
+L1657.3,3,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,"2023-07-20, THe: siehe objectid 3109",allgemein,0,2024-05-02 12:00:16.062000
+L1657.2101,2101,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-17 12:51:37.290000
+L1657.2070,2070,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,aus id=2070 hervorgegangen,Radverkehrskonzept 2017,0,2024-05-27 10:08:13.754000
+L1657.2770,2770,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:08:11.109000
+L1657.2077,2077,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,KLZ,Klotzsche,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:54:04.779000
+L1657.2074,2074,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 11:59:06.608000
+L1657.2078,2078,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:09:23.020000
+L1657.2076,2076,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:33:49.791000
+L1657.2075,2075,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:17:14.942000
+L1657.2089,2089,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,STR,Striesen,ja,,Radverkehrskonzept 2017,0,2025-05-05 12:24:16.052000
+L1657.2079,2079,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 07:53:29.636000
+L1657.2080,2080,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 08:09:15.840000
+L1657.2084,2084,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 08:46:29.279000
+L1657.2090,2090,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.813000
+L1657.2105,2105,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.813000
+L1657.2736,2736,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 12:01:40.371000
+L1657.2111,2111,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2118,2118,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,WIM,Wilder Mann,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2119,2119,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,WIM,Wilder Mann,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.3230,3230,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 07:41:52.677000
+L1657.2097,2097,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:59:37.027000
+L1657.2091,2091,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 12:30:26.224000
+L1657.2096,2096,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 07:59:58.490000
+L1657.2103,2103,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 08:40:40.966000
+L1657.2107,2107,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 13:06:55.844000
+L1657.2094,2094,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 13:09:35.355000
+L1657.2106,2106,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-06 15:04:48.981000
+L1657.2109,2109,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 14:31:08.626000
+L1657.2100,2100,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LEU,Leuben,ja,,Radverkehrskonzept 2017,0,2025-05-06 13:24:52.135000
+L1657.2117,2117,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,"2023-12-06, THe: Typ von ""AR/IR II alternativ"" auf ""AR/IR II"" geändert",Radverkehrskonzept 2017,0,2025-05-07 12:09:04.281000
+L1657.2110,2110,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 08:45:47.272000
+L1657.2112,2112,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2025-10-01 12:04:51.840000
+L1657.2126,2126,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2128,2128,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,RBG,Radeberg,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2082,2082,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-17 12:18:06.917000
+L1657.2139,2139,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2141,2141,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2142,2142,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,PIR,Pirna,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2125,2125,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 11:59:56.887000
+L1657.2124,2124,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 12:47:21.785000
+L1657.2140,2140,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 12:59:26.227000
+L1657.2122,2122,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 12:33:16.241000
+L1657.2136,2136,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,ALA,Alaunplatz,ja,,Radverkehrskonzept 2017,0,2025-05-07 14:08:42.807000
+L1657.2132,2132,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,ALA,Alaunplatz,ja,,Radverkehrskonzept 2017,0,2025-05-07 14:05:09.594000
+L1657.2133,2133,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-08 07:43:11.191000
+L1657.2134,2134,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-08 08:08:34.015000
+L1657.2138,2138,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-14 07:19:04.563000
+L1657.2143,2143,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2145,2145,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2146,2146,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,PIR,Pirna,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2147,2147,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,RBG,Radeberg,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2148,2148,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,PIR,Pirna,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2150,2150,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,TU,TU Dresden,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2153,2153,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,Antrag für SachsenNetz Rad,WFF,Wilsdruff,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2156,2156,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2157,2157,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2159,2159,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2160,2160,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2161,2161,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2165,2165,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2166,2166,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,SAP,Sachsenplatz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2164,2164,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-24 14:27:33.228000
+L1657.2115,2115,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,,Radverkehrskonzept 2017,0,2025-05-07 09:42:36.416000
+L1657.2162,2162,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,TU,TU Dresden,ja,"aus id=2162 hervorgegangen, 
+
+
+",Radverkehrskonzept 2017,0,2024-05-24 15:03:20.452000
+L1657.2155,2155,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-24 15:04:59.006000
+L1657.2167,2167,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,SAP,Sachsenplatz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2168,2168,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2170,2170,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2171,2171,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2174,2174,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2175,2175,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2177,2177,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,FRT,Freital,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2179,2179,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2180,2180,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2182,2182,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,Antrag für SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2183,2183,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,Antrag für SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2169,2169,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,GGA,Großer Garten,ja,,Radverkehrskonzept 2017,0,2024-05-24 13:33:30.321000
+L1657.2178,2178,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 08:48:20.397000
+L1657.2185,2185,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,,Radverkehrskonzept 2017,0,2025-04-30 09:43:07.926000
+L1657.3271,3271,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,GGA,Großer Garten,ja,,Radverkehrskonzept 2017,0,2025-05-06 13:16:31.344000
+L1657.2184,2184,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,aus id=2184 hervorgegangen,Radverkehrskonzept 2017,0,2024-05-27 08:55:18.304000
+L1657.2186,2186,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2187,2187,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2188,2188,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2189,2189,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2190,2190,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.1,1,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,FRT,Freital,ja,"2023-07-26, THe: bisheriger Verlauf durch Kraftwerksgelände nicht möglich, neuer Verlauf via Oederaner Straße
+",allgemein,0,2024-05-02 11:11:38.401000
+L1657.2760,2760,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 11:53:43.393000
+L1657.2,2,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,FRT,Freital,ja,"2023-07-26, THe: bisheriger Verlauf durch Kraftwerksgelände nicht möglich",Radverkehrskonzept 2017,0,2025-04-28 12:15:42.781000
+L1657.2939,2939,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,"2023-05-23, THe: mit Eröffnung RVR Ost wurde dieser Abschnitt übergeben",Radverkehrskonzept 2017,0,2024-05-02 09:08:11.109000
+L1657.3055,3055,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,"PIL, LEU","Pillnitz, Leuben",ja,,Radverkehrskonzept 2017,0,2024-05-17 13:06:52.522000
+L1657.2052,2052,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,SAP,Sachsenplatz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.781000
+L1657.2053,2053,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.781000
+L1657.2055,2055,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,CSZ,Coschütz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.781000
+L1657.2116,2116,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2051,2051,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-28 14:55:02.137000
+L1657.2064,2064,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,,Radverkehrskonzept 2017,0,2025-04-29 08:08:27.116000
+L1657.2083,2083,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,GGA,Großer Garten,ja,aus id=2083 hervorgegangen,Radverkehrskonzept 2017,0,2024-05-24 13:30:09.313000
+L1657.2073,2073,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,ALM,Altmarkt,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.797000
+L1657.2085,2085,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.797000
+L1657.3,3,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,"2023-07-20, THe: siehe objectid 3109",allgemein,0,2024-05-02 12:00:16.062000
+L1657.2101,2101,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-17 12:51:37.290000
+L1657.2070,2070,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,aus id=2070 hervorgegangen,Radverkehrskonzept 2017,0,2024-05-27 10:08:13.754000
+L1657.2770,2770,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:08:11.109000
+L1657.2077,2077,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,KLZ,Klotzsche,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:54:04.779000
+L1657.2074,2074,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 11:59:06.608000
+L1657.2078,2078,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:09:23.020000
+L1657.2076,2076,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:33:49.791000
+L1657.2075,2075,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:17:14.942000
+L1657.2089,2089,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,STR,Striesen,ja,,Radverkehrskonzept 2017,0,2025-05-05 12:24:16.052000
+L1657.2079,2079,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 07:53:29.636000
+L1657.2080,2080,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 08:09:15.840000
+L1657.2084,2084,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 08:46:29.279000
+L1657.2090,2090,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.813000
+L1657.2105,2105,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.813000
+L1657.2736,2736,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 12:01:40.371000
+L1657.2111,2111,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2118,2118,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,WIM,Wilder Mann,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2119,2119,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,WIM,Wilder Mann,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.3230,3230,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 07:41:52.677000
+L1657.2097,2097,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 12:59:37.027000
+L1657.2091,2091,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 12:30:26.224000
+L1657.2096,2096,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 07:59:58.490000
+L1657.2103,2103,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 08:40:40.966000
+L1657.2107,2107,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 13:06:55.844000
+L1657.2094,2094,IR IV,innerstädtische Radroute als Netzergänzung,inner-city cycle route as a supplementary network,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 13:09:35.355000
+L1657.2106,2106,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-06 15:04:48.981000
+L1657.2109,2109,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 14:31:08.626000
+L1657.2100,2100,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LEU,Leuben,ja,,Radverkehrskonzept 2017,0,2025-05-06 13:24:52.135000
+L1657.2117,2117,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,"2023-12-06, THe: Typ von ""AR/IR II alternativ"" auf ""AR/IR II"" geändert",Radverkehrskonzept 2017,0,2025-05-07 12:09:04.281000
+L1657.2110,2110,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 08:45:47.272000
+L1657.2112,2112,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2025-10-01 12:04:51.840000
+L1657.2126,2126,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.828000
+L1657.2128,2128,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,RBG,Radeberg,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2082,2082,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,Ost,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-17 12:18:06.917000
+L1657.2139,2139,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2141,2141,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2142,2142,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,PIR,Pirna,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2125,2125,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-05 11:59:56.887000
+L1657.2124,2124,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 12:47:21.785000
+L1657.2140,2140,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 12:59:26.227000
+L1657.2122,2122,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-07 12:33:16.241000
+L1657.2136,2136,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,ALA,Alaunplatz,ja,,Radverkehrskonzept 2017,0,2025-05-07 14:08:42.807000
+L1657.2132,2132,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,ALA,Alaunplatz,ja,,Radverkehrskonzept 2017,0,2025-05-07 14:05:09.594000
+L1657.2133,2133,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-08 07:43:11.191000
+L1657.2134,2134,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-08 08:08:34.015000
+L1657.2138,2138,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-05-14 07:19:04.563000
+L1657.2143,2143,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2145,2145,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,PIL,Pillnitz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2146,2146,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,PIR,Pirna,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2147,2147,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,RBG,Radeberg,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2148,2148,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,PIR,Pirna,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.844000
+L1657.2150,2150,AR/IR II,regionale Hauptradroute,regional main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,TU,TU Dresden,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2153,2153,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,Antrag für SachsenNetz Rad,WFF,Wilsdruff,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2156,2156,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2157,2157,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2159,2159,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2160,2160,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2161,2161,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2165,2165,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2166,2166,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,SAP,Sachsenplatz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2164,2164,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-24 14:27:33.228000
+L1657.2115,2115,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,,Radverkehrskonzept 2017,0,2025-05-07 09:42:36.416000
+L1657.2162,2162,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,TU,TU Dresden,ja,"aus id=2162 hervorgegangen, 
+
+
+",Radverkehrskonzept 2017,0,2024-05-24 15:03:20.452000
+L1657.2155,2155,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-24 15:04:59.006000
+L1657.2167,2167,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,SAP,Sachsenplatz,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2168,2168,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.859000
+L1657.2170,2170,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2171,2171,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2174,2174,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2175,2175,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2177,2177,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,FRT,Freital,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2179,2179,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,SachsenNetz Rad,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2180,2180,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2182,2182,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,Antrag für SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2183,2183,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,Antrag für SachsenNetz Rad,DD,Zentrum,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2169,2169,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,GGA,Großer Garten,ja,,Radverkehrskonzept 2017,0,2024-05-24 13:33:30.321000
+L1657.2178,2178,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2025-04-30 08:48:20.397000
+L1657.2185,2185,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,,Radverkehrskonzept 2017,0,2025-04-30 09:43:07.926000
+L1657.3271,3271,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,GGA,Großer Garten,ja,,Radverkehrskonzept 2017,0,2025-05-06 13:16:31.344000
+L1657.2184,2184,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,im Wegweisungsnetz,nicht im radtouristischen Netz,LÖB,Löbtau,ja,aus id=2184 hervorgegangen,Radverkehrskonzept 2017,0,2024-05-27 08:55:18.304000
+L1657.2186,2186,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2187,2187,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2188,2188,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2189,2189,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000
+L1657.2190,2190,IR III,innerstädtische Hauptradroute,inner-city main cycle route,,,nicht im Wegweisungsnetz,nicht im radtouristischen Netz,,,ja,,Radverkehrskonzept 2017,0,2024-05-02 09:56:56.875000

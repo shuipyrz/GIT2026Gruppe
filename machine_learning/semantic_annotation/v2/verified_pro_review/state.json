@@ -1,0 +1,9 @@
+{
+  "fingerprint": "d376be18cc6335d16c1f2919cf2da58ccfd25c44d6975795f043980a443f8fda",
+  "model": "deepseek-v4-pro",
+  "version": "independent-pro-review-1",
+  "prior_usd": 1.724515152,
+  "limit_usd": 5.0,
+  "input_peak_rate": 1.32,
+  "output_peak_rate": 3.96
+}

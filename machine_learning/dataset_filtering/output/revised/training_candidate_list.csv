@@ -1,0 +1,127 @@
+﻿dataset_id,dataset_name,row_count,total_column_count,valid_column_count,empty_column_count,high_missing_column_count,high_missing_column_ratio,decision,reasons
+cee75d75-4b4e-4bea-9d24-8b5993b54479,"Baumkataster, Stadt Leipzig",500,21,19,2,5,0.238095,通过初筛,未触发排除规则
+60c5d1ed-757b-4842-95f4-0b4edf9e18f6,INSPIRE SN Gewässernetz,500,11,9,2,3,0.272727,通过初筛,未触发排除规则
+48d7b7e1-c0f9-4659-84d7-79513793a2c0,Hochwassermeldpegel,100,29,29,0,0,0.000000,通过初筛,未触发排除规则
+474:6633,Trinkwasserschutzgebiete,23,22,21,1,1,0.045455,通过初筛,未触发排除规则
+fea13bec-d397-40d9-b3de-2bd3030fa248,Bundestagswahl 2025: Geodaten der Wahlbezirke,414,2,2,0,0,0.000000,通过初筛,未触发排除规则
+74b342a9-7db7-45a3-8404-944442a24d51,Geodaten der Ortsteile der Stadt Leipzig,63,2,2,0,0,0.000000,通过初筛,未触发排除规则
+6fa5c770-a671-4868-bdf9-770d4d8c21e0,"Straßennetz, Stadt Leipzig",12926,21,21,0,3,0.142857,通过初筛,未触发排除规则
+794ae5bf-8a05-4faa-8133-951c26559456,"Kindertageseinrichtungen, Stadt Leipzig",263,28,26,2,2,0.071429,通过初筛,未触发排除规则
+474:6408,Schulen,137,30,29,1,2,0.066667,通过初筛,未触发排除规则
+9d4892bd-de07-4a12-ad7c-f42d77288554,Biotoptypenkartierung - Punktelemente,500,24,22,2,2,0.083333,通过初筛,未触发排除规则
+5eb7048d-0799-40f8-9b5a-d3a85190257e,Energie- und Wasserverbräuche kommunaler Schulen,500,7,7,0,0,0.000000,通过初筛,未触发排除规则
+3e725326-116b-4723-95fe-37250e89a4cb,INSPIRE SN Bodenbedeckung,500,7,5,2,2,0.285714,通过初筛,未触发排除规则
+0eaa8a96-3b1a-4267-aaa7-cbea7d34bb98,Luftleit- und Kaltluftabflussbahnen (Flächen),500,7,7,0,0,0.000000,通过初筛,未触发排除规则
+cab327cb-a273-4477-bf1b-157292e9214c,"Katasterübersichtskarte (KUEK5) - Verkehr, Brücken (unter Straßenbahntrassen)",500,4,4,0,0,0.000000,通过初筛,未触发排除规则
+98f35f4d-4a80-4044-a6dc-4078ab637d7c,"Katasterübersichtskarte (KUEK5) - Verkehr, Brücken (über Straßenbahntrassen)",500,4,4,0,0,0.000000,通过初筛,未触发排除规则
+a99e4c44-a22c-417f-870f-806d2b307972,Überschwemmungsgebiete der Gewässer zweiter Ordnung - TSP,500,29,29,0,0,0.000000,通过初筛,未触发排除规则
+57a56e95-bf91-4bdc-8012-175e3344c4a0,Gründachkartierung - TSP,500,6,6,0,0,0.000000,通过初筛,未触发排除规则
+232d876c-2128-41b9-bc76-366be7d040ce,INSPIRE SN Adressen,500,12,10,2,2,0.166667,通过初筛,未触发排除规则
+82df1e4c-81fd-4316-aa43-5b788b7e4961,INSPIRE SN Bodennutzung,500,5,5,0,0,0.000000,通过初筛,未触发排除规则
+3BA4C5DD-510E-4F79-8CF8-641E0259AD41,Kommunale Kläranlagen (Sachsen),100,29,29,0,1,0.034483,通过初筛,未触发排除规则
+2744c523-eb59-4047-9dca-75bf316b3b0a,Stadtbäume,500,13,13,0,0,0.000000,通过初筛,未触发排除规则
+df4be99c-11e4-4a57-b2c5-9e72176bba2d,Solarpotential (2019) - Dachteilflächen,500,16,16,0,0,0.000000,通过初筛,未触发排除规则
+7789809d-fe44-4daf-8bf8-54b024c5e60a,Solarpotential (2019) - Gebäudeflächen/Fassade (nur geeignete Flächen mit einer mittl. spez. Einstrahlung von mind. 400 kWh/m²a berücksichtigt),500,14,14,0,0,0.000000,通过初筛,未触发排除规则
+55936043-c92f-4067-8b4c-9086b2912f6e,Potentielle Superblocks in Leipzig,171,5,5,0,0,0.000000,通过初筛,未触发排除规则
+2e8ddf73-b1ba-4ec2-aa3c-e5d8f9eff2fe,2013 LfULG: Grundwasserflurabstand [m] außerhalb des quart. Elbtal-GWL,500,8,8,0,0,0.000000,通过初筛,未触发排除规则
+ce62266c-346f-4a68-ae83-790b56c5d217,Archiv der Naturgeschichte,500,8,8,0,0,0.000000,通过初筛,未触发排除规则
+31019f3f-b1be-44fc-9b17-888f1060b11c,Archiv für Natur- und Kulturgeschichte,500,9,9,0,0,0.000000,通过初筛,未触发排除规则
+2493276c-532e-4601-b35c-dd7e3156f2f9,Bebauungspläne,500,19,19,0,0,0.000000,通过初筛,未触发排除规则
+ca44cf0b-aa30-473c-9d15-ff619d5ce1f3,Besonders wertvolle Gehölze,92,19,18,1,1,0.052632,通过初筛,未触发排除规则
+8f1dcc22-2430-45b4-8011-8675d7352030,Bruttoblöcke,500,8,8,0,0,0.000000,通过初筛,未触发排除规则
+ef00da43-70ee-479b-9343-7b44bf1df50b,Depositionsgefährdete Flächen mit baulichen Anlagen,500,10,10,0,0,0.000000,通过初筛,未触发排除规则
+e96802db-3461-4e00-95a6-e8f90dd445c4,Fischregionen nach HUET,500,10,10,0,0,0.000000,通过初筛,未触发排除规则
+e3adb32e-4cc1-490b-a91b-7987561a1dc3,Fischzönotische Grundausprägung (FZG) der sächsischen Fließgewässer-Oberflächenwasserkörper (OWK),500,17,17,0,0,0.000000,通过初筛,未触发排除规则
+b7120008-0264-44cf-81b1-1b414d8a9f63,Hungersteine und Untiefen,23,27,27,0,0,0.000000,通过初筛,未触发排除规则
+129c2584-61e1-4f24-868e-f5eedc81248c,Luftleit- und Kaltluftabflussbahnen (Fließrichtung),63,7,7,0,0,0.000000,通过初筛,未触发排除规则
+0a03f86d-da2a-4ba6-bfcd-7fb1066483c5,Pegel,100,29,29,0,0,0.000000,通过初筛,未触发排除规则
+8e6dc4b9-528a-437e-a0dd-204fa38ae55c,Querverbauung aus Strukturkartierung,500,38,38,0,1,0.026316,通过初筛,未触发排除规则
+6b4898b6-fddb-422c-b4b5-5a6ac50285ff,Statische Stationierung der Fließgewässer 1. Ordnung der Landestalsperrenverwaltung Sachsen (LTV) und Stationierung der Elbe (WSV),500,13,13,0,0,0.000000,通过初筛,未触发排除规则
+15a52ab8-bb00-4a60-b019-04247880d3c7,Versickerungseigenschaften des Untergrundes,500,9,9,0,0,0.000000,通过初筛,未触发排除规则
+474:7088,Baeume,53620,7,7,0,0,0.000000,通过初筛,未触发排除规则
+474:7066,Kindertageseinrichtungen,223,18,17,1,1,0.055556,通过初筛,未触发排除规则
+38EB627B-25EC-4BCF-A6E8-2D2368CDED1A,Aufgabenträger der öffentlichen Abwasserbeseitigung (Sachsen),160,9,9,0,1,0.111111,通过初筛,未触发排除规则
+039c6685-1b2f-407c-b3a6-c4e63fb3e22a,Bodenübersichtskarte 1:400.000,500,28,28,0,0,0.000000,通过初筛,未触发排除规则
+4FA30354-50C3-4DA2-91B0-B667FA17183F,Geologische Übersichtskarte 1 : 400 000 (GÜK400),100,21,21,0,0,0.000000,通过初筛,未触发排除规则
+89640b40-868e-433c-8650-2825a9d04c7c,Gesamtgefährdungspotenzial,64,8,8,0,0,0.000000,通过初筛,未触发排除规则
+232e24a8-cb02-48b1-8c83-0700534dd910,Katasterübersichtskarte (KUEK5) - Gebäude (generalisiert),500,6,5,1,1,0.166667,通过初筛,未触发排除规则
+875ff936-075a-46f6-84ab-a5b7454717e4,"Katasterübersichtskarte (KUEK5) - Gebäude (generalisiert), ausgewählte Beschriftungen",500,24,22,2,2,0.083333,通过初筛,未触发排除规则
+c829eed8-7cdc-4322-8a80-136b8726e144,"Katasterübersichtskarte (KUEK5) - Gebäude (generalisiert), ausgewählte Hausnummern",500,24,20,4,4,0.166667,通过初筛,未触发排除规则
+3908abe0-f511-4e23-b678-a768358e26e0,Katasterübersichtskarte (KUEK5) - Gemarkungen,500,6,6,0,0,0.000000,通过初筛,未触发排除规则
+f538b3ea-90c5-480b-8f16-76f302446096,"Katasterübersichtskarte (KUEK5) - Gewässer, fließende",500,5,5,0,0,0.000000,通过初筛,未触发排除规则
+c76881fb-a4b3-47f7-aa5c-6d7f7e979e22,"Katasterübersichtskarte (KUEK5) - Gewässer, stehende",500,5,5,0,0,0.000000,通过初筛,未触发排除规则
+427adea1-9417-4c69-831d-428bd8cc4567,"Katasterübersichtskarte (KUEK5) - Gewässer, stehende - Beschriftung",500,24,23,1,1,0.041667,通过初筛,未触发排除规则
+608d4442-8b15-441f-9766-7594262b5112,"Katasterübersichtskarte (KUEK5) - Verkehr, Brücken",500,7,7,0,0,0.000000,通过初筛,未触发排除规则
+e8aef314-ff51-42a0-9c48-5e3985c51488,"Katasterübersichtskarte (KUEK5) - Verkehr, Fähren und Anlegestellen",84,7,7,0,0,0.000000,通过初筛,未触发排除规则
+7ab7e83c-23dd-4b15-a5bc-ce9a2e1bde0a,"Katasterübersichtskarte (KUEK5) - Verkehr, Straßenbahntrassen",500,7,7,0,0,0.000000,通过初筛,未触发排除规则
+e71e4b33-be55-49c7-b4bf-1bed2ecf9151,"Katasterübersichtskarte (KUEK5) - Verkehr, Verkehrswege (oben)",54,7,7,0,0,0.000000,通过初筛,未触发排除规则
+1f944fce-3828-4a60-ba47-152e6102a3cc,"Katasterübersichtskarte (KUEK5) - Verkehr, Verkehrswege (unten)",500,7,7,0,0,0.000000,通过初筛,未触发排除规则
+14bd9db0-104a-42b4-b6c6-84786b8be520,Oberirdische Einzugsgebiete - Teileinzugsgebiete,500,19,19,0,0,0.000000,通过初筛,未触发排除规则
+d8a0011d-c3cd-4814-a661-a850ba66ee4a,Straßenknotennetz 1:25000 (SKN25) - Kanten,500,18,16,2,6,0.333333,通过初筛,未触发排除规则
+027fd03f-7e41-4342-b2e2-86c8938c1ed5,Straßenknotennetz 1:25000 (SKN25) - Knoten,500,6,6,0,0,0.000000,通过初筛,未触发排除规则
+231423da-90eb-496a-9920-a41bb8a95a12,Straßenknotennetz 1:25000 (SKN25) - Straßenzüge,500,16,15,1,1,0.062500,通过初筛,未触发排除规则
+26415857-86dd-49ae-af24-0ff9cbc062a2,Straßenknotennetz 1:5000 (SKN5) - Kanten,500,17,17,0,0,0.000000,通过初筛,未触发排除规则
+4cbba8b6-ece4-4e7d-a374-6131eceb1449,Straßenknotennetz 1:5000 (SKN5) - Knoten,500,6,6,0,0,0.000000,通过初筛,未触发排除规则
+5ffa0fe0-99e6-49b8-bc12-acf78b35043c,Straßenknotennetz 1:5000 (SKN5) - Straßenbahntrassen,500,15,15,0,0,0.000000,通过初筛,未触发排除规则
+276c8197-8693-44bd-b40c-f6c922733d90,WRRL: Ökologischer Zustand OWK 2022-2027 - Flussgebietsspezifische Schadstoffe,238,7,7,0,0,0.000000,通过初筛,未触发排除规则
+2f68817f-ce4f-463e-b7cd-367b47cfc2d9,Gebietstypen des natürlichen Wasserhaushaltes,500,8,8,0,0,0.000000,通过初筛,未触发排除规则
+06ed080e-542f-4a5b-86d2-ac061a4a1423,Ruhige Gebiete MP LM 2024,60,11,11,0,0,0.000000,通过初筛,未触发排除规则
+dacd2e21-64a5-441c-af7b-d04d19f1625d,Bodennahe Kaltluftgeschwindigkeit gegen Mitternacht [m pro s],500,5,5,0,0,0.000000,通过初筛,未触发排除规则
+9b7d0ec8-bfd5-46b6-a9f6-af23b68bf0ce,Bodennahe Kaltluftgeschwindigkeit zu Sonnenuntergang [m pro s],500,5,5,0,0,0.000000,通过初筛,未触发排除规则
+3b55d166-554f-4023-b539-060dcfa0b388,Horte,97,26,25,1,1,0.038462,通过初筛,未触发排除规则
+9249685b-3d85-4ba5-9db9-14a8d0a49c42,"Infoportal Barrierefreiheit - Bildung: Hochschulen und Universitäten, Erwachsenenbildung, Bibliotheken",64,44,44,0,0,0.000000,通过初筛,未触发排除规则
+e747277c-f61d-4549-b7df-991df5c740f4,"Infoportal Barrierefreiheit - Bildung: Hochschulen und Universitäten, Erwachsenenbildung, Bibliotheken - Eingänge",93,15,15,0,0,0.000000,通过初筛,未触发排除规则
+ceb7baab-53ba-4052-9f17-bd6eca61627b,"Infoportal Barrierefreiheit - Bildung: Kinderbetreuung, Schulen, Berufsschulen",500,44,44,0,0,0.000000,通过初筛,未触发排除规则
+f252a4cd-1f4c-482e-be23-215d972aba2b,"Infoportal Barrierefreiheit - Bildung: Kinderbetreuung, Schulen, Berufsschulen - Eingänge",500,15,15,0,0,0.000000,通过初筛,未触发排除规则
+74e57316-067e-4ac3-b4b7-dc008c8d99e9,Infoportal Barrierefreiheit - Freizeit & Tourismus & Kultur,500,44,44,0,0,0.000000,通过初筛,未触发排除规则
+761ed742-6c59-4766-8392-40a12e80eebf,Infoportal Barrierefreiheit - Freizeit & Tourismus & Kultur - Eingänge,500,15,15,0,0,0.000000,通过初筛,未触发排除规则
+dbab359a-d656-4a4d-8471-debf9872061a,Infoportal Barrierefreiheit - Verkehr,74,44,44,0,0,0.000000,通过初筛,未触发排除规则
+0ae9f6c0-703e-4358-946a-57be16bd07d5,Infoportal Barrierefreiheit - Verkehr - Eingänge,500,15,15,0,0,0.000000,通过初筛,未触发排除规则
+9f521fb4-6f38-4cec-90e6-4723383cbe19,INSPIRE SN Gebäude,500,8,6,2,2,0.250000,通过初筛,未触发排除规则
+e3f312f7-d508-412c-8b85-6dad8f8315ed,INSPIRE SN Geografische Bezeichnungen,500,11,10,1,1,0.090909,通过初筛,未触发排除规则
+cfb221a2-da7a-48a4-a264-46c279532410,INSPIRE SN Verwaltungseinheiten,500,9,6,3,3,0.333333,通过初筛,未触发排除规则
+35b20e34-3fc1-4769-99a3-35e3ff9bc7e4,Kategorie Sondernutzung (SONU),500,16,16,0,0,0.000000,通过初筛,未触发排除规则
+9cd24fef-88e3-44db-89c9-a2c5f1692f78,Maßnahmegruppen Ausgleich,500,11,11,0,0,0.000000,通过初筛,未触发排除规则
+181cfc66-d846-45e3-bb53-fcf19d5a29b4,Morphologische Habitatqualitaet 2016,500,7,7,0,0,0.000000,通过初筛,未触发排除规则
+b6e0da1a-ac49-4fa3-8a19-2b5eae309290,Planungshinweise Stadtklima,500,10,10,0,0,0.000000,通过初筛,未触发排除规则
+aee2721a-52e5-471b-ad0f-a3399bb45962,Spezifischer Kaltluftvolumenstrom gegen Mitternacht [m³ pro m und s],500,5,5,0,0,0.000000,通过初筛,未触发排除规则
+c3f2cba6-1d24-4f57-8715-ea831702f618,Spezifischer Kaltluftvolumenstrom zu Sonnenaufgang [m³ pro m und s],500,5,5,0,0,0.000000,通过初筛,未触发排除规则
+2bf12857-fc27-4e24-8d4f-c017f5a04a51,Spezifischer Kaltluftvolumenstrom zu Sonnenuntergang [m³ pro m und s],500,5,5,0,0,0.000000,通过初筛,未触发排除规则
+02308da0-6525-4356-8d1e-7b3bcb5b6d38,Spezifisches Grünvolumen pro Nettoteilblock 2009,500,9,9,0,0,0.000000,通过初筛,未触发排除规则
+3eab8893-4981-4202-b3c4-c3e01d0a4789,Städtische Höhenfestpunktübersicht,500,4,4,0,0,0.000000,通过初筛,未触发排除规则
+13590db3-cc0f-477b-964c-7b1e3ba37b57,WRRL: Ökologischer Zustand OWK 2022-2027 - benthische wirbellose Fauna,500,8,8,0,0,0.000000,通过初筛,未触发排除规则
+359d70b0-0d3f-47cf-94a8-c9b228ef1a5b,WRRL: Ökologischer Zustand OWK 2022-2027 - Fische,500,19,19,0,0,0.000000,通过初筛,未触发排除规则
+4b84167a-3c46-41eb-8e2a-ed4e4d63b9d7,WRRL: Ökologischer Zustand OWK 2022-2027 - Gesamt - Fließgewässer,500,19,19,0,0,0.000000,通过初筛,未触发排除规则
+23c602bf-69f9-42f2-a4e1-7fdcb37ec9a4,WRRL: Ökologischer Zustand OWK 2022-2027 - Gesamt - Standgewässer,30,15,15,0,0,0.000000,通过初筛,未触发排除规则
+300a9242-55d1-4e6e-9b39-9d8cb7ef3370,WRRL: Ökologischer Zustand OWK 2022-2027 - Makrophyten Phytobenthos,500,19,19,0,0,0.000000,通过初筛,未触发排除规则
+385c9e4b-765b-4e5e-9f8d-20b2b6e7e38c,WRRL: Ökologischer Zustand OWK 2022-2027 - Phytoplankton,500,19,19,0,0,0.000000,通过初筛,未触发排除规则
+97d2b0cb-0707-4fec-8bb6-0db6998cfb84,Abflussbahnen,82,9,9,0,0,0.000000,通过初筛,未触发排除规则
+1115d948-5c04-4081-8d22-898473f84389,an der Elbe,34,14,14,0,2,0.142857,通过初筛,未触发排除规则
+2957b924-e5e5-48ac-8937-a35f16360c8a,an der Weißeritz und dem Lockwitzbach,500,14,12,2,2,0.142857,通过初筛,未触发排除规则
+13f8f2e0-1e4b-41f8-b6d8-43eff032e0b9,an Gewässern zweiter Ordnung,500,18,18,0,0,0.000000,通过初筛,未触发排除规则
+b69f1f9e-47f5-49d8-8d71-71ddd943ae0f,Erosionsabtragsflächen,41,12,12,0,0,0.000000,通过初筛,未触发排除规则
+ce61a67c-9df3-4aad-beec-35b1308d7eba,Fahrscheinautomaten,500,5,5,0,0,0.000000,通过初筛,未触发排除规则
+912cff6a-30ad-441f-a0d0-4f71ec0f6b85,Fließgewässer,500,26,26,0,0,0.000000,通过初筛,未触发排除规则
+1324ce54-46e2-41f2-92c6-cd0865430b39,im Abwassersystem,21,14,14,0,0,0.000000,通过初筛,未触发排除规则
+0805b6f2-9c74-40a1-9b14-290274473e72,im Grundwasser,80,14,13,1,3,0.214286,通过初筛,未触发排除规则
+caa94d38-aa7d-4cd1-b4d0-cabef937ec8c,Migrationsbedarf der Fischfauna in Sachsen mit Lachs 2024,500,21,21,0,0,0.000000,通过初筛,未触发排除规则
+474:6534,Straßennamen gesamt,1528,6,6,0,0,0.000000,通过初筛,未触发排除规则
+845c712d-8055-4fa6-a7b5-3eda342fe0dd,Auslagestellen - Bestellkarten Hausabholung,38,7,7,0,0,0.000000,通过初筛,未触发排除规则
+833c0958-94c5-4d76-87f7-e02e7faef33c,Bewohnerparkgebiete,67,10,10,0,0,0.000000,通过初筛,未触发排除规则
+d75fdea7-356a-4a90-9077-4d0029b9685a,Gebiete mit nutzungsbedingt erhöhtem Oberflächenabfluss,97,8,8,0,0,0.000000,通过初筛,未触发排除规则
+d52fda30-a6e3-416e-b773-82f3618119f2,Grundwassermessnetze,500,17,17,0,0,0.000000,通过初筛,未触发排除规则
+a9c7b0a7-13b9-470c-8ce5-11d9ae12d23e,Hochwasserrisikogebiete in Sachsen,100,9,9,0,0,0.000000,通过初筛,未触发排除规则
+697b5ed3-231f-4772-8993-6bec288960c7,Hochwasserrisikokarte - Anzahl der betroffenen Einwohner HQ100,100,7,7,0,0,0.000000,通过初筛,未触发排除规则
+2f2a588c-bec1-4c09-9642-7009fc59c938,Hochwasserrisikokarte - Anzahl der betroffenen Einwohner HQ20,100,7,7,0,0,0.000000,通过初筛,未触发排除规则
+109311a4-08df-478e-adc5-4ee1b9622ab5,Hochwasserrisikokarte - Anzahl der betroffenen Einwohner HQ300,100,7,7,0,0,0.000000,通过初筛,未触发排除规则
+23dc4c65-055c-4e8d-82b0-983aff93a7a9,Hochwasserrisikokarte - Flächennutzung HQ100,100,7,7,0,0,0.000000,通过初筛,未触发排除规则
+0a3b7615-0fd3-4518-8a75-73c6dcb4badd,Hochwasserrisikokarte - Flächennutzung HQ20,100,7,7,0,0,0.000000,通过初筛,未触发排除规则
+44d2b522-9170-43a5-8ad4-aeb033534a42,Hochwasserrisikokarte - Flächennutzung HQ300,100,7,7,0,0,0.000000,通过初筛,未触发排除规则
+3e189603-822a-41b4-9161-88a2ce25dfd1,Kartierungsgebiet,500,7,7,0,0,0.000000,通过初筛,未触发排除规则
+248d86e7-fca6-4777-a8ce-d11106f62c14,Lkw-Vorrangroutennetz,74,2,2,0,0,0.000000,通过初筛,未触发排除规则
+d3c737e5-27bc-4e18-ac71-449335e51069,"Neue Baugebiete, neue Verkehrsflächen (Stand 2017)",500,10,10,0,0,0.000000,通过初筛,未触发排除规则
+c2709926-777a-4ba9-935e-87940e58cb92,PAREA_D - Wasserschutzgebiete Sachsen für Upload WasserBLIcK,500,17,17,0,0,0.000000,通过初筛,未触发排除规则
+7636e47b-a5c4-4294-bcb9-1bed92591267,"Plan Hochwasservorsorge Dresden - Elbe, Defizitgebiete (Siedlungsbereiche mit verbleibendem Schutzgrad kleiner HQ100) 2010",28,8,8,0,0,0.000000,通过初筛,未触发排除规则
+a5881c63-5028-43cd-a03c-bafe86dfc900,"Plan Hochwasservorsorge Dresden - Gewässer 2. Ordnung, Defizitgebiete (Siedlungsbereiche mit verbleibendem Schutzgrad kleiner HQ100), 2010",26,8,8,0,0,0.000000,通过初筛,未触发排除规则
+7d490821-cbe9-4e0f-94db-1c254716aed4,SachsenNetz Rad,500,7,7,0,0,0.000000,通过初筛,未触发排除规则
+6fee5275-30b2-4295-b08a-2f57c0ef0fb8,Trinkwasserschutzgebiete,25,24,24,0,0,0.000000,通过初筛,未触发排除规则

@@ -1,0 +1,32 @@
+{
+  "catalog_rows": 3957,
+  "excluded_ids": 166,
+  "candidates": 961,
+  "download_attempted_datasets": 315,
+  "read_success": 140,
+  "accepted": 98,
+  "decisions": {
+    "Failed": 175,
+    "Quality rejected": 42,
+    "Accepted": 98,
+    "Duplicate": 141,
+    "Unavailable": 236
+  },
+  "primary_topics": {
+    "L12": 6,
+    "L03": 17,
+    "L05": 34,
+    "L06": 14,
+    "L04": 13,
+    "L07": 14
+  },
+  "all_topic_matches": {
+    "L12": 6,
+    "L03": 18,
+    "L05": 35,
+    "L04": 14,
+    "L06": 16,
+    "L07": 14
+  },
+  "quality_conversion_rejections": 2
+}

@@ -1,0 +1,239 @@
+﻿gml_id,OBJECTID,OWK_ID,OWK_Name,Gewässerart,ECO_Schadstoffe,Ueberschrittene_ECO_Schadstoffe
+Flussgebietsspezifische_Schadstoffe.2,2,DESN_537182,Rotes Wasser,RW,Überschreitung,"Arsen, Zink"
+Flussgebietsspezifische_Schadstoffe.4,4,DESN_5371636,Großdrebnitzer Bach,RW,Überschreitung,"Flufenacet, Diflufenican"
+Flussgebietsspezifische_Schadstoffe.6,6,DESN_542656,Drebacher Bach,RW,Überschreitung,Zink
+Flussgebietsspezifische_Schadstoffe.7,7,DESN_56614-1,Feilebach-1,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.8,8,DESN_537334-2,Ketzerbach-2,RW,Überschreitung,"Diflufenican, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.10,10,DESN_53814-1,Hoyerswerdaer Schwarzwasser-1,RW,Überschreitung,"Flufenacet, Diflufenican"
+Flussgebietsspezifische_Schadstoffe.14,14,DESN_56626,Raumbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.18,18,DESN_566684-2,Obergräfenhainer-Rathendorfer Bach,RW,Überschreitung,"Imidacloprid, Diflufenican, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.19,19,DESN_5384-3,Große Röder-3,RW,Überschreitung,"Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.20,20,DESN_582486,Neugraben,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.28,28,DESN_538154,Schleichgraben,RW,Überschreitung,"Arsen, Selen, PCB 28"
+Flussgebietsspezifische_Schadstoffe.29,29,DESN_541552,Marienthaler Bach,RW,Überschreitung,Zink
+Flussgebietsspezifische_Schadstoffe.30,30,DESN_582-1,Spree-1,RW,Überschreitung,"Zink, Imidacloprid"
+Flussgebietsspezifische_Schadstoffe.31,31,DESN_53732-2,Triebisch-2,RW,Überschreitung,"Arsen, Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.32,32,DESN_566866,Pösgraben,RW,Überschreitung,"Diflufenican, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.33,33,DESN_53812-2,Klosterwasser-2,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.34,34,DESN_5373344,Dreißiger Wasser,RW,Überschreitung,"Terbutylazin, Metolachlor, Diflufenican, Omethoat, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.42,42,DESN_538446,Orla,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.44,44,DESN_5668-3,Parthe-3,RW,Überschreitung,Arsen
+Flussgebietsspezifische_Schadstoffe.45,45,DESN_538464,Jähnertbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.47,47,DESN_566634,Paradiesbach,RW,Überschreitung,Diflufenican
+Flussgebietsspezifische_Schadstoffe.49,49,DESN_541176,Bockauer Dorfbach,RW,Überschreitung,Zink
+Flussgebietsspezifische_Schadstoffe.50,50,DESN_537146,Bahra,RW,"Überschreitung, ausschlaggebend",Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.52,52,DESN_54216-1,Münzbach-1,RW,Überschreitung,"Arsen, Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.56,56,DESN_566158,Kröstaubach,RW,Überschreitung,"Bentazon, Diflufenican, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.57,57,DESN_542662,Jahnsbach,RW,Überschreitung,"Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.59,59,DESN_5381412,Schwarzwasser,RW,Überschreitung,Diflufenican
+Flussgebietsspezifische_Schadstoffe.60,60,DESN_566688-4,Eula-4,RW,Überschreitung,Arsen
+Flussgebietsspezifische_Schadstoffe.72,72,DESN_54146142,Irfersgrüner Bach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.74,74,DESN_566636,Meerchen,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.75,75,DESN_6743218,Erlichbach,RW,Überschreitung,"Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.79,79,DESN_537374,Rietzschgraben,RW,Überschreitung,Diflufenican
+Flussgebietsspezifische_Schadstoffe.80,80,DESN_537194-2,Geberbach-2,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.81,81,DESN_5494,Schwarzbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.82,82,DESN_541822,Gablenzbach,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.85,85,DESN_56672,Elstermühlgraben,RW,Überschreitung,Zink
+Flussgebietsspezifische_Schadstoffe.86,86,DESN_53732-1,Triebisch-1,RW,Überschreitung,Arsen
+Flussgebietsspezifische_Schadstoffe.88,88,DESN_54968-1,Leine-1,RW,Überschreitung,Metazachlor
+Flussgebietsspezifische_Schadstoffe.92,92,DESN_56624,Plohnbach,RW,Überschreitung,"Arsen, Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.93,93,DESN_5371822,Schwarzwasser,RW,"Überschreitung, ausschlaggebend","Arsen, Zink"
+Flussgebietsspezifische_Schadstoffe.94,94,DESN_541776,Johannesbach,RW,Überschreitung,"Chlortoluron, Flufenacet, Diflufenican"
+Flussgebietsspezifische_Schadstoffe.95,95,DESN_5426956,Altmittweidaer Bach,RW,Überschreitung,"Kupfer, Zink, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.97,97,DESN_58224,Rosenhainer Wasser,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.105,105,DESN_56688,Lösegraben,RW,Überschreitung,"Cyanid, Imidacloprid"
+Flussgebietsspezifische_Schadstoffe.106,106,DESN_54148,Plotzbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.107,107,DESN_56144_CZ,Wolfsbach (Byst?ina / Wolfsbach od pramene po ústí do Rokytnice),RW,"Überschreitung, ausschlaggebend","AOX, Fenitrothion"
+Flussgebietsspezifische_Schadstoffe.109,109,DESN_54128-3,Große Mittweida-3,RW,Überschreitung,"Zink, Imidacloprid"
+Flussgebietsspezifische_Schadstoffe.111,111,DESN_54178,Brauselochbach,RW,Überschreitung,Diflufenican
+Flussgebietsspezifische_Schadstoffe.112,112,DESN_674-5,Lausitzer Neiße-5,RW,Überschreitung,"Imidacloprid, Flufenacet, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.114,114,DESN_541116,Kleine Pyra,RW,Überschreitung,"Arsen, Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.117,117,DESN_58248-4,Weißer Schöps-4,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.121,121,DESN_53733464,Schrebitzer Bach,RW,Überschreitung,Diflufenican
+Flussgebietsspezifische_Schadstoffe.122,122,DESN_53846,Promnitz,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.127,127,DESN_5822888,Altes Wasser,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.128,128,DESN_5412892,Oswaldbach,RW,Überschreitung,Zink
+Flussgebietsspezifische_Schadstoffe.129,129,DESN_5416-2,Lungwitzbach-2,RW,Überschreitung,"Zink, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.131,131,DESN_54244,Langhennersdorfer Bach,RW,Überschreitung,"Flufenacet, Diflufenican"
+Flussgebietsspezifische_Schadstoffe.132,132,DESN_5496-2,Lober-2,RW,Überschreitung,"Zink, Imidacloprid"
+Flussgebietsspezifische_Schadstoffe.133,133,DESN_54-5,Mulde-5,RW,Überschreitung,"Arsen, Zink"
+Flussgebietsspezifische_Schadstoffe.134,134,DESN_5371464,Mordgrundbach,RW,Überschreitung,Flufenacet
+Flussgebietsspezifische_Schadstoffe.135,135,DESN_5666-4B,Pleiße-4b,RW,Überschreitung,"Arsen, Zink, Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.137,137,DESN_5424-1,Große Striegis-1,RW,Überschreitung,Arsen
+Flussgebietsspezifische_Schadstoffe.138,138,DESN_67414-3,Mandau-3,RW,Überschreitung,"Imidacloprid, Diazinon"
+Flussgebietsspezifische_Schadstoffe.144,144,DESN_53792-2,Dommitzscher Grenzbach-2,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.145,145,DESN_5426864,Rote Pockau,RW,Überschreitung,"Arsen, Zink"
+Flussgebietsspezifische_Schadstoffe.146,146,DESN_5373822,Alzenteichbach,RW,Überschreitung,"Bentazon, Imidacloprid"
+Flussgebietsspezifische_Schadstoffe.147,147,DESN_5666884-2,Heinersdorfer Bach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.156,156,DESN_5426822,Seiffener Bach,RW,Überschreitung,"Arsen, Kupfer"
+Flussgebietsspezifische_Schadstoffe.160,160,DESN_54152,Reinsdorfer Bach,RW,Überschreitung,"Zink, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.161,161,DESN_549718-1,Gienickenbach,RW,Überschreitung,"Bentazon, Diflufenican"
+Flussgebietsspezifische_Schadstoffe.163,163,DESN_5426986-2,Mortelbach-2,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.166,166,DESN_582-4,Spree-4,RW,Überschreitung,Arsen
+Flussgebietsspezifische_Schadstoffe.167,167,DESN_53848-1B,Dobrabach-1b,RW,Überschreitung,Arsen
+Flussgebietsspezifische_Schadstoffe.168,168,DESN_542134-2,Großhartmannsdorfer Bach-2,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.169,169,DESN_5418-1,Zwönitz-1,RW,Überschreitung,"Arsen, Imidacloprid"
+Flussgebietsspezifische_Schadstoffe.170,170,DESN_674-6,Lausitzer Neiße-6,RW,Überschreitung,"Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.175,175,DESN_566152,Kemnitzbach,RW,Überschreitung,Selen
+Flussgebietsspezifische_Schadstoffe.179,179,DESN_53234-1,Zwota,RW,Überschreitung,"Arsen, Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.182,182,DESN_6741452,Pochebach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.183,183,DESN_5372-3B,Weißeritz-3b,RW,Überschreitung,"Arsen, Zink, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.184,184,DESN_542698-2,Eulitzbach-2,RW,Überschreitung,"Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.188,188,DESN_674-4,Lausitzer Neiße-4,RW,Überschreitung,"PCB 138, PCB 153, PCB 180, Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.193,193,DESN_542624,Lampertsbach,RW,Überschreitung,"PCB 52, PCB 101, PCB 138, PCB 153, PCB 180"
+Flussgebietsspezifische_Schadstoffe.194,194,DESN_541814,Gornsdorfer Bach,RW,Überschreitung,Arsen
+Flussgebietsspezifische_Schadstoffe.196,196,DESN_56692,Neue Luppe,RW,Überschreitung,"PCB 138, Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.198,198,DESN_5-2,Elbe-2,RW,Überschreitung,"PCB 101, PCB 138, PCB 153, PCB 180, Imidacloprid"
+Flussgebietsspezifische_Schadstoffe.200,200,DESN_542686-1A_CZ,Schwarze Pockau-1a (?erná / Schwarze Pockau od pramene po státní hranici),RW,"Überschreitung, ausschlaggebend","AOX, Eisen"
+Flussgebietsspezifische_Schadstoffe.205,205,DESN_538-4,Schwarze Elster-4,RW,Überschreitung,"Zink, Chloridazon"
+Flussgebietsspezifische_Schadstoffe.206,206,DESN_5426-3,Zschopau-3,RW,Überschreitung,"Zink, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.208,208,DESN_537184,Biela,RW,"Überschreitung, ausschlaggebend","Arsen, Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.209,209,DESN_67414-1,Mandau-1,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.210,210,DESN_56662,Koberbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.212,212,DESN_53722-2,Rote Weißeritz-2,RW,Überschreitung,"Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.213,213,DESN_54-7,Mulde-7,RW,Überschreitung,"Arsen, Zink"
+Flussgebietsspezifische_Schadstoffe.214,214,DESN_6743292,Kemnitzbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.215,215,DESN_54918-2,Ottendorfer Saubach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.228,228,DESN_5373652,Grauschwitzbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.229,229,DESN_537496,Grüner Mühlgraben,RW,Überschreitung,"Imidacloprid, Diflufenican"
+Flussgebietsspezifische_Schadstoffe.230,230,DESN_542654,Hüttenbach,RW,Überschreitung,Zink
+Flussgebietsspezifische_Schadstoffe.238,238,DESN_582484,Großer Graben,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.240,240,DESN_53718-1,Müglitz-1,RW,Überschreitung,"Arsen, Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.241,241,DESN_54158,Dorfbach Oberschindmaas,RW,Überschreitung,"Arsen, Imidacloprid"
+Flussgebietsspezifische_Schadstoffe.242,242,DESN_674722,Braunsteichgraben,RW,Überschreitung,Arsen
+Flussgebietsspezifische_Schadstoffe.247,247,DESN_537334-1,Ketzerbach-1,RW,Überschreitung,"Terbutylazin, Metolachlor, Pirimicarb, Flufenacet, Diflufenican, Omethoat, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.248,248,DESN_54256,Gärtitzer Bach,RW,Überschreitung,"Flufenacet, Diflufenican, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.249,249,DESN_53718-2,Müglitz-2,RW,Überschreitung,Arsen
+Flussgebietsspezifische_Schadstoffe.250,250,DESN_56668-2,Wyhra-1,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.251,251,DESN_5496-3,Lober-3,RW,Überschreitung,"Arsen, Zink, Imidacloprid, Flufenacet, Diflufenican"
+Flussgebietsspezifische_Schadstoffe.253,253,DESN_53812-1,Klosterwasser-1,RW,Überschreitung,"Diflufenican, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.257,257,DESN_54268-3,Flöha-1,RW,Überschreitung,"Arsen, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.260,260,DESN_5373346,Käbschützer Bach,RW,Überschreitung,Diflufenican
+Flussgebietsspezifische_Schadstoffe.261,261,DESN_542-3,Freiberger Mulde-3,RW,Überschreitung,"Arsen, Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.262,262,DESN_54118-1,Filzbach,RW,"Überschreitung, ausschlaggebend",Cyanid
+Flussgebietsspezifische_Schadstoffe.263,263,DESN_537348-2,Keppritzbach-2,RW,Überschreitung,"Terbutylazin, Metolachlor, Pirimicarb, Diflufenican, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.265,265,DESN_538142,Silberwasser,RW,Überschreitung,Diflufenican
+Flussgebietsspezifische_Schadstoffe.266,266,DESN_53812-3,Klosterwasser-3,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.271,271,DESN_53844-2,Kleine Röder-2,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.272,272,DESN_582288,Albrechtsbach,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.273,273,DESN_542468,Pahlbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.274,274,DESN_566692-1,Göselbach-1,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.278,278,DESN_542412,Erbisdorfer Wasser,RW,Überschreitung,"Arsen, Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.284,284,DESN_54916-2,Mühlbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.287,287,DESN_674-9,Lausitzer Neiße-9,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.288,288,DESN_542686-2,Schwarze Pockau-2,RW,Überschreitung,"Arsen, Zink"
+Flussgebietsspezifische_Schadstoffe.289,289,DESN_5418-3,Chemnitz-1,RW,Überschreitung,"Flufenacet, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.290,290,DESN_537228,Oelsabach,RW,Überschreitung,"Terbutylazin, Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.291,291,DESN_5668-1,Parthe-1,RW,Überschreitung,"Epoxiconazol, Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.292,292,DESN_5424-3,Große Striegis-3,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.294,294,DESN_537148,Seidewitz,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.302,302,DESN_566-11,Weiße Elster-11,RW,Überschreitung,"Zink, PCB 138, Flufenacet, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.303,303,DESN_54914-1,Mutzschener Wasser-1,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.306,306,DESN_5426936,Mühlbach,RW,Überschreitung,Diflufenican
+Flussgebietsspezifische_Schadstoffe.308,308,DESN_5421324,Helbigsdorfer Bach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.309,309,DESN_541532,Planitzbach,RW,Überschreitung,Zink
+Flussgebietsspezifische_Schadstoffe.310,310,DESN_5-1,Elbe-1,RW,Überschreitung,"Zink, PCB 101, PCB 138, PCB 153, PCB 180, Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.313,313,DESN_5374-2,Schwarzer Graben-2,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.315,315,DESN_541286,Schwarzbach,RW,Überschreitung,"Arsen, Zink"
+Flussgebietsspezifische_Schadstoffe.317,317,DESN_5822-3,Löbauer Wasser-3,RW,Überschreitung,"Metolachlor, Imidacloprid, Omethoat, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.318,318,DESN_674-3,Lausitzer Neiße-3,RW,Überschreitung,"Arsen, Kupfer, PCB 138, PCB 153, PCB 180, Imidacloprid, Flufenacet, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.319,319,DESN_674-8,Lausitzer Neiße-8,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.320,320,DESN_5426986-1,Mortelbach-1,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.321,321,DESN_5372-1,Weißeritz-1,RW,"Überschreitung, ausschlaggebend",Imidacloprid
+Flussgebietsspezifische_Schadstoffe.324,324,DESN_67414-2,Mandau-2,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.325,325,DESN_566688-1,Eula-1,RW,Überschreitung,Diflufenican
+Flussgebietsspezifische_Schadstoffe.326,326,DESN_542-5,Freiberger Mulde-5,RW,Überschreitung,"Arsen, Zink"
+Flussgebietsspezifische_Schadstoffe.328,328,DESN_5372172,Höckenbach,RW,Überschreitung,"Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.329,329,DESN_53734-3,Jahna-3,RW,Überschreitung,"Imidacloprid, Diflufenican, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.330,330,DESN_566696,Floßgraben,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.331,331,DESN_5426-1,Zschopau-1,RW,Überschreitung,"Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.333,333,DESN_5666-2,Pleiße-2,RW,Überschreitung,"Zink, Imidacloprid, Omethoat, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.336,336,DESN_5426818,Mortelbach,RW,"Überschreitung, ausschlaggebend",Kupfer
+Flussgebietsspezifische_Schadstoffe.337,337,DESN_5666886,Jordanbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.343,343,DESN_54118-2,Zschorlaubach,RW,Überschreitung,"Arsen, Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.344,344,DESN_5426-2,Zschopau-2,RW,Überschreitung,"Zink, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.345,345,DESN_54262,Sehma,RW,Überschreitung,"Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.348,348,DESN_537348-1,Keppritzbach-1,RW,Überschreitung,"Chlortoluron, Metolachlor, Diflufenican, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.351,351,DESN_537346,Mehltheuer Bach,RW,Überschreitung,"Bentazon, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.354,354,DESN_54912,Thümmlitzbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.355,355,DESN_542682_CZ,Schweinitz (Svídnice / Schweinitz od pramene po Flájský potok / Flöha),RW,"Überschreitung, ausschlaggebend",AOX
+Flussgebietsspezifische_Schadstoffe.357,357,DESN_5418-4,Chemnitz-2,RW,Überschreitung,"Imidacloprid, Diazinon, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.358,358,DESN_537316-1,Wilde Sau-1,RW,Überschreitung,Diflufenican
+Flussgebietsspezifische_Schadstoffe.360,360,DESN_53716-2,Wesenitz-2,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.364,364,DESN_54246,Kleine Striegis,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.366,366,DESN_56614-2,Feilebach-2,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.372,372,DESN_54-6,Mulde-6,RW,Überschreitung,"Arsen, Zink"
+Flussgebietsspezifische_Schadstoffe.376,376,DESN_582-3,Spree-3,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.382,382,DESN_5382-3,Pulsnitz-3,RW,Überschreitung,Arsen
+Flussgebietsspezifische_Schadstoffe.383,383,DESN_54248,Klatschbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.384,384,DESN_566184,Treuener Wasser,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.388,388,DESN_5372-2,Weißeritz-2,RW,"Überschreitung, ausschlaggebend",Zink
+Flussgebietsspezifische_Schadstoffe.389,389,DESN_582286,Drehsaer Wasser,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.390,390,DESN_5-0_CZ,Elbe-0 (Labe od toku Jílovský potok po tok Kirnitzsch),RW,Überschreitung,"EDTA, PCB 101, PCB 138, PCB 153, PCB 180, Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.392,392,DESN_674142,Leutersdorfer Bach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.399,399,DESN_537336,Nieschützbach,RW,Überschreitung,Flufenacet
+Flussgebietsspezifische_Schadstoffe.400,400,DESN_542192,Kleinwaltersdorfer Bach,RW,Überschreitung,Arsen
+Flussgebietsspezifische_Schadstoffe.408,408,DESN_54266,Wilisch,RW,Überschreitung,"Arsen, Zink"
+Flussgebietsspezifische_Schadstoffe.412,412,DESN_54176-2,Frohnbach-2,RW,Überschreitung,Zink
+Flussgebietsspezifische_Schadstoffe.414,414,DESN_566-1,Weiße Elster-1,RW,"Überschreitung, ausschlaggebend","Arsen, Zink, Imidacloprid"
+Flussgebietsspezifische_Schadstoffe.415,415,DESN_54268642,Schlettenbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.418,418,DESN_5424-2,Große Striegis-2,RW,Überschreitung,Arsen
+Flussgebietsspezifische_Schadstoffe.419,419,DESN_53742,Heidebach,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.420,420,DESN_542-2,Freiberger Mulde-2,RW,Überschreitung,Zink
+Flussgebietsspezifische_Schadstoffe.423,423,DESN_537194-1,Geberbach-1,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.428,428,DESN_5662-3,Göltzsch-3,RW,Überschreitung,"Arsen, Zink, Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.433,433,DESN_538474,Heidelache,RW,Überschreitung,Arsen
+Flussgebietsspezifische_Schadstoffe.435,435,DESN_566692-2,Göselbach-2,RW,Überschreitung,"Zink, Imidacloprid, Omethoat, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.440,440,DESN_541922,Frankenauer Bach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.444,444,DESN_5666882,Kleine Eula,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.445,445,DESN_566898,Nördliche Rietzschke,RW,Überschreitung,"Zink, Mecoprop, Imidacloprid"
+Flussgebietsspezifische_Schadstoffe.447,447,DESN_5662-2,Göltzsch-2,RW,Überschreitung,Zink
+Flussgebietsspezifische_Schadstoffe.449,449,DESN_67418,Kemmlitzbach,RW,Überschreitung,Flufenacet
+Flussgebietsspezifische_Schadstoffe.452,452,DESN_541892,Kappelbach,RW,Überschreitung,"Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.456,456,DESN_54-3,Mulde-3,RW,Überschreitung,"Kupfer, Zink, PCB 28, PCB 52, PCB 101"
+Flussgebietsspezifische_Schadstoffe.463,463,DESN_5416-1,Lungwitzbach-1,RW,Überschreitung,Zink
+Flussgebietsspezifische_Schadstoffe.468,468,DESN_53849222,Bierlichtbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.469,469,DESN_54914-2,Mutzschener Wasser-2,RW,Überschreitung,Metolachlor
+Flussgebietsspezifische_Schadstoffe.471,471,DESN_56618-2,Trieb-2,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.472,472,DESN_53814-2,Hoyerswerdaer Schwarzwasser-2,RW,Überschreitung,"Diflufenican, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.473,473,DESN_537338,Goltzschabach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.475,475,DESN_5669222,Zschampert,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.476,476,DESN_674-10,Lausitzer Neiße-10,RW,Überschreitung,"Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.477,477,DESN_5496-4,Lober-Leine-Kanal,RW,Überschreitung,"Arsen, Zink, Imidacloprid, Flufenacet, Diflufenican"
+Flussgebietsspezifische_Schadstoffe.481,481,DESN_54182-1,Würschnitz-1,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.485,485,DESN_67432-1,Pließnitz-1,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.486,486,DESN_6743296,Gaule,RW,Überschreitung,"Metazachlor, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.487,487,DESN_54162,Hegebach,RW,Überschreitung,Zink
+Flussgebietsspezifische_Schadstoffe.490,490,DESN_549152,Launzige,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.491,491,DESN_566146,Schafbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.492,492,DESN_566136,Görnitzbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.493,493,DESN_537344,Kleine Jahna,RW,Überschreitung,"Nicosulfuron, Dimoxystrobin"
+Flussgebietsspezifische_Schadstoffe.498,498,DESN_54962,Freirodaer Bach,RW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.503,503,DESN_566612,Neumarker Bach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.504,504,DESN_5384-5,Große Röder-5,RW,Überschreitung,"PCB 138, PCB 153, Imidacloprid"
+Flussgebietsspezifische_Schadstoffe.505,505,DESN_538-3,Schwarze Elster-3,RW,Überschreitung,"Chloridazon, Imidacloprid"
+Flussgebietsspezifische_Schadstoffe.506,506,DESN_542-4,Freiberger Mulde-4,RW,Überschreitung,"Arsen, Zink"
+Flussgebietsspezifische_Schadstoffe.513,513,DESN_54-4,Mulde-4,RW,Überschreitung,"Arsen, Zink"
+Flussgebietsspezifische_Schadstoffe.515,515,DESN_56686,Threne,RW,Überschreitung,"Arsen, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.517,517,DESN_58222,Cunnersdorfer Wasser,RW,Überschreitung,"Diflufenican, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.518,518,DESN_5412-2,Schwarzwasser-1,RW,Überschreitung,"Zink, PCB 138, PCB 153, PCB 180"
+Flussgebietsspezifische_Schadstoffe.520,520,DESN_538126,Kleinhänchener Wasser,RW,Überschreitung,Diflufenican
+Flussgebietsspezifische_Schadstoffe.521,521,DESN_53848-2,Dobrabach-2,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.522,522,DESN_58252-2,Kleine Spree-2,RW,Überschreitung,Arsen
+Flussgebietsspezifische_Schadstoffe.526,526,DESN_537316-2,Wilde Sau-2,RW,Überschreitung,Diflufenican
+Flussgebietsspezifische_Schadstoffe.527,527,DESN_5412-3,Schwarzwasser-2,RW,Überschreitung,"Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.528,528,DESN_5668-4,Parthe-4,RW,Überschreitung,"Kupfer, Zink, Imidacloprid"
+Flussgebietsspezifische_Schadstoffe.529,529,DESN_54134,Schlema,RW,Überschreitung,"Arsen, Kupfer, Zink"
+Flussgebietsspezifische_Schadstoffe.531,531,DESN_53736-1,Döllnitz-1,RW,Überschreitung,"Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.533,533,DESN_53792-1,Dommitzscher Grenzbach-1,RW,Überschreitung,Triclosan
+Flussgebietsspezifische_Schadstoffe.536,536,DESN_542418,Schirmbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.541,541,DESN_542634-1_CZ,Pöhla-1 (Polava / Pöhlbach od pramene po státní hranici),RW,Überschreitung,Kupfer
+Flussgebietsspezifische_Schadstoffe.545,545,DESN_5384-4,Große Röder-4,RW,Überschreitung,"Imidacloprid, Nicosulfuron"
+Flussgebietsspezifische_Schadstoffe.546,546,DESN_538444,Mittelwasser,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.548,548,DESN_537168,Schullwitzbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.555,555,DESN_566632,Lauterbach,RW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.558,558,DESN_566922,Alte Luppe,RW,Überschreitung,"Kupfer, Zink, PCB 138, PCB 153, PCB 180, Diflufenican"
+Flussgebietsspezifische_Schadstoffe.562,562,DESN_067,Talsperre Malter,LW,Überschreitung,Nicosulfuron
+Flussgebietsspezifische_Schadstoffe.575,575,DESN_055,Stausee Rötha,LW,Überschreitung,Imidacloprid
+Flussgebietsspezifische_Schadstoffe.581,581,DESN_074,Talsperre Schömbach,LW,Überschreitung,Nicosulfuron

@@ -1,0 +1,23 @@
+﻿group_id,graph_count,split,origins,evidence,representative_title
+GROUP_05bdf26e81c0,5,validation,original,same specific product description and publisher,im Grundwasser
+GROUP_0dde5ec3204b,4,train,new,"family: DRESDEN_ROAD_NETWORK; specific shared title term and near-identical schema, same publisher",Beschriftung - Verkehrswege
+GROUP_1250cb817b11,7,train,original,"family: WRRL_OWK; previous group_id: DUP_04; previous series_group_id: SER_WRRL; previous sha256: 8cc2e42ad0bdfc87457db7d886ff1901b007af37eb05661b0d78500542c93604; similar title and field schema, same publisher; source SHA256; specific shared title term and near-identical schema, same publisher",WRRL: Ökologischer Zustand OWK 2022-2027 - benthische wirbellose Fauna
+GROUP_144ad14e0617,6,test,new,"family: DRESDEN_CYCLE_ROUTES; specific shared title term and near-identical schema, same publisher",Wegweisungsnetz Rad - Zielpunkte
+GROUP_1d40f8a2fe49,3,train,new,"family: DRESDEN_MOBILITY_POINTS; similar title and field schema, same publisher","Mobilitätspunkte - Konzept, Planung"
+GROUP_33b2956dbb28,2,test,new,"family: DRESDEN_UNEMPLOYMENT_MD1; similar title and field schema, same publisher",Arbeitslose 2018ff. (MD1): Quartalszahlen
+GROUP_4faf2c787fb9,12,train,new,"family: DRESDEN_POP_OD; similar title and field schema, same publisher; specific shared title term and near-identical schema, same publisher","Einwohner   (MD_2.1e) 2014 - 31.12. (OD_Bevölkerung):  ab Stadtteil, Hauptwohner, 13 Altersklassen"
+GROUP_588e6f4fbbc7,2,test,new,family: DRESDEN_BUILDING_ACTIVITY,"Bautätigkeit (MD1.1.1) 1992ff.: (OD_Bauen_Wohnen): Baugenehmigungen, ab Stadtteil (Aktualisierung quartalsweise)"
+GROUP_67094702d714,3,test,new,"family: DRESDEN_WATER_TEMP; similar title and field schema, same publisher",2013: Temperatur 1m unter Wasserspiegel (Messwerte in Dresden)
+GROUP_68ae9c2e0bdf,2,validation,new|original,"specific shared title term and near-identical schema, same publisher",Straßennamen aktuell
+GROUP_69ba145f8f86,14,test,original,"family: KUEK5; previous series_group_id: SER_KUEK5; similar title and field schema, same publisher; specific shared title term and near-identical schema, same publisher","Katasterübersichtskarte (KUEK5) - Verkehr, Verkehrswege (unten)"
+GROUP_76550cc7c7b2,6,validation,original,"family: HWRK; previous group_id: DUP_01; previous group_id: DUP_02; previous group_id: DUP_03; previous series_group_id: SER_HWRK; previous sha256: 1ab81735daa98ccda108bc0ea7e07552bf0be1bf52cad9b18d9cf6773cc78a05; previous sha256: 9325299fb0f3139454d0ec836cdcdbf527ba23621b7228419c11e6e3c4f8459f; previous sha256: c4651708ee009d48efecd566e8563de10f583bd8e7565a6b0b9a5e361593dfaf; similar title and field schema, same publisher; source SHA256",Hochwasserrisikokarte - Flächennutzung HQ20
+GROUP_7a95f20bd194,6,train,original,"family: SKN; similar title and field schema, same publisher",Straßenknotennetz 1:25000 (SKN25) - Knoten
+GROUP_80766d55a60e,7,train,original,family: INSPIRE_SN; previous series_group_id: SER_INSPIRE_SN,INSPIRE SN Adressen
+GROUP_94b96afc4e97,3,train,new,"family: DRESDEN_TAX; similar title and field schema, same publisher; specific shared title term and near-identical schema, same publisher",Steuerstatistik pro Einwohner Dresden Jahre (MD1)
+GROUP_99241121fef9,8,train,original,"family: INFO_BF; previous series_group_id: SER_INFO_BF; similar title and field schema, same publisher; specific shared title term and near-identical schema, same publisher",Infoportal Barrierefreiheit - Verkehr - Eingänge
+GROUP_a8896b591c4c,5,train,original,"family: KALT_VOLUME; previous series_group_id: SER_KALT; same specific product description and publisher; similar title and field schema, same publisher",Spezifischer Kaltluftvolumenstrom zu Sonnenuntergang [m³ pro m und s]
+GROUP_aa6a2eac23a3,3,train,new,family: LEIPZIG_BUILDING_ANNUAL,"Baugenehmigungen (Jahreszahlen, kleinräumig)"
+GROUP_b57336dfbe20,9,train,new|original,Dresden block-surface cadastral schema,Sonstige Flächen
+GROUP_c467201f5bb4,3,validation,new,"family: DRESDEN_ENTERPRISE_STALA; similar title and field schema, same publisher","Unternehmen - Register StaLa (MD5) OpenData 2019 - 2020.: ab Stadtteil, WZ 2008 (2-Steller), Beschäftigtengrößenklassen, Niederlassungen"
+GROUP_d9ab4de8a7c7,2,validation,original,"family: HWPV_DRESDEN; previous series_group_id: SER_HWPV; similar title and field schema, same publisher","Plan Hochwasservorsorge Dresden - Elbe, Defizitgebiete (Siedlungsbereiche mit verbleibendem Schutzgrad kleiner HQ100) 2010"
+GROUP_e8fb547052c6,2,test,new,family: DRESDEN_WIND,mittlere Windrichtungshäufigkeitsverteilung

@@ -1,0 +1,68 @@
+{
+  "forward_pass": "PASS",
+  "backward_pass": "PASS",
+  "parameters_unchanged": true,
+  "gradient_tensors_finite": true,
+  "loss_for_gradient_check_only": 3.085843563079834,
+  "trainable_parameter_count": 53663,
+  "tested_graph_count": 5,
+  "smallest_graph_nodes": 2,
+  "largest_graph_nodes": 44,
+  "forward_results": [
+    {
+      "dataset_id": "02308da0-6525-4356-8d1e-7b3bcb5b6d38",
+      "split": "train",
+      "nodes": 9,
+      "edges": 72,
+      "logits_shape": [
+        9,
+        17
+      ],
+      "finite": true
+    },
+    {
+      "dataset_id": "0805b6f2-9c74-40a1-9b14-290274473e72",
+      "split": "validation",
+      "nodes": 14,
+      "edges": 182,
+      "logits_shape": [
+        14,
+        17
+      ],
+      "finite": true
+    },
+    {
+      "dataset_id": "06ed080e-542f-4a5b-86d2-ac061a4a1423",
+      "split": "test",
+      "nodes": 11,
+      "edges": 110,
+      "logits_shape": [
+        11,
+        17
+      ],
+      "finite": true
+    },
+    {
+      "dataset_id": "248d86e7-fca6-4777-a8ce-d11106f62c14",
+      "split": "train",
+      "nodes": 2,
+      "edges": 2,
+      "logits_shape": [
+        2,
+        17
+      ],
+      "finite": true
+    },
+    {
+      "dataset_id": "74e57316-067e-4ac3-b4b7-dc008c8d99e9",
+      "split": "train",
+      "nodes": 44,
+      "edges": 1892,
+      "logits_shape": [
+        44,
+        17
+      ],
+      "finite": true
+    }
+  ]
+}

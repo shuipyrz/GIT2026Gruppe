@@ -1,0 +1,501 @@
+﻿objectid,baumnummer,gattung,ga_lang_wiss,ga_lang_deutsch,pflanzjahr,baumhoehe,kr_durchm,st_durchm,st_umfang,gebiet,strasse,ot,objektkuerzel,gefaellt_am,nachpflanzung_geplant,status_patenbaum,patenschaftsnummer,standzeitraum,letzte_bewaesserung,fme_tstamp
+40837073,173904,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,2026.0,5.0,1.5,6.0,19.0,Gewässer,Elstermühlgraben,Zentrum-West,67.41.05.01,,,frei,,1,,2026-12-03
+40837074,173891,Gleditsia,Gleditsia triacanthos 'Sunburst',Gleditschie 'Sunburst',2026.0,5.0,2.5,6.0,19.0,Gewässer,Elstermühlgraben,Zentrum-West,67.41.05.01,,,frei,,1,,2026-12-03
+40837075,173892,Salix,Salix alba 'Tristis',Hänge-Weide,2026.0,6.0,3.0,7.0,22.0,Gewässer,Elstermühlgraben,Zentrum-West,67.41.05.01,,,frei,,1,,2026-12-03
+40837076,173893,Salix,Salix alba 'Tristis',Hänge-Weide,2026.0,7.0,3.0,7.0,22.0,Gewässer,Elstermühlgraben,Zentrum-West,67.41.05.01,,,frei,,1,,2026-12-03
+40837077,173894,Salix,Salix alba 'Tristis',Hänge-Weide,2026.0,7.0,3.0,7.0,22.0,Gewässer,Elstermühlgraben,Zentrum-West,67.41.05.01,,,frei,,1,,2026-12-03
+40837078,173896,Gleditsia,Gleditsia triacanthos 'Sunburst',Gleditschie 'Sunburst',2026.0,4.0,4.0,6.0,19.0,Gewässer,Elstermühlgraben,Zentrum-West,67.41.05.01,,,frei,,1,,2026-12-03
+40837079,173897,Gleditsia,Gleditsia triacanthos 'Sunburst',Gleditschie 'Sunburst',2026.0,5.0,1.5,6.0,19.0,Gewässer,Elstermühlgraben,Zentrum-West,67.41.05.01,,,frei,,1,,2026-12-03
+40837080,173898,Salix,Salix alba 'Tristis',Hänge-Weide,2026.0,6.0,3.0,8.0,25.0,Gewässer,Elstermühlgraben,Zentrum-West,67.41.05.01,,,frei,,1,,2026-12-03
+40837081,173899,Salix,Salix alba 'Tristis',Hänge-Weide,2026.0,5.0,4.0,7.0,22.0,Gewässer,Elstermühlgraben,Zentrum-West,67.41.05.01,,,frei,,1,,2026-12-03
+40837082,G45509,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837083,G45510,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837084,G45511,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837085,G45512,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837086,G45514,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837087,G45515,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837088,G45516,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837089,G45518,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837090,G45519,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837091,G45520,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837092,G45521,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837093,G45522,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837094,G45523,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837095,G45527,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837096,G45528,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837097,G45529,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837098,G45530,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837099,G45531,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837100,G45532,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837101,G45533,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837102,G45534,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837103,G45535,Rhododendron,Rhododendron 'Pink Pearl',,2017.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,10,,2026-12-03
+40837104,G49384,Rhododendron,Rhododendron 'Purpureum Grandiflorum',Rhododendron 'Purpureum Grandiflorum',2019.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,8,,2026-12-03
+40837105,G49389,Rhododendron,Rhododendron 'Purpureum Grandiflorum',Rhododendron 'Purpureum Grandiflorum',2019.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,8,,2026-12-03
+40837106,G49390,Rhododendron,Rhododendron 'Purpureum Grandiflorum',Rhododendron 'Purpureum Grandiflorum',2019.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,8,,2026-12-03
+40837107,G49391,Rhododendron,Rhododendron 'Purpureum Grandiflorum',Rhododendron 'Purpureum Grandiflorum',2019.0,,,,,Friedhöfe,Ostfriedhof,Anger-Crottendorf,F.2,,,frei,,8,,2026-12-03
+40837108,G20580,Alnus,Alnus glutinosa,Schwarz-Erle,2014.0,10.0,6.0,27.0,85.0,Gewässer,Karl-Heine-Kanal,Schönau,67.41.11.01,,,frei,,13,,2026-12-03
+40837109,G20584,Alnus,Alnus glutinosa,Schwarz-Erle,2014.0,9.0,6.0,17.0,53.0,Gewässer,Karl-Heine-Kanal,Schönau,67.41.11.01,,,frei,,13,,2026-12-03
+40837110,G20585,Alnus,Alnus glutinosa,Schwarz-Erle,2014.0,10.0,6.0,27.0,85.0,Gewässer,Karl-Heine-Kanal,Schönau,67.41.11.01,,,frei,,13,,2026-12-03
+40837111,G20609,Alnus,Alnus glutinosa,Schwarz-Erle,2014.0,11.0,6.0,22.0,69.0,Gewässer,Karl-Heine-Kanal,Schönau,67.41.11.01,,,frei,,13,,2026-12-03
+40837112,G20611,Alnus,Alnus glutinosa,Schwarz-Erle,2014.0,10.0,6.0,16.0,50.0,Gewässer,Karl-Heine-Kanal,Schönau,67.41.11.01,,,frei,,13,,2026-12-03
+40837113,G20624,Alnus,Alnus glutinosa,Schwarz-Erle,2014.0,10.0,6.0,28.0,88.0,Gewässer,Karl-Heine-Kanal,Schönau,67.41.11.01,,,frei,,13,,2026-12-03
+40837114,173890,Gleditsia,Gleditsia triacanthos 'Sunburst',Gleditschie 'Sunburst',2026.0,4.0,3.0,7.0,22.0,Gewässer,Elstermühlgraben,Zentrum-West,67.41.05.01,,,angeboten,10383,1,,2026-12-03
+40837115,173895,Gleditsia,Gleditsia triacanthos 'Sunburst',Gleditschie 'Sunburst',2026.0,5.0,2.5,7.0,22.0,Gewässer,Elstermühlgraben,Zentrum-West,67.41.05.01,,,reserviert,10396,1,,2026-12-03
+40837116,173889,Quercus,Quercus cerris,Zerr-Eiche,2026.0,7.0,1.0,8.0,25.0,Gewässer,Elstermühlgraben,Zentrum-West,67.41.05.01,,,vergeben,10040,1,,2026-12-03
+40837117,173914,Quercus,Quercus cerris,Zerr-Eiche,2026.0,6.0,2.0,8.0,25.0,Gewässer,Elstermühlgraben,Zentrum-West,67.41.05.01,,,vorgemerkt,7004,1,,2026-12-03
+40837118,139271,Acer,Acer platanoides,Spitz-Ahorn,,15.0,6.0,26.0,82.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837119,139274,Ulmus,Ulmus species,Ulme,,8.0,6.0,15.0,47.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837120,139278,Acer,Acer pseudoplatanus,Berg-Ahorn,,20.0,15.0,55.0,173.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837121,139290,Fraxinus,Fraxinus species,Esche,,18.0,7.0,28.0,88.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837122,139303,Fraxinus,Fraxinus excelsior,Gemeine Esche,,13.0,7.0,25.0,79.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837123,139305,Ulmus,Ulmus species,Ulme,,10.0,8.0,30.0,94.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837124,139306,Ulmus,Ulmus species,Ulme,,11.0,3.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837125,139309,Ulmus,Ulmus species,Ulme,,6.0,4.0,8.0,25.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837126,139313,Ulmus,Ulmus species,Ulme,,7.0,4.0,16.0,50.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837127,139314,Fraxinus,Fraxinus excelsior,Gemeine Esche,,21.0,22.0,63.0,198.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837128,139317,Ulmus,Ulmus species,Ulme,,10.0,3.0,10.0,31.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837129,139319,Fraxinus,Fraxinus excelsior,Gemeine Esche,,15.0,19.0,15.0,47.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837130,139321,Acer,Acer platanoides,Spitz-Ahorn,,11.0,4.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837131,139323,Fraxinus,Fraxinus species,Esche,,12.0,5.0,30.0,94.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837132,139324,Fraxinus,Fraxinus excelsior,Gemeine Esche,,8.0,2.0,12.0,38.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837133,139328,Fraxinus,Fraxinus species,Esche,,8.0,6.0,18.0,57.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837134,139723,Ulmus,Ulmus species,Ulme,,15.0,5.0,22.0,69.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837135,139724,Ulmus,Ulmus species,Ulme,,10.0,3.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837136,139725,Ulmus,Ulmus species,Ulme,,14.0,8.0,34.0,107.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837137,139728,Ulmus,Ulmus species,Ulme,,14.0,6.0,29.0,91.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837138,139741,Fraxinus,Fraxinus excelsior,Gemeine Esche,,21.0,7.0,30.0,94.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837139,139742,Ulmus,Ulmus species,Ulme,,13.0,7.0,25.0,79.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837140,139754,Acer,Acer species,Ahorn,,8.0,2.0,10.0,31.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837141,139766,Acer,Acer species,Ahorn,,10.0,3.0,16.0,50.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837142,139767,Fraxinus,Fraxinus species,Esche,,22.0,7.0,25.0,79.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837143,139771,Fraxinus,Fraxinus excelsior,Gemeine Esche,,21.0,6.0,40.0,126.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837144,139774,Ulmus,Ulmus species,Ulme,,9.0,6.0,17.0,53.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837145,139788,Fraxinus,Fraxinus species,Esche,,22.0,7.0,30.0,94.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837146,139793,Robinia,Robinia pseudoacacia,Robinie,,16.0,12.0,46.0,145.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837147,139805,Ulmus,Ulmus species,Ulme,,16.0,9.0,26.0,82.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837148,139807,Fraxinus,Fraxinus excelsior,Gemeine Esche,,22.0,6.0,34.0,107.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837149,139809,Fraxinus,Fraxinus species,Esche,,21.0,7.0,26.0,82.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837150,139833,Ulmus,Ulmus species,Ulme,,6.0,2.0,6.0,19.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837151,139834,Fraxinus,Fraxinus species,Esche,,16.0,8.0,23.0,72.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837152,139839,Fraxinus,Fraxinus excelsior,Gemeine Esche,,11.0,6.0,11.0,35.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837153,139840,Fraxinus,Fraxinus species,Esche,,8.0,3.0,14.0,44.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837154,139845,Fraxinus,Fraxinus excelsior,Gemeine Esche,,14.0,7.0,17.0,53.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837155,139847,Fraxinus,Fraxinus excelsior,Gemeine Esche,,13.0,7.0,17.0,53.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837156,139851,Fraxinus,Fraxinus species,Esche,,22.0,8.0,26.0,82.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837157,139860,Acer,Acer species,Ahorn,,20.0,6.0,30.0,94.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837158,139861,Fraxinus,Fraxinus excelsior,Gemeine Esche,,19.0,12.0,32.0,101.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837159,139862,Fraxinus,Fraxinus excelsior,Gemeine Esche,,20.0,4.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837160,139863,Acer,Acer species,Ahorn,,21.0,5.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837161,139870,Acer,Acer species,Ahorn,,19.0,13.0,50.0,157.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837162,139886,Ulmus,Ulmus species,Ulme,,12.0,6.0,15.0,47.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837163,139892,Quercus,Quercus species,Eiche,,22.0,12.0,50.0,157.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837164,139902,Fraxinus,Fraxinus excelsior,Gemeine Esche,,13.0,6.0,15.0,47.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837165,139907,Fraxinus,Fraxinus excelsior,Gemeine Esche,,20.0,8.0,30.0,94.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837166,139911,Quercus,Quercus species,Eiche,,16.0,9.0,30.0,94.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837167,139922,Corylus,Corylus colurna,Baumhasel,,12.0,3.0,22.0,69.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837168,139934,Acer,Acer species,Ahorn,,16.0,5.0,12.0,38.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837169,139949,Fraxinus,Fraxinus species,Esche,,18.0,6.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837170,139950,Acer,Acer species,Ahorn,,16.0,8.0,30.0,94.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837171,139951,Picea,Picea pungens,Stech-Fichte,,12.0,3.0,16.0,50.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837172,139952,Robinia,Robinia pseudoacacia,Robinie,,10.0,6.0,33.0,104.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837173,139976,Fraxinus,Fraxinus excelsior,Gemeine Esche,,16.0,6.0,18.0,57.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837174,139988,Fraxinus,Fraxinus species,Esche,,20.0,7.0,22.0,69.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837175,140003,Ulmus,Ulmus species,Ulme,,8.0,6.0,10.0,31.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837176,140022,Ulmus,Ulmus species,Ulme,,8.0,5.0,15.0,47.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837177,140023,Robinia,Robinia pseudoacacia,Robinie,,16.0,10.0,110.0,346.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837178,140028,Fraxinus,Fraxinus species,Esche,,19.0,19.0,64.0,201.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837179,140793,Ulmus,Ulmus species,Ulme,,8.0,7.0,16.0,50.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837180,143506,Ulmus,Ulmus species,Ulme,,12.0,5.0,25.0,79.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837181,143518,Fraxinus,Fraxinus excelsior,Gemeine Esche,,5.0,1.0,55.0,173.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837182,143523,Fraxinus,Fraxinus excelsior,Gemeine Esche,,11.0,3.0,15.0,47.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837183,143622,Acer,Acer species,Ahorn,,14.0,7.0,28.0,88.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837184,143631,Quercus,Quercus species,Eiche,,12.0,5.0,30.0,94.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837185,143785,Ulmus,Ulmus species,Ulme,,11.0,6.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837186,143786,Acer,Acer platanoides,Spitz-Ahorn,,10.0,6.0,18.0,57.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837187,143787,Ulmus,Ulmus species,Ulme,,14.0,9.0,26.0,82.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837188,143788,Robinia,Robinia pseudoacacia,Robinie,,8.0,4.0,14.0,44.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837189,143811,Fraxinus,Fraxinus excelsior,Gemeine Esche,,16.0,12.0,25.0,79.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837190,143814,Ulmus,Ulmus species,Ulme,,10.0,4.0,18.0,57.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837191,143816,Fraxinus,Fraxinus excelsior,Gemeine Esche,,16.0,9.0,25.0,79.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837192,143817,Fraxinus,Fraxinus excelsior,Gemeine Esche,,10.0,6.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837193,143819,Robinia,Robinia pseudoacacia,Robinie,,22.0,8.0,42.0,132.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837194,143822,Acer,Acer platanoides,Spitz-Ahorn,,14.0,6.0,45.0,141.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837195,143824,Fraxinus,Fraxinus excelsior,Gemeine Esche,,12.0,5.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837196,143834,Ulmus,Ulmus species,Ulme,,12.0,5.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837197,143835,Acer,Acer platanoides,Spitz-Ahorn,,5.0,3.0,10.0,31.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837198,143839,Ulmus,Ulmus species,Ulme,,7.0,5.0,10.0,31.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837199,143864,Acer,Acer platanoides,Spitz-Ahorn,,12.0,4.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837200,143880,Fraxinus,Fraxinus excelsior,Gemeine Esche,,14.0,4.0,24.0,75.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837201,143889,Fraxinus,Fraxinus species,Esche,,10.0,6.0,16.0,50.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837202,143890,Fraxinus,Fraxinus excelsior,Gemeine Esche,,20.0,10.0,45.0,141.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837203,143950,Ulmus,Ulmus species,Ulme,,11.0,7.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837204,163531,Quercus,Quercus robur,Stiel-Eiche,,10.0,4.0,15.0,47.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837205,163532,Carpinus,Carpinus betulus,Hainbuche,,8.0,4.0,25.0,79.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837206,163533,Ulmus,Ulmus species,Ulme,,8.0,5.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837207,163534,Ulmus,Ulmus species,Ulme,,12.0,8.0,30.0,94.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837208,163535,Ulmus,Ulmus species,Ulme,,15.0,5.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837209,163536,Ulmus,Ulmus species,Ulme,,18.0,6.0,35.0,110.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837210,163537,Fraxinus,Fraxinus excelsior,Gemeine Esche,,20.0,10.0,50.0,157.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837211,163539,Fraxinus,Fraxinus excelsior,Gemeine Esche,,14.0,6.0,44.0,138.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837212,163540,Ulmus,Ulmus species,Ulme,,18.0,8.0,42.0,132.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837213,163541,Ulmus,Ulmus species,Ulme,,15.0,8.0,40.0,126.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837214,163542,Fraxinus,Fraxinus excelsior,Gemeine Esche,,10.0,2.0,10.0,31.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837215,163543,Tilia,Tilia tomentosa,Silber-Linde,,25.0,15.0,70.0,220.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837216,163544,Fraxinus,Fraxinus excelsior,Gemeine Esche,,8.0,4.0,12.0,38.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837217,163546,Quercus,Quercus robur,Stiel-Eiche,,22.0,15.0,80.0,251.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837218,163547,Ulmus,Ulmus species,Ulme,,10.0,2.0,12.0,38.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837219,163548,Ulmus,Ulmus species,Ulme,,12.0,5.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837220,163549,Ulmus,Ulmus species,Ulme,,10.0,4.0,15.0,47.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837221,163550,Tilia,Tilia cordata,Winter-Linde,,18.0,8.0,40.0,126.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837222,163551,Fraxinus,Fraxinus excelsior,Gemeine Esche,,18.0,8.0,42.0,132.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837223,163553,Ulmus,Ulmus species,Ulme,,10.0,4.0,10.0,31.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837224,163554,Ulmus,Ulmus species,Ulme,,14.0,4.0,18.0,57.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837225,163555,Ulmus,Ulmus species,Ulme,,12.0,3.0,18.0,57.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837226,163556,Ulmus,Ulmus species,Ulme,,12.0,4.0,22.0,69.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837227,163557,Ulmus,Ulmus species,Ulme,,12.0,4.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837228,163558,Ulmus,Ulmus species,Ulme,,12.0,4.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837229,163559,Fraxinus,Fraxinus excelsior,Gemeine Esche,,20.0,10.0,45.0,141.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837230,163563,Ulmus,Ulmus species,Ulme,,7.0,4.0,18.0,57.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837231,169517,Fraxinus,Fraxinus species,Esche,,20.0,4.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837232,169518,Fraxinus,Fraxinus species,Esche,,12.0,4.0,18.0,57.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837233,169519,Fraxinus,Fraxinus species,Esche,,12.0,4.0,18.0,57.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837234,169520,Fraxinus,Fraxinus species,Esche,,21.0,4.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837235,169521,Fraxinus,Fraxinus species,Esche,,20.0,4.0,20.0,63.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837236,169522,Fraxinus,Fraxinus species,Esche,,20.0,4.0,18.0,57.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,,,,,2026-12-03
+40837237,179195,Carpinus,Carpinus betulus,Hainbuche,,8.0,5.0,15.0,47.0,Kleingärten,KGV Südvorstadt,Südvorstadt,40.3.01,,,,,,,2026-12-03
+40837238,179196,Juglans,Juglans regia,Walnuss,,10.0,8.0,30.0,94.0,Kleingärten,KGV Südvorstadt,Südvorstadt,40.3.01,,,,,,,2026-12-03
+40837239,177143,Robinia,Robinia pseudoacacia,Robinie,,5.0,3.0,10.0,31.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837240,177144,Robinia,Robinia pseudoacacia,Robinie,,10.0,4.0,14.0,44.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837241,177145,Robinia,Robinia pseudoacacia,Robinie,,8.0,4.0,10.0,31.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837242,177146,Robinia,Robinia pseudoacacia,Robinie,,10.0,3.0,13.0,41.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837243,177147,Robinia,Robinia pseudoacacia,Robinie,,8.0,3.0,10.0,31.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837244,177148,Malus,Malus domestica,Haus-Apfel,,8.0,3.0,17.0,53.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837245,177149,Acer,Acer campestre,Feld-Ahorn,,8.0,3.0,17.0,53.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837246,177150,Robinia,Robinia pseudoacacia,Robinie,,10.0,3.0,12.0,38.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837247,177151,Robinia,Robinia pseudoacacia,Robinie,,10.0,3.0,12.0,38.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837248,177152,Robinia,Robinia pseudoacacia,Robinie,,10.0,3.0,11.0,35.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837249,177153,Robinia,Robinia pseudoacacia,Robinie,,10.0,3.0,14.0,44.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837250,177154,Robinia,Robinia pseudoacacia,Robinie,,8.0,3.0,10.0,31.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837251,177155,Robinia,Robinia pseudoacacia,Robinie,,8.0,2.0,10.0,31.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837252,177156,Robinia,Robinia pseudoacacia,Robinie,,10.0,3.0,12.0,38.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837253,177157,Robinia,Robinia pseudoacacia,Robinie,,4.0,2.0,12.0,38.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837254,177158,Carpinus,Carpinus betulus,Hainbuche,,8.0,3.0,13.0,41.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837255,177159,Robinia,Robinia pseudoacacia,Robinie,,12.0,4.0,14.0,44.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837256,177160,Acer,Acer pseudoplatanus,Berg-Ahorn,,6.0,3.0,12.0,38.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837257,177161,Quercus,Quercus robur,Stiel-Eiche,,12.0,6.0,15.0,47.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837258,177162,Robinia,Robinia pseudoacacia,Robinie,,8.0,3.0,10.0,31.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837259,177163,Robinia,Robinia pseudoacacia,Robinie,,10.0,4.0,13.0,41.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837260,177164,Robinia,Robinia pseudoacacia,Robinie,,10.0,4.0,12.0,38.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837261,177165,Robinia,Robinia pseudoacacia,Robinie,,10.0,3.0,12.0,38.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837262,177166,Robinia,Robinia pseudoacacia,Robinie,,10.0,3.0,13.0,41.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837263,177167,Robinia,Robinia pseudoacacia,Robinie,,10.0,4.0,14.0,44.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837264,177168,Robinia,Robinia pseudoacacia,Robinie,,10.0,3.0,12.0,38.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837265,177169,Robinia,Robinia pseudoacacia,Robinie,,10.0,3.0,13.0,41.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837266,177170,Robinia,Robinia pseudoacacia,Robinie,,10.0,4.0,13.0,41.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837267,177171,Acer,Acer pseudoplatanus,Berg-Ahorn,,12.0,4.0,15.0,47.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837268,177172,Acer,Acer pseudoplatanus,Berg-Ahorn,,14.0,6.0,18.0,57.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837269,177173,Acer,Acer pseudoplatanus,Berg-Ahorn,,12.0,5.0,15.0,47.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837270,177174,Carpinus,Carpinus betulus,Hainbuche,,6.0,3.0,12.0,38.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837271,177175,Acer,Acer platanoides,Spitz-Ahorn,,10.0,4.0,18.0,57.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837272,177176,Carpinus,Carpinus betulus,Hainbuche,,8.0,3.0,10.0,31.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837273,177177,Acer,Acer campestre,Feld-Ahorn,,8.0,3.0,22.0,69.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837274,177178,Acer,Acer campestre,Feld-Ahorn,,8.0,4.0,21.0,66.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837275,177179,Robinia,Robinia pseudoacacia,Robinie,,14.0,5.0,25.0,79.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837276,177180,Fraxinus,Fraxinus excelsior,Gemeine Esche,,14.0,4.0,16.0,50.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837277,177181,Malus,Malus domestica,Haus-Apfel,,6.0,2.0,18.0,57.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837278,177182,Robinia,Robinia pseudoacacia,Robinie,,10.0,4.0,12.0,38.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837279,177183,Acer,Acer campestre,Feld-Ahorn,,10.0,4.0,30.0,94.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837280,177184,Malus,Malus domestica,Haus-Apfel,,12.0,4.0,30.0,94.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837281,177185,Acer,Acer campestre,Feld-Ahorn,,10.0,3.0,12.0,38.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837282,177186,Malus,Malus domestica,Haus-Apfel,,8.0,3.0,12.0,38.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837283,177187,Robinia,Robinia pseudoacacia,Robinie,,12.0,3.0,12.0,38.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837284,177188,Robinia,Robinia pseudoacacia,Robinie,,14.0,4.0,12.0,38.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837285,177189,Acer,Acer campestre,Feld-Ahorn,,10.0,5.0,14.0,44.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837286,177190,Acer,Acer campestre,Feld-Ahorn,,12.0,5.0,25.0,79.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837287,177191,Robinia,Robinia pseudoacacia,Robinie,,14.0,4.0,13.0,41.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837288,177192,Acer,Acer campestre,Feld-Ahorn,,8.0,4.0,20.0,63.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837289,177193,Acer,Acer campestre,Feld-Ahorn,,8.0,4.0,18.0,57.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837290,177194,Acer,Acer campestre,Feld-Ahorn,,8.0,4.0,22.0,69.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837291,177195,Acer,Acer campestre,Feld-Ahorn,,8.0,3.0,11.0,35.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837292,177196,Acer,Acer campestre,Feld-Ahorn,,8.0,4.0,17.0,53.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837293,177197,Acer,Acer platanoides,Spitz-Ahorn,,12.0,4.0,14.0,44.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837294,177198,Carpinus,Carpinus betulus,Hainbuche,,12.0,5.0,32.0,101.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837295,177199,Acer,Acer platanoides,Spitz-Ahorn,,12.0,3.0,14.0,44.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837296,177200,Acer,Acer platanoides,Spitz-Ahorn,,14.0,4.0,17.0,53.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837297,177201,Acer,Acer platanoides,Spitz-Ahorn,,7.0,3.0,11.0,35.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837298,177202,Acer,Acer platanoides,Spitz-Ahorn,,7.0,3.0,10.0,31.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837299,177203,Acer,Acer campestre,Feld-Ahorn,,12.0,5.0,27.0,85.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837300,177204,Acer,Acer campestre,Feld-Ahorn,,10.0,4.0,20.0,63.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837301,177205,Acer,Acer negundo,Eschen-Ahorn,,12.0,7.0,40.0,126.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837302,177206,Acer,Acer platanoides,Spitz-Ahorn,,8.0,3.0,12.0,38.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837303,177207,Acer,Acer platanoides,Spitz-Ahorn,,8.0,3.0,14.0,44.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837304,177208,Acer,Acer platanoides,Spitz-Ahorn,,16.0,4.0,17.0,53.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837305,177209,Acer,Acer campestre,Feld-Ahorn,,12.0,4.0,14.0,44.0,Stadtreinigung,Brünnerstr. 15,Schönau,OE134-01,,,,,,,2026-12-03
+40837306,8,Salix,Salix alba 'Tristis',Hänge-Weide,1909.0,18.0,10.0,70.0,220.0,Gewässer,Mölkauer Teich,Mölkau,67.42.13.03,,,,,118,,2026-12-03
+40837307,12,Robinia,Robinia pseudoacacia,Robinie,1959.0,16.0,8.0,41.0,129.0,Gewässer,Mölkauer Teich,Mölkau,67.42.13.03,,,,,68,,2026-12-03
+40837308,13,Robinia,Robinia pseudoacacia,Robinie,1979.0,14.0,8.0,33.0,102.0,Gewässer,Mölkauer Teich,Mölkau,67.42.13.03,,,,,48,,2026-12-03
+40837309,15,Ulmus,Ulmus laevis,Flatter-Ulme,1929.0,12.0,7.0,63.0,198.0,Gewässer,Mölkauer Teich,Mölkau,67.42.13.03,,,,,98,,2026-12-03
+40837310,84528,Acer,Acer pseudoplatanus,Berg-Ahorn,1965.0,17.0,12.0,60.0,189.0,Kleingärten,KGV Am Kärrnerweg,Stötteritz,31.3.10,,,,,62,,2026-12-03
+40837311,84529,Fraxinus,Fraxinus excelsior,Gemeine Esche,1960.0,16.0,13.0,45.0,141.0,Kleingärten,KGV Am Kärrnerweg,Stötteritz,31.3.10,,,,,67,,2026-12-03
+40837312,150367,Crataegus,Crataegus monogyna,Eingriffliger Weißdorn,,5.0,4.0,35.0,109.0,Kleingärten,KGV Volkshain Stünz,Sellerhausen-Stünz,23.3.12,,,,,,,2026-12-03
+40837313,150368,Fraxinus,Fraxinus excelsior,Gemeine Esche,,9.0,4.0,21.0,66.0,Kleingärten,KGV Volkshain Stünz,Sellerhausen-Stünz,23.3.12,,,,,,,2026-12-03
+40837314,G26727,Aesculus,Aesculus hippocastanum,Rosskastanie,1990.0,,,,,Kleingärten,KGV Theklaer Höhe,Thekla,14.3.10,,,,,37,,2026-12-03
+40837315,G26345,Prunus,Prunus serotina,Späte Trauben-Kirsche,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837316,G26346,Acer,Acer campestre,Feld-Ahorn,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837317,G26347,Acer,Acer campestre,Feld-Ahorn,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837318,G26348,Prunus,Prunus avium,Vogel-Kirsche,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837319,G26349,Acer,Acer campestre,Feld-Ahorn,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837320,G26350,Prunus,Prunus x schmittii,Zierkirsche,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837321,G26352,Acer,Acer pseudoplatanus,Berg-Ahorn,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837322,G26353,Salix,Salix caprea,Sal-Weide,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837323,G26354,Salix,Salix caprea,Sal-Weide,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837324,G26355,Tilia,Tilia species,Linde,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837325,G26356,Tilia,Tilia species,Linde,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837326,G26357,Salix,Salix caprea,Sal-Weide,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837327,G26358,Salix,Salix caprea,Sal-Weide,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837328,G26359,Salix,Salix caprea,Sal-Weide,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837329,G26360,Acer,Acer campestre,Feld-Ahorn,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837330,G26361,Salix,Salix caprea,Sal-Weide,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837331,G26362,Salix,Salix caprea,Sal-Weide,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837332,G26363,Crataegus,Crataegus species,Weißdorn,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837333,G26365,Salix,Salix caprea,Sal-Weide,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837334,G26366,Salix,Salix caprea,Sal-Weide,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837335,G26367,Acer,Acer pseudoplatanus,Berg-Ahorn,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837336,G26368,Acer,Acer pseudoplatanus,Berg-Ahorn,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837337,G26370,Salix,Salix caprea,Sal-Weide,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837338,G26371,Populus,Populus nigra,Schwarz-Pappel,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837339,G26372,Acer,Acer pseudoplatanus,Berg-Ahorn,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837340,G26373,Crataegus,Crataegus species,Weißdorn,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837341,G26374,Crataegus,Crataegus species,Weißdorn,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837342,G26375,Crataegus,Crataegus species,Weißdorn,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837343,G26376,Crataegus,Crataegus species,Weißdorn,1990.0,,,,,Kleingärten,KGV Wodanstraße,Thekla,14.3.07,,,,,37,,2026-12-03
+40837344,G26264,Acer,Acer campestre,Feld-Ahorn,1980.0,,,,,Kleingärten,KGV An der Parthe,Schönefeld-Abtnaundorf,10.3.01,,,,,47,,2026-12-03
+40837345,G26269,Acer,Acer campestre,Feld-Ahorn,1970.0,,,,,Kleingärten,KGV An der Parthe,Schönefeld-Abtnaundorf,10.3.01,,,,,57,,2026-12-03
+40837346,G26317,nicht,nicht bestimmt,,,,,,,Kleingärten,KGV Hugo Breitenborn,Mockau-Nord,13.3.02,,,,,,,2026-12-03
+40837347,G26322,Crataegus,Crataegus species,Weißdorn,1980.0,,,,,Kleingärten,KGV Hugo Breitenborn,Mockau-Nord,13.3.02,,,,,47,,2026-12-03
+40837348,G26323,Malus,Malus species,Apfelbaum,1990.0,,,,,Kleingärten,KGV Hugo Breitenborn,Mockau-Nord,13.3.02,,,,,37,,2026-12-03
+40837349,G26284,Tilia,Tilia species,Linde,2000.0,,,,,Kleingärten,KGV Schöne Heimat,Schönefeld-Abtnaundorf,10.3.04,,,,,27,,2026-12-03
+40837350,G26285,Tilia,Tilia species,Linde,2000.0,,,,,Kleingärten,KGV Schöne Heimat,Schönefeld-Abtnaundorf,10.3.04,,,,,27,,2026-12-03
+40837351,G26381,Picea,Picea species,Fichte,1980.0,,,,,Kleingärten,KGV Seehausener Straße,Thekla,14.3.08,,,,,47,,2026-12-03
+40837352,G26382,Picea,Picea species,Fichte,1980.0,,,,,Kleingärten,KGV Seehausener Straße,Thekla,14.3.08,,,,,47,,2026-12-03
+40837353,G26384,Prunus,Prunus avium,Vogel-Kirsche,1980.0,,,,,Kleingärten,KGV Seehausener Straße,Thekla,14.3.08,,,,,47,,2026-12-03
+40837354,G26385,Prunus,Prunus padus,Trauben-Kirsche,1980.0,,,,,Kleingärten,KGV Seehausener Straße,Thekla,14.3.08,,,,,47,,2026-12-03
+40837355,G26387,Prunus,Prunus avium,Vogel-Kirsche,1980.0,,,,,Kleingärten,KGV Seehausener Straße,Thekla,14.3.08,,,,,47,,2026-12-03
+40837356,G26388,Acer,Acer platanoides,Spitz-Ahorn,1980.0,,,,,Kleingärten,KGV Seehausener Straße,Thekla,14.3.08,,,,,47,,2026-12-03
+40837357,G26389,Salix,Salix species,Weide,1980.0,,,,,Kleingärten,KGV Seehausener Straße,Thekla,14.3.08,,,,,47,,2026-12-03
+40837358,G26391,Crataegus,Crataegus species,Weißdorn,1980.0,,,,,Kleingärten,KGV Seehausener Straße,Thekla,14.3.08,,,,,47,,2026-12-03
+40837359,W146717,,,,,,,,,Sportflächen,SPA Dortmunder Straße,Mockau-Nord,S.85.E,,,,,,,2026-12-03
+40837360,W146719,,,,,,,,,Sportflächen,SPA Dortmunder Straße,Mockau-Nord,S.85.E,,,,,,,2026-12-03
+40837361,W146720,,,,,,,,,Sportflächen,SPA Dortmunder Straße,Mockau-Nord,S.85.E,,,,,,,2026-12-03
+40837362,167190,Tilia,Tilia tomentosa,Silber-Linde,,,,,,Friedhöfe,Südfriedhof,Probstheida,F.1,,Pflanzung geplant,,,,,2026-12-03
+40837363,G43190,Cornus,Cornus florida,Blumen-Hartriegel,2001.0,,,,,Friedhöfe,Südfriedhof,Probstheida,F.1,,,vergeben,2758,26,,2026-12-03
+40837364,W146546,,,,,,,,,Sportflächen,SPA Katzmannstraße,Mockau-Nord,S.64.E,,,,,,,2026-12-03
+40837365,166574,Tilia,Tilia x vulgaris,Holländische Linde,,,,,,Friedhöfe,Südfriedhof,Probstheida,F.1,,Pflanzung geplant,,,,,2026-12-03
+40837366,G44117,Acer,Acer palmatum,Echter Fächer-Ahorn,,,,2.0,6.0,Friedhöfe,Südfriedhof,Probstheida,F.1,,,vergeben,3317,,,2026-12-03
+40837367,W182696,Bestandsfläche,Bestandsfläche,,,,,,,Gewässer,Schäfereiteich Lößnig-Dölitz,Lößnig,67.42.19.01,,,,,,,2026-12-03
+40837368,182759,Alnus,Alnus glutinosa,Schwarz-Erle,,,3.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837369,182760,Prunus,Prunus serrulata 'Sunset Boulevard',Zierkirsche 'Sunset Boulevard',,,8.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837370,182761,Betula,Betula species,Birke,,,10.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837371,182762,Quercus,Quercus rubra 'Aurea',Rot-Eiche 'Aurea',,,20.0,60.0,189.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837372,182763,Robinia,Robinia pseudoacacia 'Semperflorens',Robinie 'Semperflorens',,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837373,182764,Robinia,Robinia pseudoacacia 'Semperflorens',Robinie 'Semperflorens',,,8.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837374,182765,Robinia,Robinia pseudoacacia 'Semperflorens',Robinie 'Semperflorens',,,8.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837375,182766,Quercus,Quercus rubra 'Aurea',Rot-Eiche 'Aurea',,,20.0,60.0,189.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837376,182767,Robinia,Robinia pseudoacacia 'Semperflorens',Robinie 'Semperflorens',,,8.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837377,182768,Robinia,Robinia pseudoacacia 'Semperflorens',Robinie 'Semperflorens',,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837378,182769,Robinia,Robinia pseudoacacia 'Semperflorens',Robinie 'Semperflorens',,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837379,182770,Acer,Acer species,Ahorn,,,6.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837380,182771,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837381,182772,Acer,Acer species,Ahorn,,,6.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837382,182773,Acer,Acer species,Ahorn,,,6.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837383,182774,Populus,Populus nigra,Schwarz-Pappel,,,8.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837384,182775,Quercus,Quercus rubra 'Aurea',Rot-Eiche 'Aurea',,,12.0,35.0,110.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837385,182776,Acer,Acer negundo,Eschen-Ahorn,,,8.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837386,182777,Prunus,Prunus serrulata 'Sunset Boulevard',Zierkirsche 'Sunset Boulevard',,,8.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837387,182778,Acer,Acer species,Ahorn,,,8.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837388,182779,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,20.0,80.0,251.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837389,182780,Acer,Acer species,Ahorn,,,6.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837390,182781,Acer,Acer negundo,Eschen-Ahorn,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837391,182782,Acer,Acer negundo,Eschen-Ahorn,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837392,182783,Acer,Acer species,Ahorn,,,8.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837393,182784,Acer,Acer species,Ahorn,,,8.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837394,182785,Salix,Salix cinerea,Grau-Weide,,,14.0,60.0,189.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837395,182786,Acer,Acer negundo,Eschen-Ahorn,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837396,182787,Acer,Acer species,Ahorn,,,14.0,40.0,126.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837397,182788,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,10.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837398,182789,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,8.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837399,182790,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,8.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837400,182791,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837401,182792,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837402,182793,Salix,Salix cinerea,Grau-Weide,,,12.0,50.0,157.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837403,182794,Quercus,Quercus rubra 'Aurea',Rot-Eiche 'Aurea',,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837404,182795,Acer,Acer species,Ahorn,,,8.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837405,182796,Prunus,Prunus serrulata 'Sunset Boulevard',Zierkirsche 'Sunset Boulevard',,,8.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837406,182797,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,10.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837407,182798,Acer,Acer species,Ahorn,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837408,182799,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,14.0,50.0,157.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837409,182800,Acer,Acer negundo,Eschen-Ahorn,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837410,182801,Acer,Acer species,Ahorn,,,8.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837411,182802,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,20.0,90.0,283.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837412,182803,Acer,Acer species,Ahorn,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837413,182804,Prunus,Prunus domestica 'Große Grüne Reneklode',Reneklode 'Große Grüne',,,6.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837414,182805,Acer,Acer species,Ahorn,,,5.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837415,182806,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837416,182807,Acer,Acer species,Ahorn,,,8.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837417,182808,Acer,Acer species,Ahorn,,,12.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837418,182809,Prunus,Prunus domestica 'Große Grüne Reneklode',Reneklode 'Große Grüne',,,6.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837419,182810,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,4.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837420,182811,Acer,Acer species,Ahorn,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837421,182812,Acer,Acer species,Ahorn,,,8.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837422,182813,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837423,182814,Acer,Acer species,Ahorn,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837424,182815,Acer,Acer species,Ahorn,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837425,182816,Juglans,Juglans regia 'Seifersdorfer Runde',Walnuss 'Seifersdorfer Rund,,,8.0,40.0,126.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837426,182817,Acer,Acer species,Ahorn,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837427,182818,Acer,Acer species,Ahorn,,,4.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837428,182819,Acer,Acer species,Ahorn,,,10.0,50.0,157.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837429,182820,Salix,Salix viminalis,Hanf-Weide,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837430,182821,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,12.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837431,182822,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,4.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837432,182823,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837433,182824,Acer,Acer species,Ahorn,,,8.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837434,182825,Alnus,Alnus glutinosa,Schwarz-Erle,,,8.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837435,182826,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837436,182827,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837437,182828,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837438,182829,Alnus,Alnus glutinosa,Schwarz-Erle,,,10.0,35.0,110.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837439,182830,Alnus,Alnus glutinosa,Schwarz-Erle,,,8.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837440,182831,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837441,182832,Alnus,Alnus glutinosa,Schwarz-Erle,,,10.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837442,182833,Alnus,Alnus glutinosa,Schwarz-Erle,,,12.0,40.0,126.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837443,182834,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837444,182835,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837445,182836,Acer,Acer species,Ahorn,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837446,182837,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837447,182838,Quercus,Quercus rubra 'Aurea',Rot-Eiche 'Aurea',,,8.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837448,182839,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,10.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837449,182840,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837450,182841,Acer,Acer species,Ahorn,,,6.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837451,182842,Acer,Acer species,Ahorn,,,6.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837452,182843,Acer,Acer species,Ahorn,,,6.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837453,182844,Alnus,Alnus glutinosa,Schwarz-Erle,,,8.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837454,182845,Acer,Acer species,Ahorn,,,6.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837455,182846,Alnus,Alnus glutinosa,Schwarz-Erle,,,8.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837456,182847,Alnus,Alnus glutinosa,Schwarz-Erle,,,8.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837457,182848,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,10.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837458,182849,,,,,,,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837459,182850,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837460,182851,Acer,Acer species,Ahorn,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837461,182852,Alnus,Alnus glutinosa,Schwarz-Erle,,,8.0,35.0,110.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837462,182853,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837463,182854,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,10.0,35.0,110.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837464,182855,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837465,182856,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837466,182857,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837467,182858,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837468,182859,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837469,182860,Acer,Acer species,Ahorn,,,8.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837470,182861,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837471,182862,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,4.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837472,182863,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,35.0,110.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837473,182864,Populus,Populus nigra,Schwarz-Pappel,,,6.0,45.0,141.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837474,182865,Prunus,Prunus serrulata 'Sunset Boulevard',Zierkirsche 'Sunset Boulevard',,,6.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837475,182866,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837476,182867,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,8.0,40.0,126.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837477,182868,Acer,Acer species,Ahorn,,,4.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837478,182869,Acer,Acer species,Ahorn,,,4.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837479,182870,Prunus,Prunus domestica 'Große Grüne Reneklode',Reneklode 'Große Grüne',,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837480,182871,Robinia,Robinia pseudoacacia 'Semperflorens',Robinie 'Semperflorens',,,4.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837481,182872,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837482,182873,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837483,182874,Alnus,Alnus glutinosa,Schwarz-Erle,,,8.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837484,182875,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,6.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837485,182876,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,8.0,40.0,126.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837486,182877,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837487,182878,Populus,Populus nigra,Schwarz-Pappel,,,5.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837488,182879,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837489,182880,Quercus,Quercus rubra 'Aurea',Rot-Eiche 'Aurea',,,8.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837490,182881,Salix,Salix cinerea,Grau-Weide,,,12.0,50.0,157.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837491,182882,Alnus,Alnus glutinosa,Schwarz-Erle,,,8.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837492,182883,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837493,182884,Alnus,Alnus glutinosa,Schwarz-Erle,,,10.0,45.0,141.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837494,182885,Acer,Acer species,Ahorn,,,16.0,55.0,173.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837495,182886,Salix,Salix cinerea,Grau-Weide,,,14.0,50.0,157.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837496,182887,Alnus,Alnus glutinosa,Schwarz-Erle,,,5.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837497,182888,Salix,Salix cinerea,Grau-Weide,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837498,182889,Salix,Salix viminalis,Hanf-Weide,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837499,182890,Alnus,Alnus glutinosa,Schwarz-Erle,,,5.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837500,182891,Alnus,Alnus glutinosa,Schwarz-Erle,,,16.0,35.0,110.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837501,182892,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837502,182893,Quercus,Quercus rubra 'Aurea',Rot-Eiche 'Aurea',,,24.0,140.0,440.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837503,182894,Acer,Acer species,Ahorn,,,10.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837504,182895,Alnus,Alnus glutinosa,Schwarz-Erle,,,10.0,35.0,110.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837505,182896,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837506,182897,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,8.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837507,182898,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837508,182899,Salix,Salix cinerea,Grau-Weide,,,16.0,80.0,251.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837509,182900,Alnus,Alnus glutinosa,Schwarz-Erle,,,5.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837510,182901,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,8.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837511,182902,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837512,182903,Salix,Salix cinerea,Grau-Weide,,,10.0,40.0,126.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837513,182904,Prunus,Prunus serrulata 'Sunset Boulevard',Zierkirsche 'Sunset Boulevard',,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837514,182905,Betula,Betula species,Birke,,,4.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837515,182906,Juglans,Juglans regia 'Seifersdorfer Runde',Walnuss 'Seifersdorfer Rund,,,6.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837516,182907,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,12.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837517,182908,Acer,Acer species,Ahorn,,,10.0,40.0,126.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837518,182909,Prunus,Prunus serrulata 'Sunset Boulevard',Zierkirsche 'Sunset Boulevard',,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837519,182910,Acer,Acer species,Ahorn,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837520,182911,Alnus,Alnus glutinosa,Schwarz-Erle,,,5.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837521,182912,Salix,Salix cinerea,Grau-Weide,,,12.0,60.0,189.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837522,182913,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,8.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837523,182914,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837524,182915,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,4.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837525,182916,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837526,182917,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,8.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837527,182918,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837528,182919,Salix,Salix cinerea,Grau-Weide,,,18.0,70.0,220.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837529,182920,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837530,182921,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,10.0,40.0,126.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837531,182922,Alnus,Alnus glutinosa,Schwarz-Erle,,,5.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837532,182923,Salix,Salix cinerea,Grau-Weide,,,20.0,70.0,220.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837533,182924,Alnus,Alnus glutinosa,Schwarz-Erle,,,5.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837534,182925,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837535,182926,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837536,182927,Acer,Acer species,Ahorn,,,12.0,40.0,126.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837537,182928,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837538,182929,Prunus,Prunus domestica 'Große Grüne Reneklode',Reneklode 'Große Grüne',,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837539,182930,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837540,182931,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,8.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837541,182932,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837542,182933,Alnus,Alnus glutinosa,Schwarz-Erle,,,3.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837543,182934,Acer,Acer species,Ahorn,,,10.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837544,182935,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837545,182936,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837546,182937,Salix,Salix cinerea,Grau-Weide,,,20.0,80.0,251.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837547,182938,Acer,Acer species,Ahorn,,,8.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837548,182939,Salix,Salix cinerea,Grau-Weide,,,10.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837549,182940,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,10.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837550,182941,Alnus,Alnus glutinosa,Schwarz-Erle,,,8.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837551,182942,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837552,182943,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837553,182944,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,8.0,30.0,94.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837554,182945,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837555,182946,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,6.0,25.0,79.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837556,182947,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837557,182948,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837558,182949,Acer,Acer species,Ahorn,,,6.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837559,182950,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837560,182951,Alnus,Alnus glutinosa,Schwarz-Erle,,,10.0,40.0,126.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837561,182952,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837562,182953,Alnus,Alnus glutinosa,Schwarz-Erle,,,10.0,35.0,110.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837563,182954,Alnus,Alnus glutinosa,Schwarz-Erle,,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837564,182955,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837565,182956,Fraxinus,Fraxinus pennsylvanica 'Summit',Rot-Esche Summit,,,8.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837566,182957,Alnus,Alnus glutinosa,Schwarz-Erle,,,3.0,10.0,31.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837567,182958,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837568,182959,Prunus,Prunus domestica 'Große Grüne Reneklode',Reneklode 'Große Grüne',,,6.0,20.0,63.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837569,182960,Acer,Acer species,Ahorn,,,,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837570,182961,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837571,182962,Alnus,Alnus glutinosa,Schwarz-Erle,,,4.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03
+40837572,182963,Acer,Acer species,Ahorn,,,6.0,15.0,47.0,Gewässer,Knauthainer Elstermühlgraben,Knautkleeberg-Knauthain,67.41.11.11,,,,,,,2026-12-03

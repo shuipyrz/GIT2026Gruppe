@@ -1,0 +1,501 @@
+﻿gml_id,blocknr,obj_id,kattime_brutto,kattime,sst_liste,sst_lv_2_liste,sst_lv_3_liste,deskn1_liste,desk2,desk3,deskn1,flaeche,aend
+L1267.916572,945250,16282a,886533,916572,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,8498.50946995,2026-02-20 00:00:00
+L1267.916864,945265,11079a,895586,916864,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,3111.8610555,2022-05-20 00:00:00
+L1267.917851,945230,2512a,887255,917851,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,4069.08742247,2018-12-10 00:00:00
+L1267.916616,945235,16281a,894144,916616,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4124.23564501,2018-12-10 00:00:00
+L1267.916619,945205,7858a,886797,916619,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 61 - 80 %,B1,B11,4,5562.29162077,2018-12-10 00:00:00
+L1267.917872,945480,6796a,895388,917872,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,9030.74778251,2018-12-10 00:00:00
+L1267.916860,945475,4656a,894212,916860,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,11974.13906352,2018-12-10 00:00:00
+L1267.917853,945485,940a,886604,917853,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,3491.00569137,2026-02-20 00:00:00
+L1267.917868,945220,17617a,894245,917868,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,6735.32950848,2026-02-20 00:00:00
+L1267.917865,945490,4242a,896001,917865,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 10 - 20 %,A1,A13,1,3915.08221514,2018-12-10 00:00:00
+L1267.917847,945240,17618a,896048,917847,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,5930.3655015,2022-05-20 00:00:00
+L1267.916905,997320,7658a,888114,916905,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 41 - 60 %,A2,A22,3,3773.26995731,2018-12-10 00:00:00
+L1267.927351,868050,9562a,895420,927351,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,2906.07325177,2025-05-06 00:00:00
+L1267.914603,868130,11172a,896061,914603,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,B1,B12,2,14131.19849015,2022-05-20 00:00:00
+L1267.916231,868060,7986a,895965,916231,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,11595.78407603,2026-02-20 00:00:00
+L1267.919856,868120,826a,886920,919856,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4188.03320452,2026-02-20 00:00:00
+L1267.914604,868150,19507a,894407,914604,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,6580.36422246,2026-02-20 00:00:00
+L1267.926787,868110,15827a,886106,926787,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,B1,B12,4,7877.90677677,2025-04-02 00:00:00
+L1267.914560,868140,19506a,886058,914560,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,1867.07445671,2022-05-20 00:00:00
+L1267.926646,868040,21659a,895588,926646,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,9129.67738836,2025-05-06 00:00:00
+L1267.914565,868140,19506a,885982,914565,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,B1,B11,3,2573.1127132,2022-05-20 00:00:00
+L1267.919860,868090,4768a,895485,919860,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,10363.19065632,2022-05-20 00:00:00
+L1267.916225,868070,5734a,895989,916225,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,11449.65898962,2022-05-20 00:00:00
+L1267.926794,868010,2068a,893954,926794,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,2860.85747005,2025-05-06 00:00:00
+L1267.919857,868080,10201a,895486,919857,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,7666.24272802,2022-05-20 00:00:00
+L1267.927306,868050,9562a,893894,927306,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,5803.25737353,2026-02-20 00:00:00
+L1267.926793,852540,18349a,885360,926793,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,2667.87587444,2026-02-20 00:00:00
+L1267.927302,868050,9562a,886647,927302,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,11924.72349094,2025-05-06 00:00:00
+L1267.926664,852530,7380a,894005,926664,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4508.22915749,2025-04-02 00:00:00
+L1267.926657,852520,21663a,894278,926657,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4989.39777882,2025-06-03 00:00:00
+L1267.926791,851030,9980a,896025,926791,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 41 - 60 %,C1,C11,3,2190.69135949,2025-06-03 00:00:00
+L1267.926783,851020,4658a,893752,926783,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4173.86248966,2025-06-03 00:00:00
+L1267.926789,851020,4658a,893957,926789,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,3620.7839938,2025-06-03 00:00:00
+L1267.926785,851030,9980a,885833,926785,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,11676.91870597,2025-06-03 00:00:00
+L1267.926666,852550,3832a,896026,926666,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,2709.87852054,2025-06-03 00:00:00
+L1267.926652,852550,3832a,894141,926652,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,7965.69506115,2025-06-03 00:00:00
+L1267.926667,852600,9866a,894163,926667,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,2138.40643366,2025-06-03 00:00:00
+L1267.926786,851020,4658a,893786,926786,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,B1,B12,2,2958.87634306,2025-06-03 00:00:00
+L1267.914609,868140,19506a,901022,914609,C   Geschlossene Bebauung,C3   Öffentliche Gebäude,C31   Öffentliche Gebäude,VSG-Grad 61 - 80 %,C3,C31,4,4818.74998967,2022-07-13 00:00:00
+L1267.926790,852610,16300a,894320,926790,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,C1,C11,4,2018.666236,2025-04-02 00:00:00
+L1267.926668,852560,16299a,895774,926668,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 81 - 100 %,C1,C11,5,1611.86309954,2025-04-02 00:00:00
+L1267.926792,851040,6352a,894167,926792,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,9879.49267144,2018-12-10 00:00:00
+L1267.914563,851060,15145a,896082,914563,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,10882.89021879,2022-05-20 00:00:00
+L1267.926663,852520,21663a,895773,926663,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4243.68242598,2025-06-03 00:00:00
+L1267.916806,852680,1515a,897091,916806,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,3159.76892382,2018-12-10 00:00:00
+L1267.916743,852590,11300a,894172,916743,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,B1,B12,2,3367.59070307,2022-05-20 00:00:00
+L1267.914567,851100,924a,894063,914567,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,11821.55752418,2018-12-10 00:00:00
+L1267.916746,852570,7275a,894161,916746,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,8446.19660815,2018-12-10 00:00:00
+L1267.916709,851270,1185a,894117,916709,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,1765.37944927,2018-12-10 00:00:00
+L1267.930939,851070,5289a,886021,930939,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,10655.20454126,2026-02-20 00:00:00
+L1267.916710,851280,8468a,894264,916710,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,C1,C11,4,4582.3078892,2018-12-10 00:00:00
+L1267.926655,852580,901a,886044,926655,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,7516.0643655,2022-05-20 00:00:00
+L1267.916715,851080,3307a,886387,916715,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,10162.57168848,2018-12-10 00:00:00
+L1267.916711,851250,11186a,894316,916711,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,17479.43265299,2018-12-10 00:00:00
+L1267.917043,851070,5289a,886020,917043,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,5357.79074925,2018-12-10 00:00:00
+L1267.914569,851100,924a,886027,914569,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4064.68598398,2018-12-10 00:00:00
+L1267.916705,851090,15153a,896073,916705,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,B1,B12,4,7926.43925883,2018-12-10 00:00:00
+L1267.926662,852600,9866a,894116,926662,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,13572.62860591,2025-06-03 00:00:00
+L1267.916748,851210,263a,897288,916748,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,3549.59404245,2018-12-10 00:00:00
+L1267.916716,851270,1185a,894313,916716,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,B1,B11,3,5364.11971566,2018-12-10 00:00:00
+L1267.916749,851200,6704a,894102,916749,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,B1,B11,3,1969.46668871,2018-12-10 00:00:00
+L1267.930938,852720,18927a,886023,930938,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,17425.79940724,2026-02-20 00:00:00
+L1267.930937,852440,15996a,897277,930937,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 61 - 80 %,A1,A12,4,9812.31450673,2025-05-15 00:00:00
+L1267.919760,852460,16301a,893759,919760,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,C1,C11,4,3902.40769309,2026-02-20 00:00:00
+L1267.930941,852630,7711a,922936,930941,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,16293.31481811,2025-06-10 00:00:00
+L1267.930936,852660,15151a,893804,930936,D   Sonstige (großflächige) Bebauung,D1   Wohnbebauung,D11   Wohnbebauung,VSG-Grad 61 - 80 %,D1,D11,4,3843.16161144,2025-05-15 00:00:00
+L1267.916747,852640,16302a,895792,916747,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 61 - 80 %,B4,B41,4,2562.44966389,2018-12-10 00:00:00
+L1267.930943,852440,15996a,894309,930943,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 41 - 60 %,B4,B41,3,3633.23845818,2025-05-15 00:00:00
+L1267.930944,852690,18926a,893798,930944,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,7826.78208348,2025-05-15 00:00:00
+L1267.926660,852270,7621a,895879,926660,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,5027.74353689,2025-06-03 00:00:00
+L1267.926651,852250,4362a,894026,926651,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,25408.0009409,2025-04-02 00:00:00
+L1267.916740,852510,15148a,885258,916740,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 81 - 100 %,B1,B12,5,1604.31701731,2018-12-10 00:00:00
+L1267.926658,852500,3039a,885968,926658,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,13691.74661523,2025-04-02 00:00:00
+L1267.917010,852470,11378a,895460,917010,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,999.67064293,2018-12-10 00:00:00
+L1267.926681,945600,6317a,897973,926681,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,B1,B12,4,6112.02811571,2025-06-10 00:00:00
+L1267.916862,945575,4103a,897706,916862,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,1876.33752331,2022-05-20 00:00:00
+L1267.916942,945530,17855a,895958,916942,B   Zeilen- /Reihenbebauung,B3   Öffentliche Gebäude,B31   Öffentliche Gebäude,VSG-Grad 61 - 80 %,B3,B31,4,8450.10362065,2022-05-20 00:00:00
+L1267.919830,945555,17856a,895396,919830,B   Zeilen- /Reihenbebauung,B3   Öffentliche Gebäude,B31   Öffentliche Gebäude,VSG-Grad 10 - 20 %,B3,B31,1,2571.76290842,2026-02-20 00:00:00
+L1267.926680,945600,6317a,895487,926680,B   Zeilen- /Reihenbebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,5770.25446089,2025-06-10 00:00:00
+L1267.919957,945595,487a,895387,919957,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,11839.47769213,2022-05-20 00:00:00
+L1267.916861,945515,17297a,896052,916861,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 21 - 40 %,A2,A22,2,9695.61369407,2026-02-20 00:00:00
+L1267.916943,945515,17297a,886504,916943,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 21 - 40 %,B4,B41,2,5177.79752734,2026-02-20 00:00:00
+L1267.916858,945535,4598a,895444,916858,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4021.62157517,2022-05-20 00:00:00
+L1267.926729,852180,10208a,893806,926729,A   Offene Bebauung,A2   Mischbebauung,A21   Dörfliche Bebauung (Mischnutzung),VSG-Grad 41 - 60 %,A2,A21,3,35462.9163622,2025-06-03 00:00:00
+L1267.926733,852430,21093a,894300,926733,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,7000.58256441,2024-05-16 00:00:00
+L1267.926720,852150,6061a,895381,926720,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,2270.07891708,2026-02-20 00:00:00
+L1267.917877,852390,5058a,895411,917877,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 10 - 20 %,A1,A12,1,5242.9388768,2018-12-10 00:00:00
+L1267.917857,852290,6162a,896020,917857,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 21 - 40 %,A2,A22,2,2840.9706102,2018-12-10 00:00:00
+L1267.919828,852430,21093a,896068,919828,B   Zeilen- /Reihenbebauung,B3   Öffentliche Gebäude,B31   Öffentliche Gebäude,VSG-Grad 81 - 100 %,B3,B31,5,1308.44130154,2024-05-16 00:00:00
+L1267.926704,852270,7621a,885821,926704,A   Offene Bebauung,A1   Wohnbebauung,A11   Dörfliche Bebauung (Wohnnutzung),VSG-Grad 21 - 40 %,A1,A11,2,15391.06314985,2025-06-03 00:00:00
+L1267.926728,852410,1706a,897276,926728,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,3835.23396299,2025-04-02 00:00:00
+L1267.917861,852380,8631a,895829,917861,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 41 - 60 %,B4,B41,3,7450.64901637,2018-12-10 00:00:00
+L1267.926694,852340,3334a,896015,926694,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4185.78200576,2025-06-10 00:00:00
+L1267.917862,852360,8917a,893761,917862,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 10 - 20 %,A1,A12,1,3714.37392294,2018-12-10 00:00:00
+L1267.916947,945255,18315a,895871,916947,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,10108.54885899,2018-12-10 00:00:00
+L1267.916865,945295,1501a,894214,916865,A   Offene Bebauung,A1   Wohnbebauung,A11   Dörfliche Bebauung (Wohnnutzung),VSG-Grad 61 - 80 %,A1,A11,4,2494.34963157,2022-05-20 00:00:00
+L1267.916611,945265,11079a,895593,916611,A   Offene Bebauung,A2   Mischbebauung,A21   Dörfliche Bebauung (Mischnutzung),VSG-Grad 61 - 80 %,A2,A21,4,16853.05140829,2022-05-20 00:00:00
+L1267.913056,052080,6519a,897755,913056,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 81 - 100 %,C1,C11,5,4569.76254202,2022-05-20 00:00:00
+L1267.927447,042180,20368a,893556,927447,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B14   Punkthochhäuser,VSG-Grad 61 - 80 %,B1,B14,4,6490.08787081,2026-02-18 00:00:00
+L1267.913011,042055,19390a,888342,913011,D   Sonstige (großflächige) Bebauung,D3   Öffentliche Gebäude,D31   Öffentliche Gebäude,VSG-Grad 81 - 100 %,D3,D31,5,6144.64075456,2022-05-20 00:00:00
+L1267.916572,945250,16282a,886533,916572,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,8498.50946995,2026-02-20 00:00:00
+L1267.916864,945265,11079a,895586,916864,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,3111.8610555,2022-05-20 00:00:00
+L1267.917851,945230,2512a,887255,917851,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,4069.08742247,2018-12-10 00:00:00
+L1267.916616,945235,16281a,894144,916616,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4124.23564501,2018-12-10 00:00:00
+L1267.916619,945205,7858a,886797,916619,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 61 - 80 %,B1,B11,4,5562.29162077,2018-12-10 00:00:00
+L1267.917872,945480,6796a,895388,917872,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,9030.74778251,2018-12-10 00:00:00
+L1267.916860,945475,4656a,894212,916860,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,11974.13906352,2018-12-10 00:00:00
+L1267.917853,945485,940a,886604,917853,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,3491.00569137,2026-02-20 00:00:00
+L1267.917868,945220,17617a,894245,917868,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,6735.32950848,2026-02-20 00:00:00
+L1267.917865,945490,4242a,896001,917865,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 10 - 20 %,A1,A13,1,3915.08221514,2018-12-10 00:00:00
+L1267.917847,945240,17618a,896048,917847,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,5930.3655015,2022-05-20 00:00:00
+L1267.916905,997320,7658a,888114,916905,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 41 - 60 %,A2,A22,3,3773.26995731,2018-12-10 00:00:00
+L1267.927351,868050,9562a,895420,927351,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,2906.07325177,2025-05-06 00:00:00
+L1267.914603,868130,11172a,896061,914603,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,B1,B12,2,14131.19849015,2022-05-20 00:00:00
+L1267.916231,868060,7986a,895965,916231,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,11595.78407603,2026-02-20 00:00:00
+L1267.919856,868120,826a,886920,919856,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4188.03320452,2026-02-20 00:00:00
+L1267.914604,868150,19507a,894407,914604,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,6580.36422246,2026-02-20 00:00:00
+L1267.926787,868110,15827a,886106,926787,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,B1,B12,4,7877.90677677,2025-04-02 00:00:00
+L1267.914560,868140,19506a,886058,914560,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,1867.07445671,2022-05-20 00:00:00
+L1267.926646,868040,21659a,895588,926646,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,9129.67738836,2025-05-06 00:00:00
+L1267.914565,868140,19506a,885982,914565,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,B1,B11,3,2573.1127132,2022-05-20 00:00:00
+L1267.919860,868090,4768a,895485,919860,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,10363.19065632,2022-05-20 00:00:00
+L1267.916225,868070,5734a,895989,916225,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,11449.65898962,2022-05-20 00:00:00
+L1267.926794,868010,2068a,893954,926794,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,2860.85747005,2025-05-06 00:00:00
+L1267.919857,868080,10201a,895486,919857,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,7666.24272802,2022-05-20 00:00:00
+L1267.927306,868050,9562a,893894,927306,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,5803.25737353,2026-02-20 00:00:00
+L1267.926793,852540,18349a,885360,926793,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,2667.87587444,2026-02-20 00:00:00
+L1267.927302,868050,9562a,886647,927302,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,11924.72349094,2025-05-06 00:00:00
+L1267.926664,852530,7380a,894005,926664,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4508.22915749,2025-04-02 00:00:00
+L1267.926657,852520,21663a,894278,926657,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4989.39777882,2025-06-03 00:00:00
+L1267.926791,851030,9980a,896025,926791,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 41 - 60 %,C1,C11,3,2190.69135949,2025-06-03 00:00:00
+L1267.926783,851020,4658a,893752,926783,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4173.86248966,2025-06-03 00:00:00
+L1267.926789,851020,4658a,893957,926789,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,3620.7839938,2025-06-03 00:00:00
+L1267.926785,851030,9980a,885833,926785,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,11676.91870597,2025-06-03 00:00:00
+L1267.926666,852550,3832a,896026,926666,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,2709.87852054,2025-06-03 00:00:00
+L1267.926652,852550,3832a,894141,926652,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,7965.69506115,2025-06-03 00:00:00
+L1267.926667,852600,9866a,894163,926667,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,2138.40643366,2025-06-03 00:00:00
+L1267.926786,851020,4658a,893786,926786,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,B1,B12,2,2958.87634306,2025-06-03 00:00:00
+L1267.914609,868140,19506a,901022,914609,C   Geschlossene Bebauung,C3   Öffentliche Gebäude,C31   Öffentliche Gebäude,VSG-Grad 61 - 80 %,C3,C31,4,4818.74998967,2022-07-13 00:00:00
+L1267.926790,852610,16300a,894320,926790,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,C1,C11,4,2018.666236,2025-04-02 00:00:00
+L1267.926668,852560,16299a,895774,926668,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 81 - 100 %,C1,C11,5,1611.86309954,2025-04-02 00:00:00
+L1267.926792,851040,6352a,894167,926792,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,9879.49267144,2018-12-10 00:00:00
+L1267.914563,851060,15145a,896082,914563,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,10882.89021879,2022-05-20 00:00:00
+L1267.926663,852520,21663a,895773,926663,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4243.68242598,2025-06-03 00:00:00
+L1267.916806,852680,1515a,897091,916806,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,3159.76892382,2018-12-10 00:00:00
+L1267.916743,852590,11300a,894172,916743,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,B1,B12,2,3367.59070307,2022-05-20 00:00:00
+L1267.914567,851100,924a,894063,914567,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,11821.55752418,2018-12-10 00:00:00
+L1267.916746,852570,7275a,894161,916746,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,8446.19660815,2018-12-10 00:00:00
+L1267.916709,851270,1185a,894117,916709,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,1765.37944927,2018-12-10 00:00:00
+L1267.930939,851070,5289a,886021,930939,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,10655.20454126,2026-02-20 00:00:00
+L1267.916710,851280,8468a,894264,916710,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,C1,C11,4,4582.3078892,2018-12-10 00:00:00
+L1267.926655,852580,901a,886044,926655,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,7516.0643655,2022-05-20 00:00:00
+L1267.916715,851080,3307a,886387,916715,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,10162.57168848,2018-12-10 00:00:00
+L1267.916711,851250,11186a,894316,916711,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,17479.43265299,2018-12-10 00:00:00
+L1267.917043,851070,5289a,886020,917043,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,5357.79074925,2018-12-10 00:00:00
+L1267.914569,851100,924a,886027,914569,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4064.68598398,2018-12-10 00:00:00
+L1267.916705,851090,15153a,896073,916705,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,B1,B12,4,7926.43925883,2018-12-10 00:00:00
+L1267.926662,852600,9866a,894116,926662,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,13572.62860591,2025-06-03 00:00:00
+L1267.916748,851210,263a,897288,916748,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,3549.59404245,2018-12-10 00:00:00
+L1267.916716,851270,1185a,894313,916716,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,B1,B11,3,5364.11971566,2018-12-10 00:00:00
+L1267.916749,851200,6704a,894102,916749,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,B1,B11,3,1969.46668871,2018-12-10 00:00:00
+L1267.930938,852720,18927a,886023,930938,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,17425.79940724,2026-02-20 00:00:00
+L1267.930937,852440,15996a,897277,930937,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 61 - 80 %,A1,A12,4,9812.31450673,2025-05-15 00:00:00
+L1267.919760,852460,16301a,893759,919760,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,C1,C11,4,3902.40769309,2026-02-20 00:00:00
+L1267.930941,852630,7711a,922936,930941,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,16293.31481811,2025-06-10 00:00:00
+L1267.930936,852660,15151a,893804,930936,D   Sonstige (großflächige) Bebauung,D1   Wohnbebauung,D11   Wohnbebauung,VSG-Grad 61 - 80 %,D1,D11,4,3843.16161144,2025-05-15 00:00:00
+L1267.916747,852640,16302a,895792,916747,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 61 - 80 %,B4,B41,4,2562.44966389,2018-12-10 00:00:00
+L1267.930943,852440,15996a,894309,930943,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 41 - 60 %,B4,B41,3,3633.23845818,2025-05-15 00:00:00
+L1267.930944,852690,18926a,893798,930944,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,7826.78208348,2025-05-15 00:00:00
+L1267.926660,852270,7621a,895879,926660,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,5027.74353689,2025-06-03 00:00:00
+L1267.926651,852250,4362a,894026,926651,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,25408.0009409,2025-04-02 00:00:00
+L1267.916740,852510,15148a,885258,916740,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 81 - 100 %,B1,B12,5,1604.31701731,2018-12-10 00:00:00
+L1267.926658,852500,3039a,885968,926658,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,13691.74661523,2025-04-02 00:00:00
+L1267.917010,852470,11378a,895460,917010,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,999.67064293,2018-12-10 00:00:00
+L1267.926681,945600,6317a,897973,926681,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,B1,B12,4,6112.02811571,2025-06-10 00:00:00
+L1267.916862,945575,4103a,897706,916862,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,1876.33752331,2022-05-20 00:00:00
+L1267.916942,945530,17855a,895958,916942,B   Zeilen- /Reihenbebauung,B3   Öffentliche Gebäude,B31   Öffentliche Gebäude,VSG-Grad 61 - 80 %,B3,B31,4,8450.10362065,2022-05-20 00:00:00
+L1267.919830,945555,17856a,895396,919830,B   Zeilen- /Reihenbebauung,B3   Öffentliche Gebäude,B31   Öffentliche Gebäude,VSG-Grad 10 - 20 %,B3,B31,1,2571.76290842,2026-02-20 00:00:00
+L1267.926680,945600,6317a,895487,926680,B   Zeilen- /Reihenbebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,5770.25446089,2025-06-10 00:00:00
+L1267.919957,945595,487a,895387,919957,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,11839.47769213,2022-05-20 00:00:00
+L1267.916861,945515,17297a,896052,916861,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 21 - 40 %,A2,A22,2,9695.61369407,2026-02-20 00:00:00
+L1267.916943,945515,17297a,886504,916943,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 21 - 40 %,B4,B41,2,5177.79752734,2026-02-20 00:00:00
+L1267.916858,945535,4598a,895444,916858,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4021.62157517,2022-05-20 00:00:00
+L1267.926729,852180,10208a,893806,926729,A   Offene Bebauung,A2   Mischbebauung,A21   Dörfliche Bebauung (Mischnutzung),VSG-Grad 41 - 60 %,A2,A21,3,35462.9163622,2025-06-03 00:00:00
+L1267.926733,852430,21093a,894300,926733,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,7000.58256441,2024-05-16 00:00:00
+L1267.926720,852150,6061a,895381,926720,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,2270.07891708,2026-02-20 00:00:00
+L1267.917877,852390,5058a,895411,917877,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 10 - 20 %,A1,A12,1,5242.9388768,2018-12-10 00:00:00
+L1267.917857,852290,6162a,896020,917857,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 21 - 40 %,A2,A22,2,2840.9706102,2018-12-10 00:00:00
+L1267.919828,852430,21093a,896068,919828,B   Zeilen- /Reihenbebauung,B3   Öffentliche Gebäude,B31   Öffentliche Gebäude,VSG-Grad 81 - 100 %,B3,B31,5,1308.44130154,2024-05-16 00:00:00
+L1267.926704,852270,7621a,885821,926704,A   Offene Bebauung,A1   Wohnbebauung,A11   Dörfliche Bebauung (Wohnnutzung),VSG-Grad 21 - 40 %,A1,A11,2,15391.06314985,2025-06-03 00:00:00
+L1267.926728,852410,1706a,897276,926728,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,3835.23396299,2025-04-02 00:00:00
+L1267.917861,852380,8631a,895829,917861,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 41 - 60 %,B4,B41,3,7450.64901637,2018-12-10 00:00:00
+L1267.926694,852340,3334a,896015,926694,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4185.78200576,2025-06-10 00:00:00
+L1267.917862,852360,8917a,893761,917862,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 10 - 20 %,A1,A12,1,3714.37392294,2018-12-10 00:00:00
+L1267.916947,945255,18315a,895871,916947,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,10108.54885899,2018-12-10 00:00:00
+L1267.916865,945295,1501a,894214,916865,A   Offene Bebauung,A1   Wohnbebauung,A11   Dörfliche Bebauung (Wohnnutzung),VSG-Grad 61 - 80 %,A1,A11,4,2494.34963157,2022-05-20 00:00:00
+L1267.916611,945265,11079a,895593,916611,A   Offene Bebauung,A2   Mischbebauung,A21   Dörfliche Bebauung (Mischnutzung),VSG-Grad 61 - 80 %,A2,A21,4,16853.05140829,2022-05-20 00:00:00
+L1267.913056,052080,6519a,897755,913056,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 81 - 100 %,C1,C11,5,4569.76254202,2022-05-20 00:00:00
+L1267.927447,042180,20368a,893556,927447,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B14   Punkthochhäuser,VSG-Grad 61 - 80 %,B1,B14,4,6490.08787081,2026-02-18 00:00:00
+L1267.913011,042055,19390a,888342,913011,D   Sonstige (großflächige) Bebauung,D3   Öffentliche Gebäude,D31   Öffentliche Gebäude,VSG-Grad 81 - 100 %,D3,D31,5,6144.64075456,2022-05-20 00:00:00
+L1267.916572,945250,16282a,886533,916572,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,8498.50946995,2026-02-20 00:00:00
+L1267.916864,945265,11079a,895586,916864,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,3111.8610555,2022-05-20 00:00:00
+L1267.917851,945230,2512a,887255,917851,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,4069.08742247,2018-12-10 00:00:00
+L1267.916616,945235,16281a,894144,916616,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4124.23564501,2018-12-10 00:00:00
+L1267.916619,945205,7858a,886797,916619,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 61 - 80 %,B1,B11,4,5562.29162077,2018-12-10 00:00:00
+L1267.917872,945480,6796a,895388,917872,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,9030.74778251,2018-12-10 00:00:00
+L1267.916860,945475,4656a,894212,916860,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,11974.13906352,2018-12-10 00:00:00
+L1267.917853,945485,940a,886604,917853,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,3491.00569137,2026-02-20 00:00:00
+L1267.917868,945220,17617a,894245,917868,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,6735.32950848,2026-02-20 00:00:00
+L1267.917865,945490,4242a,896001,917865,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 10 - 20 %,A1,A13,1,3915.08221514,2018-12-10 00:00:00
+L1267.917847,945240,17618a,896048,917847,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,5930.3655015,2022-05-20 00:00:00
+L1267.916905,997320,7658a,888114,916905,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 41 - 60 %,A2,A22,3,3773.26995731,2018-12-10 00:00:00
+L1267.927351,868050,9562a,895420,927351,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,2906.07325177,2025-05-06 00:00:00
+L1267.914603,868130,11172a,896061,914603,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,B1,B12,2,14131.19849015,2022-05-20 00:00:00
+L1267.916231,868060,7986a,895965,916231,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,11595.78407603,2026-02-20 00:00:00
+L1267.919856,868120,826a,886920,919856,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4188.03320452,2026-02-20 00:00:00
+L1267.914604,868150,19507a,894407,914604,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,6580.36422246,2026-02-20 00:00:00
+L1267.926787,868110,15827a,886106,926787,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,B1,B12,4,7877.90677677,2025-04-02 00:00:00
+L1267.914560,868140,19506a,886058,914560,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,1867.07445671,2022-05-20 00:00:00
+L1267.926646,868040,21659a,895588,926646,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,9129.67738836,2025-05-06 00:00:00
+L1267.914565,868140,19506a,885982,914565,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,B1,B11,3,2573.1127132,2022-05-20 00:00:00
+L1267.919860,868090,4768a,895485,919860,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,10363.19065632,2022-05-20 00:00:00
+L1267.916225,868070,5734a,895989,916225,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,11449.65898962,2022-05-20 00:00:00
+L1267.926794,868010,2068a,893954,926794,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,2860.85747005,2025-05-06 00:00:00
+L1267.919857,868080,10201a,895486,919857,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,7666.24272802,2022-05-20 00:00:00
+L1267.927306,868050,9562a,893894,927306,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,5803.25737353,2026-02-20 00:00:00
+L1267.926793,852540,18349a,885360,926793,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,2667.87587444,2026-02-20 00:00:00
+L1267.927302,868050,9562a,886647,927302,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,11924.72349094,2025-05-06 00:00:00
+L1267.926664,852530,7380a,894005,926664,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4508.22915749,2025-04-02 00:00:00
+L1267.926657,852520,21663a,894278,926657,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4989.39777882,2025-06-03 00:00:00
+L1267.926791,851030,9980a,896025,926791,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 41 - 60 %,C1,C11,3,2190.69135949,2025-06-03 00:00:00
+L1267.926783,851020,4658a,893752,926783,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4173.86248966,2025-06-03 00:00:00
+L1267.926789,851020,4658a,893957,926789,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,3620.7839938,2025-06-03 00:00:00
+L1267.926785,851030,9980a,885833,926785,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,11676.91870597,2025-06-03 00:00:00
+L1267.926666,852550,3832a,896026,926666,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,2709.87852054,2025-06-03 00:00:00
+L1267.926652,852550,3832a,894141,926652,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,7965.69506115,2025-06-03 00:00:00
+L1267.926667,852600,9866a,894163,926667,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,2138.40643366,2025-06-03 00:00:00
+L1267.926786,851020,4658a,893786,926786,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,B1,B12,2,2958.87634306,2025-06-03 00:00:00
+L1267.914609,868140,19506a,901022,914609,C   Geschlossene Bebauung,C3   Öffentliche Gebäude,C31   Öffentliche Gebäude,VSG-Grad 61 - 80 %,C3,C31,4,4818.74998967,2022-07-13 00:00:00
+L1267.926790,852610,16300a,894320,926790,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,C1,C11,4,2018.666236,2025-04-02 00:00:00
+L1267.926668,852560,16299a,895774,926668,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 81 - 100 %,C1,C11,5,1611.86309954,2025-04-02 00:00:00
+L1267.926792,851040,6352a,894167,926792,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,9879.49267144,2018-12-10 00:00:00
+L1267.914563,851060,15145a,896082,914563,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,10882.89021879,2022-05-20 00:00:00
+L1267.926663,852520,21663a,895773,926663,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4243.68242598,2025-06-03 00:00:00
+L1267.916806,852680,1515a,897091,916806,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,3159.76892382,2018-12-10 00:00:00
+L1267.916743,852590,11300a,894172,916743,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,B1,B12,2,3367.59070307,2022-05-20 00:00:00
+L1267.914567,851100,924a,894063,914567,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,11821.55752418,2018-12-10 00:00:00
+L1267.916746,852570,7275a,894161,916746,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,8446.19660815,2018-12-10 00:00:00
+L1267.916709,851270,1185a,894117,916709,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,1765.37944927,2018-12-10 00:00:00
+L1267.930939,851070,5289a,886021,930939,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,10655.20454126,2026-02-20 00:00:00
+L1267.916710,851280,8468a,894264,916710,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,C1,C11,4,4582.3078892,2018-12-10 00:00:00
+L1267.926655,852580,901a,886044,926655,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,7516.0643655,2022-05-20 00:00:00
+L1267.916715,851080,3307a,886387,916715,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,10162.57168848,2018-12-10 00:00:00
+L1267.916711,851250,11186a,894316,916711,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,17479.43265299,2018-12-10 00:00:00
+L1267.917043,851070,5289a,886020,917043,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,5357.79074925,2018-12-10 00:00:00
+L1267.914569,851100,924a,886027,914569,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4064.68598398,2018-12-10 00:00:00
+L1267.916705,851090,15153a,896073,916705,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,B1,B12,4,7926.43925883,2018-12-10 00:00:00
+L1267.926662,852600,9866a,894116,926662,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,13572.62860591,2025-06-03 00:00:00
+L1267.916748,851210,263a,897288,916748,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,3549.59404245,2018-12-10 00:00:00
+L1267.916716,851270,1185a,894313,916716,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,B1,B11,3,5364.11971566,2018-12-10 00:00:00
+L1267.916749,851200,6704a,894102,916749,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,B1,B11,3,1969.46668871,2018-12-10 00:00:00
+L1267.930938,852720,18927a,886023,930938,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,17425.79940724,2026-02-20 00:00:00
+L1267.930937,852440,15996a,897277,930937,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 61 - 80 %,A1,A12,4,9812.31450673,2025-05-15 00:00:00
+L1267.919760,852460,16301a,893759,919760,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,C1,C11,4,3902.40769309,2026-02-20 00:00:00
+L1267.930941,852630,7711a,922936,930941,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,16293.31481811,2025-06-10 00:00:00
+L1267.930936,852660,15151a,893804,930936,D   Sonstige (großflächige) Bebauung,D1   Wohnbebauung,D11   Wohnbebauung,VSG-Grad 61 - 80 %,D1,D11,4,3843.16161144,2025-05-15 00:00:00
+L1267.916747,852640,16302a,895792,916747,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 61 - 80 %,B4,B41,4,2562.44966389,2018-12-10 00:00:00
+L1267.930943,852440,15996a,894309,930943,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 41 - 60 %,B4,B41,3,3633.23845818,2025-05-15 00:00:00
+L1267.930944,852690,18926a,893798,930944,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,7826.78208348,2025-05-15 00:00:00
+L1267.926660,852270,7621a,895879,926660,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,5027.74353689,2025-06-03 00:00:00
+L1267.926651,852250,4362a,894026,926651,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,25408.0009409,2025-04-02 00:00:00
+L1267.916740,852510,15148a,885258,916740,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 81 - 100 %,B1,B12,5,1604.31701731,2018-12-10 00:00:00
+L1267.926658,852500,3039a,885968,926658,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,13691.74661523,2025-04-02 00:00:00
+L1267.917010,852470,11378a,895460,917010,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,999.67064293,2018-12-10 00:00:00
+L1267.926681,945600,6317a,897973,926681,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,B1,B12,4,6112.02811571,2025-06-10 00:00:00
+L1267.916862,945575,4103a,897706,916862,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,1876.33752331,2022-05-20 00:00:00
+L1267.916942,945530,17855a,895958,916942,B   Zeilen- /Reihenbebauung,B3   Öffentliche Gebäude,B31   Öffentliche Gebäude,VSG-Grad 61 - 80 %,B3,B31,4,8450.10362065,2022-05-20 00:00:00
+L1267.919830,945555,17856a,895396,919830,B   Zeilen- /Reihenbebauung,B3   Öffentliche Gebäude,B31   Öffentliche Gebäude,VSG-Grad 10 - 20 %,B3,B31,1,2571.76290842,2026-02-20 00:00:00
+L1267.926680,945600,6317a,895487,926680,B   Zeilen- /Reihenbebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,5770.25446089,2025-06-10 00:00:00
+L1267.919957,945595,487a,895387,919957,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,11839.47769213,2022-05-20 00:00:00
+L1267.916861,945515,17297a,896052,916861,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 21 - 40 %,A2,A22,2,9695.61369407,2026-02-20 00:00:00
+L1267.916943,945515,17297a,886504,916943,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 21 - 40 %,B4,B41,2,5177.79752734,2026-02-20 00:00:00
+L1267.916858,945535,4598a,895444,916858,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4021.62157517,2022-05-20 00:00:00
+L1267.926729,852180,10208a,893806,926729,A   Offene Bebauung,A2   Mischbebauung,A21   Dörfliche Bebauung (Mischnutzung),VSG-Grad 41 - 60 %,A2,A21,3,35462.9163622,2025-06-03 00:00:00
+L1267.926733,852430,21093a,894300,926733,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,7000.58256441,2024-05-16 00:00:00
+L1267.926720,852150,6061a,895381,926720,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,2270.07891708,2026-02-20 00:00:00
+L1267.917877,852390,5058a,895411,917877,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 10 - 20 %,A1,A12,1,5242.9388768,2018-12-10 00:00:00
+L1267.917857,852290,6162a,896020,917857,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 21 - 40 %,A2,A22,2,2840.9706102,2018-12-10 00:00:00
+L1267.919828,852430,21093a,896068,919828,B   Zeilen- /Reihenbebauung,B3   Öffentliche Gebäude,B31   Öffentliche Gebäude,VSG-Grad 81 - 100 %,B3,B31,5,1308.44130154,2024-05-16 00:00:00
+L1267.926704,852270,7621a,885821,926704,A   Offene Bebauung,A1   Wohnbebauung,A11   Dörfliche Bebauung (Wohnnutzung),VSG-Grad 21 - 40 %,A1,A11,2,15391.06314985,2025-06-03 00:00:00
+L1267.926728,852410,1706a,897276,926728,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,3835.23396299,2025-04-02 00:00:00
+L1267.917861,852380,8631a,895829,917861,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 41 - 60 %,B4,B41,3,7450.64901637,2018-12-10 00:00:00
+L1267.926694,852340,3334a,896015,926694,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4185.78200576,2025-06-10 00:00:00
+L1267.917862,852360,8917a,893761,917862,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 10 - 20 %,A1,A12,1,3714.37392294,2018-12-10 00:00:00
+L1267.916947,945255,18315a,895871,916947,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,10108.54885899,2018-12-10 00:00:00
+L1267.916865,945295,1501a,894214,916865,A   Offene Bebauung,A1   Wohnbebauung,A11   Dörfliche Bebauung (Wohnnutzung),VSG-Grad 61 - 80 %,A1,A11,4,2494.34963157,2022-05-20 00:00:00
+L1267.916611,945265,11079a,895593,916611,A   Offene Bebauung,A2   Mischbebauung,A21   Dörfliche Bebauung (Mischnutzung),VSG-Grad 61 - 80 %,A2,A21,4,16853.05140829,2022-05-20 00:00:00
+L1267.913056,052080,6519a,897755,913056,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 81 - 100 %,C1,C11,5,4569.76254202,2022-05-20 00:00:00
+L1267.927447,042180,20368a,893556,927447,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B14   Punkthochhäuser,VSG-Grad 61 - 80 %,B1,B14,4,6490.08787081,2026-02-18 00:00:00
+L1267.913011,042055,19390a,888342,913011,D   Sonstige (großflächige) Bebauung,D3   Öffentliche Gebäude,D31   Öffentliche Gebäude,VSG-Grad 81 - 100 %,D3,D31,5,6144.64075456,2022-05-20 00:00:00
+L1267.916572,945250,16282a,886533,916572,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,8498.50946995,2026-02-20 00:00:00
+L1267.916864,945265,11079a,895586,916864,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,3111.8610555,2022-05-20 00:00:00
+L1267.917851,945230,2512a,887255,917851,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,4069.08742247,2018-12-10 00:00:00
+L1267.916616,945235,16281a,894144,916616,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4124.23564501,2018-12-10 00:00:00
+L1267.916619,945205,7858a,886797,916619,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 61 - 80 %,B1,B11,4,5562.29162077,2018-12-10 00:00:00
+L1267.917872,945480,6796a,895388,917872,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,9030.74778251,2018-12-10 00:00:00
+L1267.916860,945475,4656a,894212,916860,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,11974.13906352,2018-12-10 00:00:00
+L1267.917853,945485,940a,886604,917853,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,3491.00569137,2026-02-20 00:00:00
+L1267.917868,945220,17617a,894245,917868,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,6735.32950848,2026-02-20 00:00:00
+L1267.917865,945490,4242a,896001,917865,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 10 - 20 %,A1,A13,1,3915.08221514,2018-12-10 00:00:00
+L1267.917847,945240,17618a,896048,917847,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,5930.3655015,2022-05-20 00:00:00
+L1267.916905,997320,7658a,888114,916905,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 41 - 60 %,A2,A22,3,3773.26995731,2018-12-10 00:00:00
+L1267.927351,868050,9562a,895420,927351,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,2906.07325177,2025-05-06 00:00:00
+L1267.914603,868130,11172a,896061,914603,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,B1,B12,2,14131.19849015,2022-05-20 00:00:00
+L1267.916231,868060,7986a,895965,916231,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,11595.78407603,2026-02-20 00:00:00
+L1267.919856,868120,826a,886920,919856,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4188.03320452,2026-02-20 00:00:00
+L1267.914604,868150,19507a,894407,914604,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,6580.36422246,2026-02-20 00:00:00
+L1267.926787,868110,15827a,886106,926787,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,B1,B12,4,7877.90677677,2025-04-02 00:00:00
+L1267.914560,868140,19506a,886058,914560,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,1867.07445671,2022-05-20 00:00:00
+L1267.926646,868040,21659a,895588,926646,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,9129.67738836,2025-05-06 00:00:00
+L1267.914565,868140,19506a,885982,914565,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,B1,B11,3,2573.1127132,2022-05-20 00:00:00
+L1267.919860,868090,4768a,895485,919860,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,10363.19065632,2022-05-20 00:00:00
+L1267.916225,868070,5734a,895989,916225,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,11449.65898962,2022-05-20 00:00:00
+L1267.926794,868010,2068a,893954,926794,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,2860.85747005,2025-05-06 00:00:00
+L1267.919857,868080,10201a,895486,919857,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,7666.24272802,2022-05-20 00:00:00
+L1267.927306,868050,9562a,893894,927306,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,5803.25737353,2026-02-20 00:00:00
+L1267.926793,852540,18349a,885360,926793,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,2667.87587444,2026-02-20 00:00:00
+L1267.927302,868050,9562a,886647,927302,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,11924.72349094,2025-05-06 00:00:00
+L1267.926664,852530,7380a,894005,926664,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4508.22915749,2025-04-02 00:00:00
+L1267.926657,852520,21663a,894278,926657,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4989.39777882,2025-06-03 00:00:00
+L1267.926791,851030,9980a,896025,926791,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 41 - 60 %,C1,C11,3,2190.69135949,2025-06-03 00:00:00
+L1267.926783,851020,4658a,893752,926783,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4173.86248966,2025-06-03 00:00:00
+L1267.926789,851020,4658a,893957,926789,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,3620.7839938,2025-06-03 00:00:00
+L1267.926785,851030,9980a,885833,926785,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,11676.91870597,2025-06-03 00:00:00
+L1267.926666,852550,3832a,896026,926666,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,2709.87852054,2025-06-03 00:00:00
+L1267.926652,852550,3832a,894141,926652,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,7965.69506115,2025-06-03 00:00:00
+L1267.926667,852600,9866a,894163,926667,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,2138.40643366,2025-06-03 00:00:00
+L1267.926786,851020,4658a,893786,926786,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,B1,B12,2,2958.87634306,2025-06-03 00:00:00
+L1267.914609,868140,19506a,901022,914609,C   Geschlossene Bebauung,C3   Öffentliche Gebäude,C31   Öffentliche Gebäude,VSG-Grad 61 - 80 %,C3,C31,4,4818.74998967,2022-07-13 00:00:00
+L1267.926790,852610,16300a,894320,926790,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,C1,C11,4,2018.666236,2025-04-02 00:00:00
+L1267.926668,852560,16299a,895774,926668,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 81 - 100 %,C1,C11,5,1611.86309954,2025-04-02 00:00:00
+L1267.926792,851040,6352a,894167,926792,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,9879.49267144,2018-12-10 00:00:00
+L1267.914563,851060,15145a,896082,914563,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,10882.89021879,2022-05-20 00:00:00
+L1267.926663,852520,21663a,895773,926663,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4243.68242598,2025-06-03 00:00:00
+L1267.916806,852680,1515a,897091,916806,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,3159.76892382,2018-12-10 00:00:00
+L1267.916743,852590,11300a,894172,916743,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,B1,B12,2,3367.59070307,2022-05-20 00:00:00
+L1267.914567,851100,924a,894063,914567,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,11821.55752418,2018-12-10 00:00:00
+L1267.916746,852570,7275a,894161,916746,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,8446.19660815,2018-12-10 00:00:00
+L1267.916709,851270,1185a,894117,916709,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,1765.37944927,2018-12-10 00:00:00
+L1267.930939,851070,5289a,886021,930939,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,10655.20454126,2026-02-20 00:00:00
+L1267.916710,851280,8468a,894264,916710,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,C1,C11,4,4582.3078892,2018-12-10 00:00:00
+L1267.926655,852580,901a,886044,926655,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,7516.0643655,2022-05-20 00:00:00
+L1267.916715,851080,3307a,886387,916715,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,10162.57168848,2018-12-10 00:00:00
+L1267.916711,851250,11186a,894316,916711,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,17479.43265299,2018-12-10 00:00:00
+L1267.917043,851070,5289a,886020,917043,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,5357.79074925,2018-12-10 00:00:00
+L1267.914569,851100,924a,886027,914569,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4064.68598398,2018-12-10 00:00:00
+L1267.916705,851090,15153a,896073,916705,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,B1,B12,4,7926.43925883,2018-12-10 00:00:00
+L1267.926662,852600,9866a,894116,926662,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,13572.62860591,2025-06-03 00:00:00
+L1267.916748,851210,263a,897288,916748,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,3549.59404245,2018-12-10 00:00:00
+L1267.916716,851270,1185a,894313,916716,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,B1,B11,3,5364.11971566,2018-12-10 00:00:00
+L1267.916749,851200,6704a,894102,916749,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,B1,B11,3,1969.46668871,2018-12-10 00:00:00
+L1267.930938,852720,18927a,886023,930938,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,17425.79940724,2026-02-20 00:00:00
+L1267.930937,852440,15996a,897277,930937,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 61 - 80 %,A1,A12,4,9812.31450673,2025-05-15 00:00:00
+L1267.919760,852460,16301a,893759,919760,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,C1,C11,4,3902.40769309,2026-02-20 00:00:00
+L1267.930941,852630,7711a,922936,930941,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,16293.31481811,2025-06-10 00:00:00
+L1267.930936,852660,15151a,893804,930936,D   Sonstige (großflächige) Bebauung,D1   Wohnbebauung,D11   Wohnbebauung,VSG-Grad 61 - 80 %,D1,D11,4,3843.16161144,2025-05-15 00:00:00
+L1267.916747,852640,16302a,895792,916747,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 61 - 80 %,B4,B41,4,2562.44966389,2018-12-10 00:00:00
+L1267.930943,852440,15996a,894309,930943,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 41 - 60 %,B4,B41,3,3633.23845818,2025-05-15 00:00:00
+L1267.930944,852690,18926a,893798,930944,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,7826.78208348,2025-05-15 00:00:00
+L1267.926660,852270,7621a,895879,926660,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,5027.74353689,2025-06-03 00:00:00
+L1267.926651,852250,4362a,894026,926651,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,25408.0009409,2025-04-02 00:00:00
+L1267.916740,852510,15148a,885258,916740,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 81 - 100 %,B1,B12,5,1604.31701731,2018-12-10 00:00:00
+L1267.926658,852500,3039a,885968,926658,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,13691.74661523,2025-04-02 00:00:00
+L1267.917010,852470,11378a,895460,917010,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,999.67064293,2018-12-10 00:00:00
+L1267.926681,945600,6317a,897973,926681,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,B1,B12,4,6112.02811571,2025-06-10 00:00:00
+L1267.916862,945575,4103a,897706,916862,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,1876.33752331,2022-05-20 00:00:00
+L1267.916942,945530,17855a,895958,916942,B   Zeilen- /Reihenbebauung,B3   Öffentliche Gebäude,B31   Öffentliche Gebäude,VSG-Grad 61 - 80 %,B3,B31,4,8450.10362065,2022-05-20 00:00:00
+L1267.919830,945555,17856a,895396,919830,B   Zeilen- /Reihenbebauung,B3   Öffentliche Gebäude,B31   Öffentliche Gebäude,VSG-Grad 10 - 20 %,B3,B31,1,2571.76290842,2026-02-20 00:00:00
+L1267.926680,945600,6317a,895487,926680,B   Zeilen- /Reihenbebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,5770.25446089,2025-06-10 00:00:00
+L1267.919957,945595,487a,895387,919957,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,11839.47769213,2022-05-20 00:00:00
+L1267.916861,945515,17297a,896052,916861,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 21 - 40 %,A2,A22,2,9695.61369407,2026-02-20 00:00:00
+L1267.916943,945515,17297a,886504,916943,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 21 - 40 %,B4,B41,2,5177.79752734,2026-02-20 00:00:00
+L1267.916858,945535,4598a,895444,916858,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4021.62157517,2022-05-20 00:00:00
+L1267.926729,852180,10208a,893806,926729,A   Offene Bebauung,A2   Mischbebauung,A21   Dörfliche Bebauung (Mischnutzung),VSG-Grad 41 - 60 %,A2,A21,3,35462.9163622,2025-06-03 00:00:00
+L1267.926733,852430,21093a,894300,926733,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,7000.58256441,2024-05-16 00:00:00
+L1267.926720,852150,6061a,895381,926720,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,2270.07891708,2026-02-20 00:00:00
+L1267.917877,852390,5058a,895411,917877,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 10 - 20 %,A1,A12,1,5242.9388768,2018-12-10 00:00:00
+L1267.917857,852290,6162a,896020,917857,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 21 - 40 %,A2,A22,2,2840.9706102,2018-12-10 00:00:00
+L1267.919828,852430,21093a,896068,919828,B   Zeilen- /Reihenbebauung,B3   Öffentliche Gebäude,B31   Öffentliche Gebäude,VSG-Grad 81 - 100 %,B3,B31,5,1308.44130154,2024-05-16 00:00:00
+L1267.926704,852270,7621a,885821,926704,A   Offene Bebauung,A1   Wohnbebauung,A11   Dörfliche Bebauung (Wohnnutzung),VSG-Grad 21 - 40 %,A1,A11,2,15391.06314985,2025-06-03 00:00:00
+L1267.926728,852410,1706a,897276,926728,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,3835.23396299,2025-04-02 00:00:00
+L1267.917861,852380,8631a,895829,917861,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 41 - 60 %,B4,B41,3,7450.64901637,2018-12-10 00:00:00
+L1267.926694,852340,3334a,896015,926694,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4185.78200576,2025-06-10 00:00:00
+L1267.917862,852360,8917a,893761,917862,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 10 - 20 %,A1,A12,1,3714.37392294,2018-12-10 00:00:00
+L1267.916947,945255,18315a,895871,916947,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,10108.54885899,2018-12-10 00:00:00
+L1267.916865,945295,1501a,894214,916865,A   Offene Bebauung,A1   Wohnbebauung,A11   Dörfliche Bebauung (Wohnnutzung),VSG-Grad 61 - 80 %,A1,A11,4,2494.34963157,2022-05-20 00:00:00
+L1267.916611,945265,11079a,895593,916611,A   Offene Bebauung,A2   Mischbebauung,A21   Dörfliche Bebauung (Mischnutzung),VSG-Grad 61 - 80 %,A2,A21,4,16853.05140829,2022-05-20 00:00:00
+L1267.913056,052080,6519a,897755,913056,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 81 - 100 %,C1,C11,5,4569.76254202,2022-05-20 00:00:00
+L1267.927447,042180,20368a,893556,927447,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B14   Punkthochhäuser,VSG-Grad 61 - 80 %,B1,B14,4,6490.08787081,2026-02-18 00:00:00
+L1267.913011,042055,19390a,888342,913011,D   Sonstige (großflächige) Bebauung,D3   Öffentliche Gebäude,D31   Öffentliche Gebäude,VSG-Grad 81 - 100 %,D3,D31,5,6144.64075456,2022-05-20 00:00:00
+L1267.916572,945250,16282a,886533,916572,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,8498.50946995,2026-02-20 00:00:00
+L1267.916864,945265,11079a,895586,916864,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,3111.8610555,2022-05-20 00:00:00
+L1267.917851,945230,2512a,887255,917851,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,4069.08742247,2018-12-10 00:00:00
+L1267.916616,945235,16281a,894144,916616,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4124.23564501,2018-12-10 00:00:00
+L1267.916619,945205,7858a,886797,916619,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 61 - 80 %,B1,B11,4,5562.29162077,2018-12-10 00:00:00
+L1267.917872,945480,6796a,895388,917872,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,9030.74778251,2018-12-10 00:00:00
+L1267.916860,945475,4656a,894212,916860,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,11974.13906352,2018-12-10 00:00:00
+L1267.917853,945485,940a,886604,917853,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,3491.00569137,2026-02-20 00:00:00
+L1267.917868,945220,17617a,894245,917868,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,6735.32950848,2026-02-20 00:00:00
+L1267.917865,945490,4242a,896001,917865,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 10 - 20 %,A1,A13,1,3915.08221514,2018-12-10 00:00:00
+L1267.917847,945240,17618a,896048,917847,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,5930.3655015,2022-05-20 00:00:00
+L1267.916905,997320,7658a,888114,916905,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 41 - 60 %,A2,A22,3,3773.26995731,2018-12-10 00:00:00
+L1267.927351,868050,9562a,895420,927351,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,2906.07325177,2025-05-06 00:00:00
+L1267.914603,868130,11172a,896061,914603,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,B1,B12,2,14131.19849015,2022-05-20 00:00:00
+L1267.916231,868060,7986a,895965,916231,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,11595.78407603,2026-02-20 00:00:00
+L1267.919856,868120,826a,886920,919856,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4188.03320452,2026-02-20 00:00:00
+L1267.914604,868150,19507a,894407,914604,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,6580.36422246,2026-02-20 00:00:00
+L1267.926787,868110,15827a,886106,926787,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,B1,B12,4,7877.90677677,2025-04-02 00:00:00
+L1267.914560,868140,19506a,886058,914560,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,1867.07445671,2022-05-20 00:00:00
+L1267.926646,868040,21659a,895588,926646,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,9129.67738836,2025-05-06 00:00:00
+L1267.914565,868140,19506a,885982,914565,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,B1,B11,3,2573.1127132,2022-05-20 00:00:00
+L1267.919860,868090,4768a,895485,919860,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,10363.19065632,2022-05-20 00:00:00
+L1267.916225,868070,5734a,895989,916225,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,11449.65898962,2022-05-20 00:00:00
+L1267.926794,868010,2068a,893954,926794,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,2860.85747005,2025-05-06 00:00:00
+L1267.919857,868080,10201a,895486,919857,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,7666.24272802,2022-05-20 00:00:00
+L1267.927306,868050,9562a,893894,927306,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,5803.25737353,2026-02-20 00:00:00
+L1267.926793,852540,18349a,885360,926793,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,2667.87587444,2026-02-20 00:00:00
+L1267.927302,868050,9562a,886647,927302,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,11924.72349094,2025-05-06 00:00:00
+L1267.926664,852530,7380a,894005,926664,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4508.22915749,2025-04-02 00:00:00
+L1267.926657,852520,21663a,894278,926657,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4989.39777882,2025-06-03 00:00:00
+L1267.926791,851030,9980a,896025,926791,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 41 - 60 %,C1,C11,3,2190.69135949,2025-06-03 00:00:00
+L1267.926783,851020,4658a,893752,926783,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4173.86248966,2025-06-03 00:00:00
+L1267.926789,851020,4658a,893957,926789,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,3620.7839938,2025-06-03 00:00:00
+L1267.926785,851030,9980a,885833,926785,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,11676.91870597,2025-06-03 00:00:00
+L1267.926666,852550,3832a,896026,926666,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,2709.87852054,2025-06-03 00:00:00
+L1267.926652,852550,3832a,894141,926652,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,7965.69506115,2025-06-03 00:00:00
+L1267.926667,852600,9866a,894163,926667,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 41 - 60 %,A1,A12,3,2138.40643366,2025-06-03 00:00:00
+L1267.926786,851020,4658a,893786,926786,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,B1,B12,2,2958.87634306,2025-06-03 00:00:00
+L1267.914609,868140,19506a,901022,914609,C   Geschlossene Bebauung,C3   Öffentliche Gebäude,C31   Öffentliche Gebäude,VSG-Grad 61 - 80 %,C3,C31,4,4818.74998967,2022-07-13 00:00:00
+L1267.926790,852610,16300a,894320,926790,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,C1,C11,4,2018.666236,2025-04-02 00:00:00
+L1267.926668,852560,16299a,895774,926668,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 81 - 100 %,C1,C11,5,1611.86309954,2025-04-02 00:00:00
+L1267.926792,851040,6352a,894167,926792,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,9879.49267144,2018-12-10 00:00:00
+L1267.914563,851060,15145a,896082,914563,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,10882.89021879,2022-05-20 00:00:00
+L1267.926663,852520,21663a,895773,926663,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4243.68242598,2025-06-03 00:00:00
+L1267.916806,852680,1515a,897091,916806,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,3159.76892382,2018-12-10 00:00:00
+L1267.916743,852590,11300a,894172,916743,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 21 - 40 %,B1,B12,2,3367.59070307,2022-05-20 00:00:00
+L1267.914567,851100,924a,894063,914567,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,11821.55752418,2018-12-10 00:00:00
+L1267.916746,852570,7275a,894161,916746,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,8446.19660815,2018-12-10 00:00:00
+L1267.916709,851270,1185a,894117,916709,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 41 - 60 %,B1,B12,3,1765.37944927,2018-12-10 00:00:00
+L1267.930939,851070,5289a,886021,930939,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,10655.20454126,2026-02-20 00:00:00
+L1267.916710,851280,8468a,894264,916710,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,C1,C11,4,4582.3078892,2018-12-10 00:00:00
+L1267.926655,852580,901a,886044,926655,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,7516.0643655,2022-05-20 00:00:00
+L1267.916715,851080,3307a,886387,916715,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,10162.57168848,2018-12-10 00:00:00
+L1267.916711,851250,11186a,894316,916711,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,17479.43265299,2018-12-10 00:00:00
+L1267.917043,851070,5289a,886020,917043,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,5357.79074925,2018-12-10 00:00:00
+L1267.914569,851100,924a,886027,914569,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,4064.68598398,2018-12-10 00:00:00
+L1267.916705,851090,15153a,896073,916705,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,B1,B12,4,7926.43925883,2018-12-10 00:00:00
+L1267.926662,852600,9866a,894116,926662,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,13572.62860591,2025-06-03 00:00:00
+L1267.916748,851210,263a,897288,916748,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,3549.59404245,2018-12-10 00:00:00
+L1267.916716,851270,1185a,894313,916716,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,B1,B11,3,5364.11971566,2018-12-10 00:00:00
+L1267.916749,851200,6704a,894102,916749,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B11   Reihenhausbebauung,VSG-Grad 41 - 60 %,B1,B11,3,1969.46668871,2018-12-10 00:00:00
+L1267.930938,852720,18927a,886023,930938,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,17425.79940724,2026-02-20 00:00:00
+L1267.930937,852440,15996a,897277,930937,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 61 - 80 %,A1,A12,4,9812.31450673,2025-05-15 00:00:00
+L1267.919760,852460,16301a,893759,919760,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 61 - 80 %,C1,C11,4,3902.40769309,2026-02-20 00:00:00
+L1267.930941,852630,7711a,922936,930941,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,16293.31481811,2025-06-10 00:00:00
+L1267.930936,852660,15151a,893804,930936,D   Sonstige (großflächige) Bebauung,D1   Wohnbebauung,D11   Wohnbebauung,VSG-Grad 61 - 80 %,D1,D11,4,3843.16161144,2025-05-15 00:00:00
+L1267.916747,852640,16302a,895792,916747,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 61 - 80 %,B4,B41,4,2562.44966389,2018-12-10 00:00:00
+L1267.930943,852440,15996a,894309,930943,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 41 - 60 %,B4,B41,3,3633.23845818,2025-05-15 00:00:00
+L1267.930944,852690,18926a,893798,930944,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,7826.78208348,2025-05-15 00:00:00
+L1267.926660,852270,7621a,895879,926660,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,5027.74353689,2025-06-03 00:00:00
+L1267.926651,852250,4362a,894026,926651,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,25408.0009409,2025-04-02 00:00:00
+L1267.916740,852510,15148a,885258,916740,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 81 - 100 %,B1,B12,5,1604.31701731,2018-12-10 00:00:00
+L1267.926658,852500,3039a,885968,926658,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 21 - 40 %,A1,A13,2,13691.74661523,2025-04-02 00:00:00
+L1267.917010,852470,11378a,895460,917010,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,999.67064293,2018-12-10 00:00:00
+L1267.926681,945600,6317a,897973,926681,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B12   Zeilenbebauung,VSG-Grad 61 - 80 %,B1,B12,4,6112.02811571,2025-06-10 00:00:00
+L1267.916862,945575,4103a,897706,916862,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 41 - 60 %,A1,A13,3,1876.33752331,2022-05-20 00:00:00
+L1267.916942,945530,17855a,895958,916942,B   Zeilen- /Reihenbebauung,B3   Öffentliche Gebäude,B31   Öffentliche Gebäude,VSG-Grad 61 - 80 %,B3,B31,4,8450.10362065,2022-05-20 00:00:00
+L1267.919830,945555,17856a,895396,919830,B   Zeilen- /Reihenbebauung,B3   Öffentliche Gebäude,B31   Öffentliche Gebäude,VSG-Grad 10 - 20 %,B3,B31,1,2571.76290842,2026-02-20 00:00:00
+L1267.926680,945600,6317a,895487,926680,B   Zeilen- /Reihenbebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,5770.25446089,2025-06-10 00:00:00
+L1267.919957,945595,487a,895387,919957,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,11839.47769213,2022-05-20 00:00:00
+L1267.916861,945515,17297a,896052,916861,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 21 - 40 %,A2,A22,2,9695.61369407,2026-02-20 00:00:00
+L1267.916943,945515,17297a,886504,916943,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 21 - 40 %,B4,B41,2,5177.79752734,2026-02-20 00:00:00
+L1267.916858,945535,4598a,895444,916858,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4021.62157517,2022-05-20 00:00:00
+L1267.926729,852180,10208a,893806,926729,A   Offene Bebauung,A2   Mischbebauung,A21   Dörfliche Bebauung (Mischnutzung),VSG-Grad 41 - 60 %,A2,A21,3,35462.9163622,2025-06-03 00:00:00
+L1267.926733,852430,21093a,894300,926733,A   Offene Bebauung,A1   Wohnbebauung,A13   Mehrfamilien-Einzelhäuser / Würfelhausbebauung,VSG-Grad 61 - 80 %,A1,A13,4,7000.58256441,2024-05-16 00:00:00
+L1267.926720,852150,6061a,895381,926720,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,2270.07891708,2026-02-20 00:00:00
+L1267.917877,852390,5058a,895411,917877,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 10 - 20 %,A1,A12,1,5242.9388768,2018-12-10 00:00:00
+L1267.917857,852290,6162a,896020,917857,A   Offene Bebauung,A2   Mischbebauung,A22   Sonstige Mischbebauung,VSG-Grad 21 - 40 %,A2,A22,2,2840.9706102,2018-12-10 00:00:00
+L1267.919828,852430,21093a,896068,919828,B   Zeilen- /Reihenbebauung,B3   Öffentliche Gebäude,B31   Öffentliche Gebäude,VSG-Grad 81 - 100 %,B3,B31,5,1308.44130154,2024-05-16 00:00:00
+L1267.926704,852270,7621a,885821,926704,A   Offene Bebauung,A1   Wohnbebauung,A11   Dörfliche Bebauung (Wohnnutzung),VSG-Grad 21 - 40 %,A1,A11,2,15391.06314985,2025-06-03 00:00:00
+L1267.926728,852410,1706a,897276,926728,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,3835.23396299,2025-04-02 00:00:00
+L1267.917861,852380,8631a,895829,917861,B   Zeilen- /Reihenbebauung,B4   Industrie/Gewerbe,B41   Industrie/Gewerbe,VSG-Grad 41 - 60 %,B4,B41,3,7450.64901637,2018-12-10 00:00:00
+L1267.926694,852340,3334a,896015,926694,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,4185.78200576,2025-06-10 00:00:00
+L1267.917862,852360,8917a,893761,917862,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 10 - 20 %,A1,A12,1,3714.37392294,2018-12-10 00:00:00
+L1267.916947,945255,18315a,895871,916947,A   Offene Bebauung,A1   Wohnbebauung,A12   Einfamilienhaus-/Doppelhausbebauung,VSG-Grad 21 - 40 %,A1,A12,2,10108.54885899,2018-12-10 00:00:00
+L1267.916865,945295,1501a,894214,916865,A   Offene Bebauung,A1   Wohnbebauung,A11   Dörfliche Bebauung (Wohnnutzung),VSG-Grad 61 - 80 %,A1,A11,4,2494.34963157,2022-05-20 00:00:00
+L1267.916611,945265,11079a,895593,916611,A   Offene Bebauung,A2   Mischbebauung,A21   Dörfliche Bebauung (Mischnutzung),VSG-Grad 61 - 80 %,A2,A21,4,16853.05140829,2022-05-20 00:00:00
+L1267.913056,052080,6519a,897755,913056,C   Geschlossene Bebauung,C1   Wohnbebauung,C11   Blockrandbebauung,VSG-Grad 81 - 100 %,C1,C11,5,4569.76254202,2022-05-20 00:00:00
+L1267.927447,042180,20368a,893556,927447,B   Zeilen- /Reihenbebauung,B1   Wohnbebauung,B14   Punkthochhäuser,VSG-Grad 61 - 80 %,B1,B14,4,6490.08787081,2026-02-18 00:00:00
+L1267.913011,042055,19390a,888342,913011,D   Sonstige (großflächige) Bebauung,D3   Öffentliche Gebäude,D31   Öffentliche Gebäude,VSG-Grad 81 - 100 %,D3,D31,5,6144.64075456,2022-05-20 00:00:00
