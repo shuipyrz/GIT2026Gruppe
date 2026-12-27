@@ -317,6 +317,7 @@ def run_training(
     output_dir: Path | None = None,
     smoke_test: bool = False,
     device_name: str = "cpu",
+    model_cls: type[PureGNN] = PureGNN,
 ) -> dict[str, Any]:
     if epochs < 1:
         raise ValueError("epochs must be positive")
@@ -348,7 +349,7 @@ def run_training(
         raise ValueError("Train, validation, and test splits must all contain graphs")
 
     run_dir = _create_run_dir(output_dir, smoke_test)
-    model = PureGNN(**MODEL_CONFIG).to(device)
+    model = model_cls(**MODEL_CONFIG).to(device)
     initial_parameters = (
         [parameter.detach().clone() for parameter in model.parameters()]
         if smoke_test
@@ -365,7 +366,7 @@ def run_training(
         json.dumps(preprocessing_audit, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     config = {
-        "model": "PureGNN",
+        "model": model_cls.__name__,
         "model_config": MODEL_CONFIG,
         "optimizer": "Adam",
         "learning_rate": learning_rate,
@@ -375,7 +376,7 @@ def run_training(
         "loss": "CrossEntropyLoss (node-weighted across each split)",
         "gradient_update": "one optimizer step per epoch after accumulating normalized per-node gradients across separate graphs",
         "input_features": {"node_dim": 412, "edge_dim": 6},
-        "labels": {"taxonomy": "L01-L17", "num_classes": 17, "target": "y_l1", "mask": "label_mask_l1"},
+        "labels": {"taxonomy": "L01-L17", "num_classes": MODEL_CONFIG["num_classes"], "target": "y_l1", "mask": "label_mask_l1"},
         "official_split_counts": full_split_sizes,
         "graphs_used_this_run": {split: len(graphs) for split, graphs in split_graphs.items()},
         "smoke_test": smoke_test,

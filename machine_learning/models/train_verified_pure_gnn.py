@@ -9,7 +9,9 @@ import torch
 from machine_learning.models import train_verified_224 as v
 
 
-def run(run_dir: Path):
+def run(run_dir: Path, *, kind: str = 'pure_gnn'):
+    if kind not in ('pure_gnn', 'gnn_mlp'):
+        raise ValueError(f'Unsupported model: {kind}')
     torch.set_num_threads(1)
     v.pure.set_seed(v.SEED)
     manifest = v.SPLIT_DIR / 'graph_split_manifest.csv'
@@ -30,7 +32,7 @@ def run(run_dir: Path):
         group_splits.setdefault(r['group_id'], set()).add(r['split'])
     if len(group_rows) != 224 or any(len(s) != 1 for s in group_splits.values()):
         raise ValueError('Group split leakage or incomplete groups')
-    config = {'model': 'pure_gnn', 'seed': v.SEED, 'model_config': v.GNN_CFG,
+    config = {'model': kind, 'seed': v.SEED, 'model_config': v.GNN_CFG,
               'manifest_sha256': v.sha(manifest), 'groups_sha256': v.sha(groups),
               'metadata_sha256': v.sha(metadata), 'runner_sha256': v.sha(Path(__file__)),
               'training_module_sha256': v.sha(Path(v.__file__))}
@@ -48,20 +50,20 @@ def run(run_dir: Path):
     v.save_parameters(params, run_dir / 'preprocessing.json')
     train = v.processed(splits['train'], params)
     val = v.processed(splits['validation'], params)
-    model, _ = v.train_graph_model(run_dir / 'pure_gnn', 'pure_gnn', train, val)
+    folder = run_dir / kind
+    model, _ = v.train_graph_model(folder, kind, train, val)
     summary = []
     for split, graphs in (('validation', val), ('test', v.processed(splits['test'], params))):
         m = v.metrics(model, graphs, v.gnn_forward, detailed=True)
-        folder = run_dir / 'pure_gnn'
         v.write_json(folder / f'{split}_metrics.json', m)
         v.write_csv(folder / f'{split}_per_class.csv', m['per_class'])
         v.write_csv(folder / f'{split}_confusion_matrix.csv', [
             {'true_class': v.CODES[i], **{c: row[j] for j, c in enumerate(v.CODES)}}
             for i, row in enumerate(m['confusion_matrix'])])
-        summary.append({'model': 'pure_gnn', 'split': split,
+        summary.append({'model': kind, 'split': split,
                         **{k: m[k] for k in ('loss', 'accuracy', 'macro_f1', 'weighted_f1', 'supervised_nodes')}})
     v.write_csv(run_dir / 'metrics_summary.csv', summary)
-    v.write_json(run_dir / 'finished.json', {'models': ['pure_gnn'], 'test_used_for_selection': False})
+    v.write_json(run_dir / 'finished.json', {'models': [kind], 'test_used_for_selection': False})
     print('Training complete:', run_dir, flush=True)
 
 

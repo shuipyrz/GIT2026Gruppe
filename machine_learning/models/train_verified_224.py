@@ -16,6 +16,7 @@ import torch.nn.functional as F
 
 from machine_learning.models.mlp_gnn import NodeMLP, GNNCorrection, MLPGNN
 from machine_learning.models.pure_gnn import PureGNN
+from machine_learning.models.gnn_mlp import GNNMLP
 from machine_learning.models.mlp_preprocessing import fit_parameters, transform, save_parameters
 from machine_learning.models import train_pure_gnn as pure, train_gnn_correction as correction
 from machine_learning.models import train_mlp_gnn_joint as joint, train_mlp_oof as oof
@@ -135,6 +136,7 @@ def train_graph_model(folder, kind, train, val):
     folder.mkdir(parents=True, exist_ok=True)
     cls, config, epochs, forward = {
         'pure_gnn':(PureGNN,GNN_CFG,200,gnn_forward),
+        'gnn_mlp':(GNNMLP,GNN_CFG,200,gnn_forward),
         'correction':(GNNCorrection,CORR_CFG,200,correction_forward),
         'joint':(MLPGNN,GNN_CFG,100,gnn_forward),
     }[kind]
@@ -145,7 +147,7 @@ def train_graph_model(folder, kind, train, val):
     total = sum(int(g.label_mask_l1.sum()) for g in train)
     best = -float('inf') if kind == 'joint' else float('inf'); history = []; best_epoch = 0
     for epoch in range(1,epochs+1):
-        if kind == 'pure_gnn': tr = pure.train_epoch(model,opt,train,torch.device('cpu'),generator)
+        if kind in ('pure_gnn', 'gnn_mlp'): tr = pure.train_epoch(model,opt,train,torch.device('cpu'),generator)
         elif kind == 'correction': tr = correction._train_epoch(model,opt,train,total,generator)
         else: tr = joint._train_epoch(model,opt,train,total,generator)
         va = metrics(model,val,forward)
